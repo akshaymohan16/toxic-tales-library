@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-11-28",
-  "updated_at": "2026-11-28T17:14:48.405Z",
+  "updated_at": "2026-11-28T20:21:13.320Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -10,8 +10,8 @@
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-11-28T17:14:48.405Z",
-    "calendar_checked_at": "2026-11-28T17:14:48.405Z",
+    "observed_at": "2026-11-28T20:21:13.320Z",
+    "calendar_checked_at": "2026-11-28T20:21:13.320Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -150,20 +150,20 @@
     "443040774",
     "443041366"
   ],
-  "last_successful_deployment_run": 46158848620,
+  "last_successful_deployment_run": 46169474688,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 45818843362,
-    "latest_watchdog_run": 46168999445,
+    "latest_watchdog_run": 46185291150,
     "latest_watchdog_conclusion": "failure",
     "latest_build_run": 45791031167,
     "latest_build_verified_steps": [],
     "latest_paper_retrieval_run": 45586075305,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-11-28T17:14:48.405Z",
+    "fresh_live_metricool_reconciliation_at": "2026-11-28T20:21:13.320Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -177,7 +177,7 @@
     "latest_archive_confirmed_social_links": 10,
     "public_files_verified": 67,
     "last_public_media_verification_checked_at": "2026-11-28T15:16:52.334968+00:00",
-    "last_successful_deployment_run": 46158848620,
+    "last_successful_deployment_run": 46169474688,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
     "latest_new_workflow_result": "Watchdog 46168999445 failed only historical missed destinations; archive 46158848620 verified 67 files.",
@@ -186,37 +186,52 @@
     "youtube_public_verification_basis": "Public oEmbed exact title and channel identity; yt-dlp blocked by bot check",
     "latest_watchdog_reason": "Only historical November 24 Instagram and YouTube missing; TT-009 public Short independently verified, provider ERROR preserved.",
     "latest_public_verification_status": "completed_success",
-    "last_verified_archive_build_run": 46158848620,
+    "last_verified_archive_build_run": 46169474688,
     "last_verified_archive_build_conclusion": "success",
     "upcoming_week_receipts": 4,
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 45612112717,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 46168999445,
+    "last_inspected_watchdog_run": 46185291150,
     "last_inspected_watchdog_conclusion": "failure",
-    "latest_archive_build_run": 46158848620,
+    "latest_archive_build_run": 46169474688,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
-    "tests_run_again_after_this_commit": false,
+    "tests_run_again_after_this_commit": true,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 141052894616,
+    "latest_watchdog_job": 141103719862,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "failure_elapsed_tuesday_only",
-    "checked_at": "2026-11-28T17:14:48.405Z",
+    "checked_at": "2026-11-28T20:21:13.320Z",
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual watchdog 46168999445 job 141052894616 verified TT-009 at 17:10 UTC; current Metricool ERROR unchanged.",
     "readiness_rechecked_this_commit": false,
-    "post_heartbeat_verification": "New state commit triggers readiness; inspect actual job result.",
+    "post_heartbeat_verification": {
+      "observed_at": "2026-11-28T20:21:13.320Z",
+      "commit": "dc7abc81080f5adeeff1e7a12513b5b7af711105",
+      "watchdog": {
+        "id": 46185291150,
+        "job": 141103719862,
+        "conclusion": "failure",
+        "cause": "Only historical November 24 Instagram and YouTube missing; TT-009 public Short independently verified, provider ERROR preserved."
+      },
+      "archive": {
+        "id": 46169474688,
+        "conclusion": "success",
+        "public_files_verified": 67,
+        "verification_job": 141054872776
+      }
+    },
     "tt011_public_youtube_verification_run": 45972447095,
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
-      "id": 46158848620,
+      "id": 46169474688,
       "conclusion": "success",
       "public_files_verified": 67,
-      "verification_job": 141021839430
+      "verification_job": 141054872776
     }
   },
   "current_one_off": {
@@ -228,7 +243,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-11-28T17:14:48.405Z",
+    "checked_at": "2026-11-28T20:21:13.320Z",
     "month": "2026-11",
     "brand_id": "7937614",
     "accounts": {
@@ -249,13 +264,13 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 141052894616,
-      "independent_public_verification_basis": "Actual watchdog 46168999445 log confirmed public YouTube Short; thumbnail-only provider ERROR unchanged.",
+      "independent_public_verification_job": 141103719862,
+      "independent_public_verification_basis": "Actual watchdog 46185291150 log confirmed public YouTube Short; thumbnail-only provider ERROR unchanged.",
       "retry_allowed": false,
-      "independent_verification_run": 46168999445,
-      "independent_verification_job": 141052894616,
-      "independent_verification_at": "2026-11-28T17:10:07.3195945Z",
-      "independent_public_verification_run": 46168999445,
+      "independent_verification_run": 46185291150,
+      "independent_verification_job": 141103719862,
+      "independent_verification_at": "2026-11-28T20:14:00.701Z",
+      "independent_public_verification_run": 46185291150,
       "current_public_check_note": "Verified completed watchdog log and fresh provider ERROR/URL."
     },
     "weekly_slots": [
@@ -307,22 +322,22 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "id": 46168999445,
-      "job": 141052894616,
+      "id": 46185291150,
+      "job": 141103719862,
       "conclusion": "failure",
       "cause": "Only historical November 24 Instagram and YouTube missing; TT-009 public Short independently verified, provider ERROR preserved."
     },
     "latest_archive_workflow": {
-      "id": 46158848620,
+      "id": 46169474688,
       "conclusion": "success",
       "public_files_verified": 67,
-      "verification_job": 141021839430
+      "verification_job": 141054872776
     },
     "last_pre_change_successful_archive_workflow": {
-      "id": 46158848620,
+      "id": 46169474688,
       "conclusion": "success",
       "public_files_verified": 67,
-      "verification_job": 141021839430
+      "verification_job": 141054872776
     },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 16,
@@ -727,7 +742,7 @@
     }
   },
   "claim_coordination": {
-    "checked_at": "2026-11-28T17:14:48.405Z",
+    "checked_at": "2026-11-28T20:21:13.320Z",
     "status": "TT-012 both claims completed via CAS, exact provider bytes verified",
     "active_competing_claims": 0,
     "active_claim_keys": [],
@@ -746,7 +761,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-11-28T17:14:48.405Z",
+    "calendar_checked_at": "2026-11-28T20:21:13.320Z",
     "calendar_entries": 4,
     "month_budget": {
       "month": "2026-12",
@@ -1006,7 +1021,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-11-28T17:14:48.405Z"
+    "checked_at": "2026-11-28T20:21:13.320Z"
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -1032,7 +1047,7 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-11-28T17:14:48.405Z"
+    "checked_at": "2026-11-28T20:21:13.320Z"
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -1049,8 +1064,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-11-28T17:14:48.405Z",
-  "last_checked_at": "2026-11-28T17:14:48.405Z",
+  "last_run_at": "2026-11-28T20:21:13.320Z",
+  "last_checked_at": "2026-11-28T20:21:13.320Z",
   "pending_release_deployment": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -1186,8 +1201,8 @@
     "report_artifact_id": 15185493689
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-11-28T17:14:48.405Z",
-    "base_ledger_commit": "b16e116bc5cc524590e0ac67bb09383547902836",
+    "checked_at": "2026-11-28T20:21:13.320Z",
+    "base_ledger_commit": "dc7abc81080f5adeeff1e7a12513b5b7af711105",
     "all_twenty_provider_entries_matched": true,
     "changed_receipts": 0,
     "ledger_write_required": false,
