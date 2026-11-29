@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-11-28T20:21:13.320Z",
+  "observed_at": "2026-11-29T06:15:47.333Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -52,7 +52,7 @@
   "analytics_note": "Reel analytics still returned empty rows despite a positively confirmed published Reel. Use provider receipt and planner counter; do not misclassify this as zero publications.",
   "checked_policy_url": "https://help.metricool.com/main-differences-between-free-and-paid-plans-bl0v9",
   "scheduled_post_ids": [],
-  "calendar_reconciled_on": "2026-11-28T20:21:13.320Z",
+  "calendar_reconciled_on": "2026-11-29T06:15:47.333Z",
   "draft_ids": [
     "420045577",
     "420062745"
@@ -65,14 +65,14 @@
   "new_scheduling_conditions": "Further work remains subject to per-slot CAS claim, full-month quota and exact release/rights/byte/readback checks",
   "provider_confirmed_publications": 13,
   "known_usage_lower_bound": 13,
-  "last_calendar_readback": "2026-11-28T20:21:13.320Z",
+  "last_calendar_readback": "2026-11-29T06:15:47.333Z",
   "pending_release_ids": [],
   "quota_refresh_blocked_since": null,
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-11-28T20:21:13.320Z",
-    "calendar_checked_at": "2026-11-28T20:21:13.320Z",
+    "observed_at": "2026-11-29T06:15:47.333Z",
+    "calendar_checked_at": "2026-11-29T06:15:47.333Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -129,7 +129,7 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-11-28T20:21:13.320Z",
+    "checked_at": "2026-11-29T06:15:47.333Z",
     "month": "2026-11",
     "brand_id": "7937614",
     "accounts": {
@@ -150,13 +150,13 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 141103719862,
-      "independent_public_verification_basis": "Actual watchdog 46185291150 log confirmed public YouTube Short; thumbnail-only provider ERROR unchanged.",
+      "independent_public_verification_job": 141105794950,
+      "independent_public_verification_basis": "Actual watchdog 46185960905 log confirmed public YouTube Short; thumbnail-only provider ERROR unchanged.",
       "retry_allowed": false,
-      "independent_verification_run": 46185291150,
-      "independent_verification_job": 141103719862,
-      "independent_verification_at": "2026-11-28T20:14:00.701Z",
-      "independent_public_verification_run": 46185291150,
+      "independent_verification_run": 46185960905,
+      "independent_verification_job": 141105794950,
+      "independent_verification_at": "2026-11-28T20:21:33.780Z",
+      "independent_public_verification_run": 46185960905,
       "current_public_check_note": "Verified completed watchdog log and fresh provider ERROR/URL."
     },
     "weekly_slots": [
@@ -645,8 +645,8 @@
       "retry_permitted": false,
       "public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
       "public_metadata_verified": true,
-      "public_metadata_verification_run": 46143463667,
-      "last_checked_at": "2026-11-28T15:14:45.385Z"
+      "public_metadata_verification_run": 46185960905,
+      "last_checked_at": "2026-11-29T06:15:47.333Z"
     }
   ],
   "pending_release_deployment": {
@@ -658,22 +658,22 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-11-28T20:21:13.320Z",
-  "last_provider_reconciled_at": "2026-11-28T20:21:13.320Z",
+  "updated_at": "2026-11-29T06:15:47.333Z",
+  "last_provider_reconciled_at": "2026-11-29T06:15:47.333Z",
   "latest_post_reconciliation_verification": {
-    "observed_at": "2026-11-28T20:21:13.320Z",
-    "commit": "dc7abc81080f5adeeff1e7a12513b5b7af711105",
+    "observed_at": "2026-11-29T06:15:47.333Z",
+    "commit": "4fdf00a7adc609edb217443583a15bba36faa483",
     "watchdog": {
-      "id": 46185291150,
-      "job": 141103719862,
+      "id": 46185960905,
+      "job": 141105794950,
       "conclusion": "failure",
       "cause": "Only historical November 24 Instagram and YouTube missing; TT-009 public Short independently verified, provider ERROR preserved."
     },
     "archive": {
-      "id": 46169474688,
+      "id": 46185960892,
       "conclusion": "success",
       "public_files_verified": 67,
-      "verification_job": 141054872776
+      "verification_job": 141106289193
     }
   }
 }
