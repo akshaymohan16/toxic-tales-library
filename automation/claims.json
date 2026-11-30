@@ -933,7 +933,7 @@
     },
     "production:2026-12-11": {
       "owner_run_id": "publisher:2026-11-30T20:19:50.346Z",
-      "phase": "source_specific_production",
+      "phase": "render_source_committed",
       "status": "active",
       "claimed_at": "2026-11-30T20:19:50.346Z",
       "expires_at": "2026-11-30T20:44:50.346Z",
@@ -944,7 +944,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "prior_retrieval_run": 46365308338,
-      "next_action": "Implement TT-014 original flashlightfish conceptual animation and complete source-specific episode/evidence; render through additive versioned dispatcher; no release or provider writes before independent encoded review and public verification.",
+      "next_action": "Inspect actual TT-014 build and public-media job conclusions for this source commit; fetch exact compact review artifact and encoded MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR/science/rights before release. No provider submission until release/public verification.",
       "submission_intent_written": false,
       "provider_writes": 0,
       "preproduction_note": "automation/qa/tt-014-preproduction.md",
@@ -967,6 +967,13 @@
         "supplement_bytes": 257547,
         "reviewed_at": "2026-11-30T17:30:43.637Z",
         "supplement_review": "Read full extracted S1 document text: confirms same matured reef tank (five luminous plus three non-luminous adults), eight months acclimation, individual marking and observation, food enrichment and regular feeding; anatomy used separate four luminous and eleven non-luminous specimens. Embedded TIFF S1 Fig depicts absolute open/closed times for dim light, darkness and frozen food, not live prey; not inspected visually, not used and not essential for Fig 4 live-prey claims. No supplement movie or Dryad raw data used. No untested inference about lure, schooling or field feeding. Eligible narrow story for production only, not encoded release."
+      },
+      "pending_build": {
+        "episode_id": "TT-014",
+        "status": "source_committed_workflow_id_pending",
+        "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
+        "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
+        "next_action": "Inspect actual TT-014 build and public-media job conclusions for this source commit; fetch exact compact review artifact and encoded MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR/science/rights before release. No provider submission until release/public verification."
       }
     }
   },
