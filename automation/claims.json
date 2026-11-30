@@ -650,14 +650,14 @@
     },
     "production:2026-12-08": {
       "owner_run_id": "Automation_991690d6af648191ac8037cfa96c92a0:2026-11-30T12:12:38Z",
-      "phase": "source_specific_production",
-      "status": "active",
+      "phase": "render_source_committed_pending_build",
+      "status": "released",
       "claimed_at": "2026-11-30T12:14:40.900Z",
       "expires_at": "2026-11-30T13:14:40.900Z",
       "publication_date": "2026-12-08T10:00:00+01:00",
       "reconciled_calendar_at": "2026-11-30T12:14:40.900Z",
       "prior_retrieval_run": 45586075305,
-      "next_action": "Implement additive frog renderer and source/evidence records; retain prior frozen files. Render only after preproduction validation; inspect exact encoded output before release.",
+      "next_action": "Inspect actual TT-013 build/deploy/public verification jobs and exact compact review artifact; independently review all scenes and encoded audio/ASR before release. No provider write until release and public-byte gates pass.",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "pending_paper_retrieval": {
@@ -673,7 +673,7 @@
         "report_path": "automation/paper-retrieval-report.json",
         "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
       },
-      "released_at": "2026-11-30T09:18:07Z",
+      "released_at": "2026-11-30T12:19:42.837Z",
       "submission_intent_written": false,
       "provider_writes": 0,
       "prior_owner": "publisher:2026-11-30T09:18:07Z",
@@ -711,7 +711,9 @@
           }
         ],
         "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
-      }
+      },
+      "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
+      "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."

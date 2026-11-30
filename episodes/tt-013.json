@@ -1,0 +1,476 @@
+{
+  "id": "TT-013",
+  "slug": "tt-013-frog-foot-flagging",
+  "title": "Why do frogs wave their feet?",
+  "hook": "This little frog can signal with its feet as well as its voice.",
+  "doi": "10.1371/journal.pone.0055367",
+  "paper_title": "Divergent Receiver Responses to Components of Multimodal Signals in Two Foot-Flagging Frog Species",
+  "citation": "Preininger et al. (2013), PLOS ONE 8:e55367",
+  "tags": [
+    "frogs",
+    "animal behaviour",
+    "freshwater ecology",
+    "communication"
+  ],
+  "summary": "Two stream-dwelling frog species use visual and acoustic signals, but Bornean males predominantly foot-flagged and Indian males predominantly called in a field model experiment.",
+  "evidence_note": "Repeated male responses, simplified model and different settings limit causal and evolutionary interpretation.",
+  "source_url": "https://doi.org/10.1371/journal.pone.0055367",
+  "review_status": "full_primary_main_text_checked",
+  "publication_enabled": true,
+  "is_ai_generated": true,
+  "batch_id": "2026-12-07",
+  "slides": [],
+  "evidence_file": "evidence/tt-013.md",
+  "checks": {
+    "full_text": true,
+    "design": true,
+    "findings": true,
+    "limitations": true,
+    "rights": true
+  },
+  "evidence": {
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3558420/",
+    "checked_at": "2026-11-30",
+    "design": "Counterbalanced field playback and model-leg presentations in 31 Bornean and 16 Indian male frogs; three stimulus types per male, separate reflectance measurements.",
+    "claims": [
+      {
+        "claim": "Both species use calls and foot flags when signaling readiness to defend perches.",
+        "location": "Introduction; Methods, Study sites and species."
+      },
+      {
+        "claim": "Bornean males predominantly foot flagged, Indian males primarily called and never foot flagged in the presentations.",
+        "location": "Results; Figures 4 and 5."
+      },
+      {
+        "claim": "Bornean males foot flagged more to acoustic-only than visual-only stimuli.",
+        "location": "Table 2; Results and Figure 5."
+      }
+    ],
+    "limitations": [
+      "Repeated events rather than independent animals.",
+      "The artificial leg movement and background differed from natural display.",
+      "Fixed distance and differing seasons and population densities limit species comparisons.",
+      "Alerting mechanism and evolutionary origins remain hypotheses."
+    ],
+    "correction_check": "30 November 2026 DOI/title and PubMed search found no focal notice; repeat before release.",
+    "access_note": "Official complete cached main text and tables/figure captions read; matching request and full-text hashes verified in prior cloud job; no supplement links."
+  },
+  "production": {
+    "renderer": "nature-motion-10",
+    "scene_family": "frog-foot-flag-2013",
+    "editorial_style": "science-journalism",
+    "editorial_standard": "story-first-v1",
+    "visual_standard": "nature-visuals-v1",
+    "branding_standard": "toxic-tales-branding-v1",
+    "script_author": "30 November publisher source editor",
+    "voice_speed": 1.04,
+    "cover_asset": "frog_reference",
+    "cover_focus": [
+      0.5,
+      0.5
+    ],
+    "cover_kicker": "BORNEAN ROCK FROG · SPECIES REFERENCE",
+    "cover_title": "A frog that waves?",
+    "cover_subtitle": "A voice and a foot flag",
+    "takeaway": "The two species differed in their responses; calls may alert rivals to a later visual signal.",
+    "critical_terms": [
+      "frog",
+      "foot",
+      "flagging",
+      "call",
+      "Bornean",
+      "Indian"
+    ],
+    "assets": [
+      {
+        "id": "frog_reference",
+        "filename": "staurois-parvus-alexey-yakovlev-ccby4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Staurois_parvus_adult.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Staurois_parvus_adult.jpg",
+        "creator": "Alexey Yakovlev",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Contained species reference photo with subtle editorial pan; not experiment footage.",
+        "sha256": "cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "captions": [
+          "This little frog can signal",
+          "with its feet as well as its voice."
+        ],
+        "shots": [
+          {
+            "kind": "portrait",
+            "title": "A frog that waves?",
+            "kicker": "BORNEAN ROCK FROG",
+            "start": 0,
+            "end": 1,
+            "asset": "frog_reference"
+          }
+        ],
+        "speech": "This little frog can signal with its feet as well as its voice.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "On rocks beside rushing streams,",
+          "males of two frog species",
+          "signal to their rivals."
+        ],
+        "shots": [
+          {
+            "kind": "frog_stream",
+            "title": "Signals by a stream",
+            "kicker": "CONCEPTUAL HABITAT",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "On rocks beside rushing streams, males of two frog species signal to their rivals.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Both can stretch a hind leg",
+          "up and backwards,",
+          "then bring it back.",
+          "This is called foot flagging."
+        ],
+        "shots": [
+          {
+            "kind": "frog_flag",
+            "title": "Foot flagging",
+            "kicker": "ILLUSTRATED LEG ARC",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Both can stretch a hind leg up and backwards, then bring it back. This is called foot flagging.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "To test the signals,",
+          "researchers placed a model frog",
+          "near a real male."
+        ],
+        "shots": [
+          {
+            "kind": "frog_setup",
+            "title": "A model and a real male",
+            "kicker": "ILLUSTRATED FIELD SETUP",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "To test the signals, researchers placed a model frog near a real male.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "They played a call,",
+          "moved an artificial leg,",
+          "or played a call followed by a flag."
+        ],
+        "shots": [
+          {
+            "kind": "frog_call",
+            "title": "Call only",
+            "kicker": "LOUDSPEAKER PLAYBACK",
+            "start": 0,
+            "end": 0.34
+          },
+          {
+            "kind": "frog_model",
+            "title": "Leg movement",
+            "kicker": "ARTIFICIAL EXTENDABLE LEG",
+            "start": 0.34,
+            "end": 0.67
+          },
+          {
+            "kind": "frog_combo",
+            "title": "Call then flag",
+            "kicker": "COMBINED STIMULUS",
+            "start": 0.67,
+            "end": 1
+          }
+        ],
+        "speech": "They played a call, moved an artificial leg, or played a call followed by a flag.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Bornean males answered",
+          "mainly with foot flags."
+        ],
+        "shots": [
+          {
+            "kind": "frog_response",
+            "title": "Bornean response",
+            "kicker": "31 MALES · REPEATED EVENTS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Bornean males answered mainly with foot flags.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Indian torrent frogs mainly called.",
+          "None foot flagged",
+          "during these trials."
+        ],
+        "shots": [
+          {
+            "kind": "frog_indian",
+            "title": "Indian response",
+            "kicker": "16 MALES · THESE TRIALS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Indian torrent frogs mainly called. None foot flagged during these trials.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Surprisingly, a call alone",
+          "prompted more foot flags",
+          "from Bornean males",
+          "than the leg movement alone."
+        ],
+        "shots": [
+          {
+            "kind": "frog_alert",
+            "title": "A call can prompt a flag",
+            "kicker": "ACOUSTIC VS VISUAL",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Surprisingly, a call alone prompted more foot flags from Bornean males than the leg movement alone.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "But the model could not copy",
+          "every detail of a real display.",
+          "The populations were also tested",
+          "in different settings."
+        ],
+        "shots": [
+          {
+            "kind": "frog_model",
+            "title": "A simplified display",
+            "kicker": "LIMIT OF THE EXPERIMENT",
+            "start": 0,
+            "end": 0.5
+          },
+          {
+            "kind": "frog_scope",
+            "title": "Different settings",
+            "kicker": "TWO POPULATIONS",
+            "start": 0.5,
+            "end": 1
+          }
+        ],
+        "speech": "But the model could not copy every detail of a real display. The populations were also tested in different settings.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "A voice might alert a rival",
+          "to a later visual signal.",
+          "A call and a wave may work together,",
+          "rather than one replacing the other."
+        ],
+        "shots": [
+          {
+            "kind": "frog_alert",
+            "title": "A possible alerting role",
+            "kicker": "HYPOTHESIS · NOT PROVEN",
+            "start": 0,
+            "end": 0.5
+          },
+          {
+            "kind": "closing",
+            "title": "A voice and a wave",
+            "kicker": "SPECIES REFERENCE PHOTO",
+            "start": 0.5,
+            "end": 1,
+            "asset": "frog_reference"
+          }
+        ],
+        "speech": "A voice might alert a rival to a later visual signal. A call and a wave may work together, rather than one replacing the other.",
+        "pause_after": 0.2
+      }
+    ],
+    "logo": {
+      "asset": "assets/branding/toxic-tales-logo.json",
+      "sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "placement": "Actual owner-verified Toxic Tales flask/plant/Asellus logo upper-left from first frame, phone safe, no collisions",
+      "forbid": [
+        "footer",
+        "progress bar",
+        "field notes"
+      ],
+      "credits_in_caption": true
+    },
+    "motion": {
+      "schema_version": 1,
+      "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4"
+    }
+  },
+  "editorial_story": {
+    "audience": "General nature viewers unfamiliar with animal signaling.",
+    "subject": "Bornean rock frog Staurois parvus and Indian small torrent frog Micrixalus saxicola.",
+    "setting": "Field experiments on males along fast-flowing streams in Borneo and India.",
+    "opening_context": "Recognizable species reference photo and a plain-language question about signaling with a foot.",
+    "normal_expectation": "Frogs are familiar for calling; visual foot movements can carry additional signals.",
+    "story_selection": "Foot flag, field model, three separated signals, contrasting responses, limits, alerting hypothesis.",
+    "decisive_limit": "A simplified model and different populations do not demonstrate the proposed alerting mechanism or evolutionary origin.",
+    "question": "Why might a frog use a foot as well as a voice?",
+    "why_it_matters": "Different channels of communication may serve different roles even in similar habitats.",
+    "narrative_arc": "Recognizable frog; leg movement; experimental test; response difference; bounded interpretation.",
+    "closing_payoff": "Calls and foot flags may complement each other, but the mechanism remains a hypothesis.",
+    "context_sources": [
+      {
+        "citation": "Preininger et al. (2013)",
+        "url": "https://doi.org/10.1371/journal.pone.0055367",
+        "scope": "All ecological and study claims."
+      },
+      {
+        "citation": "Alexey Yakovlev, CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Staurois_parvus_adult.jpg",
+        "scope": "Species reference only."
+      }
+    ],
+    "reporting_method": "Complete official cached main text, methods, results and discussion checked, correction search and pinned independent reference asset; no source figures used.",
+    "visual_plan": [
+      {
+        "segment": 1,
+        "visual": "portrait",
+        "purpose": "Introduce recognizable animal and question",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 2,
+        "visual": "frog_stream",
+        "purpose": "Explain the common stream habitat",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 3,
+        "visual": "frog_flag",
+        "purpose": "Demonstrate the above-and-back leg arc",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 4,
+        "visual": "frog_setup",
+        "purpose": "Separate the model, artificial leg and live receiver",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 5,
+        "visual": "frog_call to frog_model to frog_combo",
+        "purpose": "Distinguish three stimulus conditions",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 6,
+        "visual": "frog_response",
+        "purpose": "Show dominant Bornean response without quantitative animation",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 7,
+        "visual": "frog_indian",
+        "purpose": "Contrast Indian call response without extrapolation",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 8,
+        "visual": "frog_alert",
+        "purpose": "Illustrate qualitative acoustic-only versus visual-only result",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 9,
+        "visual": "frog_model to frog_scope",
+        "purpose": "Clarify simplified setup and population comparison",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      },
+      {
+        "segment": 10,
+        "visual": "frog_alert to closing",
+        "purpose": "Explain possible alerting role, return to species reference",
+        "source_or_concept": "Original conceptual illustration based on primary article; licensed photo when identified.",
+        "accuracy_note": "Not study footage, measured motion, or a reconstructed individual response; sample labels refer to tested males."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "TT-013-REEL",
+      "format": "REEL",
+      "publication_date": "2026-12-08T10:00:00+01:00",
+      "caption": "A frog can signal with a hind leg as well as its voice. In field model experiments, 31 male Bornean rock frogs predominantly responded with foot flags, while 16 male Indian small torrent frogs mostly called and did not foot flag during these presentations. The responses were repeated within males. Bornean males foot flagged more to calls alone than artificial leg motion alone. A call may alert a rival to a later visual display, but the mechanism was not established; model movement, fixed distance and different populations limit interpretation.\n\nPreininger et al. (2013), PLOS ONE. DOI: 10.1371/journal.pone.0055367\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3558420/\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-013.html\nPhoto: Alexey Yakovlev, CC BY 4.0, species reference only: https://commons.wikimedia.org/wiki/File:Staurois_parvus_adult.jpg\nOriginal conceptual animation; synthetic neural narration.\n#ToxicTales #Frogs #AnimalBehaviour #FreshwaterEcology #Science"
+    }
+  ],
+  "editorial_review": {
+    "standard": "story-first-v1",
+    "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
+    "reviewed_at": "2026-11-30T12:19:42.837Z",
+    "reviewer": "30 November publisher pre-render editorial review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "Opening identifies a recognizable frog and asks about its foot signal before explaining it.",
+        "basis": "Species reference and first spoken sentence."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "The leg motion is explained before the model test, then two species' responses and the possible alerting role answer the question.",
+        "basis": "Segments 2–10; Methods and Results."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Separate schematics distinguish call, model leg, combined sequence and receiver response; no real calls or experiment footage are implied.",
+        "basis": "Planned frog-specific scenes and pinned reference."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "The closing offers a possible complementary role of calls and waves, not an asserted evolutionary explanation.",
+        "basis": "Final two segments and Discussion."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "Explicitly limits the no-foot-flag observation to the trials and states simplified model and distinct settings. Repeated-event and sample labels remain on screen.",
+        "basis": "Methods, Results, Table 2, Discussion; evidence record."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "Two stream frogs used similar signals but answered model stimuli differently.",
+        "basis": "The study suggests, rather than proves, that calls alert rivals to a later visual signal."
+      }
+    }
+  }
+}
