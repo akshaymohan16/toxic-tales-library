@@ -650,14 +650,14 @@
     },
     "production:2026-12-08": {
       "owner_run_id": "publisher:2026-11-30T17:13:43Z",
-      "phase": "released_public_verified_submission_intent",
+      "phase": "both_destination_receipts_readback_bytes_pending",
       "status": "released",
       "claimed_at": "2026-11-30T17:18:00Z",
       "expires_at": "2026-11-30T21:18:00Z",
       "publication_date": "2026-12-08T10:00:00+01:00",
       "reconciled_calendar_at": "2026-11-30T15:40:00Z",
       "prior_retrieval_run": 45586075305,
-      "next_action": "Submit only missing destinations after fresh full calendars and ownership readback; verify provider-hosted hashes.",
+      "next_action": "Inspect exact verify-provider-media workflow result; mark scheduled only after all five hashes match. Do not retry existing receipts.",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "pending_paper_retrieval": {
@@ -758,6 +758,58 @@
         "manifest_artifact_id": 15396440944,
         "public_files_verified": 71,
         "verified_at": "2026-11-30T15:50:46.934141Z"
+      },
+      "provider_receipts": [
+        {
+          "platform": "instagram",
+          "metricool_id": "448126694",
+          "metricool_uuid": "-5881816934589576936"
+        },
+        {
+          "platform": "youtube",
+          "metricool_id": "448127529",
+          "metricool_uuid": "-2307420234595024717"
+        }
+      ],
+      "pending_provider_byte_verification": {
+        "episode_id": "TT-013",
+        "status": "requested",
+        "request": {
+          "repository": "akshaymohan16/toxic-tales-library",
+          "brand_id": "7937614",
+          "episode_id": "TT-013",
+          "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+          "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+          "files": [
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4",
+              "role": "source_video",
+              "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+            },
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg",
+              "role": "source_cover",
+              "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4",
+              "role": "provider_video",
+              "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg",
+              "role": "provider_cover",
+              "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4",
+              "role": "provider_video",
+              "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+            }
+          ]
+        },
+        "requested_at": "2026-11-30T17:21:46.840Z",
+        "next_action": "Inspect exact verify-provider-media workflow result; mark scheduled only after all five hashes match. Do not retry existing receipts."
       }
     },
     "submission:instagram:2026-12-08T10:00:Europe/Vienna": {
@@ -780,7 +832,7 @@
     },
     "submission:youtube:2026-12-08T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-11-30T17:13:43Z",
-      "phase": "intent_persisted_before_submission",
+      "phase": "provider_receipt_readback_verified_bytes_pending",
       "status": "active",
       "claimed_at": "2026-11-30T17:18:00Z",
       "expires_at": "2026-11-30T17:48:00Z",
@@ -791,7 +843,10 @@
       "doi": "10.1371/journal.pone.0055367",
       "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
       "intent": "automation/youtube/TT-013-intent.json",
-      "reconciled_calendar_at": "2026-11-30T17:18:00Z"
+      "reconciled_calendar_at": "2026-11-30T17:18:00Z",
+      "metricool_uuid": "-2307420234595024717",
+      "metricool_id": "448127529",
+      "readback_at": "2026-11-30T17:21:46.840Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
