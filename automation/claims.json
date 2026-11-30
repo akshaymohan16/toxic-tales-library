@@ -649,13 +649,13 @@
       ]
     },
     "production:2026-12-08": {
-      "owner_run_id": "Automation_991690d6af648191ac8037cfa96c92a0:2026-11-30T06:11:23Z",
-      "phase": "paper_retrieval_handoff",
-      "status": "released",
-      "claimed_at": "2026-11-30T06:14:24.841Z",
-      "expires_at": "2026-11-30T10:14:24.841Z",
+      "owner_run_id": "publisher:2026-11-30T09:18:07Z",
+      "phase": "cached_source_review",
+      "status": "active",
+      "claimed_at": "2026-11-30T09:18:07Z",
+      "expires_at": "2026-11-30T10:18:07Z",
       "publication_date": "2026-12-08T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-11-30T06:13:37.871Z",
+      "reconciled_calendar_at": "2026-11-30T09:18:07Z",
       "prior_retrieval_run": 45586075305,
       "next_action": "Inspect exact run and retrieve job logs, matching request-hash report and complete cached articles. Reconcile live slot before reacquiring claim; review corrections, necessary supplements and asset rights before selecting or rendering.",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
@@ -674,7 +674,8 @@
       },
       "released_at": "2026-11-30T06:18:29.682Z",
       "submission_intent_written": false,
-      "provider_writes": 0
+      "provider_writes": 0,
+      "prior_owner": "Automation_991690d6af648191ac8037cfa96c92a0:2026-11-30T06:11:23Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
