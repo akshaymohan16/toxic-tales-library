@@ -231,9 +231,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-11-30T17:25:54.409Z",
+  "updated_at": "2026-11-30T17:29:26.125Z",
   "last_provider_reconciled_at": "2026-11-30T17:25:54.409Z",
-  "next_action": "Acquire December 11 production claim, finish TT-014 flashlight-fish full-text/supplement, correction and separate rights review or choose eligible alternate; render and independently inspect exact export before scheduling.",
+  "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -406,10 +406,10 @@
     "verified_destination_receipts": 2,
     "complete": false,
     "earliest_missing_slot": "2026-12-11T10:00:00+01:00",
-    "checked_at": "2026-11-30T17:25:54.409Z",
+    "checked_at": "2026-11-30T17:29:26.125Z",
     "reason": "TT-013 both exact-byte verified reservations completed; December 11 pair remains missing.",
     "active_production_claim": null,
-    "status": "PARTIAL_2_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
+    "status": "PARTIAL_2_OF_4_TT014_SOURCE_QA_PENDING",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -425,7 +425,7 @@
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "working_candidate": "TT-014",
-    "candidate_note": "automation/qa/tt-013-preproduction.md",
+    "candidate_note": "automation/qa/tt-014-preproduction.md",
     "pending_reference_pin": {
       "status": "completed_success",
       "run_id": 46389909944,
@@ -459,7 +459,7 @@
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "calendar_checked_at": "2026-11-30T17:25:54.409Z",
-    "next_action": "Acquire December 11 production claim, finish TT-014 flashlight-fish full-text/supplement, correction and separate rights review or choose eligible alternate; render and independently inspect exact export before scheduling.",
+    "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -635,7 +635,13 @@
         "provider_bytes_verified": true,
         "publication_date": "2026-12-08T10:00:00+01:00"
       }
-    ]
+    ],
+    "tt014_pending_reference_pin": {
+      "status": "requested",
+      "request_path": "automation/qa/tt-014-asset-supplement-request.json",
+      "requested_at": "2026-11-30T17:29:26.125Z",
+      "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes."
+    }
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-013",

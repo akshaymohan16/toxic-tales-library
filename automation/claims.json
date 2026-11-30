@@ -933,8 +933,8 @@
     },
     "production:2026-12-11": {
       "owner_run_id": "publisher:2026-11-30T17:13:43Z",
-      "phase": "paper_and_rights_review",
-      "status": "active",
+      "phase": "supplement_and_asset_pin_requested",
+      "status": "released",
       "claimed_at": "2026-11-30T17:26:48.748Z",
       "expires_at": "2026-11-30T17:51:48.748Z",
       "publication_date": "2026-12-11T10:00:00+01:00",
@@ -944,9 +944,17 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "prior_retrieval_run": 46365308338,
-      "next_action": "Read cached PMC5298212 main text, methods, results and determine supplement necessity; fresh correction and separate rights review.",
+      "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes.",
       "submission_intent_written": false,
-      "provider_writes": 0
+      "provider_writes": 0,
+      "released_at": "2026-11-30T17:29:26.125Z",
+      "preproduction_note": "automation/qa/tt-014-preproduction.md",
+      "pending_reference_pin": {
+        "status": "requested",
+        "request_path": "automation/qa/tt-014-asset-supplement-request.json",
+        "requested_at": "2026-11-30T17:29:26.125Z",
+        "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."

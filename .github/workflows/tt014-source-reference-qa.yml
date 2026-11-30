@@ -1,0 +1,66 @@
+name: TT-014 read-only source supplement and reference verification
+on:
+  push:
+    branches: [main]
+    paths: ['automation/qa/tt-014-asset-supplement-request.json']
+permissions:
+  contents: read
+jobs:
+  source-reference:
+    if: github.repository == 'akshaymohan16/toxic-tales-library'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v6
+      - name: Hash exact cached paper, CC0 reference and read supplementary document
+        run: |
+          python - <<'PY'
+          import hashlib, json, urllib.parse, urllib.request, zipfile, io, xml.etree.ElementTree as ET
+          from pathlib import Path
+          p=Path('automation/qa/tt-014-asset-supplement-request.json')
+          j=json.loads(p.read_text())
+          assert j['repository']=='akshaymohan16/toxic-tales-library' and j['episode_id']=='TT-014'
+          assert j['pmcid']=='PMC5298212' and j['doi']=='10.1371/journal.pone.0170489'
+          assert j['asset_url']=='https://upload.wikimedia.org/wikipedia/commons/a/a3/Anomalops_katoptron_(splitfin_flashlightfish).jpg'
+          assert j['licence']=='CC0 1.0'
+          assert j['supplement_url']=='https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0170489.s001&type=supplementary'
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          assert sha(Path('research/fulltext/PMC5298212/article.txt').read_bytes())==j['paper_text_sha256']
+          def get(url,limit,hosts):
+              class SafeRedirect(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,req,fp,code,msg,headers,newurl):
+                      u=urllib.parse.urlparse(newurl)
+                      if u.scheme!='https' or u.hostname not in hosts: raise ValueError('redirect rejected')
+                      return super().redirect_request(req,fp,code,msg,headers,newurl)
+              opener=urllib.request.build_opener(SafeRedirect())
+              with opener.open(urllib.request.Request(url,headers={'User-Agent':'ToxicTalesResearchQA/1.0'}),timeout=40) as res:
+                  assert res.status==200 and urllib.parse.urlparse(res.geturl()).hostname in hosts
+                  data=res.read(limit+1)
+              assert 0<len(data)<=limit
+              return data
+          a=get(j['asset_url'],2500000,{'upload.wikimedia.org'})
+          assert a[:2]==b'\xff\xd8' and len(a)>10000
+          out={'episode_id':j['episode_id'],'request_sha256':sha(p.read_bytes()),'paper_text_sha256':j['paper_text_sha256'],'asset_url':j['asset_url'],'asset_sha256':sha(a),'asset_bytes':len(a),'licence':j['licence'],'supplement_doi':j['supplement_doi'],'supplement_status':'not_read'}
+          print('REFERENCE_RESULT',json.dumps(out),flush=True)
+          try:
+              doc=get(j['supplement_url'],12000000,{'journals.plos.org','corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com'})
+              with zipfile.ZipFile(io.BytesIO(doc)) as z:
+                  info=z.getinfo('word/document.xml')
+                  assert info.file_size<5000000
+                  root=ET.fromstring(z.read(info))
+                  ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
+                  paragraphs=[''.join(t.text or '' for t in p.findall('.//w:t',ns)) for p in root.findall('.//w:p',ns)]
+                  body='\n'.join(paragraphs)
+                  embedded=[i.filename for i in z.infolist() if i.filename.startswith('word/media/')]
+              assert len(body)>100 and len(body)<100000
+              out.update(supplement_status='text_extracted_not_reviewed',supplement_sha256=sha(doc),supplement_bytes=len(doc),supplement_text=body,embedded_media=embedded)
+          except Exception as e:
+              out.update(supplement_status='unavailable',supplement_error=str(e)[:250])
+          Path('tt014-source-qa.json').write_text(json.dumps(out,indent=2,ensure_ascii=False))
+          print('SOURCE_QA_RESULT',json.dumps(out,ensure_ascii=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tt014-source-qa
+          path: tt014-source-qa.json
+          retention-days: 7
