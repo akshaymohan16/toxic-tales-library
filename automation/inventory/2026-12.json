@@ -669,5 +669,25 @@
     "pages_artifact_id": 15376873008,
     "site_manifest_artifact_id": 15378276262,
     "verification_job": 141846604995
+  },
+  "tt014_pending_build": {
+    "episode_id": "TT-014",
+    "status": "in_progress",
+    "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
+    "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
+    "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+    "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+    "run_id": 46505952881,
+    "job_id": 142156111843,
+    "conclusion": null,
+    "observed_at": "2026-11-30T20:25:57.210Z",
+    "actual_jobs": [
+      {
+        "job_id": 142156111843,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }

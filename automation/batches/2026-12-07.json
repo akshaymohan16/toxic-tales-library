@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-11-30T20:19:50.346Z",
+  "updated_at": "2026-11-30T20:25:57.210Z",
   "timezone": "Europe/Vienna",
   "status": "PARTIAL_2_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
   "required_success": {
@@ -211,7 +211,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Inspect actual TT-014 build and public-media job conclusions for this source commit; fetch exact compact review artifact and encoded MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR/science/rights before release. No provider submission until release/public verification.",
+  "next_step": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -244,7 +244,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Inspect actual TT-014 build and public-media job conclusions for this source commit; fetch exact compact review artifact and encoded MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR/science/rights before release. No provider submission until release/public verification.",
+  "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -422,9 +422,22 @@
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
-    "status": "source_committed_workflow_id_pending",
+    "status": "in_progress",
     "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
     "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
-    "next_action": "Inspect actual TT-014 build and public-media job conclusions for this source commit; fetch exact compact review artifact and encoded MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR/science/rights before release. No provider submission until release/public verification."
+    "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+    "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+    "run_id": 46505952881,
+    "job_id": 142156111843,
+    "conclusion": null,
+    "observed_at": "2026-11-30T20:25:57.210Z",
+    "actual_jobs": [
+      {
+        "job_id": 142156111843,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }
