@@ -1,0 +1,51 @@
+name: Inspect TT-013 licensed reference and cache integrity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'automation/qa/tt-013-asset-request.json'
+permissions:
+  contents: read
+jobs:
+  inspect-only:
+    if: github.repository == 'akshaymohan16/toxic-tales-library'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify request, official cached articles and exact reference bytes
+        run: |
+          python - <<'PY'
+          import hashlib, json, urllib.request, urllib.parse, time
+          from pathlib import Path
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          p=Path('automation/qa/tt-013-asset-request.json')
+          j=json.loads(p.read_bytes())
+          assert j['repository']=='akshaymohan16/toxic-tales-library'
+          assert j['episode_id']=='TT-013' and j['licence']=='CC BY 4.0'
+          assert j['url']=='https://upload.wikimedia.org/wikipedia/commons/0/07/Staurois_parvus_adult.jpg'
+          request=Path('automation/paper-retrieval-request.json').read_bytes()
+          report=json.loads(Path('automation/paper-retrieval-report.json').read_bytes())
+          assert sha(request)==report['request_sha256']
+          assert json.loads(request)['request_id']==report['request_id']=='dec08-dec11-signal-light-reserve-20261130'
+          for item in report['papers']:
+              assert item['status']=='cached'
+              base=Path('research/fulltext')/item['pmcid']
+              meta=json.loads((base/'metadata.json').read_bytes())
+              assert meta['doi']==item['expected_doi']
+              assert sha((base/'article.xml').read_bytes())==meta['xml_sha256']==item['xml_sha256']
+              assert sha((base/'article.txt').read_bytes())==meta['text_sha256']
+              print('CACHE_HASH_RESULT',json.dumps({'pmcid':item['pmcid'],'doi':meta['doi'],'xml_sha256':meta['xml_sha256'],'text_sha256':meta['text_sha256']}),flush=True)
+          for attempt in range(3):
+              try:
+                  req=urllib.request.Request(j['url'],headers={'User-Agent':'ToxicTalesOpenReferenceHash/1.0 (licensed species image QA)'})
+                  with urllib.request.urlopen(req,timeout=35) as res:
+                      assert res.status==200 and urllib.parse.urlparse(res.geturl()).hostname=='upload.wikimedia.org'
+                      data=res.read(6000001)
+                      assert 30000<len(data)<=6000000 and data[:3]==bytes([255,216,255])
+                  print('ASSET_PIN_RESULT',json.dumps({'request_sha256':sha(p.read_bytes()),'paper_request_sha256':sha(request),'url':j['url'],'bytes':len(data),'sha256':sha(data),'licence':j['licence'],'source_page':j['source_page']}),flush=True)
+                  break
+              except Exception:
+                  if attempt==2: raise
+                  time.sleep(10*(attempt+1))
+          PY

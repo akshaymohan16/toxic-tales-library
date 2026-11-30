@@ -650,32 +650,42 @@
     },
     "production:2026-12-08": {
       "owner_run_id": "publisher:2026-11-30T09:18:07Z",
-      "phase": "cached_source_review",
-      "status": "active",
+      "phase": "reference_pin_and_cache_hash_handoff",
+      "status": "released",
       "claimed_at": "2026-11-30T09:18:07Z",
       "expires_at": "2026-11-30T10:18:07Z",
       "publication_date": "2026-12-08T10:00:00+01:00",
       "reconciled_calendar_at": "2026-11-30T09:18:07Z",
       "prior_retrieval_run": 45586075305,
-      "next_action": "Inspect exact run and retrieve job logs, matching request-hash report and complete cached articles. Reconcile live slot before reacquiring claim; review corrections, necessary supplements and asset rights before selecting or rendering.",
+      "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes.",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "pending_paper_retrieval": {
         "request_id": "dec08-dec11-signal-light-reserve-20261130",
-        "status": "in_progress",
-        "requested_at": "2026-11-30T06:17:37.022Z",
-        "request_path": "automation/paper-retrieval-request.json",
-        "next_action": "Inspect exact run and retrieve job logs, matching request-hash report and complete cached articles. Reconcile live slot before reacquiring claim; review corrections, necessary supplements and asset rights before selecting or rendering.",
+        "status": "completed_success",
         "run_id": 46365308338,
         "job_id": 141669578107,
         "source_commit": "5e310e8727310c6d0055f01d6e94285b2effbd55",
-        "conclusion": null,
-        "observed_at": "2026-11-30T06:18:29.682Z"
+        "cache_commit": "787853cbacfccacf8152d9aea1ad126b5a1db8ab",
+        "request_sha256": "588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e",
+        "conclusion": "success",
+        "observed_at": "2026-11-30T09:18:07Z",
+        "report_path": "automation/paper-retrieval-report.json",
+        "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
       },
-      "released_at": "2026-11-30T06:18:29.682Z",
+      "released_at": "2026-11-30T09:18:07Z",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "prior_owner": "Automation_991690d6af648191ac8037cfa96c92a0:2026-11-30T06:11:23Z"
+      "prior_owner": "Automation_991690d6af648191ac8037cfa96c92a0:2026-11-30T06:11:23Z",
+      "episode_id": "TT-013",
+      "doi": "10.1371/journal.pone.0055367",
+      "preproduction_note": "automation/qa/tt-013-preproduction.md",
+      "pending_reference_pin": {
+        "status": "requested",
+        "request_path": "automation/qa/tt-013-asset-request.json",
+        "workflow": ".github/workflows/pin-tt-013-reference.yml",
+        "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."

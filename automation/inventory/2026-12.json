@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-11-30T06:13:37.871Z",
+  "observed_at": "2026-11-30T09:18:07Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -23,8 +23,8 @@
     "observed_used": 0,
     "observation_basis": "Full December calendar: 4 existing reservations, zero published; 14 remaining regular destinations",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-11-30T06:13:37.871Z",
-    "observed_at": "2026-11-30T06:13:37.871Z",
+    "calendar_checked_at": "2026-11-30T09:18:07Z",
+    "observed_at": "2026-11-30T09:18:07Z",
     "published_destination_keys": [],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -39,7 +39,7 @@
     }
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-11-30T06:13:37.871Z",
+    "checked_at": "2026-11-30T09:18:07Z",
     "calendar_entries": 4,
     "published": 0,
     "scheduled": 4,
@@ -229,9 +229,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-11-30T06:13:37.871Z",
-  "last_provider_reconciled_at": "2026-11-30T06:13:37.871Z",
-  "next_action": "Dec 1/4 verified; Dec 8/11 missing and require new full-gate production.",
+  "updated_at": "2026-11-30T09:18:07Z",
+  "last_provider_reconciled_at": "2026-11-30T09:18:07Z",
+  "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -397,5 +397,38 @@
     "verification_job": 141427759031,
     "public_files_verified": 67,
     "verified_at": "2026-11-29T17:19:20.970118+00:00"
+  },
+  "forward_buffer": {
+    "week_start": "2026-12-07",
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "complete": false,
+    "earliest_missing_slot": "2026-12-08T10:00:00+01:00",
+    "checked_at": "2026-11-30T09:18:07Z",
+    "reason": "No unused approved release; next production must pass source, rights, exact export and provider checks.",
+    "active_production_claim": null,
+    "status": "reference_pin_and_cache_hash_handoff",
+    "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
+    "pending_paper_retrieval": {
+      "request_id": "dec08-dec11-signal-light-reserve-20261130",
+      "status": "completed_success",
+      "run_id": 46365308338,
+      "job_id": 141669578107,
+      "source_commit": "5e310e8727310c6d0055f01d6e94285b2effbd55",
+      "cache_commit": "787853cbacfccacf8152d9aea1ad126b5a1db8ab",
+      "request_sha256": "588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e",
+      "conclusion": "success",
+      "observed_at": "2026-11-30T09:18:07Z",
+      "report_path": "automation/paper-retrieval-report.json",
+      "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
+    },
+    "working_candidate": "TT-013",
+    "candidate_note": "automation/qa/tt-013-preproduction.md",
+    "pending_reference_pin": {
+      "status": "requested",
+      "request_path": "automation/qa/tt-013-asset-request.json",
+      "workflow": ".github/workflows/pin-tt-013-reference.yml",
+      "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes."
+    }
   }
 }
