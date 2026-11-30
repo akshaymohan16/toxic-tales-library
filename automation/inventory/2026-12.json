@@ -231,9 +231,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-11-30T17:29:26.125Z",
+  "updated_at": "2026-11-30T17:30:43.637Z",
   "last_provider_reconciled_at": "2026-11-30T17:25:54.409Z",
-  "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes.",
+  "next_action": "Reconcile December calendar; acquire released December 11 claim before implementing TT-014 original source-specific scenes, metadata, evidence and exact-byte rendering. Use pinned CC0 reference. Independently review encoded export, deploy, verify bytes and reserve both only on pass.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -390,15 +390,12 @@
     "cancelled_superseded_run": 45790953759
   },
   "post_receipt_archive_deployment": {
-    "commit": "ba7ee388d000c61ba85dc9247a23e8f17f5d7eab",
     "status": "completed_success",
-    "next_action": "No further release deployment required for these receipts.",
-    "run_id": 46288763510,
-    "job_id": 139905971186,
-    "observed_at": "2026-11-29T20:20:23.660Z",
-    "verification_job": 141427759031,
-    "public_files_verified": 67,
-    "verified_at": "2026-11-29T17:19:20.970118+00:00"
+    "run_id": 46472480814,
+    "commit": "49bedf87494bc64f3110bcf82722819a0225bc43",
+    "verification_job": 142040919899,
+    "public_files_verified": 71,
+    "verified_at": "2026-11-30T17:27:02.552789+00:00"
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
@@ -406,10 +403,10 @@
     "verified_destination_receipts": 2,
     "complete": false,
     "earliest_missing_slot": "2026-12-11T10:00:00+01:00",
-    "checked_at": "2026-11-30T17:29:26.125Z",
+    "checked_at": "2026-11-30T17:30:43.637Z",
     "reason": "TT-013 both exact-byte verified reservations completed; December 11 pair remains missing.",
     "active_production_claim": null,
-    "status": "PARTIAL_2_OF_4_TT014_SOURCE_QA_PENDING",
+    "status": "PARTIAL_2_OF_4_TT014_SOURCE_READY_FOR_PRODUCTION",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -459,7 +456,7 @@
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "calendar_checked_at": "2026-11-30T17:25:54.409Z",
-    "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes.",
+    "next_action": "Reconcile December calendar; acquire released December 11 claim before implementing TT-014 original source-specific scenes, metadata, evidence and exact-byte rendering. Use pinned CC0 reference. Independently review encoded export, deploy, verify bytes and reserve both only on pass.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -637,10 +634,24 @@
       }
     ],
     "tt014_pending_reference_pin": {
-      "status": "requested",
+      "status": "completed_success_text_reviewed",
       "request_path": "automation/qa/tt-014-asset-supplement-request.json",
       "requested_at": "2026-11-30T17:29:26.125Z",
-      "next_action": "Inspect matching TT-014 read-only source QA workflow, verify request/hash and read supplementary text; assess embedded media necessity, narrow claims or choose alternate if essential material inaccessible; then author source-specific scenes and render. No provider writes."
+      "next_action": "Reconcile December calendar; acquire released December 11 claim before implementing TT-014 original source-specific scenes, metadata, evidence and exact-byte rendering. Use pinned CC0 reference. Independently review encoded export, deploy, verify bytes and reserve both only on pass.",
+      "run_id": 46473912500,
+      "job_id": 142042827293,
+      "artifact_id": 15403777831,
+      "request_sha256": "411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5",
+      "paper_text_sha256": "93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Anomalops_katoptron_(splitfin_flashlightfish).jpg",
+      "asset_sha256": "33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86",
+      "asset_bytes": 121173,
+      "licence": "CC0 1.0",
+      "supplement_doi": "10.1371/journal.pone.0170489.s001",
+      "supplement_sha256": "8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1",
+      "supplement_bytes": 257547,
+      "reviewed_at": "2026-11-30T17:30:43.637Z",
+      "supplement_review": "Read full extracted S1 document text: confirms same matured reef tank (five luminous plus three non-luminous adults), eight months acclimation, individual marking and observation, food enrichment and regular feeding; anatomy used separate four luminous and eleven non-luminous specimens. Embedded TIFF S1 Fig depicts absolute open/closed times for dim light, darkness and frozen food, not live prey; not inspected visually, not used and not essential for Fig 4 live-prey claims. No supplement movie or Dryad raw data used. No untested inference about lure, schooling or field feeding. Eligible narrow story for production only, not encoded release."
     }
   },
   "forward_buffer_pending_build": {
