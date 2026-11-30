@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-11-30T15:40:00Z",
+  "observed_at": "2026-11-30T17:18:00Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -23,8 +23,8 @@
     "observed_used": 0,
     "observation_basis": "Full December calendar: 4 existing reservations, zero published; 14 remaining regular destinations",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-11-30T15:40:00Z",
-    "observed_at": "2026-11-30T15:40:00Z",
+    "calendar_checked_at": "2026-11-30T17:18:00Z",
+    "observed_at": "2026-11-30T17:18:00Z",
     "published_destination_keys": [],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -229,8 +229,8 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-11-30T15:47:59.035Z",
-  "last_provider_reconciled_at": "2026-11-30T15:40:00Z",
+  "updated_at": "2026-11-30T17:18:00Z",
+  "last_provider_reconciled_at": "2026-11-30T17:18:00Z",
   "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
   "tt010_release_review": {
     "decision": "pass",
@@ -404,10 +404,10 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "earliest_missing_slot": "2026-12-08T10:00:00+01:00",
-    "checked_at": "2026-11-30T15:47:59.035Z",
+    "checked_at": "2026-11-30T17:18:00Z",
     "reason": "TT-013 exact export approved; post-release queue and deployment gates pending; Dec 8/11 no reservations yet.",
     "active_production_claim": null,
-    "status": "release_passed_deployment_pending",
+    "status": "public_verified_submission_intents_persisted",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -457,7 +457,7 @@
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "calendar_checked_at": "2026-11-30T15:40:00Z",
-    "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
+    "next_action": "Submit only missing destinations after fresh full calendars and ownership readback; verify provider-hosted hashes.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -494,12 +494,14 @@
     },
     "pending_release_deployment": {
       "episode_id": "TT-013",
-      "status": "in_progress",
+      "status": "completed_success",
       "run_id": 46454492103,
-      "build_job_id": 141973617993,
       "release_commit": "dd4e8eb66e076d39b142eb8aaa438eb94c86e7d3",
-      "observed_at": "2026-11-30T15:48:47.907Z",
-      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
+      "verification_job": 141974971671,
+      "report_artifact_id": 15396071931,
+      "manifest_artifact_id": 15396440944,
+      "public_files_verified": 71,
+      "verified_at": "2026-11-30T15:50:46.934141Z"
     }
   },
   "forward_buffer_pending_build": {

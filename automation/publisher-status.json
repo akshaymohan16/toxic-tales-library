@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-11-30",
-  "updated_at": "2026-11-30T15:47:59.035Z",
+  "updated_at": "2026-11-30T17:18:00Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -10,8 +10,8 @@
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-11-30T15:40:00Z",
-    "calendar_checked_at": "2026-11-30T15:40:00Z",
+    "observed_at": "2026-11-30T17:18:00Z",
+    "calendar_checked_at": "2026-11-30T17:18:00Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -150,7 +150,7 @@
     "443040774",
     "443041366"
   ],
-  "last_successful_deployment_run": 46417585981,
+  "last_successful_deployment_run": 46454492103,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
@@ -198,7 +198,7 @@
     "latest_asset_pin_conclusion": "success",
     "last_inspected_watchdog_run": 46454492173,
     "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 46417585981,
+    "latest_archive_build_run": 46454492103,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": true,
@@ -217,10 +217,15 @@
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
-      "id": 46454492103,
-      "status": "in_progress",
+      "episode_id": "TT-013",
+      "status": "completed_success",
+      "run_id": 46454492103,
       "release_commit": "dd4e8eb66e076d39b142eb8aaa438eb94c86e7d3",
-      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
+      "verification_job": 141974971671,
+      "report_artifact_id": 15396071931,
+      "manifest_artifact_id": 15396440944,
+      "public_files_verified": 71,
+      "verified_at": "2026-11-30T15:50:46.934141Z"
     }
   },
   "current_one_off": {
@@ -232,7 +237,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-11-30T15:40:00Z",
+    "checked_at": "2026-11-30T17:18:00Z",
     "month": "2026-11",
     "brand_id": "7937614",
     "accounts": {
@@ -253,13 +258,13 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 141844118415,
+      "independent_public_verification_job": 141973619109,
       "independent_public_verification_basis": "Actual watchdog 46417585940 job log independently verified public Short; live Metricool ERROR unchanged.",
       "retry_allowed": false,
       "independent_verification_run": 46417585940,
       "independent_verification_job": 141844118415,
       "independent_verification_at": "2026-11-30T09:24:40.6559448Z",
-      "independent_public_verification_run": 46307627962,
+      "independent_public_verification_run": 46454492173,
       "current_public_check_note": "No new publication claimed.",
       "independent_public_verification_at": "2026-11-29T20:38:24.6452413Z"
     },
@@ -296,7 +301,7 @@
     "weekly_receipts": 2,
     "missing_destinations": 2,
     "provider_writes": 0,
-    "new_releases": 1,
+    "new_releases": 0,
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
@@ -318,11 +323,11 @@
       "cause": "121 tests passed; readiness errors empty; TT-009 public Short independently verified, provider thumbnail-only ERROR preserved."
     },
     "latest_archive_workflow": {
-      "id": 46417585981,
+      "id": 46454492103,
       "conclusion": "success",
       "public_files_verified": 71,
-      "verification_job": 141846604995,
-      "verified_at": "2026-11-30T12:24:41.215501Z"
+      "verification_job": 141974971671,
+      "verified_at": "2026-11-30T15:50:46.934141Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "id": 46305951297,
@@ -753,7 +758,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-11-30T15:40:00Z",
+    "calendar_checked_at": "2026-11-30T17:18:00Z",
     "calendar_entries": 4,
     "month_budget": {
       "month": "2026-12",
@@ -1013,7 +1018,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-11-30T15:40:00Z"
+    "checked_at": "2026-11-30T17:18:00Z"
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -1056,8 +1061,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-11-30T15:47:59.035Z",
-  "last_checked_at": "2026-11-30T15:47:59.035Z",
+  "last_run_at": "2026-11-30T17:18:00Z",
+  "last_checked_at": "2026-11-30T17:18:00Z",
   "pending_release_deployment": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -1193,7 +1198,7 @@
     "report_artifact_id": 15185493689
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-11-30T15:40:00Z",
+    "checked_at": "2026-11-30T17:18:00Z",
     "base_ledger_commit": "822fb5b02f2ff0b8c3669f09e111ec44a76c8f60",
     "all_twenty_provider_entries_matched": true,
     "changed_receipts": 0,
@@ -1206,10 +1211,10 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "earliest_missing_slot": "2026-12-08T10:00:00+01:00",
-    "checked_at": "2026-11-30T15:47:59.035Z",
+    "checked_at": "2026-11-30T17:18:00Z",
     "reason": "TT-013 exact export approved; post-release queue and deployment gates pending; Dec 8/11 no reservations yet.",
     "active_production_claim": null,
-    "status": "release_passed_deployment_pending",
+    "status": "public_verified_submission_intents_persisted",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -1259,7 +1264,7 @@
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "calendar_checked_at": "2026-11-30T15:40:00Z",
-    "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
+    "next_action": "Submit only missing destinations after fresh full calendars and ownership readback; verify provider-hosted hashes.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -1296,12 +1301,14 @@
     },
     "pending_release_deployment": {
       "episode_id": "TT-013",
-      "status": "in_progress",
+      "status": "completed_success",
       "run_id": 46454492103,
-      "build_job_id": 141973617993,
       "release_commit": "dd4e8eb66e076d39b142eb8aaa438eb94c86e7d3",
-      "observed_at": "2026-11-30T15:48:47.907Z",
-      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
+      "verification_job": 141974971671,
+      "report_artifact_id": 15396071931,
+      "manifest_artifact_id": 15396440944,
+      "public_files_verified": 71,
+      "verified_at": "2026-11-30T15:50:46.934141Z"
     }
   }
 }

@@ -649,15 +649,15 @@
       ]
     },
     "production:2026-12-08": {
-      "owner_run_id": "publisher:2026-11-30T15:40:00Z",
-      "phase": "released_awaiting_deployment",
+      "owner_run_id": "publisher:2026-11-30T17:13:43Z",
+      "phase": "released_public_verified_submission_intent",
       "status": "released",
-      "claimed_at": "2026-11-30T15:40:00Z",
-      "expires_at": "2026-11-30T16:40:00Z",
+      "claimed_at": "2026-11-30T17:18:00Z",
+      "expires_at": "2026-11-30T21:18:00Z",
       "publication_date": "2026-12-08T10:00:00+01:00",
       "reconciled_calendar_at": "2026-11-30T15:40:00Z",
       "prior_retrieval_run": 45586075305,
-      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
+      "next_action": "Submit only missing destinations after fresh full calendars and ownership readback; verify provider-hosted hashes.",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "pending_paper_retrieval": {
@@ -674,7 +674,7 @@
         "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
       },
       "released_at": "2026-11-30T15:47:59.035Z",
-      "submission_intent_written": false,
+      "submission_intent_written": true,
       "provider_writes": 0,
       "prior_owner": "publisher:2026-11-30T09:18:07Z",
       "episode_id": "TT-013",
@@ -750,13 +750,45 @@
       },
       "pending_release_deployment": {
         "episode_id": "TT-013",
-        "status": "in_progress",
+        "status": "completed_success",
         "run_id": 46454492103,
-        "build_job_id": 141973617993,
         "release_commit": "dd4e8eb66e076d39b142eb8aaa438eb94c86e7d3",
-        "observed_at": "2026-11-30T15:48:47.907Z",
-        "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
+        "verification_job": 141974971671,
+        "report_artifact_id": 15396071931,
+        "manifest_artifact_id": 15396440944,
+        "public_files_verified": 71,
+        "verified_at": "2026-11-30T15:50:46.934141Z"
       }
+    },
+    "submission:instagram:2026-12-08T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-11-30T17:13:43Z",
+      "phase": "intent_persisted_before_submission",
+      "status": "active",
+      "claimed_at": "2026-11-30T17:18:00Z",
+      "expires_at": "2026-11-30T17:48:00Z",
+      "episode_id": "TT-013",
+      "post_id": "TT-013-REEL",
+      "platform": "instagram",
+      "publication_date": "2026-12-08T10:00:00+01:00",
+      "doi": "10.1371/journal.pone.0055367",
+      "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+      "intent": "automation/instagram/TT-013-intent.json",
+      "reconciled_calendar_at": "2026-11-30T17:18:00Z"
+    },
+    "submission:youtube:2026-12-08T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-11-30T17:13:43Z",
+      "phase": "intent_persisted_before_submission",
+      "status": "active",
+      "claimed_at": "2026-11-30T17:18:00Z",
+      "expires_at": "2026-11-30T17:48:00Z",
+      "episode_id": "TT-013",
+      "post_id": "TT-013-YOUTUBE-SHORT",
+      "platform": "youtube",
+      "publication_date": "2026-12-08T10:00:00+01:00",
+      "doi": "10.1371/journal.pone.0055367",
+      "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+      "intent": "automation/youtube/TT-013-intent.json",
+      "reconciled_calendar_at": "2026-11-30T17:18:00Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
