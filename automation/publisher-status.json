@@ -140,7 +140,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Verify Dec 1/4 positive publication after due time. Earliest future missing pair Dec 8; prepare new distinct-paper video under full gates, then Dec 11. No backfill.",
+  "automatic_next_step": "Resume exact forward-buffer paper retrieval for December 8/11, then review complete source and rights, produce and independently review exact exports before scheduling.",
   "notification_delivery": "TT-011 paired publication report prepared; device/email receipt unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 13,
@@ -1214,7 +1214,14 @@
     "checked_at": "2026-11-30T06:13:37.871Z",
     "reason": "No unused approved release; next production must pass source, rights, exact export and provider checks.",
     "active_production_claim": "production:2026-12-08",
-    "candidate_pmcid": "PMC7700067",
-    "status": "research_in_progress_no_release"
+    "status": "official_paper_retrieval_requested",
+    "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
+    "pending_paper_retrieval": {
+      "request_id": "dec08-dec11-signal-light-reserve-20261130",
+      "status": "request_committed_pending_run_discovery",
+      "requested_at": "2026-11-30T06:17:37.022Z",
+      "request_path": "automation/paper-retrieval-request.json",
+      "next_action": "Read matching successful retrieval report and complete cached papers; check corrections, essential supplements and rights. Do not select or release on abstract evidence."
+    }
   }
 }
