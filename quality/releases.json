@@ -2083,5 +2083,268 @@
       "media/tt-012-octopus-chemical-trails-f7b58b0f402e_cover.jpg"
     ],
     "release_note": "Exact encoded review artifact 15059991687 and Pages artifact 15060080890; pre-release build/deploy/public-media succeeded. Post-release build and live queue/media verification required before any submission."
+  },
+  "TT-013": {
+    "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+    "files": {
+      "media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+      "media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+    },
+    "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
+    "reviewer": "Independent publisher export review 2026-11-30",
+    "reviewed_at": "2026-11-30T15:47:59.035Z",
+    "decision": "release",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
+    "episode_id": "TT-013",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+    "media_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+    "verification_run": 46417585981,
+    "duration_seconds": 52.291667,
+    "reviewed_contact_sheet": "https://akshaymohan16.github.io/toxic-tales-library/qa/tt-013-contact.jpg",
+    "scientific_review": "Official OA retrieval 46365308338 job 141669578107; matching request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e, cached PMC3558420 main text, methods, results, table 2 and discussion checked against earlier full-text review; cache/asset SHA verification 46389909944 job 141749471960. Field playback/model experiments, counterbalanced call/leg/call then flag; 31 Bornean males and 16 Indian males, repeated events, not independent responses. Bornean males 83 flags/21 calls/19 taps, Indian 125 calls/34 taps/0 flags during trials only. More Bornean flags to acoustic-only than visual-only (P=.0079); not established versus combined (P=.054). Fixed distance, artificial model and different settings limit species comparison; alerting hypothesis not proven. No claim water noise caused it, no invented measurements. Fresh 30 Nov DOI/title/PubMed correction/retraction search found no focal notice; no essential supplement. Photo Alexey Yakovlev CC BY 4.0, pinned SHA cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3; archive HTML full paper, DOI, credits and limitations inspected.",
+    "visual_review": "All 74 package member hashes verified, index and manifest SHA matched, actual Pages MP4 and cover exact SHA verified. Inspected 14 midpoint frames, 26 before/after boundary frames, 28 early samples, opening 0/1s, final frame, cover and contact sheet at phone scale. Additional exact MP4 frames at 22.30,22.65,23.00,23.35 show speaker arcs first then extended artificial leg, matching sequential combined stimulus. Whole-art fades keep comparisons separate; labels, actual logo and captions legible. Leg-arc secondary label approaches rock but remains readable. Species photo explicitly reference only, diagrams conceptual not data or experiment footage. No continuous playback claim.",
+    "audio_review": "Actual 52.291667s H264/AAC 1080x1920 24fps file decoded fully without ffmpeg errors; manifest 10 segment transcripts and final ASR reviewed, similarity 0.9901639344262295. Critical tokens frog, foot, flagging, call, Bornean, Indian retained, negation during trials retained. ASR joins 'a rival' as homophonous 'arrival' in the hypothesis sentence; written caption separates it correctly and visual hypothesis label preserves scope. No material evidence of wrong critical term. Kokoro af_heart speed 1.04; -15.95 LUFS, -4.49 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+    "narrative_review": "Frog waving hook, visual leg arc, call/flag model experiment and comparative response resolve into a bounded hypothesis that calls and visual displays may work together, rather than one replacing the other. No generalized absence of foot flags in Indian frogs.",
+    "final_editorial_review": {
+      "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+      "files": {
+        "media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+        "media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+      },
+      "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
+      "reviewer": "Independent publisher export review 2026-11-30",
+      "reviewed_at": "2026-11-30T15:47:59.035Z",
+      "decision": "pass",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Recognizable frog and unusual gesture question.",
+          "basis": "Photo and opening captions"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Leg arc leads to experimental model and differing responses then interpretation.",
+          "basis": "14 midpoints and final transcript"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Separate speaker, moving artificial leg and receiver; sequential combined stimulus.",
+          "basis": "All samples plus four exact MP4 frames"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "Calls may complement the wave; role remains hypothetical.",
+          "basis": "Closing caption and hypothesis card"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "Repeated male events and trial-only absence, simplified model and different settings.",
+          "basis": "31/16 labels, limitation scenes and paper"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "Two species differ in response in these trials; not proof of evolutionary mechanism.",
+          "basis": "Transcript, Table 2 and archive"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+      "files": {
+        "media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+        "media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+      },
+      "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
+      "reviewer": "Independent publisher export review 2026-11-30",
+      "reviewed_at": "2026-11-30T15:47:59.035Z",
+      "decision": "pass",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Actual upper-left Toxic Tales logo.",
+          "basis": "Opening and cover"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Logo clear of captions and diagram.",
+          "basis": "All scenes"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "Clean titles and whole-art fades; minor leg label close to rock but legible.",
+          "basis": "Boundary and early frames"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Captions and sample labels readable.",
+          "basis": "Phone-scale frames"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "Trial-specific results and hypothesis qualifier explicit.",
+          "basis": "Response and caveat cards"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Reference photo separated from conceptual drawings.",
+          "basis": "Opening and archive"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Correct Bornean species reference, no trial footage claim.",
+          "basis": "Commons asset and cover"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+      "files": {
+        "media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+        "media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+      },
+      "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
+      "reviewer": "Independent publisher export review 2026-11-30",
+      "reviewed_at": "2026-11-30T15:47:59.035Z",
+      "decision": "pass",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "861f99d793e71e85779d1d5183d407f8274734c6a4ff543075aebb07046436a3",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "All 74 package member hashes verified, index and manifest SHA matched, actual Pages MP4 and cover exact SHA verified. Inspected 14 midpoint frames, 26 before/after boundary frames, 28 early samples, opening 0/1s, final frame, cover and contact sheet at phone scale. Additional exact MP4 frames at 22.30,22.65,23.00,23.35 show speaker arcs first then extended artificial leg, matching sequential combined stimulus. Whole-art fades keep comparisons separate; labels, actual logo and captions legible. Leg-arc secondary label approaches rock but remains readable. Species photo explicitly reference only, diagrams conceptual not data or experiment footage. No continuous playback claim.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Clear short titles.",
+          "basis": "Midpoints and early samples"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "Fades do not mix study comparisons.",
+          "basis": "26 boundary and 28 early samples"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Leg extends back and up; call then flag shown in correct order.",
+          "basis": "Leg arc and four extra combined stimulus frames"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Reference photo remains clearly framed.",
+          "basis": "Opening and closing"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "31 and 16 males labelled; no invented numeric effects or time trajectories.",
+          "basis": "Response cards"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "Transcript and visual sequence preserve scope; homophone noted and caption disambiguates.",
+          "basis": "Segment transcripts and final ASR"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "37b2d638d1fc64b253696dd8e74bc44636d3939601eeedb861067d644037152e",
+    "inspected_frame_paths": [
+      "qa/tt-013-contact.jpg",
+      "qa/tt-013-opening-0s.jpg",
+      "qa/tt-013-opening-1s.jpg",
+      "qa/tt-013-final-frame.jpg",
+      "media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg",
+      "qa/tt-013-shot-01.jpg",
+      "qa/tt-013-review-shot-01-plus-018.jpg",
+      "qa/tt-013-review-shot-01-plus-070.jpg",
+      "qa/tt-013-boundary-01-before.jpg",
+      "qa/tt-013-boundary-01-after.jpg",
+      "qa/tt-013-shot-02.jpg",
+      "qa/tt-013-review-shot-02-plus-018.jpg",
+      "qa/tt-013-review-shot-02-plus-070.jpg",
+      "qa/tt-013-boundary-02-before.jpg",
+      "qa/tt-013-boundary-02-after.jpg",
+      "qa/tt-013-shot-03.jpg",
+      "qa/tt-013-review-shot-03-plus-018.jpg",
+      "qa/tt-013-review-shot-03-plus-070.jpg",
+      "qa/tt-013-boundary-03-before.jpg",
+      "qa/tt-013-boundary-03-after.jpg",
+      "qa/tt-013-shot-04.jpg",
+      "qa/tt-013-review-shot-04-plus-018.jpg",
+      "qa/tt-013-review-shot-04-plus-070.jpg",
+      "qa/tt-013-boundary-04-before.jpg",
+      "qa/tt-013-boundary-04-after.jpg",
+      "qa/tt-013-shot-05.jpg",
+      "qa/tt-013-review-shot-05-plus-018.jpg",
+      "qa/tt-013-review-shot-05-plus-070.jpg",
+      "qa/tt-013-boundary-05-before.jpg",
+      "qa/tt-013-boundary-05-after.jpg",
+      "qa/tt-013-shot-06.jpg",
+      "qa/tt-013-review-shot-06-plus-018.jpg",
+      "qa/tt-013-review-shot-06-plus-070.jpg",
+      "qa/tt-013-boundary-06-before.jpg",
+      "qa/tt-013-boundary-06-after.jpg",
+      "qa/tt-013-shot-07.jpg",
+      "qa/tt-013-review-shot-07-plus-018.jpg",
+      "qa/tt-013-review-shot-07-plus-070.jpg",
+      "qa/tt-013-boundary-07-before.jpg",
+      "qa/tt-013-boundary-07-after.jpg",
+      "qa/tt-013-shot-08.jpg",
+      "qa/tt-013-review-shot-08-plus-018.jpg",
+      "qa/tt-013-review-shot-08-plus-070.jpg",
+      "qa/tt-013-boundary-08-before.jpg",
+      "qa/tt-013-boundary-08-after.jpg",
+      "qa/tt-013-shot-09.jpg",
+      "qa/tt-013-review-shot-09-plus-018.jpg",
+      "qa/tt-013-review-shot-09-plus-070.jpg",
+      "qa/tt-013-boundary-09-before.jpg",
+      "qa/tt-013-boundary-09-after.jpg",
+      "qa/tt-013-shot-10.jpg",
+      "qa/tt-013-review-shot-10-plus-018.jpg",
+      "qa/tt-013-review-shot-10-plus-070.jpg",
+      "qa/tt-013-boundary-10-before.jpg",
+      "qa/tt-013-boundary-10-after.jpg",
+      "qa/tt-013-shot-11.jpg",
+      "qa/tt-013-review-shot-11-plus-018.jpg",
+      "qa/tt-013-review-shot-11-plus-070.jpg",
+      "qa/tt-013-boundary-11-before.jpg",
+      "qa/tt-013-boundary-11-after.jpg",
+      "qa/tt-013-shot-12.jpg",
+      "qa/tt-013-review-shot-12-plus-018.jpg",
+      "qa/tt-013-review-shot-12-plus-070.jpg",
+      "qa/tt-013-boundary-12-before.jpg",
+      "qa/tt-013-boundary-12-after.jpg",
+      "qa/tt-013-shot-13.jpg",
+      "qa/tt-013-review-shot-13-plus-018.jpg",
+      "qa/tt-013-review-shot-13-plus-070.jpg",
+      "qa/tt-013-boundary-13-before.jpg",
+      "qa/tt-013-boundary-13-after.jpg",
+      "qa/tt-013-shot-14.jpg",
+      "qa/tt-013-review-shot-14-plus-018.jpg",
+      "qa/tt-013-review-shot-14-plus-070.jpg"
+    ],
+    "release_note": "Independent exact-byte review of artifact 15378011685 and Pages artifact 15376873008, successful build/deploy/public verification run 46417585981. Post-release deployment and live queue/public bytes must be verified before scheduling."
   }
 }

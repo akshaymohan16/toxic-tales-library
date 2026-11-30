@@ -650,14 +650,14 @@
     },
     "production:2026-12-08": {
       "owner_run_id": "publisher:2026-11-30T15:40:00Z",
-      "phase": "exact_export_review",
-      "status": "active",
+      "phase": "released_awaiting_deployment",
+      "status": "released",
       "claimed_at": "2026-11-30T15:40:00Z",
       "expires_at": "2026-11-30T16:40:00Z",
       "publication_date": "2026-12-08T10:00:00+01:00",
       "reconciled_calendar_at": "2026-11-30T15:40:00Z",
       "prior_retrieval_run": 45586075305,
-      "next_action": "Inspect actual run 46417585981 and all jobs; if completed successfully retrieve exact TT-013 compact review package and MP4, verify SHA and independently review all shots, transitions, opening/cover/audio/ASR; release only if all gates pass. If failed, repair specific failure; do not restart completed render blindly. TT-014 supplemental/rights review still needed.",
+      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
       "paper_request_id": "dec08-dec11-signal-light-reserve-20261130",
       "pending_paper_retrieval": {
@@ -673,7 +673,7 @@
         "report_path": "automation/paper-retrieval-report.json",
         "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
       },
-      "released_at": "2026-11-30T12:19:42.837Z",
+      "released_at": "2026-11-30T15:47:59.035Z",
       "submission_intent_written": false,
       "provider_writes": 0,
       "prior_owner": "publisher:2026-11-30T09:18:07Z",
@@ -716,15 +716,43 @@
       "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
       "pending_build": {
         "episode_id": "TT-013",
-        "status": "in_progress",
+        "status": "completed_success",
         "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
         "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
-        "next_action": "Inspect actual run 46417585981 and all jobs; if completed successfully retrieve exact TT-013 compact review package and MP4, verify SHA and independently review all shots, transitions, opening/cover/audio/ASR; release only if all gates pass. If failed, repair specific failure; do not restart completed render blindly. TT-014 supplemental/rights review still needed.",
-        "conclusion": null,
+        "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
+        "conclusion": "success",
         "run_id": 46417585981,
         "job_id": 141844118792,
         "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
-        "observed_at": "2026-11-30T12:20:41.096Z"
+        "observed_at": "2026-11-30T15:47:59.035Z",
+        "review_artifact_id": 15378011685,
+        "pages_artifact_id": 15376873008,
+        "site_manifest_artifact_id": 15378276262,
+        "verification_job": 141846604995
+      },
+      "current_review": {
+        "decision": "pass",
+        "checked_at": "2026-11-30T15:47:59.035Z",
+        "workflow_run": 46417585981,
+        "artifact_id": 15378011685,
+        "pages_artifact_id": 15376873008,
+        "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+        "video_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+        "cover_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+        "encoded_review_index_sha256": "37b2d638d1fc64b253696dd8e74bc44636d3939601eeedb861067d644037152e",
+        "manifest_sha256": "872121fb321a68eb65a06c4e87f223bff74df998ed8b0e02df0d139db746a522",
+        "package_hashes_verified": 74,
+        "findings": [
+          "All 74 package member hashes verified, index and manifest SHA matched, actual Pages MP4 and cover exact SHA verified. Inspected 14 midpoint frames, 26 before/after boundary frames, 28 early samples, opening 0/1s, final frame, cover and contact sheet at phone scale. Additional exact MP4 frames at 22.30,22.65,23.00,23.35 show speaker arcs first then extended artificial leg, matching sequential combined stimulus. Whole-art fades keep comparisons separate; labels, actual logo and captions legible. Leg-arc secondary label approaches rock but remains readable. Species photo explicitly reference only, diagrams conceptual not data or experiment footage. No continuous playback claim.",
+          "Actual 52.291667s H264/AAC 1080x1920 24fps file decoded fully without ffmpeg errors; manifest 10 segment transcripts and final ASR reviewed, similarity 0.9901639344262295. Critical tokens frog, foot, flagging, call, Bornean, Indian retained, negation during trials retained. ASR joins 'a rival' as homophonous 'arrival' in the hypothesis sentence; written caption separates it correctly and visual hypothesis label preserves scope. No material evidence of wrong critical term. Kokoro af_heart speed 1.04; -15.95 LUFS, -4.49 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+          "Official OA retrieval 46365308338 job 141669578107; matching request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e, cached PMC3558420 main text, methods, results, table 2 and discussion checked against earlier full-text review; cache/asset SHA verification 46389909944 job 141749471960. Field playback/model experiments, counterbalanced call/leg/call then flag; 31 Bornean males and 16 Indian males, repeated events, not independent responses. Bornean males 83 flags/21 calls/19 taps, Indian 125 calls/34 taps/0 flags during trials only. More Bornean flags to acoustic-only than visual-only (P=.0079); not established versus combined (P=.054). Fixed distance, artificial model and different settings limit species comparison; alerting hypothesis not proven. No claim water noise caused it, no invented measurements. Fresh 30 Nov DOI/title/PubMed correction/retraction search found no focal notice; no essential supplement. Photo Alexey Yakovlev CC BY 4.0, pinned SHA cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3; archive HTML full paper, DOI, credits and limitations inspected."
+        ]
+      },
+      "pending_release_deployment": {
+        "episode_id": "TT-013",
+        "status": "release_commit_being_created",
+        "run_id": null,
+        "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
       }
     }
   },

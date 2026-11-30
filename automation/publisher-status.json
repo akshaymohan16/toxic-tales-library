@@ -1,17 +1,17 @@
 {
   "checked_on": "2026-11-30",
-  "updated_at": "2026-11-30T12:20:41.096Z",
+  "updated_at": "2026-11-30T15:47:59.035Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "20/20 live records match; Dec 1/4 4/4 reserved; Dec 8/11 0/4. TT-013 source and additive animation committed; exact cloud render in progress, not released.",
+  "decision": "20/20 live records match; Dec 1/4 4/4 reserved; Dec 8/11 0/4. TT-013 exact encoded review passed, SHA-bound release committed; post-release deployment verification required before submission.",
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-11-30T12:14:40.900Z",
-    "calendar_checked_at": "2026-11-30T12:14:40.900Z",
+    "observed_at": "2026-11-30T15:40:00Z",
+    "calendar_checked_at": "2026-11-30T15:40:00Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -140,7 +140,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Inspect actual run 46417585981 and all jobs; if completed successfully retrieve exact TT-013 compact review package and MP4, verify SHA and independently review all shots, transitions, opening/cover/audio/ASR; release only if all gates pass. If failed, repair specific failure; do not restart completed render blindly. TT-014 supplemental/rights review still needed.",
+  "automatic_next_step": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
   "notification_delivery": "TT-011 paired publication report prepared; device/email receipt unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 13,
@@ -150,7 +150,7 @@
     "443040774",
     "443041366"
   ],
-  "last_successful_deployment_run": 46416753893,
+  "last_successful_deployment_run": 46417585981,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
@@ -160,27 +160,31 @@
     "latest_watchdog_run": 46417585940,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 46417585981,
-    "latest_build_verified_steps": [],
+    "latest_build_verified_steps": [
+      "build",
+      "deploy",
+      "verify-public-media"
+    ],
     "latest_paper_retrieval_run": 46365308338,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-11-30T12:14:40.900Z",
-    "latest_build_conclusion": null,
+    "fresh_live_metricool_reconciliation_at": "2026-11-30T15:40:00Z",
+    "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
     "claim_ownership_verified": true,
-    "latest_verified_build_run": 45791031167,
+    "latest_verified_build_run": 46417585981,
     "latest_verified_build_conclusion": "success",
     "later_same_source_deployment_run": 43848353452,
     "later_same_source_deployment_status": "completed_success",
     "public_youtube_verification_run": 45790864796,
     "public_youtube_verification_conclusion": "success",
     "latest_archive_confirmed_social_links": 10,
-    "public_files_verified": 67,
-    "last_public_media_verification_checked_at": "2026-11-30T06:15:40.643317+00:00",
-    "last_successful_deployment_run": 46416753893,
+    "public_files_verified": 71,
+    "last_public_media_verification_checked_at": "2026-11-30T12:24:41.215501Z",
+    "last_successful_deployment_run": 46417585981,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "TT-013 cache and asset hashes verified in 46389909944; watchdog 46389909877 passed 121 tests and independently verified TT-009 public Short; archive 46389909924 in progress.",
+    "latest_new_workflow_result": "TT-013 verified 71 public files in run 46417585981; exact independent export review passed. Watchdog 46417585940 passed 121 tests and readiness.",
     "youtube_public_verification_run": 45442959516,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Public oEmbed exact title and channel identity; yt-dlp blocked by bot check",
@@ -192,19 +196,19 @@
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 46389909944,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 46389909877,
+    "last_inspected_watchdog_run": 46417585940,
     "last_inspected_watchdog_conclusion": "success",
     "latest_archive_build_run": 46417585981,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": true,
-    "latest_archive_build_conclusion": "in_progress",
+    "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
     "latest_watchdog_job": 141844118415,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "success",
-    "checked_at": "2026-11-30T12:14:40.900Z",
+    "checked_at": "2026-11-30T15:47:59.035Z",
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual watchdog 46389909877 job 141749472135 independently verified TT-009 public Short; live Metricool ERROR unchanged.",
     "readiness_rechecked_this_commit": false,
@@ -214,9 +218,9 @@
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
       "id": 46417585981,
-      "status": "in_progress",
+      "status": "completed_success",
       "build_job": 141844118792,
-      "next_action": "Inspect actual run 46417585981 and all jobs; if completed successfully retrieve exact TT-013 compact review package and MP4, verify SHA and independently review all shots, transitions, opening/cover/audio/ASR; release only if all gates pass. If failed, repair specific failure; do not restart completed render blindly. TT-014 supplemental/rights review still needed."
+      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
     }
   },
   "current_one_off": {
@@ -228,7 +232,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-11-30T12:14:40.900Z",
+    "checked_at": "2026-11-30T15:40:00Z",
     "month": "2026-11",
     "brand_id": "7937614",
     "accounts": {
@@ -249,11 +253,11 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 141750520002,
-      "independent_public_verification_basis": "Actual watchdog job log independently verified public Short; current live ERROR unchanged.",
+      "independent_public_verification_job": 141844118415,
+      "independent_public_verification_basis": "Actual watchdog 46417585940 job log independently verified public Short; live Metricool ERROR unchanged.",
       "retry_allowed": false,
-      "independent_verification_run": 46390221151,
-      "independent_verification_job": 141750520002,
+      "independent_verification_run": 46417585940,
+      "independent_verification_job": 141844118415,
       "independent_verification_at": "2026-11-30T09:24:40.6559448Z",
       "independent_public_verification_run": 46307627962,
       "current_public_check_note": "No new publication claimed.",
@@ -292,13 +296,11 @@
     "weekly_receipts": 2,
     "missing_destinations": 2,
     "provider_writes": 0,
-    "new_releases": 0,
+    "new_releases": 1,
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [
-      "production:2026-12-08"
-    ],
+    "active_production_claims": [],
     "active_production_owner": null,
     "production_claim_expires_at": null,
     "tt010_render_failure": {
@@ -310,17 +312,17 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "id": 46307627962,
-      "job": 141486507463,
+      "id": 46417585940,
+      "job": 141844118415,
       "conclusion": "success",
-      "cause": "121 tests passed; policy enforcer passed; readiness errors empty; TT-009 public Short independently verified, provider thumbnail-only ERROR preserved."
+      "cause": "121 tests passed; readiness errors empty; TT-009 public Short independently verified, provider thumbnail-only ERROR preserved."
     },
     "latest_archive_workflow": {
-      "id": 46305951297,
+      "id": 46417585981,
       "conclusion": "success",
-      "public_files_verified": 67,
-      "verification_job": 141481636053,
-      "verified_at": "2026-11-29T20:22:23.936030+00:00"
+      "public_files_verified": 71,
+      "verification_job": 141846604995,
+      "verified_at": "2026-11-30T12:24:41.215501Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "id": 46305951297,
@@ -350,7 +352,7 @@
       "440852560",
       "440852965"
     ],
-    "calendar_repeat_attempt": "Complete November and December live calendars match 20 ledger entries; six recent destination captions and provider metadata match intent readbacks exactly.",
+    "calendar_repeat_attempt": "Complete November and December live calendars matched all 20 ledger entries by UUID, ID, date, status, media, autoPublish and draft.",
     "missed_destinations": 2,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
@@ -751,7 +753,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-11-30T12:14:40.900Z",
+    "calendar_checked_at": "2026-11-30T15:40:00Z",
     "calendar_entries": 4,
     "month_budget": {
       "month": "2026-12",
@@ -1011,7 +1013,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-11-30T06:13:37.871Z"
+    "checked_at": "2026-11-30T15:40:00Z"
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -1037,7 +1039,7 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-11-30T12:14:40.900Z"
+    "checked_at": "2026-11-30T15:40:00Z"
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -1054,8 +1056,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-11-30T12:20:41.096Z",
-  "last_checked_at": "2026-11-30T12:20:41.096Z",
+  "last_run_at": "2026-11-30T15:47:59.035Z",
+  "last_checked_at": "2026-11-30T15:47:59.035Z",
   "pending_release_deployment": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -1191,7 +1193,7 @@
     "report_artifact_id": 15185493689
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-11-30T12:14:40.900Z",
+    "checked_at": "2026-11-30T15:40:00Z",
     "base_ledger_commit": "822fb5b02f2ff0b8c3669f09e111ec44a76c8f60",
     "all_twenty_provider_entries_matched": true,
     "changed_receipts": 0,
@@ -1204,10 +1206,10 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "earliest_missing_slot": "2026-12-08T10:00:00+01:00",
-    "checked_at": "2026-11-30T09:18:07Z",
-    "reason": "No unused approved release; next production must pass source, rights, exact export and provider checks.",
+    "checked_at": "2026-11-30T15:47:59.035Z",
+    "reason": "TT-013 exact export approved; post-release queue and deployment gates pending; Dec 8/11 no reservations yet.",
     "active_production_claim": null,
-    "status": "source_reviewed_reference_pinned_render_pending",
+    "status": "release_passed_deployment_pending",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -1256,19 +1258,47 @@
       ],
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
-    "calendar_checked_at": "2026-11-30T12:14:40.900Z",
-    "next_action": "Inspect actual run 46417585981 and all jobs; if completed successfully retrieve exact TT-013 compact review package and MP4, verify SHA and independently review all shots, transitions, opening/cover/audio/ASR; release only if all gates pass. If failed, repair specific failure; do not restart completed render blindly. TT-014 supplemental/rights review still needed.",
+    "calendar_checked_at": "2026-11-30T15:40:00Z",
+    "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
     "pending_build": {
       "episode_id": "TT-013",
-      "status": "in_progress",
+      "status": "completed_success",
       "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
       "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
-      "next_action": "Inspect actual run 46417585981 and all jobs; if completed successfully retrieve exact TT-013 compact review package and MP4, verify SHA and independently review all shots, transitions, opening/cover/audio/ASR; release only if all gates pass. If failed, repair specific failure; do not restart completed render blindly. TT-014 supplemental/rights review still needed.",
-      "conclusion": null,
+      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
+      "conclusion": "success",
       "run_id": 46417585981,
       "job_id": 141844118792,
       "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
-      "observed_at": "2026-11-30T12:20:41.096Z"
+      "observed_at": "2026-11-30T15:47:59.035Z",
+      "review_artifact_id": 15378011685,
+      "pages_artifact_id": 15376873008,
+      "site_manifest_artifact_id": 15378276262,
+      "verification_job": 141846604995
+    },
+    "current_review": {
+      "decision": "pass",
+      "checked_at": "2026-11-30T15:47:59.035Z",
+      "workflow_run": 46417585981,
+      "artifact_id": 15378011685,
+      "pages_artifact_id": 15376873008,
+      "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+      "video_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+      "cover_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+      "encoded_review_index_sha256": "37b2d638d1fc64b253696dd8e74bc44636d3939601eeedb861067d644037152e",
+      "manifest_sha256": "872121fb321a68eb65a06c4e87f223bff74df998ed8b0e02df0d139db746a522",
+      "package_hashes_verified": 74,
+      "findings": [
+        "All 74 package member hashes verified, index and manifest SHA matched, actual Pages MP4 and cover exact SHA verified. Inspected 14 midpoint frames, 26 before/after boundary frames, 28 early samples, opening 0/1s, final frame, cover and contact sheet at phone scale. Additional exact MP4 frames at 22.30,22.65,23.00,23.35 show speaker arcs first then extended artificial leg, matching sequential combined stimulus. Whole-art fades keep comparisons separate; labels, actual logo and captions legible. Leg-arc secondary label approaches rock but remains readable. Species photo explicitly reference only, diagrams conceptual not data or experiment footage. No continuous playback claim.",
+        "Actual 52.291667s H264/AAC 1080x1920 24fps file decoded fully without ffmpeg errors; manifest 10 segment transcripts and final ASR reviewed, similarity 0.9901639344262295. Critical tokens frog, foot, flagging, call, Bornean, Indian retained, negation during trials retained. ASR joins 'a rival' as homophonous 'arrival' in the hypothesis sentence; written caption separates it correctly and visual hypothesis label preserves scope. No material evidence of wrong critical term. Kokoro af_heart speed 1.04; -15.95 LUFS, -4.49 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+        "Official OA retrieval 46365308338 job 141669578107; matching request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e, cached PMC3558420 main text, methods, results, table 2 and discussion checked against earlier full-text review; cache/asset SHA verification 46389909944 job 141749471960. Field playback/model experiments, counterbalanced call/leg/call then flag; 31 Bornean males and 16 Indian males, repeated events, not independent responses. Bornean males 83 flags/21 calls/19 taps, Indian 125 calls/34 taps/0 flags during trials only. More Bornean flags to acoustic-only than visual-only (P=.0079); not established versus combined (P=.054). Fixed distance, artificial model and different settings limit species comparison; alerting hypothesis not proven. No claim water noise caused it, no invented measurements. Fresh 30 Nov DOI/title/PubMed correction/retraction search found no focal notice; no essential supplement. Photo Alexey Yakovlev CC BY 4.0, pinned SHA cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3; archive HTML full paper, DOI, credits and limitations inspected."
+      ]
+    },
+    "pending_release_deployment": {
+      "episode_id": "TT-013",
+      "status": "release_commit_being_created",
+      "run_id": null,
+      "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
     }
   }
 }
