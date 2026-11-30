@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-11-30T09:22:39.758Z",
+  "updated_at": "2026-11-30T12:14:40.900Z",
   "timezone": "Europe/Vienna",
   "status": "SOURCE_PREPRODUCTION_0_OF_4",
   "required_success": {
@@ -41,7 +41,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 0,
     "complete": false,
-    "calendar_checked_at": "2026-11-30T09:18:07Z",
+    "calendar_checked_at": "2026-11-30T12:14:40.900Z",
     "month_budget": {
       "month": "2026-12",
       "published": 0,
@@ -67,7 +67,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review.",
+  "next_step": "Implement additive frog renderer and source/evidence records; retain prior frozen files. Render only after preproduction validation; inspect exact encoded output before release.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -99,5 +99,6 @@
       }
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
-  }
+  },
+  "next_action": "Implement additive frog renderer and source/evidence records; retain prior frozen files. Render only after preproduction validation; inspect exact encoded output before release."
 }
