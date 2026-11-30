@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-11-30",
-  "updated_at": "2026-11-30T09:18:07Z",
+  "updated_at": "2026-11-30T09:22:39.758Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -140,7 +140,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes.",
+  "automatic_next_step": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review.",
   "notification_delivery": "TT-011 paired publication report prepared; device/email receipt unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 13,
@@ -157,7 +157,7 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 45818843362,
-    "latest_watchdog_run": 46365409284,
+    "latest_watchdog_run": 46389909877,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 45791031167,
     "latest_build_verified_steps": [],
@@ -180,7 +180,7 @@
     "last_successful_deployment_run": 46364853196,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "Watchdog 46365308377 passed; archive 46364853196 verified 67 public files; paper retrieval 46365308338 in_progress.",
+    "latest_new_workflow_result": "TT-013 cache and asset hashes verified in 46389909944; watchdog 46389909877 passed 121 tests and independently verified TT-009 public Short; archive 46389909924 in progress.",
     "youtube_public_verification_run": 45442959516,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Public oEmbed exact title and channel identity; yt-dlp blocked by bot check",
@@ -190,34 +190,33 @@
     "last_verified_archive_build_conclusion": "success",
     "upcoming_week_receipts": 4,
     "upcoming_week_expected": 4,
-    "latest_asset_pin_run": 45612112717,
+    "latest_asset_pin_run": 46389909944,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 46365308377,
+    "last_inspected_watchdog_run": 46389909877,
     "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 46364853196,
+    "latest_archive_build_run": 46389909924,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": true,
-    "latest_archive_build_conclusion": "success",
+    "latest_archive_build_conclusion": "in_progress",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 141669528586,
+    "latest_watchdog_job": 141749472135,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "success",
-    "checked_at": "2026-11-30T06:13:37.871Z",
+    "checked_at": "2026-11-30T09:22:39.758Z",
     "policy_enforcer": "pass",
-    "public_youtube_verification_basis": "Actual watchdog 46365308377 job 141669528586 independently verified TT-009 public Short; live Metricool ERROR unchanged.",
+    "public_youtube_verification_basis": "Actual watchdog 46389909877 job 141749472135 independently verified TT-009 public Short; live Metricool ERROR unchanged.",
     "readiness_rechecked_this_commit": false,
     "post_heartbeat_verification": "Prior heartbeat and request commits passed; this tracking commit triggers readiness again.",
     "tt011_public_youtube_verification_run": 45972447095,
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
-      "id": 46364853196,
-      "conclusion": "success",
-      "public_files_verified": 67,
-      "verification_job": 141668645008,
-      "verified_at": "2026-11-30T06:15:40.643317+00:00"
+      "id": 46389909924,
+      "status": "in_progress",
+      "build_job": 141749472524,
+      "next_action": "Inspect actual build/deploy/public verification jobs before archive change; no new render in this run."
     }
   },
   "current_one_off": {
@@ -1206,7 +1205,7 @@
     "checked_at": "2026-11-30T09:18:07Z",
     "reason": "No unused approved release; next production must pass source, rights, exact export and provider checks.",
     "active_production_claim": null,
-    "status": "reference_pin_and_cache_hash_handoff",
+    "status": "source_reviewed_reference_pinned_render_pending",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -1219,15 +1218,41 @@
       "conclusion": "success",
       "observed_at": "2026-11-30T09:18:07Z",
       "report_path": "automation/paper-retrieval-report.json",
-      "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
+      "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "working_candidate": "TT-013",
     "candidate_note": "automation/qa/tt-013-preproduction.md",
     "pending_reference_pin": {
-      "status": "requested",
-      "request_path": "automation/qa/tt-013-asset-request.json",
-      "workflow": ".github/workflows/pin-tt-013-reference.yml",
-      "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes."
+      "status": "completed_success",
+      "run_id": 46389909944,
+      "job_id": 141749471960,
+      "conclusion": "success",
+      "checked_at": "2026-11-30T09:22:38.368Z",
+      "request_sha256": "8d1fffa940cc1526bb6bedabd8f599cc0ddc0c9b8c6299e8905446e7fa7db93c",
+      "paper_request_sha256": "588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Staurois_parvus_adult.jpg",
+      "bytes": 805291,
+      "sha256": "cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3",
+      "licence": "CC BY 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Staurois_parvus_adult.jpg",
+      "cache_hashes": [
+        {
+          "pmcid": "PMC3558420",
+          "xml_sha256": "be8e743a1d331793f4e380a3702224637d0a095caab731da3bb4acd28adcc291",
+          "text_sha256": "b0749f89b2a00069be9a5dba4f7736c824393cbb868424300cd6292110c56a56"
+        },
+        {
+          "pmcid": "PMC5298212",
+          "xml_sha256": "2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1",
+          "text_sha256": "93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3"
+        },
+        {
+          "pmcid": "PMC3360010",
+          "xml_sha256": "b0cb67a2d235366969573234d9812b5a70563699b2ba896886c64aae2c2f2479",
+          "text_sha256": "0502ec55e7c8fef6a833551cef0ed6517ee41f4def592bd56a58ba5eb00e92f6"
+        }
+      ],
+      "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     }
   }
 }

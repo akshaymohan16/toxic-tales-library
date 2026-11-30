@@ -229,9 +229,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-11-30T09:18:07Z",
+  "updated_at": "2026-11-30T09:22:39.758Z",
   "last_provider_reconciled_at": "2026-11-30T09:18:07Z",
-  "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes.",
+  "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -407,7 +407,7 @@
     "checked_at": "2026-11-30T09:18:07Z",
     "reason": "No unused approved release; next production must pass source, rights, exact export and provider checks.",
     "active_production_claim": null,
-    "status": "reference_pin_and_cache_hash_handoff",
+    "status": "source_reviewed_reference_pinned_render_pending",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -420,15 +420,41 @@
       "conclusion": "success",
       "observed_at": "2026-11-30T09:18:07Z",
       "report_path": "automation/paper-retrieval-report.json",
-      "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
+      "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "working_candidate": "TT-013",
     "candidate_note": "automation/qa/tt-013-preproduction.md",
     "pending_reference_pin": {
-      "status": "requested",
-      "request_path": "automation/qa/tt-013-asset-request.json",
-      "workflow": ".github/workflows/pin-tt-013-reference.yml",
-      "next_action": "Read completed TT-013 asset/hash verification job and inspect exact result before creating source-specific scenes; fish remains an alternate pending supplement necessity and asset review. No release or provider writes."
+      "status": "completed_success",
+      "run_id": 46389909944,
+      "job_id": 141749471960,
+      "conclusion": "success",
+      "checked_at": "2026-11-30T09:22:38.368Z",
+      "request_sha256": "8d1fffa940cc1526bb6bedabd8f599cc0ddc0c9b8c6299e8905446e7fa7db93c",
+      "paper_request_sha256": "588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Staurois_parvus_adult.jpg",
+      "bytes": 805291,
+      "sha256": "cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3",
+      "licence": "CC BY 4.0",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Staurois_parvus_adult.jpg",
+      "cache_hashes": [
+        {
+          "pmcid": "PMC3558420",
+          "xml_sha256": "be8e743a1d331793f4e380a3702224637d0a095caab731da3bb4acd28adcc291",
+          "text_sha256": "b0749f89b2a00069be9a5dba4f7736c824393cbb868424300cd6292110c56a56"
+        },
+        {
+          "pmcid": "PMC5298212",
+          "xml_sha256": "2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1",
+          "text_sha256": "93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3"
+        },
+        {
+          "pmcid": "PMC3360010",
+          "xml_sha256": "b0cb67a2d235366969573234d9812b5a70563699b2ba896886c64aae2c2f2479",
+          "text_sha256": "0502ec55e7c8fef6a833551cef0ed6517ee41f4def592bd56a58ba5eb00e92f6"
+        }
+      ],
+      "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     }
   }
 }
