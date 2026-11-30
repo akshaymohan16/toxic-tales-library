@@ -494,8 +494,11 @@
     },
     "pending_release_deployment": {
       "episode_id": "TT-013",
-      "status": "release_commit_being_created",
-      "run_id": null,
+      "status": "in_progress",
+      "run_id": 46454492103,
+      "build_job_id": 141973617993,
+      "release_commit": "dd4e8eb66e076d39b142eb8aaa438eb94c86e7d3",
+      "observed_at": "2026-11-30T15:48:47.907Z",
       "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed."
     }
   },
