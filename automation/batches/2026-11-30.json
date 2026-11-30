@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-11-30T15:47:59.035Z",
+  "updated_at": "2026-11-30T17:25:54.409Z",
   "timezone": "Europe/Vienna",
   "status": "READY_4_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
   "required_success": {
@@ -61,15 +61,16 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-11-30T15:40:00Z",
-    "calendar_entries": 4,
+    "calendar_checked_at": "2026-11-30T17:25:54.409Z",
+    "calendar_entries": 6,
     "month_budget": {
       "month": "2026-12",
       "published": 0,
-      "existing_commitments": 4,
-      "remaining_regular_destinations": 14,
+      "existing_commitments": 6,
+      "remaining_regular_destinations": 12,
       "projected": 18,
-      "cap": 20
+      "cap": 20,
+      "projected_month_destinations": 18
     },
     "status": "READY_4_OF_4",
     "earliest_slot": null,
@@ -321,7 +322,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-11-30T15:40:00Z"
+    "checked_at": "2026-11-30T17:25:54.409Z"
   },
   "owner_action_blocker": false,
   "next_step": "Preserve all four verified receipts; verify actual publication after each due time.",

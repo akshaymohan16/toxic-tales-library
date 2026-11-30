@@ -1,17 +1,17 @@
 {
   "checked_on": "2026-11-30",
-  "updated_at": "2026-11-30T17:21:46.840Z",
+  "updated_at": "2026-11-30T17:25:54.409Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "20/20 live records match; Dec 1/4 4/4 reserved; Dec 8/11 0/4. TT-013 exact encoded review passed, SHA-bound release committed; post-release deployment verification required before submission.",
+  "decision": "Current week 4/4 verified; following week 2/4 verified. TT-013 pair completed; Dec 11 outstanding.",
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-11-30T17:18:00Z",
-    "calendar_checked_at": "2026-11-30T17:18:00Z",
+    "observed_at": "2026-11-30T17:25:54.409Z",
+    "calendar_checked_at": "2026-11-30T17:25:54.409Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -140,15 +140,17 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
+  "automatic_next_step": "Acquire December 11 production claim, finish TT-014 flashlight-fish full-text/supplement, correction and separate rights review or choose eligible alternate; render and independently inspect exact export before scheduling.",
   "notification_delivery": "TT-011 paired publication report prepared; device/email receipt unverified.",
-  "scheduled_posts_returned": 4,
+  "scheduled_posts_returned": 6,
   "published_provider_receipts": 13,
   "scheduled_post_ids": [
     "441454695",
     "441455191",
     "443040774",
-    "443041366"
+    "443041366",
+    "448126694",
+    "448127529"
   ],
   "last_successful_deployment_run": 46454492103,
   "validation": {
@@ -156,8 +158,8 @@
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
-    "provider_byte_verification_run": 45818843362,
-    "latest_watchdog_run": 46454492173,
+    "provider_byte_verification_run": 46472480823,
+    "latest_watchdog_run": 46472480767,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 46417585981,
     "latest_build_verified_steps": [
@@ -167,7 +169,7 @@
     ],
     "latest_paper_retrieval_run": 46365308338,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-11-30T15:40:00Z",
+    "fresh_live_metricool_reconciliation_at": "2026-11-30T17:25:54.409Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -184,7 +186,7 @@
     "last_successful_deployment_run": 46417585981,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "TT-013 verified 71 public files in run 46417585981; exact independent export review passed. Watchdog 46417585940 passed 121 tests and readiness.",
+    "latest_new_workflow_result": "TT-013 five exact public/provider file hashes passed; actual watchdog 121 tests and readiness passed. Final state commit triggers new readiness verification.",
     "youtube_public_verification_run": 45442959516,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Public oEmbed exact title and channel identity; yt-dlp blocked by bot check",
@@ -196,7 +198,7 @@
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 46389909944,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 46454492173,
+    "last_inspected_watchdog_run": 46472480767,
     "last_inspected_watchdog_conclusion": "success",
     "latest_archive_build_run": 46454492103,
     "latest_archive_verification": "completed_success",
@@ -204,11 +206,11 @@
     "tests_run_again_after_this_commit": true,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 141973619109,
+    "latest_watchdog_job": 142037763285,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "success",
-    "checked_at": "2026-11-30T15:47:59.035Z",
+    "checked_at": "2026-11-30T17:25:54.409Z",
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual watchdog 46389909877 job 141749472135 independently verified TT-009 public Short; live Metricool ERROR unchanged.",
     "readiness_rechecked_this_commit": true,
@@ -237,7 +239,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-11-30T17:21:46.840Z",
+    "checked_at": "2026-11-30T17:25:54.409Z",
     "month": "2026-11",
     "brand_id": "7937614",
     "accounts": {
@@ -317,10 +319,9 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "id": 46417585940,
-      "job": 141844118415,
-      "conclusion": "success",
-      "cause": "121 tests passed; readiness errors empty; TT-009 public Short independently verified, provider thumbnail-only ERROR preserved."
+      "run_id": 46472480767,
+      "job_id": 142037763285,
+      "conclusion": "success"
     },
     "latest_archive_workflow": {
       "id": 46454492103,
@@ -357,7 +358,7 @@
       "440852560",
       "440852965"
     ],
-    "calendar_repeat_attempt": "Complete November and December live calendars matched all 20 ledger entries by UUID, ID, date, status, media, autoPublish and draft.",
+    "calendar_repeat_attempt": "22 records across complete November and December calendars matched ledger and six future records matched metadata.",
     "missed_destinations": 2,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
@@ -736,6 +737,136 @@
         "workflow_job": 140415902142,
         "artifact_id": 15185901300
       }
+    },
+    "tt013_provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "448126694",
+        "metricool_uuid": "-5881816934589576936",
+        "provider_status": "PENDING",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "publication_date": "2026-12-08T10:00:00+01:00"
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "448127529",
+        "metricool_uuid": "-2307420234595024717",
+        "provider_status": "PENDING",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "publication_date": "2026-12-08T10:00:00+01:00"
+      }
+    ],
+    "tt013_provider_byte_verification": {
+      "episode_id": "TT-013",
+      "status": "success",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-013",
+        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4",
+            "role": "source_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4",
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4",
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+          }
+        ]
+      },
+      "requested_at": "2026-11-30T17:21:46.840Z",
+      "next_action": "Both reservations and exact provider bytes verified; preserve and confirm actual publication after due time.",
+      "run_id": 46472480823,
+      "job_id": 142037766337,
+      "artifact_id": 15403098210,
+      "report": {
+        "checked_at": "2026-11-30T17:22:15.607847+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-013",
+        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": {
+            "role": "source_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:11.972818+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "http_status": 200,
+            "bytes": 535764,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:12.144971+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:13.441689+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "http_status": 200,
+            "bytes": 535764,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:14.326998+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:15.607808+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      }
     }
   },
   "claim_coordination": {
@@ -758,15 +889,16 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-11-30T17:18:00Z",
-    "calendar_entries": 4,
+    "calendar_checked_at": "2026-11-30T17:25:54.409Z",
+    "calendar_entries": 6,
     "month_budget": {
       "month": "2026-12",
       "published": 0,
-      "existing_commitments": 4,
-      "remaining_regular_destinations": 14,
+      "existing_commitments": 6,
+      "remaining_regular_destinations": 12,
       "projected": 18,
-      "cap": 20
+      "cap": 20,
+      "projected_month_destinations": 18
     },
     "status": "READY_4_OF_4",
     "earliest_slot": null,
@@ -1018,7 +1150,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-11-30T17:18:00Z"
+    "checked_at": "2026-11-30T17:25:54.409Z"
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -1044,7 +1176,7 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-11-30T15:40:00Z"
+    "checked_at": "2026-11-30T17:25:54.409Z"
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -1061,8 +1193,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-11-30T17:21:46.840Z",
-  "last_checked_at": "2026-11-30T17:21:46.840Z",
+  "last_run_at": "2026-11-30T17:25:54.409Z",
+  "last_checked_at": "2026-11-30T17:25:54.409Z",
   "pending_release_deployment": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -1184,37 +1316,27 @@
     "next_action": "Both reservations and provider bytes verified; preserve and confirm actual publication after due time."
   },
   "post_receipt_archive_deployment": {
-    "episode_id": "TT-011",
-    "status": "completed_success",
-    "previous_successful_run": 45818978944,
-    "next_action": "Completed; maintain four existing next-week reservations.",
-    "run_id": 46288763510,
-    "commit": "ba7ee388d000c61ba85dc9247a23e8f17f5d7eab",
-    "job_id": 140416577781,
-    "observed_at": "2026-11-29T20:20:23.660Z",
-    "verification_job": 141427759031,
-    "public_files_verified": 67,
-    "verified_at": "2026-11-29T17:19:20.970118+00:00",
-    "report_artifact_id": 15185493689
+    "status": "requested",
+    "run_id": 46472480814,
+    "next_action": "Inspect actual archive workflow for receipt commit and subsequent finalization."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-11-30T17:18:00Z",
-    "base_ledger_commit": "822fb5b02f2ff0b8c3669f09e111ec44a76c8f60",
-    "all_twenty_provider_entries_matched": true,
-    "changed_receipts": 0,
-    "ledger_write_required": true,
-    "reason": "All 20 UUID, IDs, dates, status, media, autoPublish and draft match; reconciliation timestamps refreshed."
+    "checked_at": "2026-11-30T17:25:54.409Z",
+    "base_ledger_commit": "49bedf87494bc64f3110bcf82722819a0225bc43",
+    "all_provider_entries_matched": true,
+    "calendar_entries": 22,
+    "changed_receipts": 2
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 0,
+    "verified_destination_receipts": 2,
     "complete": false,
-    "earliest_missing_slot": "2026-12-08T10:00:00+01:00",
-    "checked_at": "2026-11-30T17:21:46.840Z",
-    "reason": "TT-013 exact export approved; post-release queue and deployment gates pending; Dec 8/11 no reservations yet.",
+    "earliest_missing_slot": "2026-12-11T10:00:00+01:00",
+    "checked_at": "2026-11-30T17:25:54.409Z",
+    "reason": "TT-013 both exact-byte verified reservations completed; December 11 pair remains missing.",
     "active_production_claim": null,
-    "status": "both_readbacks_bytes_pending",
+    "status": "PARTIAL_2_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec08-dec11-signal-light-reserve-20261130",
@@ -1229,7 +1351,7 @@
       "report_path": "automation/paper-retrieval-report.json",
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
-    "working_candidate": "TT-013",
+    "working_candidate": "TT-014",
     "candidate_note": "automation/qa/tt-013-preproduction.md",
     "pending_reference_pin": {
       "status": "completed_success",
@@ -1263,8 +1385,8 @@
       ],
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
-    "calendar_checked_at": "2026-11-30T15:40:00Z",
-    "next_action": "Inspect exact verify-provider-media workflow result; mark scheduled only after all five hashes match. Do not retry existing receipts.",
+    "calendar_checked_at": "2026-11-30T17:25:54.409Z",
+    "next_action": "Acquire December 11 production claim, finish TT-014 flashlight-fish full-text/supplement, correction and separate rights review or choose eligible alternate; render and independently inspect exact export before scheduling.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -1312,7 +1434,7 @@
     },
     "pending_provider_byte_verification": {
       "episode_id": "TT-013",
-      "status": "requested",
+      "status": "success",
       "request": {
         "repository": "akshaymohan16/toxic-tales-library",
         "brand_id": "7937614",
@@ -1348,9 +1470,79 @@
         ]
       },
       "requested_at": "2026-11-30T17:21:46.840Z",
-      "next_action": "Inspect exact verify-provider-media workflow result; mark scheduled only after all five hashes match. Do not retry existing receipts."
+      "next_action": "Both reservations and exact provider bytes verified; preserve and confirm actual publication after due time.",
+      "run_id": 46472480823,
+      "job_id": 142037766337,
+      "artifact_id": 15403098210,
+      "report": {
+        "checked_at": "2026-11-30T17:22:15.607847+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-013",
+        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": {
+            "role": "source_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:11.972818+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "http_status": 200,
+            "bytes": 535764,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:12.144971+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:13.441689+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "http_status": 200,
+            "bytes": 535764,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:14.326998+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:15.607808+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      }
     },
-    "provider_receipts_pending_hash": 2,
+    "provider_receipts_pending_hash": 0,
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -1358,7 +1550,7 @@
         "metricool_uuid": "-5881816934589576936",
         "provider_status": "PENDING",
         "verified_readback": true,
-        "provider_bytes_verified": false,
+        "provider_bytes_verified": true,
         "publication_date": "2026-12-08T10:00:00+01:00"
       },
       {
@@ -1367,7 +1559,7 @@
         "metricool_uuid": "-2307420234595024717",
         "provider_status": "PENDING",
         "verified_readback": true,
-        "provider_bytes_verified": false,
+        "provider_bytes_verified": true,
         "publication_date": "2026-12-08T10:00:00+01:00"
       }
     ]
