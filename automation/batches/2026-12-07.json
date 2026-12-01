@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-01T09:19:01.0448148Z",
+  "updated_at": "2026-12-01T12:20:31.126Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,7 +63,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "calendar_checked_at": "2026-12-01T12:20:31.126Z",
     "month_budget": {
       "month": "2026-12",
       "published": 2,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": "2026-12-11T10:00:00+01:00",
-    "checked_at": "2026-12-01T09:19:01.0448148Z",
+    "checked_at": "2026-12-01T12:20:31.126Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -243,7 +243,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times.",
+  "next_step": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -276,7 +276,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times.",
+  "next_action": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -313,7 +313,7 @@
   },
   "pending_release_deployment": {
     "episode_id": "TT-014",
-    "status": "in_progress",
+    "status": "completed_success",
     "release_commit": "c1f2428249aa8e55555176fe7505f769f266a964",
     "run_id": 46593846546,
     "build_job": 142457988843,
@@ -321,7 +321,12 @@
     "review_artifact_id": 15420742253,
     "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
     "observed_at": "2026-12-01T06:53:19.155Z",
-    "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match."
+    "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match.",
+    "verification_job": 142458696428,
+    "report_artifact_id": 15461360282,
+    "manifest_artifact_id": 15461230379,
+    "verified_at": "2026-12-01T06:54:37.834181+00:00",
+    "public_files_verified": 75
   },
   "pending_provider_byte_verification": {
     "episode_id": "TT-014",

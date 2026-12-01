@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-01T09:19:01.0448148Z",
+  "updated_at": "2026-12-01T12:20:31.126Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published, two exact provider reservations verified",
   "required_success": {
@@ -65,7 +65,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "calendar_checked_at": "2026-12-01T12:20:31.126Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -334,12 +334,12 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-12-01T09:19:01.0448148Z",
+    "checked_at": "2026-12-01T12:20:31.126Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null
   },
   "owner_action_blocker": false,
-  "next_step": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times.",
+  "next_step": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
   "pending_build": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -559,15 +559,35 @@
     "decision": "pass"
   },
   "post_receipt_archive_deployment": {
-    "commit": "ba7ee388d000c61ba85dc9247a23e8f17f5d7eab",
+    "run_id": 46615611141,
+    "source_commit": "a2ad2d261a844291cf5afb6fce870201ebe784fe",
     "status": "completed_success",
-    "next_action": "No further release deployment required for these receipts.",
-    "run_id": 46288763510,
-    "job_id": 139905971186,
-    "observed_at": "2026-11-29T20:20:23.660Z",
-    "verification_job": 141427759031,
-    "public_files_verified": 67,
-    "verified_at": "2026-11-29T17:19:20.970118+00:00"
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "job_id": 142531780616,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142532423863,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142532687189,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "verification_job": 142532687189,
+    "public_files_verified": 75,
+    "verified_at": "2026-12-01T09:23:27.057453+00:00",
+    "observed_at": "2026-12-01T12:20:31.126Z",
+    "next_action": "Completed post-publication deployment; no repeat needed for TT-010 receipts."
   },
   "provider_receipts": [
     {
@@ -611,5 +631,5 @@
       "provider_bytes_verified": true
     }
   ],
-  "next_action": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times."
+  "next_action": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning."
 }
