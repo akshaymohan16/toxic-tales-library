@@ -1,17 +1,18 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-01T06:59:44.035Z",
+  "observed_at": "2026-12-01T09:19:01.0448148Z",
   "connected_networks": [
     "instagram",
     "youtube"
   ],
   "monthly_cap": 20,
-  "provider_confirmed_publications": 0,
-  "published_ids": [],
-  "scheduled_ids": [
+  "provider_confirmed_publications": 2,
+  "published_ids": [
     "441454695",
-    "441455191",
+    "441455191"
+  ],
+  "scheduled_ids": [
     "443040774",
     "443041366",
     "448126694",
@@ -24,12 +25,15 @@
   "planned_usage_with_current_candidates": 18,
   "quota": {
     "month": "2026-12",
-    "observed_used": 0,
+    "observed_used": 2,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-01T06:59:44.035Z",
-    "observed_at": "2026-12-01T06:59:44.035Z",
-    "published_destination_keys": [],
+    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "observed_at": "2026-12-01T09:19:01.0448148Z",
+    "published_destination_keys": [
+      "instagram:5350388857459918883",
+      "youtube:-1947402672798085253"
+    ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
     "remaining_regular_destination_slots": 10,
@@ -41,10 +45,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "Eight December reservations exact-byte verified, ten other regular slots, zero published. 18/20 conservative; no uncertain submissions."
+    "observation_detail": "2 PUBLISHED, 6 verified existing reservations, 10 additional regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-01T06:59:44.035Z",
+    "checked_at": "2026-12-01T09:19:01.0448148Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -53,8 +57,8 @@
     },
     "timezone": "Europe/Vienna",
     "calendar_entries": 8,
-    "published_destinations": 0,
-    "scheduled_destinations": 8,
+    "published_destinations": 2,
+    "scheduled_destinations": 6,
     "inactive_drafts": 0,
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
@@ -65,60 +69,61 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 141973619109,
-      "independent_public_verification_basis": "Actual watchdog 46417585940 job log independently verified public Short; live Metricool ERROR unchanged.",
+      "independent_public_verification_job": 142461430250,
+      "independent_public_verification_basis": "Actual latest watchdog log reverified public Short; live Metricool ERROR unchanged.",
       "retry_allowed": false,
       "independent_verification_run": 46417585940,
       "independent_verification_job": 141844118415,
       "independent_verification_at": "2026-11-30T09:24:40.6559448Z",
-      "independent_public_verification_run": 46454492173,
+      "independent_public_verification_run": 46594886857,
       "current_public_check_note": "No new publication claimed.",
-      "independent_public_verification_at": "2026-11-29T20:38:24.6452413Z"
+      "independent_public_verification_at": "2026-12-01T07:00:40.3661398Z"
     },
     "weekly_slots": [
       {
-        "date": "2026-11-24T10:00:00+01:00",
-        "network": "instagram",
-        "found": false,
-        "status": "missed_no_backfill"
-      },
-      {
-        "date": "2026-11-24T10:00:00+01:00",
-        "network": "youtube",
-        "found": false,
-        "status": "missed_no_backfill"
-      },
-      {
-        "date": "2026-11-27T10:00:00+01:00",
+        "date": "2026-12-01T10:00:00+01:00",
         "network": "instagram",
         "found": true,
         "status": "published",
-        "metricool_uuid": "9000973347991669964",
-        "public_url": "https://www.instagram.com/reel/DgPUQkkh_PB/"
+        "metricool_uuid": "5350388857459918883",
+        "public_url": "https://www.instagram.com/reel/DgZnKHdzLy_/"
       },
       {
-        "date": "2026-11-27T10:00:00+01:00",
+        "date": "2026-12-01T10:00:00+01:00",
         "network": "youtube",
         "found": true,
         "status": "published",
-        "metricool_uuid": "8728566144872038894",
-        "public_url": "https://www.youtube.com/shorts/r6OJ_k8AEpI"
+        "metricool_uuid": "-1947402672798085253",
+        "public_url": "https://www.youtube.com/shorts/aK6jPLHGvwE"
+      },
+      {
+        "date": "2026-12-04T10:00:00+01:00",
+        "network": "instagram",
+        "found": true,
+        "status": "scheduled",
+        "metricool_uuid": "-3457936756704131454"
+      },
+      {
+        "date": "2026-12-04T10:00:00+01:00",
+        "network": "youtube",
+        "found": true,
+        "status": "scheduled",
+        "metricool_uuid": "2876102014332980537"
       }
     ],
     "weekly_receipts": 4,
     "missing_destinations": 0,
-    "provider_writes": 2,
-    "new_releases": [
-      "TT-014"
+    "provider_writes": 0,
+    "new_releases": [],
+    "new_confirmed_published_keys": [
+      "instagram:5350388857459918883",
+      "youtube:-1947402672798085253"
     ],
-    "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [
-      "production:2026-12-11"
-    ],
-    "active_production_owner": "publisher:2026-11-30T20:19:50.346Z",
-    "production_claim_expires_at": "2026-11-30T20:44:50.346Z",
+    "active_production_claims": [],
+    "active_production_owner": null,
+    "production_claim_expires_at": null,
     "tt010_render_failure": {
       "workflow_run": 45359215067,
       "job_id": 138324658456,
@@ -149,7 +154,7 @@
     },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 8,
-    "source": "Metricool brand 7937614 getScheduledPosts full 2026-11 month; returned historical published and draft entries",
+    "source": "Live full-month Metricool calendars for November and December; all 24 records matched",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -160,8 +165,8 @@
       "448936130",
       "448936643"
     ],
-    "calendar_repeat_attempt": "Complete November and December calendars: all 22 UUIDs matched ledger; current six metadata equal saved readbacks. November 13 PUBLISHED plus TT-009 ERROR public, two inactive drafts; December 6 PENDING.",
-    "missed_destinations": 2,
+    "calendar_repeat_attempt": "24 entries matched ledger, all current metadata/media matched; two December PUBLISHED, six PENDING; 13 November PUBLISHED, one ERROR, two inactive drafts.",
+    "missed_destinations": 0,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
       "decision": "pass",
@@ -817,6 +822,14 @@
         "decision": "pass"
       },
       "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
+    },
+    "tt010_public_verification": {
+      "run_id": 46615209189,
+      "job_id": 142530388641,
+      "artifact_id": 15469628655,
+      "conclusion": "success",
+      "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; account analytics returned no rows. No independent page playback claimed.",
+      "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL, pinned channel ID in public channel page verified by GitHub Actions 46615209189. yt-dlp blocked by bot check; no playback claimed."
     }
   },
   "pending_build": {
@@ -831,9 +844,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-01T06:59:44.035Z",
-  "last_provider_reconciled_at": "2026-12-01T06:59:44.035Z",
-  "next_action": "Current and following weeks each 4/4 exact provider receipts verified. No further production/submission for these weeks; confirm actual publication after due time and reconcile only until next missing upcoming week.",
+  "updated_at": "2026-12-01T09:19:01.0448148Z",
+  "last_provider_reconciled_at": "2026-12-01T09:19:01.0448148Z",
+  "next_action": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1116,5 +1129,9 @@
       "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
       "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present."
     ]
-  }
+  },
+  "published_post_ids": [
+    "instagram:TT-010-REEL",
+    "youtube:TT-010-YOUTUBE-SHORT"
+  ]
 }

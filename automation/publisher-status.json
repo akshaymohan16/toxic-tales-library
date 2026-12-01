@@ -1,20 +1,23 @@
 {
   "checked_on": "2026-12-01",
-  "updated_at": "2026-12-01T06:59:44.035Z",
+  "updated_at": "2026-12-01T09:19:01.0448148Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "current_and_following_week_ready",
+  "decision": "current_and_following_week_ready_two_publications_confirmed",
   "quota": {
     "month": "2026-12",
-    "observed_used": 0,
+    "observed_used": 2,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-01T06:59:44.035Z",
-    "observed_at": "2026-12-01T06:59:44.035Z",
-    "published_destination_keys": [],
+    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "observed_at": "2026-12-01T09:19:01.0448148Z",
+    "published_destination_keys": [
+      "instagram:5350388857459918883",
+      "youtube:-1947402672798085253"
+    ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
     "remaining_regular_destination_slots": 10,
@@ -26,7 +29,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "Eight December reservations exact-byte verified, ten other regular slots, zero published. 18/20 conservative; no uncertain submissions."
+    "observation_detail": "2 PUBLISHED, 6 verified existing reservations, 10 additional regular destinations, 0 uncertain writes: 18/20."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -42,9 +45,11 @@
       "TT-008-REEL",
       "TT-008-YOUTUBE-SHORT",
       "TT-011-REEL",
-      "TT-011-YOUTUBE-SHORT"
+      "TT-011-YOUTUBE-SHORT",
+      "TT-010-REEL",
+      "TT-010-YOUTUBE-SHORT"
     ],
-    "latest_delivery": "No newly confirmed publications; TT-011 alert identities already persisted.",
+    "latest_delivery": "New TT-010 paired publication alert prepared",
     "delivery_status": "ChatGPT task push/email settings unknown; owner notification emitted only for positively confirmed PUBLISHED, never merely scheduled."
   },
   "next_batch": {
@@ -101,13 +106,11 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Current and following weeks each 4/4 exact provider receipts verified. No further production/submission for these weeks; confirm actual publication after due time and reconcile only until next missing upcoming week.",
-  "notification_delivery": "TT-011 paired publication report prepared; device/email receipt unverified.",
-  "scheduled_posts_returned": 8,
-  "published_provider_receipts": 13,
+  "automatic_next_step": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times.",
+  "notification_delivery": "TT-010 publication alert prepared; push/email receipt unverified",
+  "scheduled_posts_returned": 6,
+  "published_provider_receipts": 15,
   "scheduled_post_ids": [
-    "441454695",
-    "441455191",
     "443040774",
     "443041366",
     "448126694",
@@ -115,14 +118,14 @@
     "448936130",
     "448936643"
   ],
-  "last_successful_deployment_run": 46505952881,
+  "last_successful_deployment_run": 46594789642,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 46594789604,
+    "latest_watchdog_run": 46594886857,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 46505952881,
     "latest_build_verified_steps": [
@@ -132,7 +135,7 @@
     ],
     "latest_paper_retrieval_run": 46365308338,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-01T06:59:44.035Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-01T09:19:01.0448148Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -146,7 +149,7 @@
     "latest_archive_confirmed_social_links": 10,
     "public_files_verified": 75,
     "last_public_media_verification_checked_at": "2026-11-30T17:27:02.552789+00:00",
-    "last_successful_deployment_run": 46593846546,
+    "last_successful_deployment_run": 46594789642,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
     "latest_new_workflow_result": "Actual post-finalization watchdog passed all 121 tests and readiness with zero errors; TT-009 public Short independently verified.",
@@ -161,15 +164,15 @@
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 46473912500,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 46473280535,
+    "last_inspected_watchdog_run": 46594886857,
     "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 46593846546,
+    "latest_archive_build_run": 46594789642,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": false,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 142461128742,
+    "latest_watchdog_job": 142461430250,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "success",
@@ -177,7 +180,7 @@
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual watchdog 46389909877 job 141749472135 independently verified TT-009 public Short; live Metricool ERROR unchanged.",
     "readiness_rechecked_this_commit": false,
-    "post_heartbeat_verification": "Prior heartbeat and request commits passed; this tracking commit triggers readiness again.",
+    "post_heartbeat_verification": "This ledger update triggers readiness and archive deployment.",
     "tt011_public_youtube_verification_run": 45972447095,
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
@@ -188,7 +191,10 @@
       "verification_job": 142040919899,
       "public_files_verified": 71,
       "verified_at": "2026-11-30T17:27:02.552789+00:00"
-    }
+    },
+    "tt010_public_youtube_verification_run": 46615209189,
+    "tt010_public_youtube_verification_job": 142530388641,
+    "tt010_public_youtube_verification_conclusion": "success"
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -199,7 +205,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-01T06:59:44.035Z",
+    "checked_at": "2026-12-01T09:19:01.0448148Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -208,8 +214,8 @@
     },
     "timezone": "Europe/Vienna",
     "calendar_entries": 8,
-    "published_destinations": 0,
-    "scheduled_destinations": 8,
+    "published_destinations": 2,
+    "scheduled_destinations": 6,
     "inactive_drafts": 0,
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
@@ -220,60 +226,61 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 141973619109,
-      "independent_public_verification_basis": "Actual watchdog 46417585940 job log independently verified public Short; live Metricool ERROR unchanged.",
+      "independent_public_verification_job": 142461430250,
+      "independent_public_verification_basis": "Actual latest watchdog log reverified public Short; live Metricool ERROR unchanged.",
       "retry_allowed": false,
       "independent_verification_run": 46417585940,
       "independent_verification_job": 141844118415,
       "independent_verification_at": "2026-11-30T09:24:40.6559448Z",
-      "independent_public_verification_run": 46454492173,
+      "independent_public_verification_run": 46594886857,
       "current_public_check_note": "No new publication claimed.",
-      "independent_public_verification_at": "2026-11-29T20:38:24.6452413Z"
+      "independent_public_verification_at": "2026-12-01T07:00:40.3661398Z"
     },
     "weekly_slots": [
       {
-        "date": "2026-11-24T10:00:00+01:00",
-        "network": "instagram",
-        "found": false,
-        "status": "missed_no_backfill"
-      },
-      {
-        "date": "2026-11-24T10:00:00+01:00",
-        "network": "youtube",
-        "found": false,
-        "status": "missed_no_backfill"
-      },
-      {
-        "date": "2026-11-27T10:00:00+01:00",
+        "date": "2026-12-01T10:00:00+01:00",
         "network": "instagram",
         "found": true,
         "status": "published",
-        "metricool_uuid": "9000973347991669964",
-        "public_url": "https://www.instagram.com/reel/DgPUQkkh_PB/"
+        "metricool_uuid": "5350388857459918883",
+        "public_url": "https://www.instagram.com/reel/DgZnKHdzLy_/"
       },
       {
-        "date": "2026-11-27T10:00:00+01:00",
+        "date": "2026-12-01T10:00:00+01:00",
         "network": "youtube",
         "found": true,
         "status": "published",
-        "metricool_uuid": "8728566144872038894",
-        "public_url": "https://www.youtube.com/shorts/r6OJ_k8AEpI"
+        "metricool_uuid": "-1947402672798085253",
+        "public_url": "https://www.youtube.com/shorts/aK6jPLHGvwE"
+      },
+      {
+        "date": "2026-12-04T10:00:00+01:00",
+        "network": "instagram",
+        "found": true,
+        "status": "scheduled",
+        "metricool_uuid": "-3457936756704131454"
+      },
+      {
+        "date": "2026-12-04T10:00:00+01:00",
+        "network": "youtube",
+        "found": true,
+        "status": "scheduled",
+        "metricool_uuid": "2876102014332980537"
       }
     ],
     "weekly_receipts": 4,
     "missing_destinations": 0,
-    "provider_writes": 2,
-    "new_releases": [
-      "TT-014"
+    "provider_writes": 0,
+    "new_releases": [],
+    "new_confirmed_published_keys": [
+      "instagram:5350388857459918883",
+      "youtube:-1947402672798085253"
     ],
-    "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [
-      "production:2026-12-11"
-    ],
-    "active_production_owner": "publisher:2026-11-30T20:19:50.346Z",
-    "production_claim_expires_at": "2026-11-30T20:44:50.346Z",
+    "active_production_claims": [],
+    "active_production_owner": null,
+    "production_claim_expires_at": null,
     "tt010_render_failure": {
       "workflow_run": 45359215067,
       "job_id": 138324658456,
@@ -304,7 +311,7 @@
     },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 8,
-    "source": "Metricool brand 7937614 getScheduledPosts full 2026-11 month; returned historical published and draft entries",
+    "source": "Live full-month Metricool calendars for November and December; all 24 records matched",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -315,8 +322,8 @@
       "448936130",
       "448936643"
     ],
-    "calendar_repeat_attempt": "Complete November and December calendars: all 22 UUIDs matched ledger; current six metadata equal saved readbacks. November 13 PUBLISHED plus TT-009 ERROR public, two inactive drafts; December 6 PENDING.",
-    "missed_destinations": 2,
+    "calendar_repeat_attempt": "24 entries matched ledger, all current metadata/media matched; two December PUBLISHED, six PENDING; 13 November PUBLISHED, one ERROR, two inactive drafts.",
+    "missed_destinations": 0,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
       "decision": "pass",
@@ -972,6 +979,14 @@
         "decision": "pass"
       },
       "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
+    },
+    "tt010_public_verification": {
+      "run_id": 46615209189,
+      "job_id": 142530388641,
+      "artifact_id": 15469628655,
+      "conclusion": "success",
+      "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; account analytics returned no rows. No independent page playback claimed.",
+      "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL, pinned channel ID in public channel page verified by GitHub Actions 46615209189. yt-dlp blocked by bot check; no playback claimed."
     }
   },
   "claim_coordination": {
@@ -994,13 +1009,13 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-01T06:59:44.035Z",
-    "calendar_entries": 6,
+    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
-      "published": 0,
+      "published": 2,
       "existing_commitments": 6,
-      "remaining_regular_destinations": 12,
+      "remaining_regular_destinations": 10,
       "projected": 18,
       "cap": 20,
       "projected_month_destinations": 18
@@ -1255,7 +1270,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-12-01T06:59:44.035Z",
+    "checked_at": "2026-12-01T09:19:01.0448148Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null
   },
@@ -1271,11 +1286,13 @@
     "confirmed_metricool_reservations": 4,
     "missing_destinations": 0,
     "deadline": "Monday 30 November evening check",
-    "status": "4/4 exact reservations verified",
+    "status": "2 published + 2 verified future reservations",
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "remaining_missing_destinations": 0
+    "remaining_missing_destinations": 0,
+    "published_destination_receipts": 2,
+    "reserved_destination_receipts": 2
   },
   "next_week_completeness": {
     "week_start": "2026-11-30",
@@ -1283,8 +1300,10 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-01T06:59:44.035Z",
-    "calendar_checked_at": "2026-12-01T06:59:44.035Z"
+    "checked_at": "2026-12-01T09:19:01.0448148Z",
+    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "published_destination_receipts": 2,
+    "reserved_destination_receipts": 2
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -1301,8 +1320,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-01T06:59:44.035Z",
-  "last_checked_at": "2026-12-01T06:59:44.035Z",
+  "last_run_at": "2026-12-01T09:19:01.0448148Z",
+  "last_checked_at": "2026-12-01T09:19:01.0448148Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -1437,9 +1456,9 @@
     "next_action": "Read actual build/deploy/public verification jobs for receipt-state archive; existing exact TT-014 release deployment and both provider byte checks already passed."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-01T06:52:26.395Z",
+    "checked_at": "2026-12-01T09:19:01.0448148Z",
     "all_provider_entries_matched": true,
-    "calendar_entries": 22,
+    "calendar_entries": 24,
     "provider_writes": 0
   },
   "forward_buffer": {
@@ -1931,8 +1950,8 @@
   "previous_month_quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-11-30T20:19:50.346Z",
-    "calendar_checked_at": "2026-11-30T20:19:50.346Z",
+    "observed_at": "2026-12-01T09:19:01.0448148Z",
+    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {

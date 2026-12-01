@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-01T06:59:44.035Z",
+  "updated_at": "2026-12-01T09:19:01.0448148Z",
   "timezone": "Europe/Vienna",
-  "status": "READY_4_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
+  "status": "READY: two published, two exact provider reservations verified",
   "required_success": {
     "distinct_papers": 2,
     "instagram_reels": 2,
@@ -15,23 +15,27 @@
       "date": "2026-12-01T10:00:00+01:00",
       "platform": "instagram",
       "format": "REEL",
-      "status": "scheduled_verified",
+      "status": "published",
       "metricool_uuid": "5350388857459918883",
       "episode_id": "TT-010",
       "release_fingerprint": "b5705f3b4e8396feacb16daa5e796eef8a06977d0b5a4976a891ff98e4d01132",
       "metricool_id": "441454695",
-      "provider_byte_verification_run": 45585719377
+      "provider_byte_verification_run": 45585719377,
+      "public_url": "https://www.instagram.com/reel/DgZnKHdzLy_/",
+      "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
     },
     {
       "date": "2026-12-01T10:00:00+01:00",
       "platform": "youtube",
       "format": "SHORT",
-      "status": "scheduled_verified",
+      "status": "published",
       "metricool_uuid": "-1947402672798085253",
       "episode_id": "TT-010",
       "release_fingerprint": "b5705f3b4e8396feacb16daa5e796eef8a06977d0b5a4976a891ff98e4d01132",
       "metricool_id": "441455191",
-      "provider_byte_verification_run": 45585719377
+      "provider_byte_verification_run": 45585719377,
+      "public_url": "https://www.youtube.com/shorts/aK6jPLHGvwE",
+      "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
     },
     {
       "date": "2026-12-04T10:00:00+01:00",
@@ -61,18 +65,18 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-11-30T20:19:50.346Z",
-    "calendar_entries": 6,
+    "calendar_checked_at": "2026-12-01T09:19:01.0448148Z",
+    "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
-      "published": 0,
+      "published": 2,
       "existing_commitments": 6,
-      "remaining_regular_destinations": 12,
+      "remaining_regular_destinations": 10,
       "projected": 18,
       "cap": 20,
       "projected_month_destinations": 18
     },
-    "status": "READY_4_OF_4",
+    "status": "READY: two published, two exact provider reservations verified",
     "earliest_slot": null,
     "candidate": "TT-012 octopus chemical-trail navigation",
     "prior_failed_review": {
@@ -229,19 +233,23 @@
         "platform": "instagram",
         "metricool_id": "441454695",
         "metricool_uuid": "5350388857459918883",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-01T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.instagram.com/reel/DgZnKHdzLy_/",
+        "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
       },
       {
         "platform": "youtube",
         "metricool_id": "441455191",
         "metricool_uuid": "-1947402672798085253",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-01T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.youtube.com/shorts/aK6jPLHGvwE",
+        "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
       }
     ],
     "pending_paper_retrieval": {
@@ -278,19 +286,23 @@
         "platform": "instagram",
         "metricool_id": "441454695",
         "metricool_uuid": "5350388857459918883",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-01T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.instagram.com/reel/DgZnKHdzLy_/",
+        "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
       },
       {
         "platform": "youtube",
         "metricool_id": "441455191",
         "metricool_uuid": "-1947402672798085253",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-01T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.youtube.com/shorts/aK6jPLHGvwE",
+        "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
       },
       {
         "platform": "instagram",
@@ -322,10 +334,12 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-12-01T06:59:44.035Z"
+    "checked_at": "2026-12-01T09:19:01.0448148Z",
+    "remaining_missing_destinations": 0,
+    "earliest_missing_slot": null
   },
   "owner_action_blocker": false,
-  "next_step": "Preserve all four verified receipts; verify actual publication after each due time.",
+  "next_step": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times.",
   "pending_build": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -560,19 +574,23 @@
       "platform": "instagram",
       "metricool_id": "441454695",
       "metricool_uuid": "5350388857459918883",
-      "provider_status": "PENDING",
+      "provider_status": "PUBLISHED",
       "publication_date": "2026-12-01T10:00:00+01:00",
       "verified_readback": true,
-      "provider_bytes_verified": true
+      "provider_bytes_verified": true,
+      "public_url": "https://www.instagram.com/reel/DgZnKHdzLy_/",
+      "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
     },
     {
       "platform": "youtube",
       "metricool_id": "441455191",
       "metricool_uuid": "-1947402672798085253",
-      "provider_status": "PENDING",
+      "provider_status": "PUBLISHED",
       "publication_date": "2026-12-01T10:00:00+01:00",
       "verified_readback": true,
-      "provider_bytes_verified": true
+      "provider_bytes_verified": true,
+      "public_url": "https://www.youtube.com/shorts/aK6jPLHGvwE",
+      "published_confirmed_at": "2026-12-01T09:19:01.0448148Z"
     },
     {
       "platform": "instagram",
@@ -592,5 +610,6 @@
       "verified_readback": true,
       "provider_bytes_verified": true
     }
-  ]
+  ],
+  "next_action": "Both weeks complete (2 published, 6 future reservations); no further production or submissions for these weeks. Verify post-publication archive and confirm remaining publications after due times."
 }
