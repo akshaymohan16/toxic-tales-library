@@ -23,10 +23,10 @@
   "quota": {
     "month": "2026-12",
     "observed_used": 0,
-    "observation_basis": "Full December calendar: six existing verified reservations, zero published, twelve remaining regular destination slots; 18/20 conservative.",
+    "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-01T06:52:26.395Z",
-    "observed_at": "2026-12-01T06:52:26.395Z",
+    "calendar_checked_at": "2026-12-01T06:53:19.155Z",
+    "observed_at": "2026-12-01T06:53:19.155Z",
     "published_destination_keys": [],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -38,7 +38,8 @@
       "used": 0,
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
-    }
+    },
+    "observation_detail": "Full December calendar: six existing verified reservations, zero published, twelve remaining regular destination slots; 18/20 conservative."
   },
   "latest_live_reconciliation": {
     "checked_at": "2026-12-01T06:52:26.395Z",
@@ -696,7 +697,7 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-01T06:52:26.395Z",
+  "updated_at": "2026-12-01T06:53:19.155Z",
   "last_provider_reconciled_at": "2026-12-01T06:52:26.395Z",
   "next_action": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
   "tt010_release_review": {
@@ -845,14 +846,16 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Octopus_rubescens_189172764.jpg"
   },
   "pending_release_deployment": {
-    "episode_id": "TT-012",
-    "status": "completed_success",
-    "run_id": 45791031167,
-    "release_commit": "6b23beff5b4030f4438d4bc24789405685906392",
-    "verification_job": 139816198669,
-    "report_artifact_id": 15103812323,
-    "manifest_artifact_id": 15102838530,
-    "cancelled_superseded_run": 45790953759
+    "episode_id": "TT-014",
+    "status": "in_progress",
+    "release_commit": "c1f2428249aa8e55555176fe7505f769f266a964",
+    "run_id": 46593846546,
+    "build_job": 142457988843,
+    "review_run": 46505952881,
+    "review_artifact_id": 15420742253,
+    "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+    "observed_at": "2026-12-01T06:53:19.155Z",
+    "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match."
   },
   "post_receipt_archive_deployment": {
     "status": "completed_success",

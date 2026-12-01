@@ -990,7 +990,19 @@
       },
       "released_at": "2026-12-01T06:52:26.395Z",
       "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
-      "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a"
+      "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
+      "pending_release_deployment": {
+        "episode_id": "TT-014",
+        "status": "in_progress",
+        "release_commit": "c1f2428249aa8e55555176fe7505f769f266a964",
+        "run_id": 46593846546,
+        "build_job": 142457988843,
+        "review_run": 46505952881,
+        "review_artifact_id": 15420742253,
+        "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+        "observed_at": "2026-12-01T06:53:19.155Z",
+        "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
