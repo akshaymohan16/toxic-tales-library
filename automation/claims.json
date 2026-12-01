@@ -933,8 +933,8 @@
     },
     "production:2026-12-11": {
       "owner_run_id": "publisher:2026-12-01T06:43:10Z",
-      "phase": "released_awaiting_post_release_deployment",
-      "status": "released",
+      "phase": "release_deployed",
+      "status": "complete",
       "claimed_at": "2026-12-01T06:50:32.298Z",
       "expires_at": "2026-12-01T07:15:32.298Z",
       "publication_date": "2026-12-11T10:00:00+01:00",
@@ -993,7 +993,7 @@
       "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
       "pending_release_deployment": {
         "episode_id": "TT-014",
-        "status": "in_progress",
+        "status": "completed_success",
         "release_commit": "c1f2428249aa8e55555176fe7505f769f266a964",
         "run_id": 46593846546,
         "build_job": 142457988843,
@@ -1001,8 +1001,43 @@
         "review_artifact_id": 15420742253,
         "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
         "observed_at": "2026-12-01T06:53:19.155Z",
-        "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match."
+        "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match.",
+        "verification_job": 142458696428,
+        "report_artifact_id": 15461360282,
+        "manifest_artifact_id": 15461230379,
+        "verified_at": "2026-12-01T06:54:37.834181+00:00",
+        "public_files_verified": 75
       }
+    },
+    "submission:instagram:2026-12-11T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-01T06:43:10Z",
+      "phase": "intent_persisted",
+      "status": "active",
+      "claimed_at": "2026-12-01T06:56:47.412Z",
+      "expires_at": "2026-12-01T07:21:47.412Z",
+      "publication_date": "2026-12-11T10:00:00+01:00",
+      "reconciled_calendar_at": "2026-12-01T06:56:47.412Z",
+      "episode_id": "TT-014",
+      "doi": "10.1371/journal.pone.0170489",
+      "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "submission_intent_written": true,
+      "intent_path": "automation/instagram/TT-014-intent.json",
+      "provider_writes": 0
+    },
+    "submission:youtube:2026-12-11T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-01T06:43:10Z",
+      "phase": "intent_persisted",
+      "status": "active",
+      "claimed_at": "2026-12-01T06:56:47.412Z",
+      "expires_at": "2026-12-01T07:21:47.412Z",
+      "publication_date": "2026-12-11T10:00:00+01:00",
+      "reconciled_calendar_at": "2026-12-01T06:56:47.412Z",
+      "episode_id": "TT-014",
+      "doi": "10.1371/journal.pone.0170489",
+      "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "submission_intent_written": true,
+      "intent_path": "automation/youtube/TT-014-intent.json",
+      "provider_writes": 0
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
