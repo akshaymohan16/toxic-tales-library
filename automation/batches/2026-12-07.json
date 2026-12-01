@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-01T06:53:19.155Z",
+  "updated_at": "2026-12-01T06:58:27.697Z",
   "timezone": "Europe/Vienna",
-  "status": "PARTIAL_2_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
+  "status": "4/4 reserved; TT-014 provider copies pending hash verification",
   "required_success": {
     "distinct_papers": 2,
     "instagram_reels": 2,
@@ -37,13 +37,21 @@
       "date": "2026-12-11T10:00:00+01:00",
       "platform": "instagram",
       "format": "REEL",
-      "status": "missing_future_unsubmitted"
+      "status": "reserved_pending_byte_verification",
+      "episode_id": "TT-014",
+      "post_id": "TT-014-REEL",
+      "metricool_id": "448936130",
+      "metricool_uuid": "-1315898713251099208"
     },
     {
       "date": "2026-12-11T10:00:00+01:00",
       "platform": "youtube",
       "format": "SHORT",
-      "status": "missing_future_unsubmitted"
+      "status": "reserved_pending_byte_verification",
+      "episode_id": "TT-014",
+      "post_id": "TT-014-YOUTUBE-SHORT",
+      "metricool_id": "448936643",
+      "metricool_uuid": "8063498417663332158"
     }
   ],
   "provider_reconciliation": {
@@ -211,7 +219,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
+  "next_step": "Both Dec 11 provider receipts read back; provider hosted byte verification requested. No further provider writes.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -244,7 +252,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
+  "next_action": "Both Dec 11 provider receipts read back; provider hosted byte verification requested. No further provider writes.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -473,5 +481,66 @@
       "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
       "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present."
     ]
+  },
+  "provider_receipts": [
+    {
+      "platform": "instagram",
+      "metricool_id": "448936130",
+      "metricool_uuid": "-1315898713251099208",
+      "provider_status": "PENDING",
+      "publication_date": "2026-12-11T10:00:00+01:00",
+      "verified_readback": true,
+      "provider_bytes_verified": false
+    },
+    {
+      "platform": "youtube",
+      "metricool_id": "448936643",
+      "metricool_uuid": "8063498417663332158",
+      "provider_status": "PENDING",
+      "publication_date": "2026-12-11T10:00:00+01:00",
+      "verified_readback": true,
+      "provider_bytes_verified": false
+    }
+  ],
+  "provider_receipts_pending_hash": 2,
+  "tt014_provider_byte_verification": {
+    "episode_id": "TT-014",
+    "status": "requested",
+    "request": {
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-014",
+      "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+      "files": [
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4",
+          "role": "source_video",
+          "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
+        },
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg",
+          "role": "source_cover",
+          "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4",
+          "role": "provider_video",
+          "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg",
+          "role": "provider_cover",
+          "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4",
+          "role": "provider_video",
+          "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
+        }
+      ]
+    },
+    "requested_at": "2026-12-01T06:58:27.697Z",
+    "next_action": "Inspect verify-provider-media workflow actual conclusion and report. Do not retry either original reservation."
   }
 }
