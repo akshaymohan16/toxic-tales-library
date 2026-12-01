@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-11-30T20:25:57.210Z",
+  "updated_at": "2026-12-01T06:52:26.395Z",
   "timezone": "Europe/Vienna",
   "status": "PARTIAL_2_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
   "required_success": {
@@ -47,155 +47,9 @@
     }
   ],
   "provider_reconciliation": {
-    "week_start": "2026-12-07",
-    "required_destination_receipts": 4,
+    "checked_at": "2026-12-01T06:52:26.395Z",
     "verified_destination_receipts": 2,
-    "complete": false,
-    "calendar_checked_at": "2026-11-30T20:19:50.346Z",
-    "month_budget": {
-      "month": "2026-12",
-      "published": 0,
-      "existing_commitments": 6,
-      "remaining_regular_destinations": 12,
-      "projected": 18,
-      "cap": 20,
-      "projected_month_destinations": 18
-    },
-    "status": "PARTIAL_2_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
-    "earliest_slot": "2026-12-11T10:00:00+01:00",
-    "checked_at": "2026-11-30T20:19:50.346Z",
-    "calendar_entries": 6,
-    "provider_receipts": [
-      {
-        "platform": "instagram",
-        "metricool_id": "448126694",
-        "metricool_uuid": "-5881816934589576936",
-        "provider_status": "PENDING",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "publication_date": "2026-12-08T10:00:00+01:00"
-      },
-      {
-        "platform": "youtube",
-        "metricool_id": "448127529",
-        "metricool_uuid": "-2307420234595024717",
-        "provider_status": "PENDING",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "publication_date": "2026-12-08T10:00:00+01:00"
-      }
-    ],
-    "provider_receipts_pending_hash": 0,
-    "pending_provider_byte_verification": {
-      "episode_id": "TT-013",
-      "status": "success",
-      "request": {
-        "repository": "akshaymohan16/toxic-tales-library",
-        "brand_id": "7937614",
-        "episode_id": "TT-013",
-        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
-        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
-        "files": [
-          {
-            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4",
-            "role": "source_video",
-            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
-          },
-          {
-            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg",
-            "role": "source_cover",
-            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
-          },
-          {
-            "url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4",
-            "role": "provider_video",
-            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
-          },
-          {
-            "url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg",
-            "role": "provider_cover",
-            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
-          },
-          {
-            "url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4",
-            "role": "provider_video",
-            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
-          }
-        ]
-      },
-      "requested_at": "2026-11-30T17:21:46.840Z",
-      "next_action": "Both reservations and exact provider bytes verified; preserve and confirm actual publication after due time.",
-      "run_id": 46472480823,
-      "job_id": 142037766337,
-      "artifact_id": 15403098210,
-      "report": {
-        "checked_at": "2026-11-30T17:22:15.607847+00:00",
-        "repository": "akshaymohan16/toxic-tales-library",
-        "brand_id": "7937614",
-        "episode_id": "TT-013",
-        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
-        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
-        "files": {
-          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": {
-            "role": "source_video",
-            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-            "http_status": 200,
-            "bytes": 4269168,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-11-30T17:22:11.972818+00:00",
-            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4"
-          },
-          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": {
-            "role": "source_cover",
-            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
-            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
-            "http_status": 200,
-            "bytes": 535764,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-11-30T17:22:12.144971+00:00",
-            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg"
-          },
-          "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4": {
-            "role": "provider_video",
-            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-            "http_status": 200,
-            "bytes": 4269168,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-11-30T17:22:13.441689+00:00",
-            "final_url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4"
-          },
-          "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg": {
-            "role": "provider_cover",
-            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
-            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
-            "http_status": 200,
-            "bytes": 535764,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-11-30T17:22:14.326998+00:00",
-            "final_url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg"
-          },
-          "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4": {
-            "role": "provider_video",
-            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-            "http_status": 200,
-            "bytes": 4269168,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-11-30T17:22:15.607808+00:00",
-            "final_url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4"
-          }
-        },
-        "passed": true,
-        "decision": "pass"
-      }
-    }
+    "required_destination_receipts": 4
   },
   "owner_action_blocker": null,
   "pending_paper_retrieval": {
@@ -211,7 +65,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+  "next_step": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -244,7 +98,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+  "next_action": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -422,22 +276,55 @@
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
-    "status": "in_progress",
+    "status": "completed_success",
     "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
     "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
-    "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+    "next_action": "Verify post-release deployment and queue before both reservations.",
     "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
     "run_id": 46505952881,
     "job_id": 142156111843,
-    "conclusion": null,
-    "observed_at": "2026-11-30T20:25:57.210Z",
+    "conclusion": "success",
+    "observed_at": "2026-12-01T06:52:26.395Z",
     "actual_jobs": [
       {
         "job_id": 142156111843,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142158095627,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 142158317758,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
+    ],
+    "review_artifact_id": 15420742253,
+    "pages_artifact_id": 15421545216,
+    "site_manifest_artifact_id": 15420931949,
+    "live_verification_artifact_id": 15421835160
+  },
+  "tt014_encoded_review": {
+    "decision": "pass",
+    "checked_at": "2026-12-01T06:52:26.395Z",
+    "workflow_run": 46505952881,
+    "artifact_id": 15420742253,
+    "pages_artifact_id": 15421545216,
+    "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+    "video_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+    "cover_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+    "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
+    "manifest_sha256": "d3480b235a275bc746dbccdd4380687e09b1fd7b4fbae79dd1ae8a4e85b481fe",
+    "findings": [
+      "All 59 compact-review member hashes independently verified; exact manifest and index match Pages artifact. At phone scale inspected all 11 shot midpoints, 20 boundary before/after images, 22 early 0.18/0.70s samples, contact sheet, opening 0/1s, final frame and cover. Recognizable species reference clearly marked, not experimental footage. Logo clear and consistent; no prohibited footer/progress, essential captions legible. Organ diagram shows cyan exposed patch narrowing/rotation, conceptual not recorded motion. Whole-scene neutral fade keeps numeric claims separate; five luminous/three nonluminous are fish counts; 100% to ~19% explicitly relative blink frequency. Nonrandom and pre-existing condition caveats visible; payoff not proof of attraction. Modest native reference photo resolution and small secondary labels, still intelligible. No continuous playback claimed.",
+      "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
+      "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present."
     ]
   }
 }

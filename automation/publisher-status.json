@@ -1,71 +1,31 @@
 {
-  "checked_on": "2026-11-30",
-  "updated_at": "2026-11-30T20:25:57.210Z",
+  "checked_on": "2026-12-01",
+  "updated_at": "2026-12-01T06:52:26.395Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Current week 4/4 verified; following week 2/4 verified. TT-014 production claim acquired; no additional provider writes.",
+  "decision": "current_week_ready_forward_buffer_release_pending_deployment",
   "quota": {
-    "month": "2026-11",
-    "observed_used": 13,
-    "observed_at": "2026-11-30T20:19:50.346Z",
-    "calendar_checked_at": "2026-11-30T20:19:50.346Z",
+    "month": "2026-12",
+    "observed_used": 0,
+    "observation_basis": "Full December calendar: six existing verified reservations, zero published, twelve remaining regular destination slots; 18/20 conservative.",
     "full_month_calendar_verified": true,
-    "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
-    "usage_baseline": {
-      "month": "2026-11",
-      "used": 3,
-      "observed_at": "2026-11-09T08:22:57.080Z",
-      "basis": "Persisted authenticated planner counter",
-      "published_destination_keys": [
-        "instagram:-3158597333632725768",
-        "instagram:8432780738091634663",
-        "instagram:2386175407143797944"
-      ]
-    },
-    "published_destination_keys": [
-      "instagram:-3158597333632725768",
-      "instagram:-5193152553705388348",
-      "instagram:-6872348896682359981",
-      "instagram:-7609883982228992318",
-      "instagram:1927625585550052374",
-      "instagram:2386175407143797944",
-      "instagram:3555893508354493617",
-      "instagram:8432780738091634663",
-      "instagram:9000973347991669964",
-      "youtube:-6561054799073883973",
-      "youtube:-6895101637645415437",
-      "youtube:4422280930322105807",
-      "youtube:8728566144872038894"
-    ],
-    "observed_published_post_ids": [
-      "instagram:TT-002-REEL",
-      "instagram:TT-004-REEL",
-      "instagram:TT-005-REEL",
-      "instagram:TT-005-CAROUSEL",
-      "instagram:TT-006-REEL",
-      "youtube:TT-006-YOUTUBE-SHORT",
-      "instagram:TT-007-REEL",
-      "youtube:TT-007-YOUTUBE-SHORT",
-      "instagram:TT-008-REEL",
-      "youtube:TT-008-YOUTUBE-SHORT",
-      "instagram:TT-009-REEL",
-      "instagram:TT-011-REEL",
-      "youtube:TT-011-YOUTUBE-SHORT"
-    ],
+    "calendar_checked_at": "2026-12-01T06:52:26.395Z",
+    "observed_at": "2026-12-01T06:52:26.395Z",
+    "published_destination_keys": [],
+    "conservative_committed_destination_count": 18,
+    "projected_month_destinations": 18,
+    "remaining_regular_destination_slots": 12,
     "cap": 20,
-    "projected_month_destinations": 14,
-    "remaining_planned_destination_slots": 0,
     "verified_in_this_run": true,
-    "remaining_regular_destination_slots": 0,
-    "owner_authorized_one_off_destination_slots": 2,
-    "uncertain_provider_publication_keys": [
-      "youtube:3828607998694999530"
-    ],
-    "conservative_committed_destination_count": 14,
-    "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
+    "usage_baseline": {
+      "month": "2026-12",
+      "used": 0,
+      "published_destination_keys": [],
+      "basis": "Future December month zero baseline; complete calendar checked"
+    }
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -87,17 +47,17 @@
     "delivery_status": "ChatGPT task push/email settings unknown; owner notification emitted only for positively confirmed PUBLISHED, never merely scheduled."
   },
   "next_batch": {
-    "week_start": "2026-11-23",
+    "week_start": "2026-12-07",
     "slots": [
-      "2026-11-24T10:00:00+01:00",
-      "2026-11-27T10:00:00+01:00"
+      "2026-12-08T10:00:00+01:00",
+      "2026-12-11T10:00:00+01:00"
     ],
     "required_destination_receipts": 4,
     "verified_destination_receipts": 2,
     "producer_due": "2026-11-22T10:00:00+01:00",
     "hard_readiness_due": "2026-11-23T23:59:59+01:00",
-    "status": "Friday pair PUBLISHED; Tuesday missed no backfill",
-    "existing_videos_count": 1,
+    "status": "2/4 verified; TT-014 release awaiting deployment",
+    "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
     "research_readiness_note": "automation/qa/2026-11-23-evening-qa.json",
@@ -107,10 +67,10 @@
     ],
     "current_render_failure_run": null,
     "current_render_run": 45442959490,
-    "missed_destinations": 2,
-    "future_missing_destinations": 0,
-    "reserved_destination_receipts": 0,
-    "published_destination_receipts": 2
+    "missed_destinations": 0,
+    "future_missing_destinations": 2,
+    "reserved_destination_receipts": 2,
+    "published_destination_receipts": 0
   },
   "recurring_tasks": [
     {
@@ -140,7 +100,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+  "automatic_next_step": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
   "notification_delivery": "TT-011 paired publication report prepared; device/email receipt unverified.",
   "scheduled_posts_returned": 6,
   "published_provider_receipts": 13,
@@ -152,16 +112,16 @@
     "448126694",
     "448127529"
   ],
-  "last_successful_deployment_run": 46504949557,
+  "last_successful_deployment_run": 46505952881,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46472480823,
-    "latest_watchdog_run": 46473280535,
+    "latest_watchdog_run": 46505952958,
     "latest_watchdog_conclusion": "success",
-    "latest_build_run": 46417585981,
+    "latest_build_run": 46505952881,
     "latest_build_verified_steps": [
       "build",
       "deploy",
@@ -169,19 +129,19 @@
     ],
     "latest_paper_retrieval_run": 46365308338,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-11-30T20:19:50.346Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-01T06:52:26.395Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
     "claim_ownership_verified": true,
-    "latest_verified_build_run": 46417585981,
+    "latest_verified_build_run": 46505952881,
     "latest_verified_build_conclusion": "success",
     "later_same_source_deployment_run": 43848353452,
     "later_same_source_deployment_status": "completed_success",
     "public_youtube_verification_run": 45790864796,
     "public_youtube_verification_conclusion": "success",
     "latest_archive_confirmed_social_links": 10,
-    "public_files_verified": 71,
+    "public_files_verified": 75,
     "last_public_media_verification_checked_at": "2026-11-30T17:27:02.552789+00:00",
     "last_successful_deployment_run": 46472480814,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
@@ -203,17 +163,17 @@
     "latest_archive_build_run": 46472480814,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
-    "tests_run_again_after_this_commit": true,
+    "tests_run_again_after_this_commit": false,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 142040566639,
+    "latest_watchdog_job": 142156112322,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "success",
     "checked_at": "2026-11-30T17:30:43.637Z",
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual watchdog 46389909877 job 141749472135 independently verified TT-009 public Short; live Metricool ERROR unchanged.",
-    "readiness_rechecked_this_commit": true,
+    "readiness_rechecked_this_commit": false,
     "post_heartbeat_verification": "Prior heartbeat and request commits passed; this tracking commit triggers readiness again.",
     "tt011_public_youtube_verification_run": 45972447095,
     "tt011_public_youtube_verification_job": 140415902142,
@@ -236,18 +196,18 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-11-30T20:19:50.346Z",
-    "month": "2026-11",
+    "checked_at": "2026-12-01T06:52:26.395Z",
+    "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
       "instagram": "toxic_tales_eco",
       "youtube": "UCDvftxMMdtGSntm-ezcPfCg"
     },
     "timezone": "Europe/Vienna",
-    "calendar_entries": 16,
-    "published_destinations": 13,
-    "scheduled_destinations": 0,
-    "inactive_drafts": 2,
+    "calendar_entries": 6,
+    "published_destinations": 0,
+    "scheduled_destinations": 6,
+    "inactive_drafts": 0,
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
     "tt009_youtube": {
@@ -297,10 +257,12 @@
         "public_url": "https://www.youtube.com/shorts/r6OJ_k8AEpI"
       }
     ],
-    "weekly_receipts": 2,
-    "missing_destinations": 2,
+    "weekly_receipts": 4,
+    "missing_destinations": 0,
     "provider_writes": 0,
-    "new_releases": [],
+    "new_releases": [
+      "TT-014"
+    ],
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
@@ -318,16 +280,17 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 46472480767,
-      "job_id": 142037763285,
-      "conclusion": "success"
+      "run_id": 46505952958,
+      "job_id": 142156112322,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "readiness_errors": 0
     },
     "latest_archive_workflow": {
-      "id": 46454492103,
+      "run_id": 46505952881,
       "conclusion": "success",
-      "public_files_verified": 71,
-      "verification_job": 141974971671,
-      "verified_at": "2026-11-30T15:50:46.934141Z"
+      "verification_job": 142158317758,
+      "public_files_verified": 75
     },
     "last_pre_change_successful_archive_workflow": {
       "id": 46305951297,
@@ -337,29 +300,19 @@
       "verified_at": "2026-11-29T20:22:23.936030+00:00"
     },
     "complete_month_metricool_reconciliation": true,
-    "provider_uuids_count": 16,
+    "provider_uuids_count": 6,
     "source": "Metricool brand 7937614 getScheduledPosts full 2026-11 month; returned historical published and draft entries",
     "provider_ids": [
-      "419869962",
-      "420045577",
-      "420062745",
-      "420123422",
-      "420178205",
-      "420683055",
-      "421493009",
-      "421493849",
-      "426842509",
-      "426850040",
-      "426945585",
-      "426946098",
-      "429844048",
-      "429844729",
-      "440852560",
-      "440852965"
+      "441454695",
+      "441455191",
+      "443040774",
+      "443041366",
+      "448126694",
+      "448127529"
     ],
-    "calendar_repeat_attempt": "22 records across complete November and December calendars matched ledger and six future records matched metadata.",
+    "calendar_repeat_attempt": "Complete November and December calendars: all 22 UUIDs matched ledger; current six metadata equal saved readbacks. November 13 PUBLISHED plus TT-009 ERROR public, two inactive drafts; December 6 PENDING.",
     "missed_destinations": 2,
-    "future_missing_destinations": 0,
+    "future_missing_destinations": 2,
     "tt011_encoded_review": {
       "decision": "pass",
       "workflow_run": 45442959490,
@@ -866,6 +819,24 @@
         "passed": true,
         "decision": "pass"
       }
+    },
+    "all_provider_entries_matched": true,
+    "tt014_encoded_review": {
+      "decision": "pass",
+      "checked_at": "2026-12-01T06:52:26.395Z",
+      "workflow_run": 46505952881,
+      "artifact_id": 15420742253,
+      "pages_artifact_id": 15421545216,
+      "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "video_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+      "cover_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+      "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
+      "manifest_sha256": "d3480b235a275bc746dbccdd4380687e09b1fd7b4fbae79dd1ae8a4e85b481fe",
+      "findings": [
+        "All 59 compact-review member hashes independently verified; exact manifest and index match Pages artifact. At phone scale inspected all 11 shot midpoints, 20 boundary before/after images, 22 early 0.18/0.70s samples, contact sheet, opening 0/1s, final frame and cover. Recognizable species reference clearly marked, not experimental footage. Logo clear and consistent; no prohibited footer/progress, essential captions legible. Organ diagram shows cyan exposed patch narrowing/rotation, conceptual not recorded motion. Whole-scene neutral fade keeps numeric claims separate; five luminous/three nonluminous are fish counts; 100% to ~19% explicitly relative blink frequency. Nonrandom and pre-existing condition caveats visible; payoff not proof of attraction. Modest native reference photo resolution and small secondary labels, still intelligible. No continuous playback claimed.",
+        "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
+        "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present."
+      ]
     }
   },
   "claim_coordination": {
@@ -1193,8 +1164,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-11-30T20:25:57.210Z",
-  "last_checked_at": "2026-11-30T20:19:50.346Z",
+  "last_run_at": "2026-12-01T06:52:26.395Z",
+  "last_checked_at": "2026-12-01T06:52:26.395Z",
   "pending_release_deployment": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -1324,11 +1295,10 @@
     "verified_at": "2026-11-30T17:27:02.552789+00:00"
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-11-30T20:19:50.346Z",
-    "base_ledger_commit": "1902cadd16b808788e88465a78c7af1e7a2c4027",
+    "checked_at": "2026-12-01T06:52:26.395Z",
     "all_provider_entries_matched": true,
     "calendar_entries": 22,
-    "changed_receipts": 0
+    "provider_writes": 0
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
@@ -1389,7 +1359,7 @@
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
     "calendar_checked_at": "2026-11-30T20:19:50.346Z",
-    "next_action": "Implement TT-014 original flashlightfish conceptual animation and complete source-specific episode/evidence; render through additive versioned dispatcher; no release or provider writes before independent encoded review and public verification.",
+    "next_action": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -1588,23 +1558,39 @@
     },
     "tt014_pending_build": {
       "episode_id": "TT-014",
-      "status": "in_progress",
+      "status": "completed_success",
       "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
       "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
-      "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass.",
+      "next_action": "Verify post-release deployment and queue before both reservations.",
       "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
       "run_id": 46505952881,
       "job_id": 142156111843,
-      "conclusion": null,
-      "observed_at": "2026-11-30T20:25:57.210Z",
+      "conclusion": "success",
+      "observed_at": "2026-12-01T06:52:26.395Z",
       "actual_jobs": [
         {
           "job_id": 142156111843,
           "name": "build",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 142158095627,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 142158317758,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
         }
-      ]
+      ],
+      "review_artifact_id": 15420742253,
+      "pages_artifact_id": 15421545216,
+      "site_manifest_artifact_id": 15420931949,
+      "live_verification_artifact_id": 15421835160
     },
     "tt014_watchdog": {
       "run_id": 46505952958,
@@ -1615,6 +1601,90 @@
       "status": "released",
       "at": "2026-11-30T20:25:57.210Z",
       "next_action": "Resume TT-014 run 46505952881 and exact source commit 817acf34efc1d3c92bca6408d15b57fdb9d04682 before another render. Read jobs/logs; on success retrieve exact compact review artifact and MP4, verify SHA and independently inspect all quality evidence. On failure repair actual fault. No release or provider writes without pass."
+    },
+    "tt014_encoded_review": {
+      "decision": "pass",
+      "checked_at": "2026-12-01T06:52:26.395Z",
+      "workflow_run": 46505952881,
+      "artifact_id": 15420742253,
+      "pages_artifact_id": 15421545216,
+      "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "video_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+      "cover_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+      "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
+      "manifest_sha256": "d3480b235a275bc746dbccdd4380687e09b1fd7b4fbae79dd1ae8a4e85b481fe",
+      "findings": [
+        "All 59 compact-review member hashes independently verified; exact manifest and index match Pages artifact. At phone scale inspected all 11 shot midpoints, 20 boundary before/after images, 22 early 0.18/0.70s samples, contact sheet, opening 0/1s, final frame and cover. Recognizable species reference clearly marked, not experimental footage. Logo clear and consistent; no prohibited footer/progress, essential captions legible. Organ diagram shows cyan exposed patch narrowing/rotation, conceptual not recorded motion. Whole-scene neutral fade keeps numeric claims separate; five luminous/three nonluminous are fish counts; 100% to ~19% explicitly relative blink frequency. Nonrandom and pre-existing condition caveats visible; payoff not proof of attraction. Modest native reference photo resolution and small secondary labels, still intelligible. No continuous playback claimed.",
+        "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
+        "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present."
+      ]
+    },
+    "tt014_pending_release_deployment": {
+      "episode_id": "TT-014",
+      "status": "awaiting_post_release_workflow",
+      "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+      "review_run": 46505952881,
+      "next_action": "TT-014 exact release committed; inspect actual post-release deploy and public queue/bytes before claiming/submitting Dec 11 pair. No provider writes yet."
     }
+  },
+  "previous_month_quota": {
+    "month": "2026-11",
+    "observed_used": 13,
+    "observed_at": "2026-11-30T20:19:50.346Z",
+    "calendar_checked_at": "2026-11-30T20:19:50.346Z",
+    "full_month_calendar_verified": true,
+    "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
+    "usage_baseline": {
+      "month": "2026-11",
+      "used": 3,
+      "observed_at": "2026-11-09T08:22:57.080Z",
+      "basis": "Persisted authenticated planner counter",
+      "published_destination_keys": [
+        "instagram:-3158597333632725768",
+        "instagram:8432780738091634663",
+        "instagram:2386175407143797944"
+      ]
+    },
+    "published_destination_keys": [
+      "instagram:-3158597333632725768",
+      "instagram:-5193152553705388348",
+      "instagram:-6872348896682359981",
+      "instagram:-7609883982228992318",
+      "instagram:1927625585550052374",
+      "instagram:2386175407143797944",
+      "instagram:3555893508354493617",
+      "instagram:8432780738091634663",
+      "instagram:9000973347991669964",
+      "youtube:-6561054799073883973",
+      "youtube:-6895101637645415437",
+      "youtube:4422280930322105807",
+      "youtube:8728566144872038894"
+    ],
+    "observed_published_post_ids": [
+      "instagram:TT-002-REEL",
+      "instagram:TT-004-REEL",
+      "instagram:TT-005-REEL",
+      "instagram:TT-005-CAROUSEL",
+      "instagram:TT-006-REEL",
+      "youtube:TT-006-YOUTUBE-SHORT",
+      "instagram:TT-007-REEL",
+      "youtube:TT-007-YOUTUBE-SHORT",
+      "instagram:TT-008-REEL",
+      "youtube:TT-008-YOUTUBE-SHORT",
+      "instagram:TT-009-REEL",
+      "instagram:TT-011-REEL",
+      "youtube:TT-011-YOUTUBE-SHORT"
+    ],
+    "cap": 20,
+    "projected_month_destinations": 14,
+    "remaining_planned_destination_slots": 0,
+    "verified_in_this_run": true,
+    "remaining_regular_destination_slots": 0,
+    "owner_authorized_one_off_destination_slots": 2,
+    "uncertain_provider_publication_keys": [
+      "youtube:3828607998694999530"
+    ],
+    "conservative_committed_destination_count": 14,
+    "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   }
 }

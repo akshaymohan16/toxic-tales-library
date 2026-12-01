@@ -2346,5 +2346,253 @@
       "qa/tt-013-review-shot-14-plus-070.jpg"
     ],
     "release_note": "Independent exact-byte review of artifact 15378011685 and Pages artifact 15376873008, successful build/deploy/public verification run 46417585981. Post-release deployment and live queue/public bytes must be verified before scheduling."
+  },
+  "TT-014": {
+    "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+    "files": {
+      "media/tt-014-flashlight-fish-29cdbf6331ea.mp4": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+      "media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+    },
+    "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
+    "reviewer": "Independent December 1 morning publisher export reviewer (not November 30 source editor)",
+    "reviewed_at": "2026-12-01T06:52:26.395Z",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
+    "decision": "release",
+    "episode_id": "TT-014",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+    "media_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+    "verification_run": 46505952881,
+    "duration_seconds": 52.208008,
+    "reviewed_contact_sheet": "https://akshaymohan16.github.io/toxic-tales-library/qa/tt-014-contact.jpg",
+    "scientific_review": "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present.",
+    "visual_review": "All 59 compact-review member hashes independently verified; exact manifest and index match Pages artifact. At phone scale inspected all 11 shot midpoints, 20 boundary before/after images, 22 early 0.18/0.70s samples, contact sheet, opening 0/1s, final frame and cover. Recognizable species reference clearly marked, not experimental footage. Logo clear and consistent; no prohibited footer/progress, essential captions legible. Organ diagram shows cyan exposed patch narrowing/rotation, conceptual not recorded motion. Whole-scene neutral fade keeps numeric claims separate; five luminous/three nonluminous are fish counts; 100% to ~19% explicitly relative blink frequency. Nonrandom and pre-existing condition caveats visible; payoff not proof of attraction. Modest native reference photo resolution and small secondary labels, still intelligible. No continuous playback claimed.",
+    "audio_review": "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
+    "narrative_review": "Dark foraging puzzle, bacterial light organ, live-prey observation, comparative response and bounded interpretation connect opening to final caveat; no invented animal motive or trajectories.",
+    "final_editorial_review": {
+      "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "files": {
+        "media/tt-014-flashlight-fish-29cdbf6331ea.mp4": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+        "media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+      },
+      "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
+      "reviewer": "Independent December 1 morning publisher export reviewer (not November 30 source editor)",
+      "reviewed_at": "2026-12-01T06:52:26.395Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
+      "decision": "pass",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Recognizable fish and under-eye light establish puzzle.",
+          "basis": "Opening and cover"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Organ explanation leads into live-prey comparison.",
+          "basis": "All 11 shot midpoints and transcripts"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Organ hiding and labeled comparison explain behavior.",
+          "basis": "Shot 3 early frames and 5/3 groups"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "Relative blinking result supports prey detection, no attraction claim.",
+          "basis": "100%/19% panels and last frame"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "One tank, nonrandom already-degenerated organs retained.",
+          "basis": "Narration, caveat scene and main text"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "Light appears to aid prey finding; study not randomized.",
+          "basis": "Final caption and ASR"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "files": {
+        "media/tt-014-flashlight-fish-29cdbf6331ea.mp4": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+        "media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+      },
+      "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
+      "reviewer": "Independent December 1 morning publisher export reviewer (not November 30 source editor)",
+      "reviewed_at": "2026-12-01T06:52:26.395Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
+      "decision": "pass",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Recognizable Toxic Tales mark",
+          "basis": "Opening, cover, closing"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Brand mark clear of important captions",
+          "basis": "All frames"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "No prohibited footer, progress or visible collision",
+          "basis": "Shot and boundary samples"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Main captions and relative-frequency labels legible",
+          "basis": "Phone-scale inspection"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "Nonrandom and one-tank interpretation bounded",
+          "basis": "Caveat shot and transcript"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Original schematic distinct from species reference",
+          "basis": "Opening, organ diagram and archive"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Species photo CC0 and labeled reference, not trial",
+          "basis": "Photo and pinned manifest"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "files": {
+        "media/tt-014-flashlight-fish-29cdbf6331ea.mp4": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+        "media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+      },
+      "evidence_sha256": "8c5c2a0ae765423255707f956f15f3558c463dfa0a5fda2211438072e3c71c0c",
+      "reviewer": "Independent December 1 morning publisher export reviewer (not November 30 source editor)",
+      "reviewed_at": "2026-12-01T06:52:26.395Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "e70536213bad12a06aca41c500c715efc969dcce552c07412b148b11037f965c",
+      "decision": "pass",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "cdcd488d342a7683612ad706e69e7f5a925e8f285336842c76217015e140dac7",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "All decoded shot midpoints, 20 boundaries and 22 early samples, opening/final/cover, plus full decode and encoded ASR; no uninterrupted playback.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Readable titles, neutral fade",
+          "basis": "Early samples"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "No overlapping numeric claims",
+          "basis": "All boundary pairs"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Exposed organ patch narrows, illustrative rotation",
+          "basis": "Shot 3 0.18/0.70s"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Framing preserves organism and labels",
+          "basis": "Reference shot samples"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "5/3 fish and ~19% relative blinking; no measured trajectory",
+          "basis": "Comparison panels"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "Aligned caption samples and all segment ASR",
+          "basis": "Frame inspection and manifest"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
+    "inspected_frame_paths": [
+      "qa/tt-014-contact.jpg",
+      "qa/tt-014-opening-0s.jpg",
+      "qa/tt-014-opening-1s.jpg",
+      "qa/tt-014-final-frame.jpg",
+      "media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg",
+      "qa/tt-014-shot-01.jpg",
+      "qa/tt-014-review-shot-01-plus-018.jpg",
+      "qa/tt-014-review-shot-01-plus-070.jpg",
+      "qa/tt-014-boundary-01-before.jpg",
+      "qa/tt-014-boundary-01-after.jpg",
+      "qa/tt-014-shot-02.jpg",
+      "qa/tt-014-review-shot-02-plus-018.jpg",
+      "qa/tt-014-review-shot-02-plus-070.jpg",
+      "qa/tt-014-boundary-02-before.jpg",
+      "qa/tt-014-boundary-02-after.jpg",
+      "qa/tt-014-shot-03.jpg",
+      "qa/tt-014-review-shot-03-plus-018.jpg",
+      "qa/tt-014-review-shot-03-plus-070.jpg",
+      "qa/tt-014-boundary-03-before.jpg",
+      "qa/tt-014-boundary-03-after.jpg",
+      "qa/tt-014-shot-04.jpg",
+      "qa/tt-014-review-shot-04-plus-018.jpg",
+      "qa/tt-014-review-shot-04-plus-070.jpg",
+      "qa/tt-014-boundary-04-before.jpg",
+      "qa/tt-014-boundary-04-after.jpg",
+      "qa/tt-014-shot-05.jpg",
+      "qa/tt-014-review-shot-05-plus-018.jpg",
+      "qa/tt-014-review-shot-05-plus-070.jpg",
+      "qa/tt-014-boundary-05-before.jpg",
+      "qa/tt-014-boundary-05-after.jpg",
+      "qa/tt-014-shot-06.jpg",
+      "qa/tt-014-review-shot-06-plus-018.jpg",
+      "qa/tt-014-review-shot-06-plus-070.jpg",
+      "qa/tt-014-boundary-06-before.jpg",
+      "qa/tt-014-boundary-06-after.jpg",
+      "qa/tt-014-shot-07.jpg",
+      "qa/tt-014-review-shot-07-plus-018.jpg",
+      "qa/tt-014-review-shot-07-plus-070.jpg",
+      "qa/tt-014-boundary-07-before.jpg",
+      "qa/tt-014-boundary-07-after.jpg",
+      "qa/tt-014-shot-08.jpg",
+      "qa/tt-014-review-shot-08-plus-018.jpg",
+      "qa/tt-014-review-shot-08-plus-070.jpg",
+      "qa/tt-014-boundary-08-before.jpg",
+      "qa/tt-014-boundary-08-after.jpg",
+      "qa/tt-014-shot-09.jpg",
+      "qa/tt-014-review-shot-09-plus-018.jpg",
+      "qa/tt-014-review-shot-09-plus-070.jpg",
+      "qa/tt-014-boundary-09-before.jpg",
+      "qa/tt-014-boundary-09-after.jpg",
+      "qa/tt-014-shot-10.jpg",
+      "qa/tt-014-review-shot-10-plus-018.jpg",
+      "qa/tt-014-review-shot-10-plus-070.jpg",
+      "qa/tt-014-boundary-10-before.jpg",
+      "qa/tt-014-boundary-10-after.jpg",
+      "qa/tt-014-shot-11.jpg",
+      "qa/tt-014-review-shot-11-plus-018.jpg",
+      "qa/tt-014-review-shot-11-plus-070.jpg"
+    ],
+    "release_note": "Independent exact export review of compact artifact 15420742253 and Pages 15421545216; actual successful build/deploy/public verification run 46505952881. Post-release deployment and live queue/public bytes must be verified before reservations."
   }
 }
