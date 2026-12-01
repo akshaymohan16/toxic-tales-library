@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-01T15:22:24.790Z",
+  "updated_at": "2026-12-01T17:19:44.643Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published, two exact provider reservations verified",
   "required_success": {
@@ -65,7 +65,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-01T15:22:24.790Z",
+    "calendar_checked_at": "2026-12-01T17:19:44.643Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -334,11 +334,11 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-12-01T15:22:24.790Z",
+    "checked_at": "2026-12-01T17:19:44.643Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null
   },
-  "owner_action_blocker": false,
+  "owner_action_blocker": null,
   "next_step": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
   "pending_build": {
     "episode_id": "TT-012",
@@ -559,34 +559,34 @@
     "decision": "pass"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 46645179718,
-    "source_commit": "200cbcbe103e210be42143d7b6e8ff36c59cd366",
+    "run_id": 46678372736,
+    "source_commit": "d5df9efaf0229259153aa68392d1e8908b81c9a7",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 142634411002,
+        "job_id": 142752501296,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 142636783958,
+        "job_id": 142753367796,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 142637093043,
+        "job_id": 142754007795,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 142637093043,
+    "verification_job": 142754007795,
     "public_files_verified": 75,
-    "verified_at": "2026-12-01T12:25:52.610186+00:00",
-    "observed_at": "2026-12-01T15:22:24.790Z",
+    "verified_at": "2026-12-01T15:25:26.550937+00:00",
+    "observed_at": "2026-12-01T17:19:44.643Z",
     "next_action": "Completed successful archive verification; no repeat needed for TT-010 receipts."
   },
   "provider_receipts": [
