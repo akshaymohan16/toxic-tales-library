@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-01T06:52:26.395Z",
+  "updated_at": "2026-12-01T06:59:44.035Z",
   "timezone": "Europe/Vienna",
   "status": "READY_4_OF_4_EXACT_PROVIDER_BYTES_VERIFIED",
   "required_success": {
@@ -322,7 +322,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-12-01T06:52:26.395Z"
+    "checked_at": "2026-12-01T06:59:44.035Z"
   },
   "owner_action_blocker": false,
   "next_step": "Preserve all four verified receipts; verify actual publication after each due time.",
@@ -554,5 +554,43 @@
     "verification_job": 141427759031,
     "public_files_verified": 67,
     "verified_at": "2026-11-29T17:19:20.970118+00:00"
-  }
+  },
+  "provider_receipts": [
+    {
+      "platform": "instagram",
+      "metricool_id": "441454695",
+      "metricool_uuid": "5350388857459918883",
+      "provider_status": "PENDING",
+      "publication_date": "2026-12-01T10:00:00+01:00",
+      "verified_readback": true,
+      "provider_bytes_verified": true
+    },
+    {
+      "platform": "youtube",
+      "metricool_id": "441455191",
+      "metricool_uuid": "-1947402672798085253",
+      "provider_status": "PENDING",
+      "publication_date": "2026-12-01T10:00:00+01:00",
+      "verified_readback": true,
+      "provider_bytes_verified": true
+    },
+    {
+      "platform": "instagram",
+      "metricool_id": "443040774",
+      "metricool_uuid": "-3457936756704131454",
+      "provider_status": "PENDING",
+      "publication_date": "2026-12-04T10:00:00+01:00",
+      "verified_readback": true,
+      "provider_bytes_verified": true
+    },
+    {
+      "platform": "youtube",
+      "metricool_id": "443041366",
+      "metricool_uuid": "2876102014332980537",
+      "provider_status": "PENDING",
+      "publication_date": "2026-12-04T10:00:00+01:00",
+      "verified_readback": true,
+      "provider_bytes_verified": true
+    }
+  ]
 }
