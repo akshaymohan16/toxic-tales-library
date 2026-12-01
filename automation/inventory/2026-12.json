@@ -133,11 +133,12 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 46593846538,
-      "job_id": 142457988548,
-      "conclusion": "failure",
+      "run_id": 46615611069,
+      "job_id": 142531781307,
+      "conclusion": "success",
       "tests_passed": 121,
-      "reason": "Quota basis string not recognized; truthful full-calendar basis restored."
+      "policy_enforcer": "pass",
+      "readiness_errors": 0
     },
     "latest_archive_workflow": {
       "run_id": 46505952881,
@@ -1005,12 +1006,19 @@
     "next_action": "Inspect actual build/deploy/public verification conclusion and queue; reserve both Dec 11 destinations only after exact public bytes and queue match."
   },
   "post_receipt_archive_deployment": {
-    "status": "completed_success",
-    "run_id": 46472480814,
-    "commit": "49bedf87494bc64f3110bcf82722819a0225bc43",
-    "verification_job": 142040919899,
-    "public_files_verified": 71,
-    "verified_at": "2026-11-30T17:27:02.552789+00:00"
+    "episode_id": "TT-010",
+    "source_commit": "a2ad2d261a844291cf5afb6fce870201ebe784fe",
+    "run_id": 46615611141,
+    "status": "in_progress",
+    "actual_jobs": [
+      {
+        "job_id": 142531780616,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "next_action": "Resume exact run 46615611141 and inspect build/deploy/verify-public-media before another archive build; verify TT-010 confirmed social links."
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
