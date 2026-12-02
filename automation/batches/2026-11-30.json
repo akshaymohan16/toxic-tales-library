@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-02T06:16:59.499Z",
+  "updated_at": "2026-12-02T09:17:57.969Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published, two exact provider reservations verified",
   "required_success": {
@@ -65,7 +65,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-02T06:16:59.499Z",
+    "calendar_checked_at": "2026-12-02T09:17:57.969Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -334,7 +334,7 @@
       "public_files_verified": 67,
       "verified_at": "2026-11-26T12:26:02.666005Z"
     },
-    "checked_at": "2026-12-02T06:16:59.499Z",
+    "checked_at": "2026-12-02T09:17:57.969Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null
   },
@@ -559,35 +559,35 @@
     "decision": "pass"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 46701870608,
-    "source_commit": "573aa391c014f28e857ab1e02b696bb2106ea869",
+    "run_id": 46823512157,
+    "source_commit": "b6c7265eb076a6235b33d4c9c8aa99f946d736e6",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 142837321870,
+        "job_id": 143262795293,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 142842696890,
+        "job_id": 143263379715,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 142843059779,
+        "job_id": 143263527625,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 142843059779,
+    "verification_job": 143263527625,
     "public_files_verified": 75,
-    "verified_at": "2026-12-01T17:28:24.901875+00:00",
-    "observed_at": "2026-12-01T20:12:00.998Z",
-    "next_action": "Completed successful archive verification; no repeat needed for TT-010 receipts."
+    "verified_at": "2026-12-02T06:19:47.759311+00:00",
+    "observed_at": "2026-12-02T09:17:57.969Z",
+    "next_action": "Completed successful archive verification; no repeat needed for existing receipts."
   },
   "provider_receipts": [
     {
