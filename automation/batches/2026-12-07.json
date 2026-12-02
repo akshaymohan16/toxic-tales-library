@@ -229,17 +229,16 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 46879022320,
-      "job_id": 143452794161,
-      "conclusion": "failure",
+      "run_id": 46913550522,
+      "job_id": 143575219526,
+      "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
-      "readiness_errors": 1,
-      "observed_at": "2026-12-02T15:21:11.208Z",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-02T15:22:36.669Z",
       "public_tt009_probe": "pass",
-      "failure_cause": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
-      "repair_committed_in_this_update": true,
-      "post_repair_verification": "pending"
+      "repaired_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
+      "previous_failed_run": 46879022320
     },
     "readiness_evidence_repair": {
       "checked_at": "2026-12-02T15:21:11.208Z",
@@ -254,7 +253,19 @@
       "provider_status": "ERROR",
       "ledger_status": "pending_confirmation",
       "provider_write": false,
-      "next_action": "Inspect post-commit watchdog actual job and logs. Preserve ERROR and no duplicate; no gate or source changes."
+      "next_action": "Preserve original Metricool ERROR and UUID; no gate or source changes.",
+      "post_repair_verification": "success",
+      "post_repair_run": 46913550522,
+      "post_repair_job": 143575219526,
+      "verified_at": "2026-12-02T15:21:29.9825288Z"
+    },
+    "pending_archive_verification": {
+      "run_id": 46913550423,
+      "job_id": 143575218882,
+      "source_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
+      "status": "in_progress",
+      "observed_at": "2026-12-02T15:22:36.669Z",
+      "next_action": "Inspect actual build/deploy/verify-public-media conclusions; no new render or provider write needed."
     }
   },
   "owner_action_blocker": null,

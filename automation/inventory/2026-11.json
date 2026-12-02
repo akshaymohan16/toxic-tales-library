@@ -150,15 +150,15 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 143452794161,
-      "independent_public_verification_basis": "Actual watchdog 46879022320 log: fresh public Short verification succeeded; overall readiness failed on mismatched ledger run URL; original Metricool ERROR unchanged.",
+      "independent_public_verification_job": 143575219526,
+      "independent_public_verification_basis": "Successful watchdog 46913550522 fresh public title/channel verification; provider ERROR unchanged.",
       "retry_allowed": false,
       "independent_verification_run": 46821985936,
       "independent_verification_job": 143257703452,
       "independent_verification_at": "2026-12-02T06:06:02.0981350Z",
-      "independent_public_verification_run": 46879022320,
+      "independent_public_verification_run": 46913550522,
       "current_public_check_note": "No new publication claimed.",
-      "independent_public_verification_at": "2026-12-02T12:14:07.7364211Z"
+      "independent_public_verification_at": "2026-12-02T15:21:29.9825288Z"
     },
     "weekly_slots": [
       {
@@ -211,17 +211,16 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 46879022320,
-      "job_id": 143452794161,
-      "conclusion": "failure",
+      "run_id": 46913550522,
+      "job_id": 143575219526,
+      "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
-      "readiness_errors": 1,
-      "observed_at": "2026-12-02T15:21:11.208Z",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-02T15:22:36.669Z",
       "public_tt009_probe": "pass",
-      "failure_cause": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
-      "repair_committed_in_this_update": true,
-      "post_repair_verification": "pending"
+      "repaired_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
+      "previous_failed_run": 46879022320
     },
     "latest_archive_workflow": {
       "run_id": 46879022304,
@@ -970,7 +969,19 @@
       "provider_status": "ERROR",
       "ledger_status": "pending_confirmation",
       "provider_write": false,
-      "next_action": "Inspect post-commit watchdog actual job and logs. Preserve ERROR and no duplicate; no gate or source changes."
+      "next_action": "Preserve original Metricool ERROR and UUID; no gate or source changes.",
+      "post_repair_verification": "success",
+      "post_repair_run": 46913550522,
+      "post_repair_job": 143575219526,
+      "verified_at": "2026-12-02T15:21:29.9825288Z"
+    },
+    "pending_archive_verification": {
+      "run_id": 46913550423,
+      "job_id": 143575218882,
+      "source_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
+      "status": "in_progress",
+      "observed_at": "2026-12-02T15:22:36.669Z",
+      "next_action": "Inspect actual build/deploy/verify-public-media conclusions; no new render or provider write needed."
     }
   },
   "provider_warning_ids": [
@@ -1007,19 +1018,26 @@
   "updated_at": "2026-12-02T15:21:11.208Z",
   "last_provider_reconciled_at": "2026-12-02T15:21:11.208Z",
   "latest_post_reconciliation_verification": {
-    "run_id": 46879022320,
-    "job_id": 143452794161,
-    "conclusion": "failure",
+    "run_id": 46913550522,
+    "job_id": 143575219526,
+    "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
-    "readiness_errors": 1,
-    "observed_at": "2026-12-02T15:21:11.208Z",
+    "readiness_errors": 0,
+    "observed_at": "2026-12-02T15:22:36.669Z",
     "public_tt009_probe": "pass",
-    "failure_cause": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
-    "repair_committed_in_this_update": true,
-    "post_repair_verification": "pending",
+    "repaired_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
+    "previous_failed_run": 46879022320,
     "archive_run": 46879022304,
     "archive_conclusion": "success",
-    "public_files_verified": 75
+    "public_files_verified": 75,
+    "pending_archive_verification": {
+      "run_id": 46913550423,
+      "job_id": 143575218882,
+      "source_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
+      "status": "in_progress",
+      "observed_at": "2026-12-02T15:22:36.669Z",
+      "next_action": "Inspect actual build/deploy/verify-public-media conclusions; no new render or provider write needed."
+    }
   }
 }
