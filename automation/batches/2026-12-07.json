@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-02T15:21:11.208Z",
+  "updated_at": "2026-12-02T17:19:21.010Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,7 +63,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-02T15:21:11.208Z",
+    "calendar_checked_at": "2026-12-02T17:19:21.010Z",
     "month_budget": {
       "month": "2026-12",
       "published": 2,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-02T15:21:11.208Z",
+    "checked_at": "2026-12-02T17:19:21.010Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -229,16 +229,14 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 46913550522,
-      "job_id": 143575219526,
+      "run_id": 46913839011,
+      "job_id": 143576249001,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-02T15:22:36.669Z",
-      "public_tt009_probe": "pass",
-      "repaired_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
-      "previous_failed_run": 46879022320
+      "observed_at": "2026-12-02T17:19:21.010Z",
+      "public_tt009_probe": "pass"
     },
     "readiness_evidence_repair": {
       "checked_at": "2026-12-02T15:21:11.208Z",
@@ -263,9 +261,13 @@
       "run_id": 46913550423,
       "job_id": 143575218882,
       "source_commit": "dbcc9c981b06cfee61e03ae5caa021416a237da5",
-      "status": "in_progress",
-      "observed_at": "2026-12-02T15:22:36.669Z",
-      "next_action": "Inspect actual build/deploy/verify-public-media conclusions; no new render or provider write needed."
+      "status": "completed_success",
+      "conclusion": "success",
+      "verification_job": 143578513004,
+      "observed_at": "2026-12-02T17:19:21.010Z",
+      "next_action": "Completed; latest archive also passed.",
+      "public_files_verified": 75,
+      "verified_at": "2026-12-02T15:26:14.807841+00:00"
     }
   },
   "owner_action_blocker": null,
@@ -282,7 +284,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
+  "next_step": "Current and following weeks complete: 2 published and 6 reserved. No new production or provider writes. Next due 4 December 10:00; earliest unreserved regular slot 15 December. Preserve historical missed November 24 pair and TT-009 warning.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -315,7 +317,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
+  "next_action": "Current and following weeks complete: 2 published and 6 reserved. No new production or provider writes. Next due 4 December 10:00; earliest unreserved regular slot 15 December. Preserve historical missed November 24 pair and TT-009 warning.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
