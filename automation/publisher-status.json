@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-02",
-  "updated_at": "2026-12-02T12:13:51.222Z",
+  "updated_at": "2026-12-02T15:21:11.208Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "current_and_following_week_ready_two_publications_confirmed",
+  "decision": "current_and_following_week_ready_two_publications_confirmed_readiness_evidence_pointer_repaired_pending_recheck",
   "quota": {
     "month": "2026-12",
     "observed_used": 2,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-02T12:13:51.222Z",
-    "observed_at": "2026-12-02T12:13:51.222Z",
+    "calendar_checked_at": "2026-12-02T15:21:11.208Z",
+    "observed_at": "2026-12-02T15:21:11.208Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253"
@@ -106,8 +106,8 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
-  "notification_delivery": "No new notification identities; prior TT-010 report preserved.",
+  "automatic_next_step": "Current and following weeks complete; no new submission. Verify post-repair watchdog actual conclusion; preserve TT-009 ERROR and original UUID, historical November 24 missed pair, and all existing reservations.",
+  "notification_delivery": "No new publication or creation identities; routine evidence repair autonomous.",
   "scheduled_posts_returned": 6,
   "published_provider_receipts": 15,
   "scheduled_post_ids": [
@@ -118,15 +118,15 @@
     "448936130",
     "448936643"
   ],
-  "last_successful_deployment_run": 46849767529,
+  "last_successful_deployment_run": 46879022304,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 46866436091,
-    "latest_watchdog_conclusion": "success",
+    "latest_watchdog_run": 46879022320,
+    "latest_watchdog_conclusion": "failure",
     "latest_build_run": 46505952881,
     "latest_build_verified_steps": [
       "build",
@@ -135,7 +135,7 @@
     ],
     "latest_paper_retrieval_run": 46365308338,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-02T12:13:51.222Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-02T15:21:11.208Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -144,80 +144,95 @@
     "latest_verified_build_conclusion": "success",
     "later_same_source_deployment_run": 43848353452,
     "later_same_source_deployment_status": "completed_success",
-    "public_youtube_verification_run": 46866436091,
+    "public_youtube_verification_run": 46879022320,
     "public_youtube_verification_conclusion": "success",
     "latest_archive_confirmed_social_links": 10,
     "public_files_verified": 75,
-    "last_public_media_verification_checked_at": "2026-12-02T09:21:28.473463+00:00",
-    "last_successful_deployment_run": 46849767529,
+    "last_public_media_verification_checked_at": "2026-12-02T12:16:29.499501+00:00",
+    "last_successful_deployment_run": 46879022304,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "Actual watchdog 46866436091 and archive 46849767529 passed; 121 tests, zero readiness errors, 75 files verified.",
+    "latest_new_workflow_result": "121 tests passed; policy passed; fresh TT-009 public probe passed; readiness failed due to mismatched run URL. Corrected pointer in this update; post-repair readiness pending.",
     "youtube_public_verification_run": 46866436091,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Public oEmbed exact title and channel identity; yt-dlp blocked by bot check",
-    "latest_watchdog_reason": "Actual log: 121 tests and public TT-009 metadata confirmed; policy and readiness steps successful.",
+    "latest_watchdog_reason": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
     "latest_public_verification_status": "completed_success",
-    "last_verified_archive_build_run": 46849767529,
+    "last_verified_archive_build_run": 46879022304,
     "last_verified_archive_build_conclusion": "success",
     "upcoming_week_receipts": 4,
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 46473912500,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 46866436091,
-    "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 46849767529,
+    "last_inspected_watchdog_run": 46879022320,
+    "last_inspected_watchdog_conclusion": "failure",
+    "latest_archive_build_run": 46879022304,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": false,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 143408948749,
+    "latest_watchdog_job": 143452794161,
     "tests_passed": 121,
     "enforcer": "pass",
-    "readiness": "success",
-    "checked_at": "2026-12-02T12:13:51.222Z",
+    "readiness": "failure_pointer_repair_pending_recheck",
+    "checked_at": "2026-12-02T15:21:11.208Z",
     "policy_enforcer": "pass",
-    "public_youtube_verification_basis": "Actual watchdog 46866436091 log verified public Short; live Metricool ERROR unchanged.",
+    "public_youtube_verification_basis": "Actual watchdog 46879022320 public probe passed; independent title/channel; Metricool ERROR preserved.",
     "readiness_rechecked_this_commit": false,
     "post_heartbeat_verification": "This state update triggers readiness and archive workflows.",
     "tt011_public_youtube_verification_run": 45972447095,
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
-      "run_id": 46849767529,
-      "source_commit": "34387fee3fe4362703d9476d749558990625539f",
+      "run_id": 46879022304,
+      "source_commit": "df3050b4017480fd30b9c26c330d821ce1a35b66",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 143351169150,
+          "job_id": 143452794102,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 143351892042,
+          "job_id": 143453667541,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 143352313402,
+          "job_id": 143454005121,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 143352313402,
+      "verification_job": 143454005121,
       "public_files_verified": 75,
-      "verified_at": "2026-12-02T09:21:28.473463+00:00",
-      "observed_at": "2026-12-02T12:13:51.222Z",
-      "next_action": "Completed successful archive verification; no repeat needed for existing receipts."
+      "verified_at": "2026-12-02T12:16:29.499501+00:00",
+      "observed_at": "2026-12-02T15:21:11.208Z",
+      "next_action": "No archive content changes needed; preserve verified receipts."
     },
     "tt010_public_youtube_verification_run": 46615209189,
     "tt010_public_youtube_verification_job": 142530388641,
-    "tt010_public_youtube_verification_conclusion": "success"
+    "tt010_public_youtube_verification_conclusion": "success",
+    "readiness_evidence_repair": {
+      "checked_at": "2026-12-02T15:21:11.208Z",
+      "failed_run": 46879022320,
+      "failed_job": 143452794161,
+      "cause": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
+      "previous_run": 46866436091,
+      "previous_url": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/46277746838",
+      "corrected_run": 46879022320,
+      "corrected_url": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/46879022320",
+      "public_probe": "pass",
+      "provider_status": "ERROR",
+      "ledger_status": "pending_confirmation",
+      "provider_write": false,
+      "next_action": "Inspect post-commit watchdog actual job and logs. Preserve ERROR and no duplicate; no gate or source changes."
+    }
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -228,7 +243,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-02T12:13:51.222Z",
+    "checked_at": "2026-12-02T15:21:11.208Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -249,15 +264,15 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 143408948749,
-      "independent_public_verification_basis": "Actual watchdog 46866436091 log verified public Short; fresh live Metricool ERROR unchanged.",
+      "independent_public_verification_job": 143452794161,
+      "independent_public_verification_basis": "Actual watchdog 46879022320 log: fresh public Short verification succeeded; overall readiness failed on mismatched ledger run URL; original Metricool ERROR unchanged.",
       "retry_allowed": false,
       "independent_verification_run": 46821985936,
       "independent_verification_job": 143257703452,
       "independent_verification_at": "2026-12-02T06:06:02.0981350Z",
-      "independent_public_verification_run": 46866436091,
+      "independent_public_verification_run": 46879022320,
       "current_public_check_note": "No new publication claimed.",
-      "independent_public_verification_at": "2026-12-02T10:58:02.7355660Z"
+      "independent_public_verification_at": "2026-12-02T12:14:07.7364211Z"
     },
     "weekly_slots": [
       {
@@ -310,44 +325,48 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 46866436091,
-      "job_id": 143408948749,
-      "conclusion": "success",
+      "run_id": 46879022320,
+      "job_id": 143452794161,
+      "conclusion": "failure",
       "tests_passed": 121,
       "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-02T12:13:51.222Z"
+      "readiness_errors": 1,
+      "observed_at": "2026-12-02T15:21:11.208Z",
+      "public_tt009_probe": "pass",
+      "failure_cause": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
+      "repair_committed_in_this_update": true,
+      "post_repair_verification": "pending"
     },
     "latest_archive_workflow": {
-      "run_id": 46849767529,
-      "source_commit": "34387fee3fe4362703d9476d749558990625539f",
+      "run_id": 46879022304,
+      "source_commit": "df3050b4017480fd30b9c26c330d821ce1a35b66",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 143351169150,
+          "job_id": 143452794102,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 143351892042,
+          "job_id": 143453667541,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 143352313402,
+          "job_id": 143454005121,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 143352313402,
+      "verification_job": 143454005121,
       "public_files_verified": 75,
-      "verified_at": "2026-12-02T09:21:28.473463+00:00",
-      "observed_at": "2026-12-02T12:13:51.222Z",
-      "next_action": "Completed successful archive verification; no repeat needed for existing receipts."
+      "verified_at": "2026-12-02T12:16:29.499501+00:00",
+      "observed_at": "2026-12-02T15:21:11.208Z",
+      "next_action": "No archive content changes needed; preserve verified receipts."
     },
     "last_pre_change_successful_archive_workflow": {
       "id": 46305951297,
@@ -1043,7 +1062,22 @@
     "historical_missed_slots": [
       "2026-11-24T10:00:00+01:00"
     ],
-    "historical_missed_destinations": 2
+    "historical_missed_destinations": 2,
+    "readiness_evidence_repair": {
+      "checked_at": "2026-12-02T15:21:11.208Z",
+      "failed_run": 46879022320,
+      "failed_job": 143452794161,
+      "cause": "TT-009 public_metadata_verification_run and matching public_metadata_verification_url disagreed; fresh independent public title/channel probe succeeded, but readiness correctly rejected the inconsistent evidence pointer.",
+      "previous_run": 46866436091,
+      "previous_url": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/46277746838",
+      "corrected_run": 46879022320,
+      "corrected_url": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/46879022320",
+      "public_probe": "pass",
+      "provider_status": "ERROR",
+      "ledger_status": "pending_confirmation",
+      "provider_write": false,
+      "next_action": "Inspect post-commit watchdog actual job and logs. Preserve ERROR and no duplicate; no gate or source changes."
+    }
   },
   "claim_coordination": {
     "checked_at": "2026-12-02T12:13:51.222Z",
@@ -1065,7 +1099,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-02T12:13:51.222Z",
+    "calendar_checked_at": "2026-12-02T15:21:11.208Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -1346,7 +1380,7 @@
       "observed_at": "2026-12-01T20:12:00.998Z",
       "next_action": "Completed successful archive verification; no repeat needed for TT-010 receipts."
     },
-    "checked_at": "2026-12-01T20:12:00.998Z",
+    "checked_at": "2026-12-02T15:21:11.208Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null
   },
@@ -1376,8 +1410,8 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-02T12:13:51.222Z",
-    "calendar_checked_at": "2026-12-02T12:13:51.222Z",
+    "checked_at": "2026-12-02T15:21:11.208Z",
+    "calendar_checked_at": "2026-12-02T15:21:11.208Z",
     "published_destination_receipts": 2,
     "reserved_destination_receipts": 2
   },
@@ -1396,8 +1430,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-02T12:13:51.222Z",
-  "last_checked_at": "2026-12-02T12:13:51.222Z",
+  "last_run_at": "2026-12-02T15:21:11.208Z",
+  "last_checked_at": "2026-12-02T15:21:11.208Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -1557,7 +1591,7 @@
     "next_action": "Completed successful archive verification; no repeat needed for existing receipts."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-02T12:13:51.222Z",
+    "checked_at": "2026-12-02T15:21:11.208Z",
     "calendar_entries": 24,
     "all_provider_entries_matched": true,
     "provider_writes": 0
@@ -1568,7 +1602,7 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-02T12:13:51.222Z",
+    "checked_at": "2026-12-02T15:21:11.208Z",
     "reason": "TT-013 and TT-014 both exact-byte verified reservations completed; no missing destination in the following week.",
     "active_production_claim": null,
     "status": "READY: four exact provider reservations verified",
@@ -1620,7 +1654,7 @@
       ],
       "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
     },
-    "calendar_checked_at": "2026-12-01T20:12:00.998Z",
+    "calendar_checked_at": "2026-12-02T15:21:11.208Z",
     "next_action": "Current and following weeks complete: 2 published and 6 reserved. No additional production or submissions for these weeks; confirm each due publication, preserve historical missed Nov 24 pair and TT-009 warning.",
     "pending_build": {
       "episode_id": "TT-013",
@@ -2052,8 +2086,8 @@
   "previous_month_quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-02T12:13:51.222Z",
-    "calendar_checked_at": "2026-12-02T12:13:51.222Z",
+    "observed_at": "2026-12-02T15:21:11.208Z",
+    "calendar_checked_at": "2026-12-02T15:21:11.208Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
