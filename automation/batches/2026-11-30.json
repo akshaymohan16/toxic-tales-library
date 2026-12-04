@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-04T09:15:37.273Z",
+  "updated_at": "2026-12-04T12:10:13Z",
   "timezone": "Europe/Vienna",
   "status": "COMPLETE: four published provider receipts verified",
   "required_success": {
@@ -69,7 +69,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-04T09:15:37.273Z",
+    "calendar_checked_at": "2026-12-04T12:10:13Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -362,7 +362,7 @@
       "observed_at": "2026-12-04T09:15:37.273Z",
       "next_action": "New TT-012 social links to be deployed and verified after state update."
     },
-    "checked_at": "2026-12-04T09:15:37.273Z",
+    "checked_at": "2026-12-04T12:10:13Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
@@ -451,7 +451,7 @@
     ]
   },
   "owner_action_blocker": null,
-  "next_step": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. Verify post-update archive and watchdog; no new submissions or production now.",
+  "next_step": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. No new submissions or production now; verify post-heartbeat readiness.",
   "pending_build": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -671,35 +671,35 @@
     "decision": "pass"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 47280160632,
-    "source_commit": "e760679d09b7055e49679395c934e297d1f51041",
+    "run_id": 47304872713,
+    "source_commit": "32b0bf7c3ddb168d38ab093587a2b276a7873c6c",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 144863520642,
+        "job_id": 144945209539,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 144863983020,
+        "job_id": 144945782730,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 144864176054,
+        "job_id": 144945988743,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 144864176054,
+    "verification_job": 144945988743,
     "public_files_verified": 75,
-    "verified_at": "2026-12-04T06:19:22.158550+00:00",
-    "observed_at": "2026-12-04T09:15:37.273Z",
-    "next_action": "New TT-012 social links to be deployed and verified after state update."
+    "verified_at": "2026-12-04T09:17:38.364142+00:00",
+    "observed_at": "2026-12-04T12:10:13Z",
+    "next_action": "TT-012 social links archive deployment completed; no further publication update needed."
   },
   "provider_receipts": [
     {
@@ -747,5 +747,5 @@
       "published_confirmed_at": "2026-12-04T09:15:37.273Z"
     }
   ],
-  "next_action": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. Verify post-update archive and watchdog; no new submissions or production now."
+  "next_action": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. No new submissions or production now; verify post-heartbeat readiness."
 }
