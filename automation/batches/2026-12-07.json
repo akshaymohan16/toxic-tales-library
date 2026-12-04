@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-04T06:15:16Z",
+  "updated_at": "2026-12-04T09:15:37.273Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,11 +63,11 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-04T06:15:16Z",
+    "calendar_checked_at": "2026-12-04T09:15:37.273Z",
     "month_budget": {
       "month": "2026-12",
-      "published": 2,
-      "existing_commitments": 6,
+      "published": 4,
+      "existing_commitments": 4,
       "remaining_regular_destinations": 10,
       "projected": 18,
       "cap": 20,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-04T06:15:16Z",
+    "checked_at": "2026-12-04T09:15:37.273Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -229,13 +229,13 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 47194240332,
-      "job_id": 144567766951,
+      "run_id": 47280160630,
+      "job_id": 144863520844,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-04T06:15:16Z",
+      "observed_at": "2026-12-04T09:15:37.273Z",
       "public_tt009_probe": "pass"
     },
     "readiness_evidence_repair": {
@@ -258,66 +258,66 @@
       "verified_at": "2026-12-02T15:21:29.9825288Z"
     },
     "pending_archive_verification": {
-      "run_id": 47194240116,
-      "source_commit": "d5c42a755615cd4bcc625488c43f7d60c1098f33",
+      "run_id": 47280160632,
+      "source_commit": "e760679d09b7055e49679395c934e297d1f51041",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 144567768087,
+          "job_id": 144863520642,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 144568856372,
+          "job_id": 144863983020,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 144569159052,
+          "job_id": 144864176054,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 144569159052,
+      "verification_job": 144864176054,
       "public_files_verified": 75,
-      "verified_at": "2026-12-03T20:20:18.365897+00:00",
-      "observed_at": "2026-12-04T06:15:16Z",
-      "next_action": "No archive content changes needed; preserve verified receipts."
+      "verified_at": "2026-12-04T06:19:22.158550+00:00",
+      "observed_at": "2026-12-04T09:15:37.273Z",
+      "next_action": "New TT-012 social links to be deployed and verified after state update."
     },
     "post_receipt_archive_deployment": {
-      "run_id": 47194240116,
-      "source_commit": "d5c42a755615cd4bcc625488c43f7d60c1098f33",
+      "run_id": 47280160632,
+      "source_commit": "e760679d09b7055e49679395c934e297d1f51041",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 144567768087,
+          "job_id": 144863520642,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 144568856372,
+          "job_id": 144863983020,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 144569159052,
+          "job_id": 144864176054,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 144569159052,
+      "verification_job": 144864176054,
       "public_files_verified": 75,
-      "verified_at": "2026-12-03T20:20:18.365897+00:00",
-      "observed_at": "2026-12-04T06:15:16Z",
-      "next_action": "No archive content changes needed; preserve verified receipts."
+      "verified_at": "2026-12-04T06:19:22.158550+00:00",
+      "observed_at": "2026-12-04T09:15:37.273Z",
+      "next_action": "New TT-012 social links to be deployed and verified after state update."
     }
   },
   "owner_action_blocker": null,
@@ -334,7 +334,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Current and following weeks complete: 2 published and 6 reserved. No new production or provider writes. Next due 4 December 10:00; earliest unreserved regular slot 15 December. Preserve historical missed November 24 pair and TT-009 warning.",
+  "next_step": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. Verify post-update archive and watchdog; no new submissions or production now.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -367,7 +367,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Current and following weeks complete: 2 published and 6 reserved. No new production or provider writes. Next due 4 December 10:00; earliest unreserved regular slot 15 December. Preserve historical missed November 24 pair and TT-009 warning.",
+  "next_action": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. Verify post-update archive and watchdog; no new submissions or production now.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -752,34 +752,34 @@
     "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 47161239311,
-    "source_commit": "9a8d930a74a36901b45b9c5760838f32d56f9d38",
+    "run_id": 47280160632,
+    "source_commit": "e760679d09b7055e49679395c934e297d1f51041",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 144358079334,
+        "job_id": 144863520642,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 144359190285,
+        "job_id": 144863983020,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 144359548812,
+        "job_id": 144864176054,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 144359548812,
+    "verification_job": 144864176054,
     "public_files_verified": 75,
-    "verified_at": "2026-12-03T15:19:13.695367+00:00",
-    "observed_at": "2026-12-04T06:15:16Z",
-    "next_action": "No archive content changes needed; preserve verified receipts."
+    "verified_at": "2026-12-04T06:19:22.158550+00:00",
+    "observed_at": "2026-12-04T09:15:37.273Z",
+    "next_action": "New TT-012 social links to be deployed and verified after state update."
   }
 }
