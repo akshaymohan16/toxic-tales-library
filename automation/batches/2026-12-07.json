@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-06T06:12:50.825Z",
+  "updated_at": "2026-12-06T09:20:00.000Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,7 +63,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-06T06:12:50.825Z",
+    "calendar_checked_at": "2026-12-06T09:20:00.000Z",
     "month_budget": {
       "month": "2026-12",
       "published": 4,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-06T06:12:50.825Z",
+    "checked_at": "2026-12-06T09:20:00.000Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -229,13 +229,13 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 47566482497,
-      "job_id": 145819283126,
+      "run_id": 47616795193,
+      "job_id": 145978649760,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-06T06:12:50.825Z",
+      "observed_at": "2026-12-06T09:20:00.000Z",
       "public_tt009_probe": "pass"
     },
     "readiness_evidence_repair": {
@@ -259,65 +259,65 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 47564751592,
-      "source_commit": "2d7bb420598f2c0d78d0fc7edd1cab9e17bc0702",
+      "run_id": 47616795146,
+      "source_commit": "3ad31b82d6544c4282dbf27aeb08f98210ce1a1b",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 145813873451,
+          "job_id": 145978650765,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 145814285079,
+          "job_id": 145979051080,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 145814389668,
+          "job_id": 145979141052,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 145814389668,
+      "verification_job": 145979141052,
       "public_files_verified": 75,
-      "verified_at": "2026-12-05T20:21:46.142847+00:00",
-      "observed_at": "2026-12-06T06:12:50.825Z",
+      "verified_at": "2026-12-06T06:15:14.723800+00:00",
+      "observed_at": "2026-12-06T09:20:00.000Z",
       "next_action": "Archive verified; no further publication update needed."
     },
     "post_receipt_archive_deployment": {
-      "run_id": 47564751592,
-      "source_commit": "2d7bb420598f2c0d78d0fc7edd1cab9e17bc0702",
+      "run_id": 47616795146,
+      "source_commit": "3ad31b82d6544c4282dbf27aeb08f98210ce1a1b",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 145813873451,
+          "job_id": 145978650765,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 145814285079,
+          "job_id": 145979051080,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 145814389668,
+          "job_id": 145979141052,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 145814389668,
+      "verification_job": 145979141052,
       "public_files_verified": 75,
-      "verified_at": "2026-12-05T20:21:46.142847+00:00",
-      "observed_at": "2026-12-06T06:12:50.825Z",
+      "verified_at": "2026-12-06T06:15:14.723800+00:00",
+      "observed_at": "2026-12-06T09:20:00.000Z",
       "next_action": "Archive verified; no further publication update needed."
     }
   },
@@ -753,34 +753,34 @@
     "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 47564751592,
-    "source_commit": "2d7bb420598f2c0d78d0fc7edd1cab9e17bc0702",
+    "run_id": 47616795146,
+    "source_commit": "3ad31b82d6544c4282dbf27aeb08f98210ce1a1b",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 145813873451,
+        "job_id": 145978650765,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 145814285079,
+        "job_id": 145979051080,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 145814389668,
+        "job_id": 145979141052,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 145814389668,
+    "verification_job": 145979141052,
     "public_files_verified": 75,
-    "verified_at": "2026-12-05T20:21:46.142847+00:00",
-    "observed_at": "2026-12-06T06:12:50.825Z",
+    "verified_at": "2026-12-06T06:15:14.723800+00:00",
+    "observed_at": "2026-12-06T09:20:00.000Z",
     "next_action": "Archive verified; no further publication update needed."
   }
 }
