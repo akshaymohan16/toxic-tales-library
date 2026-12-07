@@ -66,7 +66,7 @@
     "editorial_standard": "story-first-v1",
     "visual_standard": "nature-visuals-v1",
     "branding_standard": "toxic-tales-branding-v1",
-    "script_author": "7 December publisher source and storyboard editor",
+    "script_author": "7 December afternoon publisher, duration and explanation repair",
     "voice_speed": 1.04,
     "cover_asset": "crab_reference",
     "cover_focus": [
@@ -105,7 +105,8 @@
     "segments": [
       {
         "captions": [
-          "For a hermit crab, a shell is protection."
+          "For a hermit crab, a shell is protection.",
+          "It shields the crab's soft abdomen from predators."
         ],
         "shots": [
           {
@@ -117,7 +118,7 @@
             "asset": "crab_reference"
           }
         ],
-        "speech": "For a hermit crab, a shell is protection.",
+        "speech": "For a hermit crab, a shell is protection. It shields the crab's soft abdomen from predators.",
         "pause_after": 0.2
       },
       {
@@ -175,7 +176,9 @@
       {
         "captions": [
           "Two equally distant glass vials held",
-          "a preferred shell and a smaller one."
+          "a preferred shell and a smaller one.",
+          "The crab could approach either",
+          "with the same distance to travel."
         ],
         "shots": [
           {
@@ -186,7 +189,7 @@
             "end": 1
           }
         ],
-        "speech": "Two equally distant glass vials held a preferred shell and a smaller one.",
+        "speech": "Two equally distant glass vials held a preferred shell and a smaller one. The crab could approach either with the same distance to travel.",
         "pause_after": 0.2
       },
       {
@@ -225,7 +228,9 @@
       },
       {
         "captions": [
-          "Two exposed crabs touched neither vial."
+          "Two exposed crabs touched neither vial.",
+          "Exposed crabs also took longer",
+          "to touch a vial overall."
         ],
         "shots": [
           {
@@ -236,7 +241,7 @@
             "end": 1
           }
         ],
-        "speech": "Two exposed crabs touched neither vial.",
+        "speech": "Two exposed crabs touched neither vial. Exposed crabs also took longer to touch a vial overall.",
         "pause_after": 0.2
       },
       {
@@ -275,6 +280,8 @@
       },
       {
         "captions": [
+          "Plastic exposure changed first contact",
+          "in this laboratory test.",
           "The cause and consequences",
           "in the wild remain unknown."
         ],
@@ -288,7 +295,7 @@
             "asset": "crab_reference"
           }
         ],
-        "speech": "The cause and consequences in the wild remain unknown.",
+        "speech": "Plastic exposure changed first contact in this laboratory test. The cause and consequences in the wild remain unknown.",
         "pause_after": 0.2
       }
     ],
@@ -342,7 +349,7 @@
       {
         "segment": 1,
         "visual": "portrait",
-        "purpose": "Introduce animal with licensed reference",
+        "purpose": "Introduce the animal and explain the protective function of its shell with a licensed reference photo.",
         "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
         "accuracy_note": "Not trial footage or measured individual movement."
       },
@@ -370,7 +377,7 @@
       {
         "segment": 5,
         "visual": "cr_choice",
-        "purpose": "Show circular tank, screens and equal distances",
+        "purpose": "Show equal 10 cm paths and relative shell weights; explain why either vial requires comparable travel.",
         "source_or_concept": "Original conceptual illustration based on primary study.",
         "accuracy_note": "Not trial footage or measured individual movement."
       },
@@ -391,9 +398,9 @@
       {
         "segment": 8,
         "visual": "cr_neither",
-        "purpose": "Explain excluded nonresponders",
+        "purpose": "Explain excluded nonresponders and the independently reported slower first contact; numeric panel shows counts only, not latency measurements.",
         "source_or_concept": "Original conceptual illustration based on primary study.",
-        "accuracy_note": "Two nonresponders excluded from 27 exposed; 25 responders."
+        "accuracy_note": "Two of 27 exposed never touched a vial; 25 responders. Slower contact is a qualitative group-level Results finding, not a measured animation."
       },
       {
         "segment": 9,
@@ -412,7 +419,7 @@
       {
         "segment": 11,
         "visual": "closing",
-        "purpose": "Bounded payoff, no extrapolation",
+        "purpose": "Explicitly answer the initial pollution question at laboratory scope, with mechanism and wild consequences unknown.",
         "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
         "accuracy_note": "Not trial footage or measured individual movement."
       }
@@ -428,40 +435,40 @@
   ],
   "editorial_review": {
     "standard": "story-first-v1",
-    "source_sha256": "18fd17d80226161bfdd04e24bc0a9087ea690735eeae9e2def43d59de707e6a3",
-    "reviewed_at": "2026-12-07T12:24:12.500Z",
-    "reviewer": "7 December publisher segment seven numerical-script repair",
+    "source_sha256": "bf753edb956c6af5df102dd22aaff7f9f4231deff178269c9da24ff1816e702e",
+    "reviewed_at": "2026-12-07T15:50:01Z",
+    "reviewer": "7 December afternoon publisher source revision editor",
     "decision": "pass",
     "checks": {
       "cold_viewer": {
         "decision": "pass",
-        "finding": "First frame identifies the crab and shell; question follows.",
-        "basis": "Segments 1–2 and reviewed reference."
+        "finding": "Species-reference portrait plus the soft abdomen and predator protection explain why a shell matters before asking the plastic question.",
+        "basis": "Primary Introduction and exact portrait frame inspected from previous export."
       },
       "story": {
         "decision": "pass",
-        "finding": "Exposure, test setup and exact responder counts tell one coherent story.",
-        "basis": "Segments 3–8, Methods and Table 1."
+        "finding": "Added equal travel explanation, latency context and explicit answer to the opening question rather than silent filler; planned duration above the 45-second minimum.",
+        "basis": "Methods 2.3, Results first-contact and latency findings; original count segments retained."
       },
       "visuals": {
         "decision": "pass",
-        "finding": "Original equal-distance vial schematic and separate count cards; no measured paths or trial photos.",
-        "basis": "Source-specific scene plan and pinned reference."
+        "finding": "The same source-specific equal-distance diagram supports the comparison; nonresponse card is not represented as a time series; closing image is labeled reference.",
+        "basis": "Exact earlier exported frames and revised paired plan; no new assets or claimed measurements."
       },
       "payoff": {
         "decision": "pass",
-        "finding": "Closing makes the open mechanism and wild consequences explicit.",
-        "basis": "Segments 9–11 and Discussion."
+        "finding": "Closing now states what exposure changed in this experiment, while the actual shell exchange and field consequences remain unknown.",
+        "basis": "Segments 9–11 and Results/Discussion."
       },
       "scope": {
         "decision": "pass",
-        "finding": "Three tanks per group, first touch not exchange, two nonresponders and contrary evidence included.",
-        "basis": "Rechecked cached primary Methods 2.2–2.4, Results and Discussion; existing narration and visuals unchanged. Four structured claims now cover design, counts and limits."
+        "finding": "The additional slower overall touch finding is group-level; no numerical latency, mechanistic or sex-specific inference. First contact not exchange, three tanks each, earlier conflicting evidence.",
+        "basis": "Full cached main text Methods 2.2–2.4 and Results, Discussion; existing exact evidence file."
       },
       "retelling": {
         "decision": "pass",
-        "finding": "Fewer exposed responders investigated the preferred vial first in this test.",
-        "basis": "Table 1; no mechanistic or wild claim."
+        "finding": "The exposed crabs investigated the preferred shell vial less often and were slower to touch either vial overall, but this test did not measure shell adoption.",
+        "basis": "Table 1 and Results; revised closing."
       }
     }
   }

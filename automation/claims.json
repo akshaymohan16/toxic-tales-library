@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-07T15:45:16+00:00",
-      "phase": "independent_exact_export_review_duration_repair",
+      "phase": "duration_repair_render",
       "status": "active",
       "claimed_at": "2026-12-07T15:45:16+00:00",
       "expires_at": "2026-12-07T19:45:16Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Resume exact segment-seven narration repair run 47819727998. Inspect actual jobs/logs; on success retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. No release or provider writes before every gate passes. On failure inspect actual fault or evaluate eligible reserve.",
+      "next_action": "Inspect actual newly triggered source-repair run, exact artifact and independent review; never release old 40.458s candidate.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1128,7 +1128,7 @@
       "episode_file": "episodes/tt-015.json",
       "asset_pin_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
       "render_entrypoint": "scripts/build_crab.py",
-      "source_sha256": "18fd17d80226161bfdd04e24bc0a9087ea690735eeae9e2def43d59de707e6a3",
+      "source_sha256": "bf753edb956c6af5df102dd22aaff7f9f4231deff178269c9da24ff1816e702e",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
@@ -1259,6 +1259,45 @@
         ],
         "failure_step": "Build reviewed stories and media",
         "failure_cause": "Segment six passed; segment seven actual ASR 'Only eight of 25 exposed responders did.' mismatched expected digit 8 and failed unchanged 0.86 threshold. Repair script/captions to exact equivalent eight of 25; no scientific or visual changes."
+      },
+      "prior_completed_export_review": {
+        "episode_id": "TT-015",
+        "status": "completed_success_export_review_failed",
+        "run_id": 47819727998,
+        "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
+        "actual_jobs": [
+          {
+            "id": 146630831239,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 146632959622,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 146633278632,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review_artifact_id": 16059808668,
+        "pages_artifact_id": 16060326318,
+        "review_index_sha256": "e3c7ac11f47c8cfbab6bc44f27ccb09ecf9dc19cdcb8edbf7ca271491ae50732",
+        "manifest_sha256": "a13f458d408a9de1ebecedd9a2f5c592502a10753ef12a3dcb9f7828b41270b0",
+        "video_sha256": "7e12a824e16755eecbcb7f871f0bb41c374b195fa625da4a66ff53328a380c68",
+        "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+        "duration_seconds": 40.458008,
+        "package_members_verified": 59,
+        "technical_decode": "pass",
+        "final_asr_similarity": 0.9769585253456221,
+        "review_decision": "hold",
+        "finding": "Actual encoded duration 40.458008s below explicit 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite green technical build. Prior compact package and exact Pages file SHA matched; all 22 early shot samples, 20 boundary frames and opening/cover/final sampled; neutral transitions separated claims, secondary labels small, ASR critical counts and negation preserved. No perceptual listening or continuous playback claimed. Closing lacked explicit bounded answer. Correct by adding supported context and payoff, not padding or weakening gates.",
+        "reviewed_at": "2026-12-07T15:50:01Z"
       }
     }
   },
