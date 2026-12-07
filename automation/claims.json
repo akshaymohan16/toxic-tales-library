@@ -1051,8 +1051,8 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T12:14:04Z",
-      "phase": "segment_seven_repaired_build_requested",
-      "status": "active",
+      "phase": "exact_segment_seven_repair_handoff",
+      "status": "released",
       "claimed_at": "2026-12-07T12:23:39.881Z",
       "expires_at": "2026-12-07T13:14:04Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1060,13 +1060,13 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Find exact build for the new source commit and inspect actual job logs; no release before independent export review.",
+      "next_action": "Resume exact segment-seven narration repair run 47819727998. Inspect actual jobs/logs; on success retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. No release or provider writes before every gate passes. On failure inspect actual fault or evaluate eligible reserve.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
         "doi": "10.3390/ani13061055"
       },
-      "released_at": "2026-12-07T12:22:56.300Z",
+      "released_at": "2026-12-07T12:25:03.678Z",
       "pending_paper_retrieval": {
         "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
         "request_path": "automation/paper-retrieval-request.json",
@@ -1132,11 +1132,23 @@
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "awaiting_new_run_id",
+        "status": "in_progress",
         "source_sha256": "18fd17d80226161bfdd04e24bc0a9087ea690735eeae9e2def43d59de707e6a3",
         "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-        "observed_at": "2026-12-07T12:24:12.500Z",
-        "next_action": "Find exact build for the new source commit and inspect actual job logs; no release before independent export review."
+        "observed_at": "2026-12-07T12:25:03.678Z",
+        "next_action": "Resume exact segment-seven narration repair run 47819727998. Inspect actual jobs/logs; on success retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. No release or provider writes before every gate passes. On failure inspect actual fault or evaluate eligible reserve.",
+        "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
+        "run_id": 47819727998,
+        "job_id": 146630831239,
+        "conclusion": null,
+        "actual_jobs": [
+          {
+            "id": 146630831239,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       },
       "prior_owner": "publisher:2026-12-07T09:12:14.778Z",
       "prior_failed_render": {
