@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-11-30",
   "created_on": "2026-11-24",
-  "updated_at": "2026-12-06T20:16:03.372Z",
+  "updated_at": "2026-12-07T06:13:30.312Z",
   "timezone": "Europe/Vienna",
   "status": "COMPLETE: four published provider receipts verified",
   "required_success": {
@@ -69,7 +69,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-06T20:16:03.372Z",
+    "calendar_checked_at": "2026-12-07T06:13:30.312Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -332,47 +332,47 @@
       }
     ],
     "post_receipt_archive_deployment": {
-      "run_id": 47678341694,
-      "source_commit": "69b476d1b8bf03e11a9e3ba644d33b2db23ee185",
+      "run_id": 47696568549,
+      "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 146173282616,
+          "job_id": 146230783028,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146173728261,
+          "job_id": 146231285208,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146173856078,
+          "job_id": 146231411691,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146173856078,
+      "verification_job": 146231411691,
       "public_files_verified": 75,
-      "verified_at": "2026-12-06T17:21:03.199357+00:00",
-      "observed_at": "2026-12-06T20:16:03.372Z",
+      "verified_at": "2026-12-06T20:18:24.882726+00:00",
+      "observed_at": "2026-12-07T06:13:30.312Z",
       "next_action": "Archive verified; no further publication update needed."
     },
-    "checked_at": "2026-12-06T20:16:03.372Z",
+    "checked_at": "2026-12-07T06:13:30.312Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 47678341730,
-      "job_id": 146173282533,
+      "run_id": 47696568589,
+      "job_id": 146230783097,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-06T20:16:03.372Z",
+      "observed_at": "2026-12-07T06:13:30.312Z",
       "public_tt009_probe": "pass"
     },
     "readiness_evidence_repair": {
@@ -396,34 +396,34 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 47678341694,
-      "source_commit": "69b476d1b8bf03e11a9e3ba644d33b2db23ee185",
+      "run_id": 47696568549,
+      "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 146173282616,
+          "job_id": 146230783028,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146173728261,
+          "job_id": 146231285208,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146173856078,
+          "job_id": 146231411691,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146173856078,
+      "verification_job": 146231411691,
       "public_files_verified": 75,
-      "verified_at": "2026-12-06T17:21:03.199357+00:00",
-      "observed_at": "2026-12-06T20:16:03.372Z",
+      "verified_at": "2026-12-06T20:18:24.882726+00:00",
+      "observed_at": "2026-12-07T06:13:30.312Z",
       "next_action": "Archive verified; no further publication update needed."
     },
     "december_4_receipts": [
@@ -452,7 +452,7 @@
     ]
   },
   "owner_action_blocker": null,
-  "next_step": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. No new submissions or production now; verify post-heartbeat readiness.",
+  "next_step": "December 8/11 four exact reservations confirmed. December 15/18 remain unreserved; begin next-week candidate screening and retrieval under production claim. No provider writes until all quality gates pass.",
   "pending_build": {
     "episode_id": "TT-012",
     "status": "completed_success",
@@ -672,34 +672,34 @@
     "decision": "pass"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 47678341694,
-    "source_commit": "69b476d1b8bf03e11a9e3ba644d33b2db23ee185",
+    "run_id": 47696568549,
+    "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 146173282616,
+        "job_id": 146230783028,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 146173728261,
+        "job_id": 146231285208,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 146173856078,
+        "job_id": 146231411691,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 146173856078,
+    "verification_job": 146231411691,
     "public_files_verified": 75,
-    "verified_at": "2026-12-06T17:21:03.199357+00:00",
-    "observed_at": "2026-12-06T20:16:03.372Z",
+    "verified_at": "2026-12-06T20:18:24.882726+00:00",
+    "observed_at": "2026-12-07T06:13:30.312Z",
     "next_action": "Archive verified; no further publication update needed."
   },
   "provider_receipts": [
@@ -748,5 +748,5 @@
       "published_confirmed_at": "2026-12-04T09:15:37.273Z"
     }
   ],
-  "next_action": "Current week four published provider receipts; following week four exact reservations verified. Earliest unreserved pair December 15. No new submissions or production now; verify post-heartbeat readiness."
+  "next_action": "December 8/11 four exact reservations confirmed. December 15/18 remain unreserved; begin next-week candidate screening and retrieval under production claim. No provider writes until all quality gates pass."
 }
