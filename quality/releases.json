@@ -2594,5 +2594,263 @@
       "qa/tt-014-review-shot-11-plus-070.jpg"
     ],
     "release_note": "Independent exact export review of compact artifact 15420742253 and Pages 15421545216; actual successful build/deploy/public verification run 46505952881. Post-release deployment and live queue/public bytes must be verified before reservations."
+  },
+  "TT-015": {
+    "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+    "files": {
+      "media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+      "media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+    },
+    "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+    "reviewer": "December 7 evening publisher independent export review (separate run from source editor)",
+    "reviewed_at": "2026-12-07T20:19:36.356Z",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+    "decision": "release",
+    "episode_id": "TT-015",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+    "media_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+    "verification_run": 47882983651,
+    "duration_seconds": 56.041667,
+    "reviewed_contact_sheet": "qa/tt-015-contact.jpg",
+    "scientific_review": "Read cached official PMC10044271 full main text, methods 2.2–2.4, results/Table 1 and discussion; prior independently hash-matched retrieval 47762266438 request 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 51 animals, three tanks per group, five days; 16/24 vs 8/25 responding individuals, two exposed nonresponders. First vial contact not shell adoption; tank-level replication, contrasting prior study, no established mechanism or field consequence. Concentration inconsistencies omitted. Supplementary raw dataset not needed for main-table counts; not reviewed. Fresh DOI correction/retraction search found no focal notice; Calum McLennan CC BY 4.0 species photo, pinned exact asset; original schematic illustrations, no third-party figures or soundtrack. Public archive HTML inspected, DOI, full text, evidence, limitations and credit present.",
+    "visual_review": "69 package member hashes matched; independently inspected all 13 encoded shot midpoints, 24 boundary frames, 26 early frames, opening 0/1s, final frame, cover. Repair adds sequential vial highlighting and equal-distance guides, and count emphasis without altering numbers. Distinct reference photo and schematic provenance. Main captions and numerical panels readable; secondary labels small. Neutral fades separate claims. 1080x1920, 24fps, full decode, 56.041667s, max shot 6.536s.",
+    "audio_review": "Encoded audio metrics -15.96 LUFS, -4.78 dBTP, LRA 1.50; Kokoro neural narration; examined segment and final ASR, final similarity 0.9830508474576272, correct counts, qualifiers and negation. Full decode clean. No perceptual listening or continuous playback claimed.",
+    "narrative_review": "Recognizable hermit crab and shell protection hook, clear laboratory choice assay, comparison among responders and explicit closing limitation; no claim of actual shell exchange or wild consequences.",
+    "final_editorial_review": {
+      "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "files": {
+        "media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+        "media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+      },
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "reviewer": "December 7 evening publisher independent export review (separate run from source editor)",
+      "reviewed_at": "2026-12-07T20:19:36.356Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+      "decision": "pass",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Recognizable crab and protective shell frame the question.",
+          "basis": "Opening and cover"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Exposure, equal-distance options, counts and limitations form a coherent answer.",
+          "basis": "All 13 shot midpoints and ASR"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Sequential vial outlines and equal-distance guides explain what is controlled.",
+          "basis": "Shots 5–6 and early samples"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "Fixed 16/24 and 8/25 counts show different first contacts.",
+          "basis": "Shots 7–9"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "First contact not shell adoption, limited tanks and conflicting findings retained.",
+          "basis": "Shots 10–13 and main article"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "Plastic-exposed responding crabs contacted preferred shell vial first less frequently in this experiment.",
+          "basis": "Closing and ASR"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "files": {
+        "media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+        "media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+      },
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "reviewer": "December 7 evening publisher independent export review (separate run from source editor)",
+      "reviewed_at": "2026-12-07T20:19:36.356Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+      "decision": "pass",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Real Toxic Tales mark visible.",
+          "basis": "Opening and cover"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Mark clear of scientific captions.",
+          "basis": "Shot samples"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "No disruptive overlay or collision.",
+          "basis": "Midpoints and boundaries"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Main captions and counts legible; secondary labels small.",
+          "basis": "Phone-size samples"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "Caveats explicit.",
+          "basis": "Final scenes and transcript"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Original conceptual diagrams distinguish experimental setup from photo.",
+          "basis": "Arena and archive"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Species photograph is marked reference, not footage.",
+          "basis": "Opening and closing, pinned CC BY 4.0 asset"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "files": {
+        "media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+        "media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+      },
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "reviewer": "December 7 evening publisher independent export review (separate run from source editor)",
+      "reviewed_at": "2026-12-07T20:19:36.356Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+      "decision": "pass",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "bc04a463f455a396b64bb07f9d5f7d7fa9a7abf1e5defb2d1ceee1340523bade",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "Inspected all 13 midpoints, 24 boundary samples, 26 early samples, opening and final frames and cover; exact MP4 full decode and ASR; no uninterrupted playback.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Titles and counts readable during highlighting.",
+          "basis": "Early samples and midpoints"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "Neutral fades avoid simultaneous conflicting counts.",
+          "basis": "24 boundary frames"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Vial outlines and equal-distance overlays explain controlled choice rather than decorative geometry.",
+          "basis": "Shots 5–6 early and midpoint frames"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Reference photo contained with recognizable organism.",
+          "basis": "Opening and closing frames"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "Counts unchanged, highlighting not measured trajectories.",
+          "basis": "Shots 7–9 and Table 1"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "Counts and negations match segment and final ASR and frame captions.",
+          "basis": "Encoded manifest and samples"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "ea9f34d57681075c940820701792d1e7c6d493ebdef9e520d246886b5b11c8cd",
+    "inspected_frame_paths": [
+      "qa/tt-015-contact.jpg",
+      "qa/tt-015-opening-0s.jpg",
+      "qa/tt-015-opening-1s.jpg",
+      "qa/tt-015-final-frame.jpg",
+      "media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+      "qa/tt-015-shot-01.jpg",
+      "qa/tt-015-review-shot-01-plus-018.jpg",
+      "qa/tt-015-review-shot-01-plus-070.jpg",
+      "qa/tt-015-boundary-01-before.jpg",
+      "qa/tt-015-boundary-01-after.jpg",
+      "qa/tt-015-shot-02.jpg",
+      "qa/tt-015-review-shot-02-plus-018.jpg",
+      "qa/tt-015-review-shot-02-plus-070.jpg",
+      "qa/tt-015-boundary-02-before.jpg",
+      "qa/tt-015-boundary-02-after.jpg",
+      "qa/tt-015-shot-03.jpg",
+      "qa/tt-015-review-shot-03-plus-018.jpg",
+      "qa/tt-015-review-shot-03-plus-070.jpg",
+      "qa/tt-015-boundary-03-before.jpg",
+      "qa/tt-015-boundary-03-after.jpg",
+      "qa/tt-015-shot-04.jpg",
+      "qa/tt-015-review-shot-04-plus-018.jpg",
+      "qa/tt-015-review-shot-04-plus-070.jpg",
+      "qa/tt-015-boundary-04-before.jpg",
+      "qa/tt-015-boundary-04-after.jpg",
+      "qa/tt-015-shot-05.jpg",
+      "qa/tt-015-review-shot-05-plus-018.jpg",
+      "qa/tt-015-review-shot-05-plus-070.jpg",
+      "qa/tt-015-boundary-05-before.jpg",
+      "qa/tt-015-boundary-05-after.jpg",
+      "qa/tt-015-shot-06.jpg",
+      "qa/tt-015-review-shot-06-plus-018.jpg",
+      "qa/tt-015-review-shot-06-plus-070.jpg",
+      "qa/tt-015-boundary-06-before.jpg",
+      "qa/tt-015-boundary-06-after.jpg",
+      "qa/tt-015-shot-07.jpg",
+      "qa/tt-015-review-shot-07-plus-018.jpg",
+      "qa/tt-015-review-shot-07-plus-070.jpg",
+      "qa/tt-015-boundary-07-before.jpg",
+      "qa/tt-015-boundary-07-after.jpg",
+      "qa/tt-015-shot-08.jpg",
+      "qa/tt-015-review-shot-08-plus-018.jpg",
+      "qa/tt-015-review-shot-08-plus-070.jpg",
+      "qa/tt-015-boundary-08-before.jpg",
+      "qa/tt-015-boundary-08-after.jpg",
+      "qa/tt-015-shot-09.jpg",
+      "qa/tt-015-review-shot-09-plus-018.jpg",
+      "qa/tt-015-review-shot-09-plus-070.jpg",
+      "qa/tt-015-boundary-09-before.jpg",
+      "qa/tt-015-boundary-09-after.jpg",
+      "qa/tt-015-shot-10.jpg",
+      "qa/tt-015-review-shot-10-plus-018.jpg",
+      "qa/tt-015-review-shot-10-plus-070.jpg",
+      "qa/tt-015-boundary-10-before.jpg",
+      "qa/tt-015-boundary-10-after.jpg",
+      "qa/tt-015-shot-11.jpg",
+      "qa/tt-015-review-shot-11-plus-018.jpg",
+      "qa/tt-015-review-shot-11-plus-070.jpg",
+      "qa/tt-015-boundary-11-before.jpg",
+      "qa/tt-015-boundary-11-after.jpg",
+      "qa/tt-015-shot-12.jpg",
+      "qa/tt-015-review-shot-12-plus-018.jpg",
+      "qa/tt-015-review-shot-12-plus-070.jpg",
+      "qa/tt-015-boundary-12-before.jpg",
+      "qa/tt-015-boundary-12-after.jpg",
+      "qa/tt-015-shot-13.jpg",
+      "qa/tt-015-review-shot-13-plus-018.jpg",
+      "qa/tt-015-review-shot-13-plus-070.jpg"
+    ],
+    "release_note": "Exact completed build/deploy/public verification run 47882983651; compact artifact 16089336483, Pages artifact 16087763259, public verification 16089760636. Public source page SHA ceb4d9749e76487224273729f6968cf0d6cda340eb6866a6bd12ba12e6c41a85 matched extracted page. Independent review passes; post-release deployment and live queue verification required before provider submission."
   }
 }

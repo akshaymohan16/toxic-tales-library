@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T20:18:22.382Z",
-      "phase": "exact_export_release",
+      "phase": "exact_release_committed_pending_deployment",
       "status": "active",
       "claimed_at": "2026-12-07T20:18:22.382Z",
       "expires_at": "2026-12-07T22:18:22.382Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Complete reviewed exact-byte release and verify deployed queue before submissions.",
+      "next_action": "Verify post-release archive build and public media, then recheck full calendar, claim each destination and persist intent before submission.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1132,13 +1132,13 @@
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "in_progress",
+        "status": "completed_success",
         "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
         "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
         "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
         "run_id": 47882983651,
         "job_id": 146852408587,
-        "conclusion": null,
+        "conclusion": "success",
         "actual_jobs": [
           {
             "job_id": 146852408587,
@@ -1147,8 +1147,13 @@
             "conclusion": null
           }
         ],
-        "observed_at": "2026-12-07T17:49:56.032Z",
-        "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved."
+        "observed_at": "2026-12-07T20:19:36.356Z",
+        "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved.",
+        "review_artifact_id": 16089336483,
+        "pages_artifact_id": 16087763259,
+        "public_verification_artifact_id": 16089760636,
+        "review_decision": "pass",
+        "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab"
       },
       "prior_owner": "publisher:2026-12-07T17:39:50Z",
       "prior_failed_render": {
@@ -1372,7 +1377,8 @@
         "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
         "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
         "reviewed_at": "2026-12-07T17:49:56.032Z"
-      }
+      },
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
