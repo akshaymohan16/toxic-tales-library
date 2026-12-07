@@ -994,9 +994,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-07T12:19:18.930Z",
+  "updated_at": "2026-12-07T12:22:56.300Z",
   "last_provider_reconciled_at": "2026-12-07T12:19:18.930Z",
-  "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+  "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1241,21 +1241,33 @@
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-015",
-    "status": "in_progress",
-    "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+    "status": "completed_failure",
+    "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
     "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-    "observed_at": "2026-12-07T12:19:18.930Z",
-    "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
-    "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
-    "run_id": 47818485216,
-    "job_id": 146626618302,
-    "conclusion": null,
+    "observed_at": "2026-12-07T12:22:56.300Z",
+    "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
+    "source_commit": "5fd89d4ba864faffd0f50dd1952c0a61e2cc347a",
+    "run_id": 47819165815,
+    "job_id": 146628992727,
+    "conclusion": "failure",
     "actual_jobs": [
       {
-        "id": 146626618302,
+        "id": 146628992727,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 146629676404,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 146629677360,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "skipped"
       }
     ]
   },

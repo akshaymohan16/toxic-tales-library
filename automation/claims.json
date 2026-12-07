@@ -1051,8 +1051,8 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T12:14:04Z",
-      "phase": "narration_repaired_build_requested",
-      "status": "active",
+      "phase": "exact_narration_repair_handoff",
+      "status": "released",
       "claimed_at": "2026-12-07T12:20:19.659Z",
       "expires_at": "2026-12-07T13:14:04Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1060,13 +1060,13 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes.",
+      "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
         "doi": "10.3390/ani13061055"
       },
-      "released_at": "2026-12-07T12:19:18.930Z",
+      "released_at": "2026-12-07T12:22:56.300Z",
       "pending_paper_retrieval": {
         "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
         "request_path": "automation/paper-retrieval-request.json",
@@ -1095,7 +1095,7 @@
         "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
         "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
       },
-      "release_reason": "No provider intent or writes; next run may acquire after fresh live reconciliation.",
+      "release_reason": "No provider intent or writes; exact source run persisted for next fresh live reconciliation.",
       "episode_id": "TT-015",
       "doi": "10.3390/ani13061055",
       "preproduction_note": "automation/qa/tt-015-preproduction.md",
@@ -1132,11 +1132,35 @@
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "awaiting_new_run_id",
+        "status": "completed_failure",
         "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
         "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-        "observed_at": "2026-12-07T12:20:58.459Z",
-        "next_action": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes."
+        "observed_at": "2026-12-07T12:22:56.300Z",
+        "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
+        "source_commit": "5fd89d4ba864faffd0f50dd1952c0a61e2cc347a",
+        "run_id": 47819165815,
+        "job_id": 146628992727,
+        "conclusion": "failure",
+        "actual_jobs": [
+          {
+            "id": 146628992727,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "id": 146629676404,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "id": 146629677360,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "skipped"
+          }
+        ]
       },
       "prior_owner": "publisher:2026-12-07T09:12:14.778Z",
       "prior_failed_render": {
@@ -1188,12 +1212,31 @@
           {
             "id": 146626618302,
             "name": "build",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "id": 146628072909,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "id": 146628073896,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "skipped"
           }
         ],
         "failure_step": "Build reviewed stories and media",
-        "failure_cause": "Exact segment 6 ASR recognized 16 and 24 as digit tokens and touch rather than touched; source words sixteen and twenty-four caused per-segment token similarity below 0.86. Gate retained."
+        "failure_cause": "Exact segment 6 ASR recognized 16 and 24 as digit tokens and touch rather than touched; source words sixteen and twenty-four caused per-segment token similarity below 0.86. Gate retained.",
+        "same_source_archive_run": {
+          "run_id": 47818874968,
+          "job_id": 146628075156,
+          "status": "completed_failure",
+          "conclusion": "failure",
+          "cause": "Same segment 6 ASR mismatch; automatically triggered by ledger reconciliation before narration repair."
+        }
       }
     }
   },
