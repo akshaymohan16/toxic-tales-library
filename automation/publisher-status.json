@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-07",
-  "updated_at": "2026-12-07T06:15:55.270Z",
+  "updated_at": "2026-12-07T06:16:51.993Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -129,7 +129,7 @@
     "448936130",
     "448936643"
   ],
-  "last_successful_deployment_run": 47696568549,
+  "last_successful_deployment_run": 47762108495,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
@@ -159,17 +159,17 @@
     "public_youtube_verification_conclusion": "success",
     "latest_archive_confirmed_social_links": 10,
     "public_files_verified": 75,
-    "last_public_media_verification_checked_at": "2026-12-06T20:18:24.882726+00:00",
-    "last_successful_deployment_run": 47696568549,
+    "last_public_media_verification_checked_at": "2026-12-07T06:15:27.989193+00:00",
+    "last_successful_deployment_run": 47762108495,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "Post-reconciliation watchdog 47762108456 and retrieval-request watchdog 47762266444 passed 121 tests, policy, readiness and TT-009 public check; archive 47762108495 final public-media verification in progress.",
+    "latest_new_workflow_result": "Post-heartbeat and retrieval handoff watchdogs passed; archive 47762108495 verified all 75 public files.",
     "youtube_public_verification_run": 47696568589,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Actual completed watchdog 47696568589 public title/channel probe passed; thumbnail ERROR preserved.",
     "latest_watchdog_reason": "Actual latest scheduled audit job passed 121 tests, policy enforcement, zero readiness errors and independent TT-009 public probe.",
     "latest_public_verification_status": "completed_success",
-    "last_verified_archive_build_run": 47696568549,
+    "last_verified_archive_build_run": 47762108495,
     "last_verified_archive_build_conclusion": "success",
     "upcoming_week_receipts": 4,
     "upcoming_week_expected": 4,
@@ -238,35 +238,36 @@
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
-      "run_id": 47696568549,
-      "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
+      "run_id": 47762108495,
+      "source_commit": "55f225e058dead4ccf2c1c7ea75c2ab0d28c54fd",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 146230783028,
+          "job_id": 146438748021,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231285208,
+          "job_id": 146439213628,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231411691,
+          "job_id": 146439346916,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146231411691,
+      "verification_job": 146439346916,
       "public_files_verified": 75,
-      "verified_at": "2026-12-06T20:18:24.882726+00:00",
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "next_action": "Archive verified; no further publication update needed."
+      "report_artifact_id": 16034990931,
+      "verified_at": "2026-12-07T06:15:27.989193+00:00",
+      "observed_at": "2026-12-07T06:16:51.993Z",
+      "next_action": "Archive exact public verification complete."
     },
     "tt010_public_youtube_verification_run": 46615209189,
     "tt010_public_youtube_verification_job": 142530388641,
@@ -294,8 +295,8 @@
     "pending_archive_verification": {
       "run_id": 47762108495,
       "source_commit": "55f225e058dead4ccf2c1c7ea75c2ab0d28c54fd",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed_success",
+      "conclusion": "success",
       "actual_jobs": [
         {
           "job_id": 146438748021,
@@ -312,11 +313,16 @@
         {
           "job_id": 146439346916,
           "name": "verify-public-media",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "next_action": "Inspect final public-media verification job and log before declaring current deployment verified."
+      "verification_job": 146439346916,
+      "public_files_verified": 75,
+      "report_artifact_id": 16034990931,
+      "verified_at": "2026-12-07T06:15:27.989193+00:00",
+      "observed_at": "2026-12-07T06:16:51.993Z",
+      "next_action": "Archive exact public verification complete."
     },
     "tt012_public_youtube_verification_run": 47304572923,
     "tt012_public_youtube_verification_job": 144944207074,
@@ -344,8 +350,8 @@
       "archive": {
         "run_id": 47762108495,
         "source_commit": "55f225e058dead4ccf2c1c7ea75c2ab0d28c54fd",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed_success",
+        "conclusion": "success",
         "actual_jobs": [
           {
             "job_id": 146438748021,
@@ -362,13 +368,28 @@
           {
             "job_id": 146439346916,
             "name": "verify-public-media",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "next_action": "Inspect final public-media verification job and log before declaring current deployment verified."
+        "verification_job": 146439346916,
+        "public_files_verified": 75,
+        "report_artifact_id": 16034990931,
+        "verified_at": "2026-12-07T06:15:27.989193+00:00",
+        "observed_at": "2026-12-07T06:16:51.993Z",
+        "next_action": "Archive exact public verification complete."
       },
-      "observed_at": "2026-12-07T06:15:55.270Z"
+      "observed_at": "2026-12-07T06:15:55.270Z",
+      "handoff_readiness": {
+        "run_id": 47762418415,
+        "job_id": 146439744433,
+        "conclusion": "success",
+        "tests_passed": 121,
+        "policy_enforcer": "pass",
+        "readiness_errors": 0,
+        "public_tt009_probe": "pass",
+        "observed_at": "2026-12-07T06:16:51.993Z"
+      }
     }
   },
   "current_one_off": {
@@ -1788,35 +1809,36 @@
     "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 47696568549,
-    "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
+    "run_id": 47762108495,
+    "source_commit": "55f225e058dead4ccf2c1c7ea75c2ab0d28c54fd",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 146230783028,
+        "job_id": 146438748021,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 146231285208,
+        "job_id": 146439213628,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 146231411691,
+        "job_id": 146439346916,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 146231411691,
+    "verification_job": 146439346916,
     "public_files_verified": 75,
-    "verified_at": "2026-12-06T20:18:24.882726+00:00",
-    "observed_at": "2026-12-07T06:13:30.312Z",
-    "next_action": "Archive verified; no further publication update needed."
+    "report_artifact_id": 16034990931,
+    "verified_at": "2026-12-07T06:15:27.989193+00:00",
+    "observed_at": "2026-12-07T06:16:51.993Z",
+    "next_action": "Archive exact public verification complete."
   },
   "ledger_reconciliation": {
     "checked_at": "2026-12-07T06:13:30.312Z",
