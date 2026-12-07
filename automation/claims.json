@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T12:14:04Z",
-      "phase": "repair_narration_asr",
+      "phase": "narration_repaired_build_requested",
       "status": "active",
       "claimed_at": "2026-12-07T12:20:19.659Z",
       "expires_at": "2026-12-07T13:14:04Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Repair observed per-segment numerical token mismatch without changing counts or weakening ASR gate.",
+      "next_action": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1128,27 +1128,15 @@
       "episode_file": "episodes/tt-015.json",
       "asset_pin_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
       "render_entrypoint": "scripts/build_crab.py",
-      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+      "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "in_progress",
-        "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+        "status": "awaiting_new_run_id",
+        "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
         "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-        "observed_at": "2026-12-07T12:19:18.930Z",
-        "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
-        "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
-        "run_id": 47818485216,
-        "job_id": 146626618302,
-        "conclusion": null,
-        "actual_jobs": [
-          {
-            "id": 146626618302,
-            "name": "build",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ]
+        "observed_at": "2026-12-07T12:20:58.459Z",
+        "next_action": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes."
       },
       "prior_owner": "publisher:2026-12-07T09:12:14.778Z",
       "prior_failed_render": {
@@ -1184,6 +1172,28 @@
         "conclusion": "failure",
         "failure_step": "Build reviewed stories and media",
         "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+      },
+      "prior_asr_failure": {
+        "episode_id": "TT-015",
+        "status": "completed_failure",
+        "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+        "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+        "observed_at": "2026-12-07T12:20:58.459Z",
+        "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+        "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+        "run_id": 47818485216,
+        "job_id": 146626618302,
+        "conclusion": "failure",
+        "actual_jobs": [
+          {
+            "id": 146626618302,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Exact segment 6 ASR recognized 16 and 24 as digit tokens and touch rather than touched; source words sixteen and twenty-four caused per-segment token similarity below 0.86. Gate retained."
       }
     }
   },

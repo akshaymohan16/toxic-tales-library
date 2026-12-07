@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-07",
-  "updated_at": "2026-12-07T12:19:18.930Z",
+  "updated_at": "2026-12-07T12:20:58.459Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "current_week_ready_tt015_repair_render_in_progress",
+  "decision": "current_week_ready_tt015_numerical_script_repaired",
   "quota": {
     "month": "2026-12",
     "observed_used": 4,
@@ -119,7 +119,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+  "automatic_next_step": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes.",
   "notification_delivery": "No new publication or creation identities; all four December published destinations already reported.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 17,
@@ -136,7 +136,7 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 47818485144,
+    "latest_watchdog_run": 47818874862,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 47818485216,
     "latest_build_verified_steps": [
@@ -149,9 +149,9 @@
     "latest_paper_retrieval_run": 47762266438,
     "latest_paper_retrieval_conclusion": "success",
     "fresh_live_metricool_reconciliation_at": "2026-12-07T12:19:18.930Z",
-    "latest_build_conclusion": null,
+    "latest_build_conclusion": "failure",
     "latest_build_failure_step": "Build reviewed stories and media",
-    "latest_build_failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two.",
+    "latest_build_failure_cause": "Exact segment 6 ASR recognized 16 and 24 as digit tokens and touch rather than touched; source words sixteen and twenty-four caused per-segment token similarity below 0.86. Gate retained.",
     "claim_ownership_verified": true,
     "latest_verified_build_run": 46505952881,
     "latest_verified_build_conclusion": "success",
@@ -1746,8 +1746,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-07T12:19:18.930Z",
-  "last_checked_at": "2026-12-07T12:19:18.930Z",
+  "last_run_at": "2026-12-07T12:20:58.459Z",
+  "last_checked_at": "2026-12-07T12:20:58.459Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -2470,8 +2470,8 @@
     "complete": false,
     "remaining_missing_destinations": 4,
     "earliest_missing_slot": "2026-12-15T10:00:00+01:00",
-    "checked_at": "2026-12-07T12:19:18.930Z",
-    "status": "TT-015 structured evidence repaired; exact new build requested, not released. December 15 and 18 remain unreserved.",
+    "checked_at": "2026-12-07T12:20:58.459Z",
+    "status": "TT-015 exact ASR token mismatch repaired in narration and captions; no release or reservations",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
     "working_candidate": {
@@ -2532,26 +2532,14 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+    "next_action": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes.",
     "pending_build": {
       "episode_id": "TT-015",
-      "status": "in_progress",
-      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+      "status": "awaiting_new_run_id",
+      "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-      "observed_at": "2026-12-07T12:19:18.930Z",
-      "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
-      "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
-      "run_id": 47818485216,
-      "job_id": 146626618302,
-      "conclusion": null,
-      "actual_jobs": [
-        {
-          "id": 146626618302,
-          "name": "build",
-          "status": "in_progress",
-          "conclusion": null
-        }
-      ]
+      "observed_at": "2026-12-07T12:20:58.459Z",
+      "next_action": "Inspect new repaired narration build (exact source commit); no release until full independent exact export review passes."
     },
     "prior_failed_render": {
       "episode_id": "TT-015",
@@ -2586,6 +2574,28 @@
       "conclusion": "failure",
       "failure_step": "Build reviewed stories and media",
       "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+    },
+    "prior_asr_failure": {
+      "episode_id": "TT-015",
+      "status": "completed_failure",
+      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "observed_at": "2026-12-07T12:20:58.459Z",
+      "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+      "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+      "run_id": 47818485216,
+      "job_id": 146626618302,
+      "conclusion": "failure",
+      "actual_jobs": [
+        {
+          "id": 146626618302,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Exact segment 6 ASR recognized 16 and 24 as digit tokens and touch rather than touched; source words sixteen and twenty-four caused per-segment token similarity below 0.86. Gate retained."
     }
   }
 }
