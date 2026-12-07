@@ -1050,13 +1050,13 @@
       "next_action": "Preserve original receipt; verify PUBLISHED and live URL after due time."
     },
     "production:2026-12-15": {
-      "owner_run_id": "publisher:2026-12-07T06:14:10.652Z",
-      "phase": "official_retrieval_in_progress_handoff",
-      "status": "released",
-      "claimed_at": "2026-12-07T06:14:10.652Z",
-      "expires_at": "2026-12-07T06:39:10.652Z",
+      "owner_run_id": "publisher:2026-12-07T09:12:14.778Z",
+      "phase": "resumed_completed_paper_retrieval",
+      "status": "active",
+      "claimed_at": "2026-12-07T09:12:14.778Z",
+      "expires_at": "2026-12-07T09:37:14.778Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-07T06:13:30.312Z",
+      "reconciled_calendar_at": "2026-12-07T09:12:14.778Z",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
@@ -1074,8 +1074,8 @@
         "source_commit": "a7284db994c022b0fca3dffe53d795ecf111d67d",
         "run_id": 47762266438,
         "job_id": 146439317099,
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed_success",
+        "conclusion": "success",
         "actual_jobs": [
           {
             "job_id": 146439262154,
@@ -1086,12 +1086,14 @@
           {
             "job_id": 146439317099,
             "name": "retrieve",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "observed_at": "2026-12-07T06:15:55.270Z",
-        "next_action": "Resume exact run 47762266438 and inspect actual retrieval conclusion and matching request SHA report. Read complete cached article(s), essential supplements, correction checks and separate asset licences; only then select and implement December 15 episode. December 18 remains unreserved. No release or provider writes."
+        "observed_at": "2026-12-07T09:12:14.778Z",
+        "next_action": "Resume exact run 47762266438 and inspect actual retrieval conclusion and matching request SHA report. Read complete cached article(s), essential supplements, correction checks and separate asset licences; only then select and implement December 15 episode. December 18 remains unreserved. No release or provider writes.",
+        "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
+        "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
       },
       "release_reason": "Cloud retrieval in progress; subsequent publisher must reconcile and acquire fresh claim before resuming exact request. No provider intent or write."
     }
