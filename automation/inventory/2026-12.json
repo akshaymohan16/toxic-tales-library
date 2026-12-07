@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-07T15:55:57.128Z",
+  "observed_at": "2026-12-07T17:49:56.032Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -28,8 +28,8 @@
     "observed_used": 4,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-07T15:55:57.128Z",
-    "observed_at": "2026-12-07T15:55:57.128Z",
+    "calendar_checked_at": "2026-12-07T17:49:56.032Z",
+    "observed_at": "2026-12-07T17:49:56.032Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -50,7 +50,7 @@
     "observation_detail": "4 PUBLISHED, 4 verified existing reservations, 10 additional regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-07T15:55:57.128Z",
+    "checked_at": "2026-12-07T17:49:56.032Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -70,16 +70,16 @@
       "provider_status": "ERROR",
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
-      "public_title_channel_independently_rechecked_this_run": false,
-      "independent_public_verification_job": 146230783097,
-      "independent_public_verification_basis": "Actual completed watchdog 47696568589 public title/channel probe passed; thumbnail ERROR preserved.",
+      "public_title_channel_independently_rechecked_this_run": true,
+      "independent_public_verification_job": 146771746432,
+      "independent_public_verification_basis": "Actual watchdog 47860153409 log reports independent public YouTube Short verification; Metricool ERROR unchanged.",
       "retry_allowed": false,
-      "independent_verification_run": 47696568589,
-      "independent_verification_job": 146230783097,
-      "independent_verification_at": "2026-12-06T20:16:18.4271743Z",
-      "independent_public_verification_run": 47696568589,
-      "current_public_check_note": "Existing independent public title/channel probe preserved; fresh provider ERROR status and exact URL matched; no new publication.",
-      "independent_public_verification_at": "2026-12-06T20:16:18.4271743Z"
+      "independent_verification_run": 47860153409,
+      "independent_verification_job": 146771746432,
+      "independent_verification_at": "2026-12-07T15:56:23.0221165Z",
+      "independent_public_verification_run": 47860153409,
+      "current_public_check_note": "Actual watchdog log independently verified public Short; provider ERROR preserved.",
+      "independent_public_verification_at": "2026-12-07T15:56:23.0221165Z"
     },
     "weekly_slots": [
       {
@@ -130,45 +130,46 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47819871041,
-      "job_id": 146631321134,
+      "run_id": 47860153409,
+      "job_id": 146771746432,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T15:55:57.128Z"
+      "observed_at": "2026-12-07T17:49:56.032Z"
     },
     "latest_archive_workflow": {
-      "run_id": 47819727998,
-      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
+      "run_id": 47859863969,
+      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "id": 146630831239,
+          "id": 146770739009,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 146632959622,
+          "id": 146772519978,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 146633278632,
+          "id": 146774676187,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146633278632,
+      "verification_job": 146774676187,
       "public_files_verified": 79,
-      "verified_at": "2026-12-07T12:28:54Z",
-      "observed_at": "2026-12-07T15:55:57.128Z",
-      "next_action": "Deployment passed; TT-015 candidate held by independent duration review, not approved for scheduling."
+      "report_artifact_id": 16079081390,
+      "verified_at": "2026-12-07T16:01:04.741722+00:00",
+      "observed_at": "2026-12-07T17:49:56.032Z",
+      "next_action": "Exact archive public verification passed; TT-015 export independently held for meaningful motion."
     },
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
@@ -918,35 +919,28 @@
       "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; no independent anonymous playback claimed.",
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID in public channel page verified by GitHub Actions 47304572923. yt-dlp returned video unavailable; oEmbed verification passed; no playback claimed."
     },
-    "legacy_metadata_snapshot_missing": [
-      "TT-002-REEL",
-      "TT-002-CAROUSEL",
-      "TT-003-REEL",
-      "TT-004-REEL",
-      "TT-005-REEL",
-      "TT-005-CAROUSEL"
-    ],
+    "legacy_metadata_snapshot_missing": 6,
     "next_calendar_week_missing_destinations": 4,
     "next_calendar_week_start": "2026-12-14",
     "tt015_render_attempt": {
       "episode_id": "TT-015",
       "status": "in_progress",
-      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
       "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-      "run_id": 47859863969,
-      "job_id": 146770739009,
+      "run_id": 47882983651,
+      "job_id": 146852408587,
       "conclusion": null,
       "actual_jobs": [
         {
-          "job_id": 146770739009,
+          "job_id": 146852408587,
           "name": "build",
           "status": "in_progress",
           "conclusion": null
         }
       ],
-      "observed_at": "2026-12-07T15:55:57.128Z",
-      "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved."
+      "observed_at": "2026-12-07T17:49:56.032Z",
+      "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved."
     },
     "tt015_prior_render_failure": {
       "episode_id": "TT-015",
@@ -1052,14 +1046,58 @@
       ]
     },
     "latest_tt009_public_probe": {
-      "run_id": 47819871041,
-      "job_id": 146631321134,
+      "run_id": 47860153409,
+      "job_id": 146771746432,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T15:55:57.128Z"
+      "observed_at": "2026-12-07T17:49:56.032Z"
+    },
+    "tt015_prior_motion_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47859863969,
+      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "actual_jobs": [
+        {
+          "job_id": 146770739009,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146772519978,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146774676187,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16077883261,
+      "pages_artifact_id": 16077609834,
+      "live_verification_artifact_id": 16079081390,
+      "site_manifest_artifact_id": 16077437681,
+      "review_index_sha256": "d2400a940ce63572bdb9456f098e6106a431cbb04a5622b720a8cc74f2fbadfd",
+      "manifest_sha256": "3f35d46e892219c55fc39cbae7621f99cfcdac675ab4238e753e5d7c1e7aae06",
+      "fingerprint": "89a9c17908c33a2a7960d020139cd88bbbcd76bdc1112e50840db9371f1b8f72",
+      "video_sha256": "0e3c26b0d3d4e458a104ccdd60503afa1e9ce83db719f7d5906e2d27a330af81",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 56.041667,
+      "max_shot_seconds": 6.536,
+      "package_members_verified": 69,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.98305,
+      "review_decision": "hold",
+      "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
+      "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
+      "reviewed_at": "2026-12-07T17:49:56.032Z"
     }
   },
   "pending_build": {
@@ -1074,9 +1112,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-07T15:55:57.128Z",
-  "last_provider_reconciled_at": "2026-12-07T15:55:57.128Z",
-  "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved.",
+  "updated_at": "2026-12-07T17:49:56.032Z",
+  "last_provider_reconciled_at": "2026-12-07T17:49:56.032Z",
+  "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1277,8 +1315,8 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-07T15:55:57.128Z",
-    "calendar_checked_at": "2026-12-07T15:55:57.128Z",
+    "checked_at": "2026-12-07T17:49:56.032Z",
+    "calendar_checked_at": "2026-12-07T17:49:56.032Z",
     "status": "READY: four exact provider reservations verified",
     "provider_receipts": [
       {
@@ -1321,44 +1359,88 @@
     "forward_buffer_pending_build": {
       "episode_id": "TT-015",
       "status": "in_progress",
-      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
       "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-      "run_id": 47859863969,
-      "job_id": 146770739009,
+      "run_id": 47882983651,
+      "job_id": 146852408587,
       "conclusion": null,
       "actual_jobs": [
         {
-          "job_id": 146770739009,
+          "job_id": 146852408587,
           "name": "build",
           "status": "in_progress",
           "conclusion": null
         }
       ],
-      "observed_at": "2026-12-07T15:55:57.128Z",
-      "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved."
+      "observed_at": "2026-12-07T17:49:56.032Z",
+      "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved."
     },
-    "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved."
+    "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved.",
+    "prior_motion_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47859863969,
+      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "actual_jobs": [
+        {
+          "job_id": 146770739009,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146772519978,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146774676187,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16077883261,
+      "pages_artifact_id": 16077609834,
+      "live_verification_artifact_id": 16079081390,
+      "site_manifest_artifact_id": 16077437681,
+      "review_index_sha256": "d2400a940ce63572bdb9456f098e6106a431cbb04a5622b720a8cc74f2fbadfd",
+      "manifest_sha256": "3f35d46e892219c55fc39cbae7621f99cfcdac675ab4238e753e5d7c1e7aae06",
+      "fingerprint": "89a9c17908c33a2a7960d020139cd88bbbcd76bdc1112e50840db9371f1b8f72",
+      "video_sha256": "0e3c26b0d3d4e458a104ccdd60503afa1e9ce83db719f7d5906e2d27a330af81",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 56.041667,
+      "max_shot_seconds": 6.536,
+      "package_members_verified": 69,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.98305,
+      "review_decision": "hold",
+      "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
+      "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
+      "reviewed_at": "2026-12-07T17:49:56.032Z"
+    }
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-015",
     "status": "in_progress",
-    "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+    "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
     "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
     "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-    "run_id": 47859863969,
-    "job_id": 146770739009,
+    "run_id": 47882983651,
+    "job_id": 146852408587,
     "conclusion": null,
     "actual_jobs": [
       {
-        "job_id": 146770739009,
+        "job_id": 146852408587,
         "name": "build",
         "status": "in_progress",
         "conclusion": null
       }
     ],
-    "observed_at": "2026-12-07T15:55:57.128Z",
-    "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved."
+    "observed_at": "2026-12-07T17:49:56.032Z",
+    "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved."
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
@@ -1420,46 +1502,57 @@
     "TT-012-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "readiness": {
-      "run_id": 47819871041,
-      "job_id": 146631321134,
-      "conclusion": "success",
-      "tests_passed": 121,
-      "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T15:55:57.128Z"
-    },
-    "archive": {
-      "run_id": 47819727998,
-      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "id": 146630831239,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 146632959622,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 146633278632,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 146633278632,
-      "public_files_verified": 79,
-      "verified_at": "2026-12-07T12:28:54Z",
-      "observed_at": "2026-12-07T15:55:57.128Z",
-      "next_action": "Deployment passed; TT-015 candidate held by independent duration review, not approved for scheduling."
-    }
+    "run_id": 47860153409,
+    "job_id": 146771746432,
+    "conclusion": "success",
+    "tests_passed": 121,
+    "policy_enforcer": "pass",
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-07T17:49:56.032Z"
+  },
+  "tt015_prior_motion_export_review": {
+    "episode_id": "TT-015",
+    "status": "completed_success_export_review_failed",
+    "run_id": 47859863969,
+    "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+    "actual_jobs": [
+      {
+        "job_id": 146770739009,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 146772519978,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 146774676187,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "review_artifact_id": 16077883261,
+    "pages_artifact_id": 16077609834,
+    "live_verification_artifact_id": 16079081390,
+    "site_manifest_artifact_id": 16077437681,
+    "review_index_sha256": "d2400a940ce63572bdb9456f098e6106a431cbb04a5622b720a8cc74f2fbadfd",
+    "manifest_sha256": "3f35d46e892219c55fc39cbae7621f99cfcdac675ab4238e753e5d7c1e7aae06",
+    "fingerprint": "89a9c17908c33a2a7960d020139cd88bbbcd76bdc1112e50840db9371f1b8f72",
+    "video_sha256": "0e3c26b0d3d4e458a104ccdd60503afa1e9ce83db719f7d5906e2d27a330af81",
+    "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+    "duration_seconds": 56.041667,
+    "max_shot_seconds": 6.536,
+    "package_members_verified": 69,
+    "technical_decode": "pass",
+    "final_asr_similarity": 0.98305,
+    "review_decision": "hold",
+    "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
+    "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
+    "reviewed_at": "2026-12-07T17:49:56.032Z"
   }
 }
