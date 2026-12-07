@@ -1051,8 +1051,8 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T09:12:14.778Z",
-      "phase": "resumed_completed_paper_retrieval",
-      "status": "active",
+      "phase": "paper_reviewed_asset_pin_requested",
+      "status": "released",
       "claimed_at": "2026-12-07T09:12:14.778Z",
       "expires_at": "2026-12-07T09:37:14.778Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1060,13 +1060,13 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Resume exact run 47762266438 and inspect actual retrieval conclusion and matching request SHA report. Read complete cached article(s), essential supplements, correction checks and separate asset licences; only then select and implement December 15 episode. December 18 remains unreserved. No release or provider writes.",
+      "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
         "doi": "10.3390/ani13061055"
       },
-      "released_at": "2026-12-07T06:15:55.270Z",
+      "released_at": "2026-12-07T09:14:38.785Z",
       "pending_paper_retrieval": {
         "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
         "request_path": "automation/paper-retrieval-request.json",
@@ -1091,11 +1091,21 @@
           }
         ],
         "observed_at": "2026-12-07T09:12:14.778Z",
-        "next_action": "Resume exact run 47762266438 and inspect actual retrieval conclusion and matching request SHA report. Read complete cached article(s), essential supplements, correction checks and separate asset licences; only then select and implement December 15 episode. December 18 remains unreserved. No release or provider writes.",
+        "next_action": "Completed; exact request/text/XML hashes independently matched and focal main text reviewed.",
         "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
         "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
       },
-      "release_reason": "Cloud retrieval in progress; subsequent publisher must reconcile and acquire fresh claim before resuming exact request. No provider intent or write."
+      "release_reason": "Asset hash cloud dependency; resume matching run after fresh live reconciliation.",
+      "episode_id": "TT-015",
+      "doi": "10.3390/ani13061055",
+      "preproduction_note": "automation/qa/tt-015-preproduction.md",
+      "pending_reference_pin": {
+        "status": "request_committed_pending_run_lookup",
+        "request_path": "automation/qa/tt-015-asset-request.json",
+        "workflow": ".github/workflows/tt015-reference-pin.yml",
+        "requested_at": "2026-12-07T09:14:38.785Z",
+        "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."

@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-07T06:13:30.312Z",
+  "observed_at": "2026-12-07T09:14:38.785Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -28,8 +28,8 @@
     "observed_used": 4,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-07T06:13:30.312Z",
-    "observed_at": "2026-12-07T06:13:30.312Z",
+    "calendar_checked_at": "2026-12-07T09:14:38.785Z",
+    "observed_at": "2026-12-07T09:14:38.785Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -50,7 +50,7 @@
     "observation_detail": "4 PUBLISHED, 4 verified existing reservations, 10 additional regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-07T06:13:30.312Z",
+    "checked_at": "2026-12-07T09:14:38.785Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -130,14 +130,14 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47696568589,
-      "job_id": 146230783097,
+      "run_id": 47762537607,
+      "job_id": 146440139360,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "public_tt009_probe": "pass"
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-07T09:14:38.785Z"
     },
     "latest_archive_workflow": {
       "run_id": 47696568549,
@@ -173,7 +173,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 8,
-    "source": "Complete November and December live calendars: 24 matching identities, dates, status, saved media and available metadata; 6 legacy entries lack full metadata snapshots.",
+    "source": "Complete November and December live calendars; all 24 entries match ledger IDs, dates, status, saved media and available metadata; 6 legacy entries lack historical metadata snapshots.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -941,9 +941,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-07T06:13:30.312Z",
-  "last_provider_reconciled_at": "2026-12-07T06:13:30.312Z",
-  "next_action": "December 8/11 four exact reservations confirmed. December 15/18 remain unreserved; begin next-week candidate screening and retrieval under production claim. No provider writes until all quality gates pass.",
+  "updated_at": "2026-12-07T09:14:38.785Z",
+  "last_provider_reconciled_at": "2026-12-07T09:14:38.785Z",
+  "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",

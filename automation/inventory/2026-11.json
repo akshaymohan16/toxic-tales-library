@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-07T06:13:30.312Z",
+  "observed_at": "2026-12-07T09:14:38.785Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -65,14 +65,14 @@
   "new_scheduling_conditions": "Further work remains subject to per-slot CAS claim, full-month quota and exact release/rights/byte/readback checks",
   "provider_confirmed_publications": 13,
   "known_usage_lower_bound": 13,
-  "last_calendar_readback": "2026-12-07T06:13:30.312Z",
+  "last_calendar_readback": "2026-12-07T09:14:38.785Z",
   "pending_release_ids": [],
   "quota_refresh_blocked_since": null,
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-07T06:13:30.312Z",
-    "calendar_checked_at": "2026-12-07T06:13:30.312Z",
+    "observed_at": "2026-12-07T09:14:38.785Z",
+    "calendar_checked_at": "2026-12-07T09:14:38.785Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -129,7 +129,7 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-07T06:13:30.312Z",
+    "checked_at": "2026-12-07T09:14:38.785Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -209,14 +209,14 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47696568589,
-      "job_id": 146230783097,
+      "run_id": 47762537607,
+      "job_id": 146440139360,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "public_tt009_probe": "pass"
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-07T09:14:38.785Z"
     },
     "latest_archive_workflow": {
       "run_id": 47696568549,
@@ -252,7 +252,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 8,
-    "source": "Complete November and December live calendars: 24 matching identities, dates, status, saved media and available metadata; 6 legacy entries lack full metadata snapshots.",
+    "source": "Complete November and December live calendars; all 24 entries match ledger IDs, dates, status, saved media and available metadata; 6 legacy entries lack historical metadata snapshots.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -1039,8 +1039,8 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-12-07T06:13:30.312Z",
-  "last_provider_reconciled_at": "2026-12-07T06:13:30.312Z",
+  "updated_at": "2026-12-07T09:14:38.785Z",
+  "last_provider_reconciled_at": "2026-12-07T09:14:38.785Z",
   "latest_post_reconciliation_verification": {
     "readiness": {
       "run_id": 47696568589,
