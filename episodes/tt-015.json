@@ -186,6 +186,13 @@
             "title": "Two equally distant vials",
             "kicker": "CONCEPTUAL TEST ARENA",
             "start": 0,
+            "end": 0.5
+          },
+          {
+            "kind": "cr_choice",
+            "title": "Equal distance to either vial",
+            "kicker": "CONCEPTUAL TEST ARENA",
+            "start": 0.5,
             "end": 1
           }
         ],
@@ -287,10 +294,17 @@
         ],
         "shots": [
           {
-            "kind": "closing",
-            "title": "A question still open",
-            "kicker": "SPECIES REFERENCE PHOTO",
+            "kind": "cr_scope",
+            "title": "First contact changed",
+            "kicker": "LABORATORY TEST ONLY",
             "start": 0,
+            "end": 0.5
+          },
+          {
+            "kind": "closing",
+            "title": "What remains unknown",
+            "kicker": "SPECIES REFERENCE PHOTO",
+            "start": 0.5,
             "end": 1,
             "asset": "crab_reference"
           }
@@ -377,7 +391,7 @@
       {
         "segment": 5,
         "visual": "cr_choice",
-        "purpose": "Show equal 10 cm paths and relative shell weights; explain why either vial requires comparable travel.",
+        "purpose": "Show equal 10 cm paths and relative shell weights; explain why either vial requires comparable travel. Two sequential arena shots distinguish shell options and equal travel.",
         "source_or_concept": "Original conceptual illustration based on primary study.",
         "accuracy_note": "Not trial footage or measured individual movement."
       },
@@ -418,9 +432,9 @@
       },
       {
         "segment": 11,
-        "visual": "closing",
-        "purpose": "Explicitly answer the initial pollution question at laboratory scope, with mechanism and wild consequences unknown.",
-        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "visual": "cr_scope then closing",
+        "purpose": "Explicitly answer the initial pollution question at laboratory scope, with mechanism and wild consequences unknown. Laboratory arena followed by species reference.",
+        "source_or_concept": "Original conceptual test arena, then exact pinned CC BY 4.0 species photo.",
         "accuracy_note": "Not trial footage or measured individual movement."
       }
     ]
@@ -435,8 +449,8 @@
   ],
   "editorial_review": {
     "standard": "story-first-v1",
-    "source_sha256": "bf753edb956c6af5df102dd22aaff7f9f4231deff178269c9da24ff1816e702e",
-    "reviewed_at": "2026-12-07T15:50:01Z",
+    "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+    "reviewed_at": "2026-12-07T15:54:40.123Z",
     "reviewer": "7 December afternoon publisher source revision editor",
     "decision": "pass",
     "checks": {
@@ -452,7 +466,7 @@
       },
       "visuals": {
         "decision": "pass",
-        "finding": "The same source-specific equal-distance diagram supports the comparison; nonresponse card is not represented as a time series; closing image is labeled reference.",
+        "finding": "The same source-specific equal-distance diagram supports the comparison; nonresponse card is not represented as a time series; closing image is labeled reference. Split longer arena and closing narration into two meaningful shots to respect unchanged eight-second maximum; exact new encode remains unreviewed.",
         "basis": "Exact earlier exported frames and revised paired plan; no new assets or claimed measurements."
       },
       "payoff": {

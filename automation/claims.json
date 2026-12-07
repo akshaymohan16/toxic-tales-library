@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-07T15:45:16+00:00",
-      "phase": "duration_repair_render",
+      "phase": "shot_duration_repair_render",
       "status": "active",
       "claimed_at": "2026-12-07T15:45:16+00:00",
       "expires_at": "2026-12-07T19:45:16Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect actual newly triggered source-repair run, exact artifact and independent review; never release old 40.458s candidate.",
+      "next_action": "Inspect actual shot-duration repair build and independent exact encoded review. No approvals or provider writes.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1128,7 +1128,7 @@
       "episode_file": "episodes/tt-015.json",
       "asset_pin_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
       "render_entrypoint": "scripts/build_crab.py",
-      "source_sha256": "bf753edb956c6af5df102dd22aaff7f9f4231deff178269c9da24ff1816e702e",
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
@@ -1298,6 +1298,36 @@
         "review_decision": "hold",
         "finding": "Actual encoded duration 40.458008s below explicit 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite green technical build. Prior compact package and exact Pages file SHA matched; all 22 early shot samples, 20 boundary frames and opening/cover/final sampled; neutral transitions separated claims, secondary labels small, ASR critical counts and negation preserved. No perceptual listening or continuous playback claimed. Closing lacked explicit bounded answer. Correct by adding supported context and payoff, not padding or weakening gates.",
         "reviewed_at": "2026-12-07T15:50:01Z"
+      },
+      "prior_duration_repair_failure": {
+        "run_id": 47859157292,
+        "job_id": 146768228533,
+        "source_commit": "96b4d6d138eaca9b7ad5d40d4c4c821430d15105",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "ValueError: Shot exceeds 8 seconds; all eleven narration segments synthesized before failure.",
+        "observed_at": "2026-12-07T15:54:40.123Z",
+        "actual_jobs": [
+          {
+            "job_id": 146768228533,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 146769594182,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 146769594870,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "skipped"
+          }
+        ]
       }
     }
   },
