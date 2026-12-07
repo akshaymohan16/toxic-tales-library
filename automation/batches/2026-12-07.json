@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-07T12:25:03.678Z",
+  "updated_at": "2026-12-07T15:55:57.128Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,7 +63,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-07T12:19:18.930Z",
+    "calendar_checked_at": "2026-12-07T15:55:57.128Z",
     "month_budget": {
       "month": "2026-12",
       "published": 4,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-07T12:19:18.930Z",
+    "checked_at": "2026-12-07T15:55:57.128Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -229,14 +229,14 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 47762537607,
-      "job_id": 146440139360,
+      "run_id": 47819871041,
+      "job_id": 146631321134,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T09:14:38.785Z"
+      "observed_at": "2026-12-07T15:55:57.128Z"
     },
     "readiness_evidence_repair": {
       "checked_at": "2026-12-04T17:20:52.091Z",
@@ -368,7 +368,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Resume exact segment-seven narration repair run 47819727998. Inspect actual jobs/logs; on success retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. No release or provider writes before every gate passes. On failure inspect actual fault or evaluate eligible reserve.",
+  "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -786,21 +786,21 @@
   "forward_buffer_pending_build": {
     "episode_id": "TT-015",
     "status": "in_progress",
-    "source_sha256": "18fd17d80226161bfdd04e24bc0a9087ea690735eeae9e2def43d59de707e6a3",
+    "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+    "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
     "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-    "observed_at": "2026-12-07T12:25:03.678Z",
-    "next_action": "Resume exact segment-seven narration repair run 47819727998. Inspect actual jobs/logs; on success retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. No release or provider writes before every gate passes. On failure inspect actual fault or evaluate eligible reserve.",
-    "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
-    "run_id": 47819727998,
-    "job_id": 146630831239,
+    "run_id": 47859863969,
+    "job_id": 146770739009,
     "conclusion": null,
     "actual_jobs": [
       {
-        "id": 146630831239,
+        "job_id": 146770739009,
         "name": "build",
         "status": "in_progress",
         "conclusion": null
       }
-    ]
+    ],
+    "observed_at": "2026-12-07T15:55:57.128Z",
+    "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved."
   }
 }

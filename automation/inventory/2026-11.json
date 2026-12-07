@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-07T12:19:18.930Z",
+  "observed_at": "2026-12-07T15:55:57.128Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -65,14 +65,14 @@
   "new_scheduling_conditions": "Further work remains subject to per-slot CAS claim, full-month quota and exact release/rights/byte/readback checks",
   "provider_confirmed_publications": 13,
   "known_usage_lower_bound": 13,
-  "last_calendar_readback": "2026-12-07T09:14:38.785Z",
+  "last_calendar_readback": "2026-12-07T15:55:57.128Z",
   "pending_release_ids": [],
   "quota_refresh_blocked_since": null,
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-07T12:19:18.930Z",
-    "calendar_checked_at": "2026-12-07T12:19:18.930Z",
+    "observed_at": "2026-12-07T15:55:57.128Z",
+    "calendar_checked_at": "2026-12-07T15:55:57.128Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -129,7 +129,7 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-07T12:19:18.930Z",
+    "checked_at": "2026-12-07T15:55:57.128Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -209,44 +209,45 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47818485144,
-      "job_id": 146626618107,
+      "run_id": 47819871041,
+      "job_id": 146631321134,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-07T12:19:18.930Z"
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-07T15:55:57.128Z"
     },
     "latest_archive_workflow": {
-      "run_id": 47696568549,
-      "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
+      "run_id": 47819727998,
+      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 146230783028,
+          "id": 146630831239,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231285208,
+          "id": 146632959622,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231411691,
+          "id": 146633278632,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146231411691,
-      "public_files_verified": 75,
-      "verified_at": "2026-12-06T20:18:24.882726+00:00",
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "next_action": "Archive verified; no further publication update needed."
+      "verification_job": 146633278632,
+      "public_files_verified": 79,
+      "verified_at": "2026-12-07T12:28:54Z",
+      "observed_at": "2026-12-07T15:55:57.128Z",
+      "next_action": "Deployment passed; TT-015 candidate held by independent duration review, not approved for scheduling."
     },
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
@@ -1009,22 +1010,22 @@
     "tt015_render_attempt": {
       "episode_id": "TT-015",
       "status": "in_progress",
-      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-      "observed_at": "2026-12-07T12:19:18.930Z",
-      "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
-      "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
-      "run_id": 47818485216,
-      "job_id": 146626618302,
+      "run_id": 47859863969,
+      "job_id": 146770739009,
       "conclusion": null,
       "actual_jobs": [
         {
-          "id": 146626618302,
+          "job_id": 146770739009,
           "name": "build",
           "status": "in_progress",
           "conclusion": null
         }
-      ]
+      ],
+      "observed_at": "2026-12-07T15:55:57.128Z",
+      "next_action": "Resume exact TT-015 shot-duration repair run 47859863969 (source a93c380ea6b26132a36cb78e1d145ccdddfde3cb); inspect actual jobs and logs. Retrieve exact review and Pages artifacts if successful; independent reviewer must verify SHA, 45–95s duration, <=8s shots, all scenes/transitions, opening, cover, audio/ASR, source and rights/correction evidence, public deployment and release before any provider submission. If failed inspect cause or use eligible reserve. December 15 then December 18 still unreserved."
     },
     "tt015_prior_render_failure": {
       "episode_id": "TT-015",
@@ -1059,6 +1060,85 @@
       "conclusion": "failure",
       "failure_step": "Build reviewed stories and media",
       "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+    },
+    "tt015_prior_completed_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47819727998,
+      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
+      "actual_jobs": [
+        {
+          "id": 146630831239,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 146632959622,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 146633278632,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16059808668,
+      "pages_artifact_id": 16060326318,
+      "review_index_sha256": "e3c7ac11f47c8cfbab6bc44f27ccb09ecf9dc19cdcb8edbf7ca271491ae50732",
+      "manifest_sha256": "a13f458d408a9de1ebecedd9a2f5c592502a10753ef12a3dcb9f7828b41270b0",
+      "video_sha256": "7e12a824e16755eecbcb7f871f0bb41c374b195fa625da4a66ff53328a380c68",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 40.458008,
+      "package_members_verified": 59,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.9769585253456221,
+      "review_decision": "hold",
+      "finding": "Actual encoded duration 40.458008s below explicit 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite green technical build. Prior compact package and exact Pages file SHA matched; all 22 early shot samples, 20 boundary frames and opening/cover/final sampled; neutral transitions separated claims, secondary labels small, ASR critical counts and negation preserved. No perceptual listening or continuous playback claimed. Closing lacked explicit bounded answer. Correct by adding supported context and payoff, not padding or weakening gates.",
+      "reviewed_at": "2026-12-07T15:50:01Z"
+    },
+    "tt015_prior_duration_repair_failure": {
+      "run_id": 47859157292,
+      "job_id": 146768228533,
+      "source_commit": "96b4d6d138eaca9b7ad5d40d4c4c821430d15105",
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "ValueError: Shot exceeds 8 seconds; all eleven narration segments synthesized before failure.",
+      "observed_at": "2026-12-07T15:54:40.123Z",
+      "actual_jobs": [
+        {
+          "job_id": 146768228533,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 146769594182,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 146769594870,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    "latest_tt009_public_probe": {
+      "run_id": 47819871041,
+      "job_id": 146631321134,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-07T15:55:57.128Z"
     }
   },
   "provider_warning_ids": [
@@ -1092,49 +1172,49 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-12-07T12:19:18.930Z",
-  "last_provider_reconciled_at": "2026-12-07T12:19:18.930Z",
+  "updated_at": "2026-12-07T15:55:57.128Z",
+  "last_provider_reconciled_at": "2026-12-07T15:55:57.128Z",
   "latest_post_reconciliation_verification": {
     "readiness": {
-      "run_id": 47696568589,
-      "job_id": 146230783097,
+      "run_id": 47819871041,
+      "job_id": 146631321134,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "public_tt009_probe": "pass"
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-07T15:55:57.128Z"
     },
     "archive": {
-      "run_id": 47696568549,
-      "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
+      "run_id": 47819727998,
+      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 146230783028,
+          "id": 146630831239,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231285208,
+          "id": 146632959622,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231411691,
+          "id": 146633278632,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146231411691,
-      "public_files_verified": 75,
-      "verified_at": "2026-12-06T20:18:24.882726+00:00",
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "next_action": "Archive verified; no further publication update needed."
+      "verification_job": 146633278632,
+      "public_files_verified": 79,
+      "verified_at": "2026-12-07T12:28:54Z",
+      "observed_at": "2026-12-07T15:55:57.128Z",
+      "next_action": "Deployment passed; TT-015 candidate held by independent duration review, not approved for scheduling."
     }
   }
 }
