@@ -1050,17 +1050,17 @@
       "next_action": "Preserve original receipt; verify PUBLISHED and live URL after due time."
     },
     "production:2026-12-15": {
-      "owner_run_id": "publisher:2026-12-07T17:39:50Z",
-      "phase": "meaningful_motion_repair_handoff",
-      "status": "released",
-      "claimed_at": "2026-12-07T17:46:54.445Z",
-      "expires_at": "2026-12-07T19:46:54.445Z",
+      "owner_run_id": "publisher:2026-12-07T20:18:22.382Z",
+      "phase": "exact_export_release",
+      "status": "active",
+      "claimed_at": "2026-12-07T20:18:22.382Z",
+      "expires_at": "2026-12-07T22:18:22.382Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-07T17:49:56.032Z",
+      "reconciled_calendar_at": "2026-12-07T20:18:22.382Z",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved.",
+      "next_action": "Complete reviewed exact-byte release and verify deployed queue before submissions.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1150,7 +1150,7 @@
         "observed_at": "2026-12-07T17:49:56.032Z",
         "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved."
       },
-      "prior_owner": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-07T15:45:16+00:00",
+      "prior_owner": "publisher:2026-12-07T17:39:50Z",
       "prior_failed_render": {
         "episode_id": "TT-015",
         "status": "completed_failure",
