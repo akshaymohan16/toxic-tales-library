@@ -129,7 +129,7 @@
   "branding_supplement": "quality/BRANDING_STANDARD.md",
   "future_reel_renderer": "nature-motion-10",
   "motion_supplement": "quality/MOTION_STANDARD.md",
-  "production_entrypoint": "scripts/build_flashlight.py",
+  "production_entrypoint": "scripts/build_crab.py",
   "canonical_brand_asset": "assets/branding/toxic-tales-logo.json",
   "future_reel_renderer_required": true,
   "reels_only_effective_at": "2026-11-13T00:00:00+01:00",
@@ -176,5 +176,5 @@
     "platform_permission_controls_unchanged": true,
     "authorized_on": "2026-11-13"
   },
-  "production_entrypoint_versioning_note": "TT-009 uses additive scripts/build_next.py and production_ants.py; frozen TT-002..TT-008 bytes and renderer dependencies must remain unchanged. TT-014 adds build_flashlight.py and delegates every older episode to unchanged build_frog.py."
+  "production_entrypoint_versioning_note": "TT-009 uses additive scripts/build_next.py and production_ants.py; frozen TT-002..TT-008 bytes and renderer dependencies must remain unchanged. TT-014 adds build_flashlight.py and delegates every older episode to unchanged build_frog.py. TT-015 adds build_crab.py, delegates every earlier episode to unchanged build_flashlight.py, and preserves frozen dependencies."
 }

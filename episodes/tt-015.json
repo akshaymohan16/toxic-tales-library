@@ -1,0 +1,460 @@
+{
+  "id": "TT-015",
+  "slug": "tt-015-hermit-crab-plastic",
+  "title": "Can microplastics change which shell a hermit crab investigates?",
+  "hook": "For a hermit crab, a shell is protection.",
+  "doi": "10.3390/ani13061055",
+  "paper_title": "Short-Term Microplastic Exposure Impairs Cognition in Hermit Crabs",
+  "citation": "Crump et al. (2023), Animals 13:1055",
+  "tags": [
+    "hermit crab",
+    "microplastics",
+    "ecotoxicology",
+    "animal behaviour"
+  ],
+  "summary": "In a laboratory shell-vial choice test, fewer plastic-exposed responding European hermit crabs touched the preferred-weight shell vial first than controls.",
+  "evidence_note": "Three exposure tanks per group; first contact is not shell adoption. Mechanism and consequences in the wild remain unknown; earlier research found different results.",
+  "source_url": "https://doi.org/10.3390/ani13061055",
+  "review_status": "full_primary_main_text_checked",
+  "publication_enabled": true,
+  "is_ai_generated": true,
+  "batch_id": "2026-12-14",
+  "slides": [],
+  "evidence_file": "evidence/tt-015.md",
+  "checks": {
+    "full_text": true,
+    "design": true,
+    "findings": true,
+    "limitations": true,
+    "rights": true
+  },
+  "evidence": {
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10044271/",
+    "checked_at": "2026-12-07",
+    "design": "51 crabs assigned to plastic exposure (27) or control (24), three stock tanks per treatment, five days; individual first contact with two equally distant shell-containing vials.",
+    "claims": [
+      {
+        "claim": "The two vials contained shells at 100% and 25% of preferred shell weight; the starting shell was 50%.",
+        "location": "Methods 2.2–2.3, Fig 1."
+      },
+      {
+        "claim": "16 of 24 controls and 8 of 25 exposed responders touched the preferred shell vial first; two of 27 exposed crabs did not touch either vial.",
+        "location": "Results and Table 1."
+      }
+    ],
+    "limitations": [
+      "Three exposure tanks per treatment, individual-level model did not include tank.",
+      "First touch is not shell exchange; motivation or sensory explanations remain possible.",
+      "Earlier shell-exchange study reported a conflicting pattern; no wild fitness or chronic exposure inference.",
+      "Reported plastic concentration units appear inconsistent; no concentration claim."
+    ],
+    "correction_check": "7 December 2026 DOI/publisher/PMC and indexed PubMed correction/retraction search found no focal notice; PubMed direct open CAPTCHA; repeat before release.",
+    "access_note": "Official complete cached main text and XML hashes independently matched; raw data Table S1 not retrieved or used; main paper Table 1 sufficient for reported counts."
+  },
+  "production": {
+    "renderer": "nature-motion-10",
+    "scene_family": "hermit-crab-plastic-2023",
+    "editorial_style": "science-journalism",
+    "editorial_standard": "story-first-v1",
+    "visual_standard": "nature-visuals-v1",
+    "branding_standard": "toxic-tales-branding-v1",
+    "script_author": "7 December publisher source and storyboard editor",
+    "voice_speed": 1.04,
+    "cover_asset": "crab_reference",
+    "cover_focus": [
+      0.5,
+      0.5
+    ],
+    "cover_kicker": "HERMIT CRAB · SPECIES REFERENCE",
+    "cover_title": "A shell is a home",
+    "cover_subtitle": "Can plastic change its choice?",
+    "takeaway": "In this laboratory test, exposed responders less often first touched the preferred-weight shell vial; mechanism and field consequences remain unknown.",
+    "critical_terms": [
+      "hermit",
+      "crab",
+      "plastic",
+      "shell",
+      "vial",
+      "first"
+    ],
+    "assets": [
+      {
+        "id": "crab_reference",
+        "filename": "pagurus-bernhardus-calum-mclennan-ccby.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pagurus_bernhardus_89717636.jpg",
+        "creator": "Calum McLennan",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Contained species reference photo with gentle editorial pan; not experiment footage.",
+        "sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "captions": [
+          "For a hermit crab, a shell is protection."
+        ],
+        "shots": [
+          {
+            "kind": "portrait",
+            "title": "A shell is a home",
+            "kicker": "EUROPEAN HERMIT CRAB",
+            "start": 0,
+            "end": 1,
+            "asset": "crab_reference"
+          }
+        ],
+        "speech": "For a hermit crab, a shell is protection.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Could plastic pollution change",
+          "which shell it investigates?"
+        ],
+        "shots": [
+          {
+            "kind": "cr_question",
+            "title": "Which shell to investigate?",
+            "kicker": "A POLLUTION QUESTION",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Could plastic pollution change which shell it investigates?",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Researchers kept fifty-one hermit crabs",
+          "with or without added plastic",
+          "for five days."
+        ],
+        "shots": [
+          {
+            "kind": "cr_exposure",
+            "title": "Five days of exposure",
+            "kicker": "51 CRABS · SIX STOCK TANKS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Researchers kept fifty-one hermit crabs with or without added plastic for five days.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Each crab then wore a shell",
+          "half its preferred weight."
+        ],
+        "shots": [
+          {
+            "kind": "cr_start",
+            "title": "A starting shell",
+            "kicker": "CONTROLLED SHELL WEIGHT",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Each crab then wore a shell half its preferred weight.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Two equally distant glass vials held",
+          "a preferred shell and a smaller one."
+        ],
+        "shots": [
+          {
+            "kind": "cr_choice",
+            "title": "Two equally distant vials",
+            "kicker": "CONCEPTUAL TEST ARENA",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Two equally distant glass vials held a preferred shell and a smaller one.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Sixteen of twenty-four control crabs",
+          "touched the preferred shell vial first."
+        ],
+        "shots": [
+          {
+            "kind": "cr_control",
+            "title": "Control group",
+            "kicker": "FIRST CONTACT · PREFERRED VIAL",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Sixteen of twenty-four control crabs touched the preferred shell vial first.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Only eight of twenty-five",
+          "exposed responders did."
+        ],
+        "shots": [
+          {
+            "kind": "cr_plastic",
+            "title": "Plastic-exposed group",
+            "kicker": "FIRST CONTACT · PREFERRED VIAL",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Only eight of twenty-five exposed responders did.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Two exposed crabs touched neither vial."
+        ],
+        "shots": [
+          {
+            "kind": "cr_neither",
+            "title": "Two did not touch either",
+            "kicker": "27 EXPOSED · 25 RESPONDERS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Two exposed crabs touched neither vial.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "The study measured first contact,",
+          "not an actual shell exchange."
+        ],
+        "shots": [
+          {
+            "kind": "cr_scope",
+            "title": "First touch, not moving home",
+            "kicker": "WHAT WAS MEASURED",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "The study measured first contact, not an actual shell exchange.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "There were three exposure tanks per group,",
+          "and earlier research found different results."
+        ],
+        "shots": [
+          {
+            "kind": "cr_limits",
+            "title": "A limited experiment",
+            "kicker": "THREE TANKS PER GROUP",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "There were three exposure tanks per group, and earlier research found different results.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "The cause and consequences",
+          "in the wild remain unknown."
+        ],
+        "shots": [
+          {
+            "kind": "closing",
+            "title": "A question still open",
+            "kicker": "SPECIES REFERENCE PHOTO",
+            "start": 0,
+            "end": 1,
+            "asset": "crab_reference"
+          }
+        ],
+        "speech": "The cause and consequences in the wild remain unknown.",
+        "pause_after": 0.2
+      }
+    ],
+    "logo": {
+      "asset": "assets/branding/toxic-tales-logo.json",
+      "sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "placement": "Actual owner-verified Toxic Tales flask/plant/Asellus logo upper-left from first frame, phone safe, no collisions",
+      "forbid": [
+        "footer",
+        "progress bar",
+        "field notes"
+      ],
+      "credits_in_caption": true
+    },
+    "motion": {
+      "schema_version": 1,
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453"
+    }
+  },
+  "editorial_story": {
+    "audience": "General audiences interested in animal behaviour and pollution.",
+    "subject": "European hermit crab, Pagurus bernhardus.",
+    "setting": "Laboratory exposure tanks and individual shell-vial test.",
+    "opening_context": "Real species reference introduces shell protection.",
+    "normal_expectation": "A crab is expected to investigate a preferred-weight shell, but pollution might alter first contact.",
+    "story_selection": "One focused comparison of first contact with preferred-weight shell vials.",
+    "decisive_limit": "Three tanks per treatment; first contact is not exchange; previous experiment found conflicting results.",
+    "question": "Can plastic exposure change shell investigation?",
+    "why_it_matters": "Shell investigation is relevant to resource assessment; ecological consequences remain untested.",
+    "narrative_arc": "Shell protection, question, exposure, controlled choice, counts, nonresponders, limits, open question.",
+    "closing_payoff": "Pollution may alter shell investigation in this test, without establishing how or what happens in nature.",
+    "context_sources": [
+      {
+        "citation": "Crump et al. (2023)",
+        "url": "https://doi.org/10.3390/ani13061055",
+        "scope": "Experimental design and results."
+      },
+      {
+        "citation": "McDaid et al. (2023)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36084772/",
+        "scope": "Contrary earlier shell-exchange result described by focal paper."
+      },
+      {
+        "citation": "Calum McLennan, CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Pagurus_bernhardus_89717636.jpg",
+        "scope": "Species reference only."
+      }
+    ],
+    "reporting_method": "Complete official cached main text, methods, results and Table 1 reviewed; fresh correction search and independently pinned photo; no supplementary raw data or experiment footage.",
+    "visual_plan": [
+      {
+        "segment": 1,
+        "visual": "portrait",
+        "purpose": "Introduce animal with licensed reference",
+        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 2,
+        "visual": "cr_question",
+        "purpose": "Establish question without answer",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 3,
+        "visual": "cr_exposure",
+        "purpose": "Show two groups and three tanks each",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 4,
+        "visual": "cr_start",
+        "purpose": "Depict relative shell mass, not size measurement",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 5,
+        "visual": "cr_choice",
+        "purpose": "Show circular tank, screens and equal distances",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 6,
+        "visual": "cr_control",
+        "purpose": "Show exact control numerator and denominator",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "16 of 24 controls; exact first-contact count."
+      },
+      {
+        "segment": 7,
+        "visual": "cr_plastic",
+        "purpose": "Show exact exposed responder count",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "8 of 25 exposed responders; exact first-contact count."
+      },
+      {
+        "segment": 8,
+        "visual": "cr_neither",
+        "purpose": "Explain excluded nonresponders",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Two nonresponders excluded from 27 exposed; 25 responders."
+      },
+      {
+        "segment": 9,
+        "visual": "cr_scope",
+        "purpose": "Separate touching vial from moving shells",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 10,
+        "visual": "cr_limits",
+        "purpose": "Explicit replication and conflicting evidence",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      },
+      {
+        "segment": 11,
+        "visual": "closing",
+        "purpose": "Bounded payoff, no extrapolation",
+        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "accuracy_note": "Not trial footage or measured individual movement."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "TT-015-REEL",
+      "format": "REEL",
+      "publication_date": "2026-12-15T10:00:00+01:00",
+      "caption": "A shell is protection for a hermit crab. In a five-day laboratory exposure experiment, 16 of 24 controls and 8 of 25 plastic-exposed responders touched the preferred-weight shell vial first. Two exposed crabs touched neither vial. The three stock tanks per treatment limit independent replication, first contact is not shell adoption, and earlier research found a different pattern. The mechanism and consequences in the wild remain unknown.\n\nCrump et al. (2023), Animals. DOI: 10.3390/ani13061055\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10044271/\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-015.html\nPhoto: Calum McLennan, CC BY 4.0, species reference only: https://commons.wikimedia.org/wiki/File:Pagurus_bernhardus_89717636.jpg\nOriginal conceptual animation; synthetic neural narration.\n#ToxicTales #HermitCrab #Microplastics #Ecotoxicology #AnimalBehaviour"
+    }
+  ],
+  "editorial_review": {
+    "standard": "story-first-v1",
+    "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
+    "reviewed_at": "2026-12-07T09:20:16.923Z",
+    "reviewer": "7 December publisher pre-render editorial review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "First frame identifies the crab and shell; question follows.",
+        "basis": "Segments 1–2 and reviewed reference."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "Exposure, test setup and exact responder counts tell one coherent story.",
+        "basis": "Segments 3–8, Methods and Table 1."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Original equal-distance vial schematic and separate count cards; no measured paths or trial photos.",
+        "basis": "Source-specific scene plan and pinned reference."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "Closing makes the open mechanism and wild consequences explicit.",
+        "basis": "Segments 9–11 and Discussion."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "Three tanks per group, first touch not exchange, two nonresponders and contrary evidence included.",
+        "basis": "Methods, Results, Table 1 and Discussion."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "Fewer exposed responders investigated the preferred vial first in this test.",
+        "basis": "Table 1; no mechanistic or wild claim."
+      }
+    }
+  }
+}
