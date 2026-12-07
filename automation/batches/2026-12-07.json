@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-07T09:14:38.785Z",
+  "updated_at": "2026-12-07T12:19:18.930Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,7 +63,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-07T09:14:38.785Z",
+    "calendar_checked_at": "2026-12-07T12:19:18.930Z",
     "month_budget": {
       "month": "2026-12",
       "published": 4,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-07T09:14:38.785Z",
+    "checked_at": "2026-12-07T12:19:18.930Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -368,7 +368,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+  "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -782,5 +782,25 @@
     "verified_at": "2026-12-06T20:18:24.882726+00:00",
     "observed_at": "2026-12-07T06:13:30.312Z",
     "next_action": "Archive verified; no further publication update needed."
+  },
+  "forward_buffer_pending_build": {
+    "episode_id": "TT-015",
+    "status": "in_progress",
+    "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+    "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+    "observed_at": "2026-12-07T12:19:18.930Z",
+    "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+    "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+    "run_id": 47818485216,
+    "job_id": 146626618302,
+    "conclusion": null,
+    "actual_jobs": [
+      {
+        "id": 146626618302,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }

@@ -1051,8 +1051,8 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T12:14:04Z",
-      "phase": "source_repair_committed_build_requested",
-      "status": "active",
+      "phase": "exact_repair_render_handoff",
+      "status": "released",
       "claimed_at": "2026-12-07T12:14:04Z",
       "expires_at": "2026-12-07T13:14:04Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1060,13 +1060,13 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect new exact source-repair build jobs; if successful retrieve compact review package and exact encoded MP4, verify SHA, independently inspect scenes, transitions, opening/cover/audio/ASR and evidence/rights. No release or provider writes without pass.",
+      "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
         "doi": "10.3390/ani13061055"
       },
-      "released_at": "2026-12-07T09:20:16.923Z",
+      "released_at": "2026-12-07T12:19:18.930Z",
       "pending_paper_retrieval": {
         "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
         "request_path": "automation/paper-retrieval-request.json",
@@ -1095,7 +1095,7 @@
         "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
         "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
       },
-      "release_reason": "Release production claim for later exact run resumption; no provider intent/writes.",
+      "release_reason": "No provider intent or writes; next run may acquire after fresh live reconciliation.",
       "episode_id": "TT-015",
       "doi": "10.3390/ani13061055",
       "preproduction_note": "automation/qa/tt-015-preproduction.md",
@@ -1132,11 +1132,23 @@
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "awaiting_new_run_id",
+        "status": "in_progress",
         "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
         "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-        "observed_at": "2026-12-07T12:14:04Z",
-        "next_action": "Inspect new exact source-repair build jobs; if successful retrieve compact review package and exact encoded MP4, verify SHA, independently inspect scenes, transitions, opening/cover/audio/ASR and evidence/rights. No release or provider writes without pass."
+        "observed_at": "2026-12-07T12:19:18.930Z",
+        "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+        "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+        "run_id": 47818485216,
+        "job_id": 146626618302,
+        "conclusion": null,
+        "actual_jobs": [
+          {
+            "id": 146626618302,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       },
       "prior_owner": "publisher:2026-12-07T09:12:14.778Z",
       "prior_failed_render": {

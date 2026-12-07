@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-07T09:14:38.785Z",
+  "observed_at": "2026-12-07T12:19:18.930Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -28,8 +28,8 @@
     "observed_used": 4,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-07T09:14:38.785Z",
-    "observed_at": "2026-12-07T09:14:38.785Z",
+    "calendar_checked_at": "2026-12-07T12:19:18.930Z",
+    "observed_at": "2026-12-07T12:19:18.930Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -50,7 +50,7 @@
     "observation_detail": "4 PUBLISHED, 4 verified existing reservations, 10 additional regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-07T09:14:38.785Z",
+    "checked_at": "2026-12-07T12:19:18.930Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -70,7 +70,7 @@
       "provider_status": "ERROR",
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
-      "public_title_channel_independently_rechecked_this_run": true,
+      "public_title_channel_independently_rechecked_this_run": false,
       "independent_public_verification_job": 146230783097,
       "independent_public_verification_basis": "Actual completed watchdog 47696568589 public title/channel probe passed; thumbnail ERROR preserved.",
       "retry_allowed": false,
@@ -78,7 +78,7 @@
       "independent_verification_job": 146230783097,
       "independent_verification_at": "2026-12-06T20:16:18.4271743Z",
       "independent_public_verification_run": 47696568589,
-      "current_public_check_note": "Latest completed watchdog public title/channel probe passed; no new publication claimed.",
+      "current_public_check_note": "Existing independent public title/channel probe preserved; fresh provider ERROR status and exact URL matched; no new publication.",
       "independent_public_verification_at": "2026-12-06T20:16:18.4271743Z"
     },
     "weekly_slots": [
@@ -130,14 +130,13 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47762537607,
-      "job_id": 146440139360,
+      "run_id": 47818485144,
+      "job_id": 146626618107,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T09:14:38.785Z"
+      "observed_at": "2026-12-07T12:19:18.930Z"
     },
     "latest_archive_workflow": {
       "run_id": 47696568549,
@@ -173,7 +172,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 8,
-    "source": "Complete November and December live calendars; all 24 entries match ledger IDs, dates, status, saved media and available metadata; 6 legacy entries lack historical metadata snapshots.",
+    "source": "Complete November and December live calendars; all 24 IDs/UUIDs, dates, status, flags, saved media and available metadata match. Six legacy entries lack historical metadata snapshots.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -927,7 +926,61 @@
       "TT-005-CAROUSEL"
     ],
     "next_calendar_week_missing_destinations": 4,
-    "next_calendar_week_start": "2026-12-14"
+    "next_calendar_week_start": "2026-12-14",
+    "tt015_render_attempt": {
+      "episode_id": "TT-015",
+      "status": "in_progress",
+      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "observed_at": "2026-12-07T12:19:18.930Z",
+      "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+      "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+      "run_id": 47818485216,
+      "job_id": 146626618302,
+      "conclusion": null,
+      "actual_jobs": [
+        {
+          "id": 146626618302,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    "tt015_prior_render_failure": {
+      "episode_id": "TT-015",
+      "status": "completed_failure",
+      "source_commit": "bfeb83275220e404e12e5c341a5699cfb2247c9c",
+      "run_id": 47788931679,
+      "job_id": 146526037517,
+      "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "actual_jobs": [
+        {
+          "id": 146526037517,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 146526523266,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 146526523727,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-07T12:14:04Z",
+      "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass.",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+    }
   },
   "pending_build": {
     "episode_id": "TT-012",
@@ -941,9 +994,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-07T09:14:38.785Z",
-  "last_provider_reconciled_at": "2026-12-07T09:14:38.785Z",
-  "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+  "updated_at": "2026-12-07T12:19:18.930Z",
+  "last_provider_reconciled_at": "2026-12-07T12:19:18.930Z",
+  "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1187,20 +1240,24 @@
     ]
   },
   "forward_buffer_pending_build": {
-    "episode_id": "TT-013",
-    "status": "completed_success",
-    "source_sha256": "978fe6947eb96482966a908b382241cfa58d73b8639c746d075ebc9d407c2085",
-    "evidence_sha256": "c2efcff55181054d93c4b922774bd3b962485418456124f44e24e76d40b35da4",
-    "next_action": "TT-013 exact export passed and SHA-bound release committed; inspect post-release deployment and live queue/MP4/cover SHA before submission. Reconcile December calendar, claim both Dec 8 destinations, persist intent and independently read back each. Dec 11 TT-014 supplemental/rights review still needed.",
-    "conclusion": "success",
-    "run_id": 46417585981,
-    "job_id": 141844118792,
-    "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
-    "observed_at": "2026-11-30T15:47:59.035Z",
-    "review_artifact_id": 15378011685,
-    "pages_artifact_id": 15376873008,
-    "site_manifest_artifact_id": 15378276262,
-    "verification_job": 141846604995
+    "episode_id": "TT-015",
+    "status": "in_progress",
+    "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+    "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+    "observed_at": "2026-12-07T12:19:18.930Z",
+    "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+    "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+    "run_id": 47818485216,
+    "job_id": 146626618302,
+    "conclusion": null,
+    "actual_jobs": [
+      {
+        "id": 146626618302,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
