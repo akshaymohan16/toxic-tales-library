@@ -1051,8 +1051,8 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T20:18:22.382Z",
-      "phase": "exact_release_committed_pending_deployment",
-      "status": "active",
+      "phase": "post_release_deployment_handoff",
+      "status": "released",
       "claimed_at": "2026-12-07T20:18:22.382Z",
       "expires_at": "2026-12-07T22:18:22.382Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1060,13 +1060,13 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Verify post-release archive build and public media, then recheck full calendar, claim each destination and persist intent before submission.",
+      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
         "doi": "10.3390/ani13061055"
       },
-      "released_at": "2026-12-07T17:49:56.032Z",
+      "released_at": "2026-12-07T20:20:35.482Z",
       "pending_paper_retrieval": {
         "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
         "request_path": "automation/paper-retrieval-request.json",
@@ -1095,7 +1095,7 @@
         "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
         "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
       },
-      "release_reason": "No provider intent or write; repaired build in progress; independent next-run review required.",
+      "release_reason": "No provider writes; exact release committed and post-release build in progress.",
       "episode_id": "TT-015",
       "doi": "10.3390/ani13061055",
       "preproduction_note": "automation/qa/tt-015-preproduction.md",
@@ -1143,17 +1143,37 @@
           {
             "job_id": 146852408587,
             "name": "build",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 146857838464,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 146859233075,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "observed_at": "2026-12-07T20:19:36.356Z",
-        "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved.",
+        "observed_at": "2026-12-07T20:20:35.482Z",
+        "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
         "review_artifact_id": 16089336483,
         "pages_artifact_id": 16087763259,
         "public_verification_artifact_id": 16089760636,
         "review_decision": "pass",
-        "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab"
+        "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "review_index_sha256": "ea9f34d57681075c940820701792d1e7c6d493ebdef9e520d246886b5b11c8cd",
+        "manifest_sha256": "e63e9038ed4951550c638d4a28c278413507d6c9e205498ef179a39f81a50e2e",
+        "video_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+        "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+        "duration_seconds": 56.041667,
+        "max_shot_seconds": 6.536,
+        "package_members_verified": 69,
+        "final_asr_similarity": 0.9830508474576272
       },
       "prior_owner": "publisher:2026-12-07T17:39:50Z",
       "prior_failed_render": {
@@ -1378,7 +1398,18 @@
         "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
         "reviewed_at": "2026-12-07T17:49:56.032Z"
       },
-      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab"
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "pending_release_deployment": {
+        "episode_id": "TT-015",
+        "status": "in_progress",
+        "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
+        "run_id": 47910088656,
+        "review_run": 47882983651,
+        "review_artifact_id": 16089336483,
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "observed_at": "2026-12-07T20:20:35.482Z",
+        "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
