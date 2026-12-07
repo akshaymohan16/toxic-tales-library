@@ -1051,16 +1051,16 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T09:12:14.778Z",
-      "phase": "paper_reviewed_asset_pin_requested",
-      "status": "released",
-      "claimed_at": "2026-12-07T09:12:14.778Z",
-      "expires_at": "2026-12-07T09:37:14.778Z",
+      "phase": "asset_pinned_source_implementation",
+      "status": "active",
+      "claimed_at": "2026-12-07T09:17:24.000Z",
+      "expires_at": "2026-12-07T09:42:24.000Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-07T09:12:14.778Z",
+      "reconciled_calendar_at": "2026-12-07T09:17:24.000Z",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Resume asset pin run 47787977683; inspect actual job logs and ASSET_PIN_RESULT before implementing TT-015. Reconcile and acquire claim first.",
+      "next_action": "Implement additive source-specific TT-015 and dispatch build; no release or provider writes before independent review.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1100,11 +1100,11 @@
       "doi": "10.3390/ani13061055",
       "preproduction_note": "automation/qa/tt-015-preproduction.md",
       "pending_reference_pin": {
-        "status": "completed_success_logs_not_yet_reviewed",
+        "status": "completed_success_log_reviewed",
         "request_path": "automation/qa/tt-015-asset-request.json",
         "workflow": ".github/workflows/tt015-reference-pin.yml",
         "requested_at": "2026-12-07T09:14:38.785Z",
-        "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+        "next_action": "Use exact pinned bytes in TT-015; do not rerun pin.",
         "source_commit": "be32a2166801c2a2e331c3cfefa03b4714afa2b3",
         "run_id": 47787977683,
         "actual_jobs": [
@@ -1116,7 +1116,13 @@
           }
         ],
         "job_id": 146522859534,
-        "observed_at": "2026-12-07T09:15:08.521Z"
+        "observed_at": "2026-12-07T09:15:08.521Z",
+        "request_sha256": "9c214a5030f8ac428c69234bb6f51ce8b2a77d4a408578f8b1dd9d8ff0a7baf8",
+        "asset_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
+        "asset_bytes": 672554,
+        "licence": "CC BY 4.0",
+        "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
+        "reviewed_at": "2026-12-07T09:17:24.000Z"
       }
     }
   },
