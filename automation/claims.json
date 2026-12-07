@@ -1050,17 +1050,17 @@
       "next_action": "Preserve original receipt; verify PUBLISHED and live URL after due time."
     },
     "production:2026-12-15": {
-      "owner_run_id": "publisher:2026-12-07T09:12:14.778Z",
-      "phase": "exact_render_in_progress",
-      "status": "released",
-      "claimed_at": "2026-12-07T09:17:24.000Z",
-      "expires_at": "2026-12-07T09:42:24.000Z",
+      "owner_run_id": "publisher:2026-12-07T12:14:04Z",
+      "phase": "repair_source_validation",
+      "status": "active",
+      "claimed_at": "2026-12-07T12:14:04Z",
+      "expires_at": "2026-12-07T13:14:04Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-07T09:17:24.000Z",
+      "reconciled_calendar_at": "2026-12-07T12:14:04Z",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass.",
+      "next_action": "Repair missing third structured claim from existing evidence; refresh source review hash, preserve all quality gates; no provider write.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1148,7 +1148,8 @@
         ],
         "observed_at": "2026-12-07T09:20:54.093Z",
         "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass."
-      }
+      },
+      "prior_owner": "publisher:2026-12-07T09:12:14.778Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
