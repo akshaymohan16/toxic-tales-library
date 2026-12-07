@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T12:14:04Z",
-      "phase": "repair_source_validation",
+      "phase": "source_repair_committed_build_requested",
       "status": "active",
       "claimed_at": "2026-12-07T12:14:04Z",
       "expires_at": "2026-12-07T13:14:04Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Repair missing third structured claim from existing evidence; refresh source review hash, preserve all quality gates; no provider write.",
+      "next_action": "Inspect new exact source-repair build jobs; if successful retrieve compact review package and exact encoded MP4, verify SHA, independently inspect scenes, transitions, opening/cover/audio/ASR and evidence/rights. No release or provider writes without pass.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1128,11 +1128,20 @@
       "episode_file": "episodes/tt-015.json",
       "asset_pin_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
       "render_entrypoint": "scripts/build_crab.py",
-      "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
+      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "in_progress",
+        "status": "awaiting_new_run_id",
+        "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+        "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+        "observed_at": "2026-12-07T12:14:04Z",
+        "next_action": "Inspect new exact source-repair build jobs; if successful retrieve compact review package and exact encoded MP4, verify SHA, independently inspect scenes, transitions, opening/cover/audio/ASR and evidence/rights. No release or provider writes without pass."
+      },
+      "prior_owner": "publisher:2026-12-07T09:12:14.778Z",
+      "prior_failed_render": {
+        "episode_id": "TT-015",
+        "status": "completed_failure",
         "source_commit": "bfeb83275220e404e12e5c341a5699cfb2247c9c",
         "run_id": 47788931679,
         "job_id": 146526037517,
@@ -1142,14 +1151,28 @@
           {
             "id": 146526037517,
             "name": "build",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "id": 146526523266,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "id": 146526523727,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "skipped"
           }
         ],
-        "observed_at": "2026-12-07T09:20:54.093Z",
-        "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass."
-      },
-      "prior_owner": "publisher:2026-12-07T09:12:14.778Z"
+        "observed_at": "2026-12-07T12:14:04Z",
+        "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass.",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
