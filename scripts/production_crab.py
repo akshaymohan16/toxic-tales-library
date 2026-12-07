@@ -86,13 +86,17 @@ class Visuals(PreviousVisuals):
         self._shell(d,x,y+12,.72 if preferred else .46)
         d.line((x-70,y-65,x-70,y+65),fill='#b5dce1',width=3)
 
-    def _counts(self,im,d,count,total,label):
+    def _counts(self,im,d,count,total,label,t):
         self.type.text(im,label,540,805,39,nature.PAPER,anchor='mm')
         self.type.text(im,f'{count} OF {total}',540,908,91,ICE if label=='CONTROL' else GOLD,anchor='mm')
         for k in range(total):
             x=300+(k%8)*68; y=1010+(k//8)*63
-            color=ICE if k<count else '#45616b'
-            d.rounded_rectangle((x-18,y-18,x+18,y+18),radius=10,fill=color,outline='#bdd5d8',width=2)
+            color=(ICE if label=='CONTROL' else GOLD) if k<count else '#45616b'
+            # Every response cell is present throughout. A single sweep calls
+            # attention to the fixed preferred-vial subset, not a time series.
+            emphasis=motion.ease(max(0,min(1,(t-.15-k*.035)/.65))) if k<count else 0
+            border=int(2+4*emphasis)
+            d.rounded_rectangle((x-20,y-20,x+20,y+20),radius=10,fill=color,outline=nature.PAPER if k<count else '#bdd5d8',width=border)
         self._note(im,'RESPONDERS · FIRST TOUCH OF PREFERRED VIAL')
 
     def diagram(self,kind,t,p,shot=None):
@@ -130,16 +134,42 @@ class Visuals(PreviousVisuals):
             d.rounded_rectangle((300,1000,430,1020),radius=3,fill='#09151b',outline=ICE,width=2)
             d.rounded_rectangle((650,1000,780,1020),radius=3,fill='#e8dfd1',outline=ICE,width=2)
             self._crab(d,535,1190,.75,t)
+            # Both equal guides remain visible; only the explanatory overlay
+            # advances. No crab trajectory or measured timing is implied.
+            title=(shot or {}).get('title','')
+            equal='Equal distance' in title
+            contact=kind=='cr_scope'
+            q=motion.ease(max(0,min(1,t/1.5)))
             for x in (365,715):
                 d.line((540,1145,x,1035),fill=GOLD,width=4)
+                if equal:
+                    end=(round(540+(x-540)*q),round(1145+(1035-1145)*q))
+                    d.line((540,1145,*end),fill=nature.PAPER,width=12)
+                elif contact:
+                    # Outline the vial surface, rather than animating shell exchange.
+                    inset=round(14*(1-q))
+                    d.rounded_rectangle((x-96-inset,809-inset,x+96+inset,1005+inset),
+                                        radius=23+inset,outline=ICE,width=8)
+                else:
+                    # Two successive emphasis outlines distinguish the two
+                    # shell-weight options, without changing their size or label.
+                    f=motion.ease(max(0,min(1,(t-(0 if x==365 else .7))/.65)))
+                    if f>0:
+                        d.rounded_rectangle((x-96,809,x+96,1005),radius=23,
+                                            outline=ICE if x==365 else GOLD,width=max(2,round(10*f)))
             self.type.text(im,'100%',173,870,48,ICE,anchor='mm')
             self.type.text(im,'25%',907,870,48,GOLD,anchor='mm')
             self.type.text(im,'10 CM',540,1070,36,nature.PAPER,anchor='mm')
-            self._note(im,'SHELL WEIGHT · SIDES COUNTERBALANCED · SCHEMATIC')
+            if equal:
+                self._note(im,'EQUAL DISTANCE GUIDES · SCHEMATIC')
+            elif contact:
+                self._note(im,'FIRST CONTACT · NOT SHELL EXCHANGE')
+            else:
+                self._note(im,'SHELL WEIGHT · SIDES COUNTERBALANCED · SCHEMATIC')
         elif kind=='cr_control':
-            self._counts(im,d,16,24,'CONTROL')
+            self._counts(im,d,16,24,'CONTROL',t)
         elif kind=='cr_plastic':
-            self._counts(im,d,8,25,'PLASTIC EXPOSED')
+            self._counts(im,d,8,25,'PLASTIC EXPOSED',t)
         elif kind=='cr_neither':
             self.type.text(im,'27 EXPOSED',540,810,43,nature.PAPER,anchor='mm')
             self.type.text(im,'25 RESPONDED',540,940,65,ICE,anchor='mm')
