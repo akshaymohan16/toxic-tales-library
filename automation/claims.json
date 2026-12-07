@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+      "next_action": "Resume asset pin run 47787977683; inspect actual job logs and ASSET_PIN_RESULT before implementing TT-015. Reconcile and acquire claim first.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1100,11 +1100,23 @@
       "doi": "10.3390/ani13061055",
       "preproduction_note": "automation/qa/tt-015-preproduction.md",
       "pending_reference_pin": {
-        "status": "request_committed_pending_run_lookup",
+        "status": "completed_success_logs_not_yet_reviewed",
         "request_path": "automation/qa/tt-015-asset-request.json",
         "workflow": ".github/workflows/tt015-reference-pin.yml",
         "requested_at": "2026-12-07T09:14:38.785Z",
-        "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write."
+        "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+        "source_commit": "be32a2166801c2a2e331c3cfefa03b4714afa2b3",
+        "run_id": 47787977683,
+        "actual_jobs": [
+          {
+            "id": 146522859534,
+            "name": "pin",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "job_id": 146522859534,
+        "observed_at": "2026-12-07T09:15:08.521Z"
       }
     }
   },

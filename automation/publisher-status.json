@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-07",
-  "updated_at": "2026-12-07T09:14:38.785Z",
+  "updated_at": "2026-12-07T09:15:08.521Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -119,7 +119,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+  "automatic_next_step": "Resume asset pin run 47787977683; inspect actual job logs and ASSET_PIN_RESULT before implementing TT-015. Reconcile and acquire claim first.",
   "notification_delivery": "No new publication or creation identities; all four December published destinations already reported.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 17,
@@ -390,6 +390,18 @@
         "public_tt009_probe": "pass",
         "observed_at": "2026-12-07T06:16:51.993Z"
       }
+    },
+    "pending_post_update_watchdog": {
+      "run_id": 47787977717,
+      "actual_jobs": [
+        {
+          "id": 146522860069,
+          "name": "audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "observed_at": "2026-12-07T09:15:08.521Z"
     }
   },
   "current_one_off": {
@@ -1679,7 +1691,7 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-07T09:14:38.785Z",
+  "last_run_at": "2026-12-07T09:15:08.521Z",
   "last_checked_at": "2026-12-07T09:14:38.785Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
@@ -1889,14 +1901,26 @@
     "working_candidate": "TT-014",
     "candidate_note": "automation/qa/tt-014-preproduction.md",
     "pending_reference_pin": {
-      "status": "request_committed_pending_run_lookup",
+      "status": "completed_success_logs_not_yet_reviewed",
       "request_path": "automation/qa/tt-015-asset-request.json",
       "workflow": ".github/workflows/tt015-reference-pin.yml",
       "requested_at": "2026-12-07T09:14:38.785Z",
-      "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write."
+      "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+      "source_commit": "be32a2166801c2a2e331c3cfefa03b4714afa2b3",
+      "run_id": 47787977683,
+      "actual_jobs": [
+        {
+          "id": 146522859534,
+          "name": "pin",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "job_id": 146522859534,
+      "observed_at": "2026-12-07T09:15:08.521Z"
     },
     "calendar_checked_at": "2026-12-07T06:13:30.312Z",
-    "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+    "next_action": "Resume asset pin run 47787977683; inspect actual job logs and ASSET_PIN_RESULT before implementing TT-015. Reconcile and acquire claim first.",
     "pending_build": {
       "episode_id": "TT-013",
       "status": "completed_success",
@@ -2429,12 +2453,24 @@
       "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
     },
     "pending_reference_pin": {
-      "status": "request_committed_pending_run_lookup",
+      "status": "completed_success_logs_not_yet_reviewed",
       "request_path": "automation/qa/tt-015-asset-request.json",
       "workflow": ".github/workflows/tt015-reference-pin.yml",
       "requested_at": "2026-12-07T09:14:38.785Z",
-      "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write."
+      "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+      "source_commit": "be32a2166801c2a2e331c3cfefa03b4714afa2b3",
+      "run_id": 47787977683,
+      "actual_jobs": [
+        {
+          "id": 146522859534,
+          "name": "pin",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "job_id": 146522859534,
+      "observed_at": "2026-12-07T09:15:08.521Z"
     },
-    "next_action": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write."
+    "next_action": "Resume asset pin run 47787977683; inspect actual job logs and ASSET_PIN_RESULT before implementing TT-015. Reconcile and acquire claim first."
   }
 }
