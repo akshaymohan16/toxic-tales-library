@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-07",
-  "updated_at": "2026-12-07T06:13:30.312Z",
+  "updated_at": "2026-12-07T06:15:55.270Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -119,7 +119,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Read actual official retrieval run, matching request SHA report, complete cached article(s), correction/retraction notices and separate visual rights. Do not select finally, render or schedule before evidence review.",
+  "automatic_next_step": "Resume exact run 47762266438 and inspect actual retrieval conclusion and matching request SHA report. Read complete cached article(s), essential supplements, correction checks and separate asset licences; only then select and implement December 15 episode. December 18 remains unreserved. No release or provider writes.",
   "notification_delivery": "No new publication or creation identities; all four December published destinations already reported.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 17,
@@ -163,7 +163,7 @@
     "last_successful_deployment_run": 47696568549,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "Watchdog 47696568589 passed 121 tests, policy and readiness; archive 47696568549 verified 75 public files.",
+    "latest_new_workflow_result": "Post-reconciliation watchdog 47762108456 and retrieval-request watchdog 47762266444 passed 121 tests, policy, readiness and TT-009 public check; archive 47762108495 final public-media verification in progress.",
     "youtube_public_verification_run": 47696568589,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Actual completed watchdog 47696568589 public title/channel probe passed; thumbnail ERROR preserved.",
@@ -292,40 +292,84 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 47696568549,
-      "source_commit": "927ae64cb1ccf915348ff0f8c2dbc3ee0808b65a",
-      "status": "completed_success",
-      "conclusion": "success",
+      "run_id": 47762108495,
+      "source_commit": "55f225e058dead4ccf2c1c7ea75c2ab0d28c54fd",
+      "status": "in_progress",
+      "conclusion": null,
       "actual_jobs": [
         {
-          "job_id": 146230783028,
+          "job_id": 146438748021,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231285208,
+          "job_id": 146439213628,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 146231411691,
+          "job_id": 146439346916,
           "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "verification_job": 146231411691,
-      "public_files_verified": 75,
-      "verified_at": "2026-12-06T20:18:24.882726+00:00",
-      "observed_at": "2026-12-07T06:13:30.312Z",
-      "next_action": "Archive verified; no further publication update needed."
+      "next_action": "Inspect final public-media verification job and log before declaring current deployment verified."
     },
     "tt012_public_youtube_verification_run": 47304572923,
     "tt012_public_youtube_verification_job": 144944207074,
     "tt012_public_youtube_verification_conclusion": "success",
-    "last_pre_change_successful_archive_workflow": 47696568549
+    "last_pre_change_successful_archive_workflow": 47696568549,
+    "post_heartbeat_workflows": {
+      "readiness": {
+        "run_id": 47762108456,
+        "job_id": 146438748045,
+        "conclusion": "success",
+        "tests_passed": 121,
+        "policy_enforcer": "pass",
+        "readiness_errors": 0,
+        "public_tt009_probe": "pass"
+      },
+      "retrieval_request_readiness": {
+        "run_id": 47762266444,
+        "job_id": 146439262164,
+        "conclusion": "success",
+        "tests_passed": 121,
+        "policy_enforcer": "pass",
+        "readiness_errors": 0,
+        "public_tt009_probe": "pass"
+      },
+      "archive": {
+        "run_id": 47762108495,
+        "source_commit": "55f225e058dead4ccf2c1c7ea75c2ab0d28c54fd",
+        "status": "in_progress",
+        "conclusion": null,
+        "actual_jobs": [
+          {
+            "job_id": 146438748021,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 146439213628,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 146439346916,
+            "name": "verify-public-media",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "next_action": "Inspect final public-media verification job and log before declaring current deployment verified."
+      },
+      "observed_at": "2026-12-07T06:15:55.270Z"
+    }
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -1216,32 +1260,11 @@
     "next_calendar_week_start": "2026-12-14"
   },
   "claim_coordination": {
-    "checked_at": "2026-12-07T06:14:47.053Z",
-    "status": "December 15 production claim acquired and independently re-read; official retrieval requested.",
+    "checked_at": "2026-12-07T06:15:55.270Z",
+    "status": "December 15 claim released for handoff of exact in-progress retrieval; no competing active claim or external writes.",
     "active_competing_claims": 0,
-    "active_claim_keys": [
-      "production:2026-12-15"
-    ],
-    "active_claims": [
-      {
-        "owner_run_id": "publisher:2026-12-07T06:14:10.652Z",
-        "phase": "official_retrieval_requested",
-        "status": "active",
-        "claimed_at": "2026-12-07T06:14:10.652Z",
-        "expires_at": "2026-12-07T06:39:10.652Z",
-        "publication_date": "2026-12-15T10:00:00+01:00",
-        "reconciled_calendar_at": "2026-12-07T06:13:30.312Z",
-        "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
-        "submission_intent_written": false,
-        "provider_writes": 0,
-        "next_action": "Read actual official retrieval run, matching request SHA report, complete cached article(s), correction/retraction notices and separate visual rights. Do not select finally, render or schedule before evidence review.",
-        "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
-        "working_candidate": {
-          "pmcid": "PMC10044271",
-          "doi": "10.3390/ani13061055"
-        }
-      }
-    ],
+    "active_claim_keys": [],
+    "active_claims": [],
     "completed_claims": [
       "production:2026-12-01",
       "submission:instagram:2026-12-01T10:00:Europe/Vienna",
@@ -1635,7 +1658,7 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-07T06:13:30.312Z",
+  "last_run_at": "2026-12-07T06:15:55.270Z",
   "last_checked_at": "2026-12-07T06:13:30.312Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
@@ -2356,14 +2379,40 @@
     "complete": false,
     "remaining_missing_destinations": 4,
     "earliest_missing_slot": "2026-12-15T10:00:00+01:00",
-    "checked_at": "2026-12-07T06:14:47.053Z",
-    "status": "Candidate screening completed; official full-text retrieval requested",
+    "checked_at": "2026-12-07T06:15:55.270Z",
+    "status": "Official retrieval in progress; no review approval or reservations for December 15/18",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
     "working_candidate": {
       "pmcid": "PMC10044271",
       "doi": "10.3390/ani13061055"
     },
-    "approval": false
+    "approval": false,
+    "pending_paper_retrieval": {
+      "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
+      "request_path": "automation/paper-retrieval-request.json",
+      "request_blob_sha": "aba98d1e41fd35ea30d90813a9504edac8aa5e24",
+      "source_commit": "a7284db994c022b0fca3dffe53d795ecf111d67d",
+      "run_id": 47762266438,
+      "job_id": 146439317099,
+      "status": "in_progress",
+      "conclusion": null,
+      "actual_jobs": [
+        {
+          "job_id": 146439262154,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146439317099,
+          "name": "retrieve",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-07T06:15:55.270Z",
+      "next_action": "Resume exact run 47762266438 and inspect actual retrieval conclusion and matching request SHA report. Read complete cached article(s), essential supplements, correction checks and separate asset licences; only then select and implement December 15 episode. December 18 remains unreserved. No release or provider writes."
+    }
   }
 }
