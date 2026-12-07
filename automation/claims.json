@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T09:12:14.778Z",
-      "phase": "source_implemented_build_pending_dispatch",
+      "phase": "exact_render_in_progress",
       "status": "released",
       "claimed_at": "2026-12-07T09:17:24.000Z",
       "expires_at": "2026-12-07T09:42:24.000Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Identify exact push build run; inspect real jobs and exact encoded review package/MP4 when complete. Do not approve or reserve until independently reviewed.",
+      "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1095,7 +1095,7 @@
         "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
         "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
       },
-      "release_reason": "Asset hash cloud dependency; resume matching run after fresh live reconciliation.",
+      "release_reason": "Release production claim for later exact run resumption; no provider intent/writes.",
       "episode_id": "TT-015",
       "doi": "10.3390/ani13061055",
       "preproduction_note": "automation/qa/tt-015-preproduction.md",
@@ -1129,7 +1129,26 @@
       "asset_pin_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
       "render_entrypoint": "scripts/build_crab.py",
       "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
-      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453"
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "render_attempt": {
+        "episode_id": "TT-015",
+        "status": "in_progress",
+        "source_commit": "bfeb83275220e404e12e5c341a5699cfb2247c9c",
+        "run_id": 47788931679,
+        "job_id": 146526037517,
+        "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
+        "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+        "actual_jobs": [
+          {
+            "id": 146526037517,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "observed_at": "2026-12-07T09:20:54.093Z",
+        "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
