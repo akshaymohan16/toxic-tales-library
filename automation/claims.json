@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T12:14:04Z",
-      "phase": "repair_actual_segment_7_asr",
+      "phase": "segment_seven_repaired_build_requested",
       "status": "active",
       "claimed_at": "2026-12-07T12:23:39.881Z",
       "expires_at": "2026-12-07T13:14:04Z",
@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Repair observed segment 7 ASR digit mismatch without weakening gate; retain failed exact run.",
+      "next_action": "Find exact build for the new source commit and inspect actual job logs; no release before independent export review.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1128,39 +1128,15 @@
       "episode_file": "episodes/tt-015.json",
       "asset_pin_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
       "render_entrypoint": "scripts/build_crab.py",
-      "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
+      "source_sha256": "18fd17d80226161bfdd04e24bc0a9087ea690735eeae9e2def43d59de707e6a3",
       "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
       "render_attempt": {
         "episode_id": "TT-015",
-        "status": "completed_failure",
-        "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
+        "status": "awaiting_new_run_id",
+        "source_sha256": "18fd17d80226161bfdd04e24bc0a9087ea690735eeae9e2def43d59de707e6a3",
         "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-        "observed_at": "2026-12-07T12:22:56.300Z",
-        "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
-        "source_commit": "5fd89d4ba864faffd0f50dd1952c0a61e2cc347a",
-        "run_id": 47819165815,
-        "job_id": 146628992727,
-        "conclusion": "failure",
-        "actual_jobs": [
-          {
-            "id": 146628992727,
-            "name": "build",
-            "status": "completed",
-            "conclusion": "failure"
-          },
-          {
-            "id": 146629676404,
-            "name": "verify-public-media",
-            "status": "completed",
-            "conclusion": "skipped"
-          },
-          {
-            "id": 146629677360,
-            "name": "deploy",
-            "status": "completed",
-            "conclusion": "skipped"
-          }
-        ]
+        "observed_at": "2026-12-07T12:24:12.500Z",
+        "next_action": "Find exact build for the new source commit and inspect actual job logs; no release before independent export review."
       },
       "prior_owner": "publisher:2026-12-07T09:12:14.778Z",
       "prior_failed_render": {
@@ -1237,6 +1213,40 @@
           "conclusion": "failure",
           "cause": "Same segment 6 ASR mismatch; automatically triggered by ledger reconciliation before narration repair."
         }
+      },
+      "prior_segment_seven_failure": {
+        "episode_id": "TT-015",
+        "status": "completed_failure",
+        "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
+        "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+        "observed_at": "2026-12-07T12:22:56.300Z",
+        "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
+        "source_commit": "5fd89d4ba864faffd0f50dd1952c0a61e2cc347a",
+        "run_id": 47819165815,
+        "job_id": 146628992727,
+        "conclusion": "failure",
+        "actual_jobs": [
+          {
+            "id": 146628992727,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "id": 146629676404,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "id": 146629677360,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "skipped"
+          }
+        ],
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment six passed; segment seven actual ASR 'Only eight of 25 exposed responders did.' mismatched expected digit 8 and failed unchanged 0.86 threshold. Repair script/captions to exact equivalent eight of 25; no scientific or visual changes."
       }
     }
   },
