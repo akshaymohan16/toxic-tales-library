@@ -1048,6 +1048,19 @@
       "completed_at": "2026-12-01T06:59:44.035Z",
       "provider_byte_verification_run": 46594636056,
       "next_action": "Preserve original receipt; verify PUBLISHED and live URL after due time."
+    },
+    "production:2026-12-15": {
+      "owner_run_id": "publisher:2026-12-07T06:14:10.652Z",
+      "phase": "candidate_screening_and_official_retrieval",
+      "status": "active",
+      "claimed_at": "2026-12-07T06:14:10.652Z",
+      "expires_at": "2026-12-07T06:39:10.652Z",
+      "publication_date": "2026-12-15T10:00:00+01:00",
+      "reconciled_calendar_at": "2026-12-07T06:13:30.312Z",
+      "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
+      "submission_intent_written": false,
+      "provider_writes": 0,
+      "next_action": "Screen unused ecology studies and submit official full-text retrieval request; no science, rights or release approval yet."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
