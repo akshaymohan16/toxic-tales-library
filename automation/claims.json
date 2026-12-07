@@ -1051,7 +1051,7 @@
     },
     "production:2026-12-15": {
       "owner_run_id": "publisher:2026-12-07T06:14:10.652Z",
-      "phase": "candidate_screening_and_official_retrieval",
+      "phase": "official_retrieval_requested",
       "status": "active",
       "claimed_at": "2026-12-07T06:14:10.652Z",
       "expires_at": "2026-12-07T06:39:10.652Z",
@@ -1060,7 +1060,12 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Screen unused ecology studies and submit official full-text retrieval request; no science, rights or release approval yet."
+      "next_action": "Read actual official retrieval run, matching request SHA report, complete cached article(s), correction/retraction notices and separate visual rights. Do not select finally, render or schedule before evidence review.",
+      "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
+      "working_candidate": {
+        "pmcid": "PMC10044271",
+        "doi": "10.3390/ani13061055"
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry."
