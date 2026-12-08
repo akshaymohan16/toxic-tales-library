@@ -1060,7 +1060,7 @@
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
+      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "working_candidate": {
         "pmcid": "PMC10044271",
@@ -1401,14 +1401,41 @@
       "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
       "pending_release_deployment": {
         "episode_id": "TT-015",
-        "status": "in_progress",
+        "status": "completed_success",
         "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
         "run_id": 47910088656,
         "review_run": 47882983651,
         "review_artifact_id": 16089336483,
         "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
-        "observed_at": "2026-12-07T20:20:35.482Z",
-        "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks."
+        "observed_at": "2026-12-08T06:26:29.382Z",
+        "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+        "conclusion": "success",
+        "actual_jobs": [
+          {
+            "job_id": 146944886858,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 146945731895,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 146946012288,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "verification_job": 146946012288,
+        "public_files_verified": 79,
+        "report_artifact_id": 16098169621,
+        "site_manifest_artifact_id": 16100890490,
+        "pages_artifact_id": 16100366205,
+        "verified_at": "2026-12-07T20:21:45.040273+00:00"
       }
     },
     "submission:instagram:2026-12-15T10:00:Europe/Vienna": {
@@ -1425,9 +1452,49 @@
       "submission_intent_written": true,
       "intent_path": "automation/instagram/TT-015-intent.json",
       "provider_writes": 1,
-      "next_action": "Preserve receipt; verify hosted MP4 and cover exact SHA via workflow before ready claim.",
+      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
       "metricool_uuid": "5343518701117984295",
-      "metricool_id": "458896338"
+      "metricool_id": "458896338",
+      "pending_provider_byte_verification": {
+        "episode_id": "TT-015",
+        "status": "requested",
+        "request": {
+          "repository": "akshaymohan16/toxic-tales-library",
+          "brand_id": "7937614",
+          "episode_id": "TT-015",
+          "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+          "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+          "files": [
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+              "role": "source_video",
+              "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+            },
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+              "role": "source_cover",
+              "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+              "role": "provider_video",
+              "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+              "role": "provider_cover",
+              "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+              "role": "provider_video",
+              "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+            }
+          ]
+        },
+        "requested_at": "2026-12-08T06:26:29.382Z",
+        "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+      }
     },
     "submission:youtube:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
@@ -1443,11 +1510,51 @@
       "submission_intent_written": true,
       "intent_path": "automation/youtube/TT-015-intent.json",
       "provider_writes": 1,
-      "next_action": "Preserve receipt; verify hosted MP4 exact SHA via workflow before ready claim.",
+      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
       "metricool_uuid": "8208963178835168797",
-      "metricool_id": "458896799"
+      "metricool_id": "458896799",
+      "pending_provider_byte_verification": {
+        "episode_id": "TT-015",
+        "status": "requested",
+        "request": {
+          "repository": "akshaymohan16/toxic-tales-library",
+          "brand_id": "7937614",
+          "episode_id": "TT-015",
+          "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+          "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+          "files": [
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+              "role": "source_video",
+              "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+            },
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+              "role": "source_cover",
+              "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+              "role": "provider_video",
+              "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+              "role": "provider_cover",
+              "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+              "role": "provider_video",
+              "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+            }
+          ]
+        },
+        "requested_at": "2026-12-08T06:26:29.382Z",
+        "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T06:23:37.974Z"
+  "updated_at": "2026-12-08T06:26:29.382Z"
 }

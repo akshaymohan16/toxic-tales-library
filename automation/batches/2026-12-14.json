@@ -1,0 +1,567 @@
+{
+  "batch_id": "2026-12-14",
+  "created_on": "2026-12-08",
+  "updated_at": "2026-12-08T06:26:29.382Z",
+  "timezone": "Europe/Vienna",
+  "status": "PARTIAL: Dec 15 both receipts pending hosted hashes; Dec 18 missing",
+  "required_success": {
+    "distinct_papers": 2,
+    "instagram_reels": 2,
+    "youtube_shorts": 2,
+    "total_destinations": 4
+  },
+  "slots": [
+    {
+      "date": "2026-12-15T10:00:00+01:00",
+      "platform": "instagram",
+      "format": "REEL",
+      "status": "scheduled_pending_hash",
+      "episode_id": "TT-015",
+      "metricool_id": "458896338",
+      "metricool_uuid": "5343518701117984295",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab"
+    },
+    {
+      "date": "2026-12-15T10:00:00+01:00",
+      "platform": "youtube",
+      "format": "SHORT",
+      "status": "scheduled_pending_hash",
+      "episode_id": "TT-015",
+      "metricool_id": "458896799",
+      "metricool_uuid": "8208963178835168797",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab"
+    },
+    {
+      "date": "2026-12-18T10:00:00+01:00",
+      "platform": "instagram",
+      "format": "REEL",
+      "status": "missing"
+    },
+    {
+      "date": "2026-12-18T10:00:00+01:00",
+      "platform": "youtube",
+      "format": "SHORT",
+      "status": "missing"
+    }
+  ],
+  "provider_reconciliation": {
+    "week_start": "2026-12-14",
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "complete": false,
+    "remaining_missing_destinations": 4,
+    "earliest_missing_slot": "2026-12-15T10:00:00+01:00",
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "status": "PARTIAL: 2 TT-015 receipts read back pending hosted SHA; December 18 unreserved",
+    "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
+    "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
+    "working_candidate": {
+      "pmcid": "PMC10044271",
+      "doi": "10.3390/ani13061055"
+    },
+    "approval": true,
+    "pending_paper_retrieval": {
+      "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
+      "request_path": "automation/paper-retrieval-request.json",
+      "request_blob_sha": "aba98d1e41fd35ea30d90813a9504edac8aa5e24",
+      "source_commit": "a7284db994c022b0fca3dffe53d795ecf111d67d",
+      "run_id": 47762266438,
+      "job_id": 146439317099,
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146439262154,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146439317099,
+          "name": "retrieve",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "observed_at": "2026-12-07T09:12:14.778Z",
+      "next_action": "Completed; exact request/text/XML hashes independently matched and focal main text reviewed.",
+      "cache_commit": "93835ee188e09901a54434edfbffe6e3f73067b8",
+      "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8"
+    },
+    "pending_reference_pin": {
+      "status": "completed_success_log_reviewed",
+      "request_path": "automation/qa/tt-015-asset-request.json",
+      "workflow": ".github/workflows/tt015-reference-pin.yml",
+      "requested_at": "2026-12-07T09:14:38.785Z",
+      "next_action": "Use exact pinned bytes in TT-015; do not rerun pin.",
+      "source_commit": "be32a2166801c2a2e331c3cfefa03b4714afa2b3",
+      "run_id": 47787977683,
+      "actual_jobs": [
+        {
+          "id": 146522859534,
+          "name": "pin",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "job_id": 146522859534,
+      "observed_at": "2026-12-07T09:15:08.521Z",
+      "request_sha256": "9c214a5030f8ac428c69234bb6f51ce8b2a77d4a408578f8b1dd9d8ff0a7baf8",
+      "asset_sha256": "79b6d68ebc8667e6fb71bc3347e3032c0c9168f1b371a93509ccf01c70bb6dbe",
+      "asset_bytes": 672554,
+      "licence": "CC BY 4.0",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
+      "reviewed_at": "2026-12-07T09:17:24.000Z"
+    },
+    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
+    "pending_build": {
+      "episode_id": "TT-015",
+      "status": "completed_success",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "run_id": 47882983651,
+      "job_id": 146852408587,
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146852408587,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146857838464,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146859233075,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "observed_at": "2026-12-07T20:20:35.482Z",
+      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
+      "review_artifact_id": 16089336483,
+      "pages_artifact_id": 16087763259,
+      "public_verification_artifact_id": 16089760636,
+      "review_decision": "pass",
+      "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "review_index_sha256": "ea9f34d57681075c940820701792d1e7c6d493ebdef9e520d246886b5b11c8cd",
+      "manifest_sha256": "e63e9038ed4951550c638d4a28c278413507d6c9e205498ef179a39f81a50e2e",
+      "video_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 56.041667,
+      "max_shot_seconds": 6.536,
+      "package_members_verified": 69,
+      "final_asr_similarity": 0.9830508474576272
+    },
+    "prior_failed_render": {
+      "episode_id": "TT-015",
+      "status": "completed_failure",
+      "source_commit": "bfeb83275220e404e12e5c341a5699cfb2247c9c",
+      "run_id": 47788931679,
+      "job_id": 146526037517,
+      "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "actual_jobs": [
+        {
+          "id": 146526037517,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 146526523266,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 146526523727,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-07T12:14:04Z",
+      "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass.",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+    },
+    "prior_asr_failure": {
+      "episode_id": "TT-015",
+      "status": "completed_failure",
+      "source_sha256": "417b402583062fee45a3dcafa73bec0d5729b024490699c1c25374a935564164",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "observed_at": "2026-12-07T12:20:58.459Z",
+      "next_action": "Resume exact repair run 47818485216; inspect build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR, science and rights before release. If failure repair actual fault. No provider writes until pass.",
+      "source_commit": "205862d633fc9c09e7eba446d9ec6a7ba2d58f9f",
+      "run_id": 47818485216,
+      "job_id": 146626618302,
+      "conclusion": "failure",
+      "actual_jobs": [
+        {
+          "id": 146626618302,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 146628072909,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 146628073896,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Exact segment 6 ASR recognized 16 and 24 as digit tokens and touch rather than touched; source words sixteen and twenty-four caused per-segment token similarity below 0.86. Gate retained.",
+      "same_source_archive_run": {
+        "run_id": 47818874968,
+        "job_id": 146628075156,
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "cause": "Same segment 6 ASR mismatch; automatically triggered by ledger reconciliation before narration repair."
+      }
+    },
+    "prior_segment_seven_failure": {
+      "episode_id": "TT-015",
+      "status": "completed_failure",
+      "source_sha256": "596f4ac28f52e436cece5e36f10b2e6ed495995c6fd40c71421cbb52effe640e",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "observed_at": "2026-12-07T12:22:56.300Z",
+      "next_action": "Resume exact narration-repaired run 47819165815. Inspect actual jobs/logs; if successful retrieve exact compact review package and MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, science, rights and public deployment. Do not restart a successful build or submit until every gate passes. If failed repair actual fault or evaluate eligible reserve.",
+      "source_commit": "5fd89d4ba864faffd0f50dd1952c0a61e2cc347a",
+      "run_id": 47819165815,
+      "job_id": 146628992727,
+      "conclusion": "failure",
+      "actual_jobs": [
+        {
+          "id": 146628992727,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 146629676404,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 146629677360,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Segment six passed; segment seven actual ASR 'Only eight of 25 exposed responders did.' mismatched expected digit 8 and failed unchanged 0.86 threshold. Repair script/captions to exact equivalent eight of 25; no scientific or visual changes."
+    },
+    "prior_completed_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47819727998,
+      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
+      "actual_jobs": [
+        {
+          "id": 146630831239,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 146632959622,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 146633278632,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16059808668,
+      "pages_artifact_id": 16060326318,
+      "review_index_sha256": "e3c7ac11f47c8cfbab6bc44f27ccb09ecf9dc19cdcb8edbf7ca271491ae50732",
+      "manifest_sha256": "a13f458d408a9de1ebecedd9a2f5c592502a10753ef12a3dcb9f7828b41270b0",
+      "video_sha256": "7e12a824e16755eecbcb7f871f0bb41c374b195fa625da4a66ff53328a380c68",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 40.458008,
+      "package_members_verified": 59,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.9769585253456221,
+      "review_decision": "hold",
+      "finding": "Actual encoded duration 40.458008s below explicit 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite green technical build. Prior compact package and exact Pages file SHA matched; all 22 early shot samples, 20 boundary frames and opening/cover/final sampled; neutral transitions separated claims, secondary labels small, ASR critical counts and negation preserved. No perceptual listening or continuous playback claimed. Closing lacked explicit bounded answer. Correct by adding supported context and payoff, not padding or weakening gates.",
+      "reviewed_at": "2026-12-07T15:50:01Z"
+    },
+    "prior_duration_repair_failure": {
+      "run_id": 47859157292,
+      "job_id": 146768228533,
+      "source_commit": "96b4d6d138eaca9b7ad5d40d4c4c821430d15105",
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "ValueError: Shot exceeds 8 seconds; all eleven narration segments synthesized before failure.",
+      "observed_at": "2026-12-07T15:54:40.123Z",
+      "actual_jobs": [
+        {
+          "job_id": 146768228533,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 146769594182,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 146769594870,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    "prior_motion_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47859863969,
+      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "actual_jobs": [
+        {
+          "job_id": 146770739009,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146772519978,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146774676187,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16077883261,
+      "pages_artifact_id": 16077609834,
+      "live_verification_artifact_id": 16079081390,
+      "site_manifest_artifact_id": 16077437681,
+      "review_index_sha256": "d2400a940ce63572bdb9456f098e6106a431cbb04a5622b720a8cc74f2fbadfd",
+      "manifest_sha256": "3f35d46e892219c55fc39cbae7621f99cfcdac675ab4238e753e5d7c1e7aae06",
+      "fingerprint": "89a9c17908c33a2a7960d020139cd88bbbcd76bdc1112e50840db9371f1b8f72",
+      "video_sha256": "0e3c26b0d3d4e458a104ccdd60503afa1e9ce83db719f7d5906e2d27a330af81",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 56.041667,
+      "max_shot_seconds": 6.536,
+      "package_members_verified": 69,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.98305,
+      "review_decision": "hold",
+      "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
+      "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
+      "reviewed_at": "2026-12-07T17:49:56.032Z"
+    },
+    "pending_release_deployment": {
+      "episode_id": "TT-015",
+      "status": "completed_success",
+      "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
+      "run_id": 47910088656,
+      "review_run": 47882983651,
+      "review_artifact_id": 16089336483,
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "observed_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146944886858,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146945731895,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146946012288,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 146946012288,
+      "public_files_verified": 79,
+      "report_artifact_id": 16098169621,
+      "site_manifest_artifact_id": 16100890490,
+      "pages_artifact_id": 16100366205,
+      "verified_at": "2026-12-07T20:21:45.040273+00:00"
+    },
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": false
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": false
+      }
+    ],
+    "provider_receipts_pending_hash": 2,
+    "unreserved_destinations": 2,
+    "earliest_unreserved_slot": "2026-12-18T10:00:00+01:00",
+    "pending_provider_byte_verification": {
+      "episode_id": "TT-015",
+      "status": "requested",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          }
+        ]
+      },
+      "requested_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+    }
+  },
+  "tt015_pending_release_deployment": {
+    "episode_id": "TT-015",
+    "status": "completed_success",
+    "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
+    "run_id": 47910088656,
+    "review_run": 47882983651,
+    "review_artifact_id": 16089336483,
+    "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+    "observed_at": "2026-12-08T06:26:29.382Z",
+    "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "job_id": 146944886858,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 146945731895,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 146946012288,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "verification_job": 146946012288,
+    "public_files_verified": 79,
+    "report_artifact_id": 16098169621,
+    "site_manifest_artifact_id": 16100890490,
+    "pages_artifact_id": 16100366205,
+    "verified_at": "2026-12-07T20:21:45.040273+00:00"
+  },
+  "tt015_pending_provider_byte_verification": {
+    "episode_id": "TT-015",
+    "status": "requested",
+    "request": {
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-015",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "files": [
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+          "role": "source_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+        },
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+          "role": "source_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+          "role": "provider_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+        }
+      ]
+    },
+    "requested_at": "2026-12-08T06:26:29.382Z",
+    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+  },
+  "owner_action_blocker": null,
+  "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+}

@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T06:25:02.569Z",
+  "updated_at": "2026-12-08T06:26:29.382Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-015 post-release public exact-byte verification passed; two submission claims and intents persisted, no provider write yet.",
+  "decision": "TT-015 both December 15 provider reservations exist and independently match settings; provider hosted SHA verification requested. December 18 remains unreserved.",
   "quota": {
     "month": "2026-12",
     "observed_used": 4,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T06:23:37.974Z",
-    "observed_at": "2026-12-08T06:23:37.974Z",
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "observed_at": "2026-12-08T06:26:29.382Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -22,7 +22,7 @@
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
-    "remaining_regular_destination_slots": 10,
+    "remaining_regular_destination_slots": 8,
     "cap": 20,
     "verified_in_this_run": true,
     "usage_baseline": {
@@ -31,7 +31,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "4 PUBLISHED, 4 verified existing reservations, 10 additional regular destinations, 0 uncertain writes: 18/20."
+    "observation_detail": "4 PUBLISHED, 6 existing reservations (2 TT-015 pending hosted hash), 8 remaining regular destinations, 0 additional uncertain writes: 18/20."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -90,8 +90,8 @@
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 4,
     "published_destination_receipts": 0,
-    "checked_at": "2026-12-07T20:20:35.482Z",
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z"
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z"
   },
   "recurring_tasks": [
     {
@@ -121,24 +121,26 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Both TT-015 reservations read back; preserve both and independently verify hosted bytes using workflow.",
+  "automatic_next_step": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
   "notification_delivery": "No new publication or creation identities; all four December published destinations already reported.",
-  "scheduled_posts_returned": 4,
+  "scheduled_posts_returned": 6,
   "published_provider_receipts": 17,
   "scheduled_post_ids": [
     "448126694",
     "448127529",
     "448936130",
-    "448936643"
+    "448936643",
+    "458896338",
+    "458896799"
   ],
-  "last_successful_deployment_run": 47882983651,
+  "last_successful_deployment_run": 47910088656,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 47883477667,
+    "latest_watchdog_run": 47968915230,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 47882983651,
     "latest_build_verified_steps": [
@@ -148,7 +150,7 @@
     ],
     "latest_paper_retrieval_run": 47762266438,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-07T20:20:35.482Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-08T06:26:29.382Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -162,14 +164,14 @@
     "latest_archive_confirmed_social_links": 10,
     "public_files_verified": 79,
     "last_public_media_verification_checked_at": "2026-12-07T16:01:04.741722+00:00",
-    "last_successful_deployment_run": 47882983651,
+    "last_successful_deployment_run": 47910088656,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
     "latest_new_workflow_result": "TT-015 exact export independent review passed and release committed; post-release deployment 47910088656 in progress.",
     "youtube_public_verification_run": 47860153409,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Actual watchdog 47860153409 log reports independent public YouTube Short verification; Metricool ERROR unchanged.",
-    "latest_watchdog_reason": "Actual prior audit job passed 121 tests and readiness with zero errors, TT-009 public probe passed.",
+    "latest_watchdog_reason": "Actual completed audit passed 121 tests and live TT-009 verification; post-write verification still required.",
     "latest_public_verification_status": "completed_success",
     "last_verified_archive_build_run": 47859863969,
     "last_verified_archive_build_conclusion": "success",
@@ -179,13 +181,13 @@
     "latest_asset_pin_conclusion": "success",
     "last_inspected_watchdog_run": 47860153409,
     "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 47882983651,
+    "latest_archive_build_run": 47910088656,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": true,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 146854167769,
+    "latest_watchdog_job": 147149684373,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "pass",
@@ -401,7 +403,45 @@
     },
     "latest_build_status": "completed",
     "latest_archive_verification_job": 146859233075,
-    "latest_archive_public_files_verified": 79
+    "latest_archive_public_files_verified": 79,
+    "tt015_release_deployment": {
+      "episode_id": "TT-015",
+      "status": "completed_success",
+      "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
+      "run_id": 47910088656,
+      "review_run": 47882983651,
+      "review_artifact_id": 16089336483,
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "observed_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146944886858,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146945731895,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146946012288,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 146946012288,
+      "public_files_verified": 79,
+      "report_artifact_id": 16098169621,
+      "site_manifest_artifact_id": 16100890490,
+      "pages_artifact_id": 16100366205,
+      "verified_at": "2026-12-07T20:21:45.040273+00:00"
+    }
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -412,7 +452,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-07T20:20:35.482Z",
+    "checked_at": "2026-12-08T06:26:29.382Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -420,9 +460,9 @@
       "youtube": "UCDvftxMMdtGSntm-ezcPfCg"
     },
     "timezone": "Europe/Vienna",
-    "calendar_entries": 8,
+    "calendar_entries": 10,
     "published_destinations": 4,
-    "scheduled_destinations": 4,
+    "scheduled_destinations": 6,
     "inactive_drafts": 0,
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
@@ -475,7 +515,7 @@
     ],
     "weekly_receipts": 4,
     "missing_destinations": 0,
-    "provider_writes": 0,
+    "provider_writes": 2,
     "new_releases": [
       "TT-015"
     ],
@@ -494,14 +534,14 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47883477667,
-      "job_id": 146854167769,
+      "run_id": 47968915230,
+      "job_id": 147149684373,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T20:20:35.482Z"
+      "observed_at": "2026-12-08T06:26:29.382Z"
     },
     "latest_archive_workflow": {
       "run_id": 47859863969,
@@ -537,8 +577,8 @@
     },
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
-    "provider_uuids_count": 8,
-    "source": "Fresh complete November and December live Metricool calendars; 24 exact UUID/date/status matches, 18 full metadata snapshots identical, 6 legacy without snapshots; all four Dec 8/11 reservations match; no provider writes.",
+    "provider_uuids_count": 10,
+    "source": "Full November and December Metricool calendars: 26 matching UUID records; 20 full snapshots match, 6 legacy without snapshots; both TT-015 reservations independently read back, hosted SHA pending.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -547,9 +587,11 @@
       "448126694",
       "448127529",
       "448936130",
-      "448936643"
+      "448936643",
+      "458896338",
+      "458896799"
     ],
-    "calendar_repeat_attempt": "24 entries matched ledger; 4 December PUBLISHED, 4 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
+    "calendar_repeat_attempt": "26 entries matched; 4 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
@@ -1219,7 +1261,7 @@
       "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; account analytics returned no rows. No independent page playback claimed.",
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL, pinned channel ID in public channel page verified by GitHub Actions 46615209189. yt-dlp blocked by bot check; no playback claimed."
     },
-    "earliest_future_unreserved_slot": "2026-12-15T10:00:00+01:00",
+    "earliest_future_unreserved_slot": "2026-12-18T10:00:00+01:00",
     "historical_missed_slots": [
       "2026-11-24T10:00:00+01:00"
     ],
@@ -1490,21 +1532,112 @@
     },
     "tt015_release_deployment": {
       "episode_id": "TT-015",
-      "status": "in_progress",
+      "status": "completed_success",
       "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
       "run_id": 47910088656,
       "review_run": 47882983651,
       "review_artifact_id": 16089336483,
       "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
-      "observed_at": "2026-12-07T20:20:35.482Z",
-      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks."
+      "observed_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146944886858,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146945731895,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146946012288,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 146946012288,
+      "public_files_verified": 79,
+      "report_artifact_id": 16098169621,
+      "site_manifest_artifact_id": 16100890490,
+      "pages_artifact_id": 16100366205,
+      "verified_at": "2026-12-07T20:21:45.040273+00:00"
+    },
+    "next_calendar_week_unreserved_destinations": 2,
+    "tt015_provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": false
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": false
+      }
+    ],
+    "tt015_pending_provider_byte_verification": {
+      "episode_id": "TT-015",
+      "status": "requested",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          }
+        ]
+      },
+      "requested_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
     }
   },
   "claim_coordination": {
-    "checked_at": "2026-12-07T20:20:35.482Z",
-    "status": "CAS production claim acquired and independently read back; exact release committed; released for deployment handoff; no provider writes.",
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "status": "CAS claims and intents independently read back; both writes matched calendar; hosted SHA verification pending.",
     "active_competing_claims": 0,
-    "active_claim_keys": [],
+    "active_claim_keys": [
+      "submission:instagram:2026-12-15T10:00:Europe/Vienna",
+      "submission:youtube:2026-12-15T10:00:Europe/Vienna"
+    ],
     "active_claims": [],
     "completed_claims": [
       "production:2026-12-01",
@@ -1871,8 +2004,8 @@
     "remaining_missing_destinations": 0,
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
-    "checked_at": "2026-12-07T20:20:35.482Z",
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z"
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z"
   },
   "next_week_completeness": {
     "week_start": "2026-12-07",
@@ -1880,8 +2013,8 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-07T20:20:35.482Z",
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z",
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
     "status": "4 scheduled provider receipts verified"
@@ -1901,8 +2034,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-08T06:23:37.974Z",
-  "last_checked_at": "2026-12-08T06:23:37.974Z",
+  "last_run_at": "2026-12-08T06:26:29.382Z",
+  "last_checked_at": "2026-12-08T06:26:29.382Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -2063,10 +2196,10 @@
     "next_action": "Archive exact public verification complete."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-07T20:20:35.482Z",
-    "calendar_entries": 24,
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "calendar_entries": 26,
     "all_provider_entries_matched": true,
-    "provider_writes": 0,
+    "provider_writes": 2,
     "legacy_metadata_snapshots_missing": 6
   },
   "forward_buffer": {
@@ -2075,10 +2208,10 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-07T20:20:35.482Z",
+    "checked_at": "2026-12-08T06:26:29.382Z",
     "reason": "TT-013 and TT-014 both exact-byte verified reservations completed; no missing destination in the following week.",
     "active_production_claim": null,
-    "status": "TT-015 exact release approved; post-release deployment pending; Dec 15/18 unreserved.",
+    "status": "TT-015 both December 15 provider reservations exist and independently match settings; provider hosted SHA verification requested. December 18 remains unreserved.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -2129,8 +2262,8 @@
       "job_id": 146522859534,
       "observed_at": "2026-12-07T09:15:08.521Z"
     },
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z",
-    "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
     "pending_build": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -2315,7 +2448,7 @@
       },
       "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
     },
-    "provider_receipts_pending_hash": 0,
+    "provider_receipts_pending_hash": 2,
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -2585,7 +2718,7 @@
       "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
     },
     "remaining_missing_destinations": 0,
-    "earliest_unreserved_regular_slot": "2026-12-15T10:00:00+01:00",
+    "earliest_unreserved_regular_slot": "2026-12-18T10:00:00+01:00",
     "forward_buffer_pending_build": {
       "episode_id": "TT-015",
       "status": "in_progress",
@@ -2967,8 +3100,8 @@
   "previous_month_quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-07T20:20:35.482Z",
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z",
+    "observed_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -3031,8 +3164,8 @@
     "complete": false,
     "remaining_missing_destinations": 4,
     "earliest_missing_slot": "2026-12-15T10:00:00+01:00",
-    "checked_at": "2026-12-07T20:20:35.482Z",
-    "status": "MISSING: Dec 15/18; TT-015 exact release approved, post-release deployment in progress; no provider reservations",
+    "checked_at": "2026-12-08T06:26:29.382Z",
+    "status": "PARTIAL: 2 TT-015 receipts read back pending hosted SHA; December 18 unreserved",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
     "working_candidate": {
@@ -3093,7 +3226,7 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
+    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
     "pending_build": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -3363,25 +3496,183 @@
     },
     "pending_release_deployment": {
       "episode_id": "TT-015",
-      "status": "in_progress",
+      "status": "completed_success",
       "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
       "run_id": 47910088656,
       "review_run": 47882983651,
       "review_artifact_id": 16089336483,
       "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
-      "observed_at": "2026-12-07T20:20:35.482Z",
-      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks."
+      "observed_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146944886858,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146945731895,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146946012288,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 146946012288,
+      "public_files_verified": 79,
+      "report_artifact_id": 16098169621,
+      "site_manifest_artifact_id": 16100890490,
+      "pages_artifact_id": 16100366205,
+      "verified_at": "2026-12-07T20:21:45.040273+00:00"
+    },
+    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": false
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": false
+      }
+    ],
+    "provider_receipts_pending_hash": 2,
+    "unreserved_destinations": 2,
+    "earliest_unreserved_slot": "2026-12-18T10:00:00+01:00",
+    "pending_provider_byte_verification": {
+      "episode_id": "TT-015",
+      "status": "requested",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          }
+        ]
+      },
+      "requested_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
     }
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
-    "status": "in_progress",
+    "status": "completed_success",
     "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
     "run_id": 47910088656,
     "review_run": 47882983651,
     "review_artifact_id": 16089336483,
     "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
-    "observed_at": "2026-12-07T20:20:35.482Z",
-    "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks."
+    "observed_at": "2026-12-08T06:26:29.382Z",
+    "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "job_id": 146944886858,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 146945731895,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 146946012288,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "verification_job": 146946012288,
+    "public_files_verified": 79,
+    "report_artifact_id": 16098169621,
+    "site_manifest_artifact_id": 16100890490,
+    "pages_artifact_id": 16100366205,
+    "verified_at": "2026-12-07T20:21:45.040273+00:00"
+  },
+  "tt015_pending_provider_byte_verification": {
+    "episode_id": "TT-015",
+    "status": "requested",
+    "request": {
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-015",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "files": [
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+          "role": "source_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+        },
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+          "role": "source_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+          "role": "provider_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+        }
+      ]
+    },
+    "requested_at": "2026-12-08T06:26:29.382Z",
+    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
   }
 }
