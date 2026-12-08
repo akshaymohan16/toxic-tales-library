@@ -1829,7 +1829,7 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint.",
+      "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
       "episode_id": "TT-016",
       "doi": "10.1038/s41467-024-44785-3",
       "reference_pin": {
@@ -1852,7 +1852,7 @@
       "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
       "pending_build": {
         "episode_id": "TT-016",
-        "status": "repair_committed_awaiting_workflow_id",
+        "status": "in_progress",
         "conclusion": null,
         "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
         "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
@@ -1903,12 +1903,23 @@
           "listening_review_claimed": false,
           "moving_playback_review_claimed": false
         },
-        "observed_at": "2026-12-08T15:26:33.780Z",
-        "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint."
+        "observed_at": "2026-12-08T15:27:11.390Z",
+        "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
+        "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+        "run_id": 48093626088,
+        "job_id": 147573680233,
+        "actual_jobs": [
+          {
+            "job_id": 147573680233,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       },
       "released_at": "2026-12-08T15:26:33.780Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T15:26:33.780Z"
+  "updated_at": "2026-12-08T15:27:11.390Z"
 }

@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-08T15:26:33.780Z",
+  "updated_at": "2026-12-08T15:27:11.390Z",
   "timezone": "Europe/Vienna",
   "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
   "required_success": {
@@ -115,10 +115,10 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint.",
+    "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
     "pending_build": {
       "episode_id": "TT-016",
-      "status": "repair_committed_awaiting_workflow_id",
+      "status": "in_progress",
       "conclusion": null,
       "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
       "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
@@ -169,8 +169,19 @@
         "listening_review_claimed": false,
         "moving_playback_review_claimed": false
       },
-      "observed_at": "2026-12-08T15:26:33.780Z",
-      "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint."
+      "observed_at": "2026-12-08T15:27:11.390Z",
+      "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
+      "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+      "run_id": 48093626088,
+      "job_id": 147573680233,
+      "actual_jobs": [
+        {
+          "job_id": 147573680233,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "prior_failed_render": {
       "episode_id": "TT-015",
@@ -734,16 +745,16 @@
     "observed_at": "2026-12-08T06:28:10.992Z"
   },
   "owner_action_blocker": null,
-  "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint.",
+  "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
   "latest_post_reconciliation_verification": {
-    "run_id": 48059631939,
-    "job_id": 147454030065,
+    "run_id": 48093626021,
+    "job_id": 147573677931,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-08T12:28:33.798Z"
+    "observed_at": "2026-12-08T15:27:11.390Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
@@ -764,7 +775,7 @@
   },
   "tt016_pending_build": {
     "episode_id": "TT-016",
-    "status": "repair_committed_awaiting_workflow_id",
+    "status": "in_progress",
     "conclusion": null,
     "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
     "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
@@ -815,8 +826,19 @@
       "listening_review_claimed": false,
       "moving_playback_review_claimed": false
     },
-    "observed_at": "2026-12-08T15:26:33.780Z",
-    "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint."
+    "observed_at": "2026-12-08T15:27:11.390Z",
+    "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
+    "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+    "run_id": 48093626088,
+    "job_id": 147573680233,
+    "actual_jobs": [
+      {
+        "job_id": 147573680233,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   },
   "tt016_prior_export_review": {
     "episode_id": "TT-016",
