@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-08T09:14:41.1530135Z",
+  "updated_at": "2026-12-08T12:20:58.710Z",
   "timezone": "Europe/Vienna",
   "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
   "required_success": {
@@ -53,7 +53,7 @@
     "complete": false,
     "remaining_missing_destinations": 2,
     "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
-    "checked_at": "2026-12-08T09:14:41.1530135Z",
+    "checked_at": "2026-12-08T12:20:58.710Z",
     "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -421,7 +421,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
+    "calendar_checked_at": "2026-12-08T12:20:58.710Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -562,7 +562,16 @@
     "published_destination_receipts": 0,
     "full_month_calendar_verified": true,
     "projected_month_destinations": 18,
-    "provider_writes": 0
+    "provider_writes": 0,
+    "month_budget": {
+      "month": "2026-12",
+      "published": 6,
+      "existing_commitments": 4,
+      "remaining_regular_destinations": 8,
+      "projected": 18,
+      "cap": 20,
+      "projected_month_destinations": 18
+    }
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -714,7 +723,7 @@
     "observed_at": "2026-12-08T06:28:10.992Z"
   },
   "owner_action_blocker": null,
-  "next_action": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write.",
+  "next_action": "TT-016: source and reference byte pin verified. Prepare source-specific flight-orientation animation, narration and evidence, then independently review exact encoded export and verify public deployment before either Dec 18 reservation.",
   "latest_post_reconciliation_verification": {
     "run_id": 48002490479,
     "job_id": 147260733348,
