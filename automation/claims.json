@@ -1812,8 +1812,26 @@
       },
       "completed_at": "2026-12-08T06:28:10.992Z",
       "provider_byte_verification_run": 48002264810
+    },
+    "production:2026-12-18": {
+      "owner_run_id": "publisher:2026-12-08T06:29:17.186Z",
+      "phase": "full_text_review",
+      "status": "active",
+      "claimed_at": "2026-12-08T06:29:17.186Z",
+      "expires_at": "2026-12-08T08:29:17.186Z",
+      "publication_date": "2026-12-18T10:00:00+01:00",
+      "reconciled_calendar_at": "2026-12-08T06:29:17.186Z",
+      "working_candidate": {
+        "pmcid": "PMC10827719",
+        "doi": "10.1038/s41467-024-44785-3"
+      },
+      "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
+      "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
+      "submission_intent_written": false,
+      "provider_writes": 0,
+      "next_action": "Read complete official cached PMC10827719 full text, matching retrieval request and report; inspect supplement dependence, correction/retraction checks and separate asset rights. If unsuitable select reserve autonomously."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T06:28:10.992Z"
+  "updated_at": "2026-12-08T06:29:17.186Z"
 }
