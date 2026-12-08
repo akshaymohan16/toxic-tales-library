@@ -1815,7 +1815,7 @@
     },
     "production:2026-12-18": {
       "owner_run_id": "publisher:2026-12-08T12:22:05.291Z",
-      "phase": "source_specific_production",
+      "phase": "source_committed_pending_render",
       "status": "active",
       "claimed_at": "2026-12-08T12:22:05.291Z",
       "expires_at": "2026-12-08T14:22:05.291Z",
@@ -1829,7 +1829,7 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Create source-specific flight orientation renderer and pinned TT-016 episode; no provider write before independent exact export review.",
+      "next_action": "Inspect exact new TT-016 render jobs; on success retrieve review package and exact encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and science/rights; no release or submissions until pass.",
       "released_at": "2026-12-08T09:14:41.1530135Z",
       "episode_id": "TT-016",
       "doi": "10.1038/s41467-024-44785-3",
@@ -1848,9 +1848,11 @@
         "asset_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
         "observed_at": "2026-12-08T09:14:33.1739155Z",
         "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
-      }
+      },
+      "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T12:22:05.291Z"
+  "updated_at": "2026-12-08T12:26:12.210Z"
 }

@@ -1,0 +1,463 @@
+{
+  "id": "TT-016",
+  "slug": "tt-016-insect-light-orientation",
+  "title": "Why do insects circle artificial lights?",
+  "hook": "Why do insects circle a lamp instead of flying straight to it?",
+  "doi": "10.1038/s41467-024-44785-3",
+  "paper_title": "Why flying insects gather at artificial light",
+  "citation": "Fabian et al. (2024), Nature Communications 15:689",
+  "tags": [
+    "insects",
+    "flight",
+    "light pollution",
+    "animal behaviour"
+  ],
+  "summary": "Near artificial lights, many tested insects tilted their backs toward the source and flew around it rather than straight toward it. A disrupted sense of vertical is a plausible explanation for local entrapment.",
+  "evidence_note": "Laboratory tracking and field recordings; repeated flights are not independent animals. Long-distance attraction was not tested, and some species behaved differently.",
+  "source_url": "https://doi.org/10.1038/s41467-024-44785-3",
+  "review_status": "full_primary_main_text_checked",
+  "publication_enabled": true,
+  "is_ai_generated": true,
+  "batch_id": "2026-12-14",
+  "slides": [],
+  "evidence_file": "evidence/tt-016.md",
+  "checks": {
+    "full_text": true,
+    "design": true,
+    "findings": true,
+    "limitations": true,
+    "rights": true
+  },
+  "evidence": {
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719/",
+    "checked_at": "2026-12-08",
+    "design": "Field high-speed stereo recordings in Costa Rica and laboratory infrared motion capture of free-flying marked insects under point light, diffuse overhead illumination and dark controls. Additional light-direction experiments and simplified simulations.",
+    "claims": [
+      {
+        "claim": "The bright upper visual field normally helps many insects maintain upright flight.",
+        "location": "Introduction; Discussion, Some insects appear less affected by artificial light."
+      },
+      {
+        "claim": "Four main motion-capture groups generally flew perpendicular to the direction of the point light, tilting their dorsal axes toward it.",
+        "location": "Results, Motion capture quantifies dorsal tilting toward light, Figs. 2 and 3."
+      },
+      {
+        "claim": "In field recordings insects sometimes inverted above a light; reflected light from below induced inversion and crashes, whereas diffuse overhead light allowed more direct flight.",
+        "location": "Results, Artificial point light source induces abnormal flight behaviour; Sky-like artificial light restores normal flight, Figs. 1, 4 and 5."
+      },
+      {
+        "claim": "A simplified dorsal-tilting model reproduced the motifs; long-distance attraction was not tested and some taxa were exceptions.",
+        "location": "Results, Simulated dorsal tilting is sufficient to produce light entrapment; Exceptions; Discussion, Long-distance attraction to light."
+      }
+    ],
+    "limitations": [
+      "Repeated frames/tracks are not independent insects; field motif classification partly subjective and reflective larger insects easier to track.",
+      "Short-range orientation, not long-distance attraction; species and wavelength responses differ.",
+      "Simplified model supports but does not establish a universal exclusive mechanism; no population-level outcome measured."
+    ],
+    "correction_check": "8 December 2026 targeted DOI/publisher/PMC and indexed PubMed correction/retraction check: no focal notice located; separate commentary correction not focal.",
+    "access_note": "Official cached full main text, primary methods, results and discussion reviewed. No supplementary-only claims, raw data reanalysis or study footage."
+  },
+  "production": {
+    "renderer": "nature-motion-10",
+    "scene_family": "insect-light-orientation-2024",
+    "editorial_style": "science-journalism",
+    "editorial_standard": "story-first-v1",
+    "visual_standard": "nature-visuals-v1",
+    "branding_standard": "toxic-tales-branding-v1",
+    "script_author": "8 December publisher source and animation editor",
+    "voice_speed": 1.04,
+    "cover_asset": "darter_reference",
+    "cover_focus": [
+      0.5,
+      0.5
+    ],
+    "cover_kicker": "COMMON DARTER - SPECIES REFERENCE",
+    "cover_title": "Why circle a lamp?",
+    "cover_subtitle": "A disrupted sense of up",
+    "takeaway": "Near a lamp, a normally useful light-orientation response can disrupt local flight; longer-range attraction and species differences remain unresolved.",
+    "critical_terms": [
+      "insects",
+      "light",
+      "body",
+      "flight",
+      "lamp",
+      "not"
+    ],
+    "assets": [
+      {
+        "id": "darter_reference",
+        "filename": "sympetrum-striolatum-kieran-powell-ccby.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+        "creator": "Kieran Roy Powell",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Contained species reference photo with gentle editorial pan; not experiment footage.",
+        "sha256": "2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "captions": [
+          "Why do insects circle a lamp",
+          "instead of flying straight to it?"
+        ],
+        "shots": [
+          {
+            "kind": "portrait",
+            "title": "Why circle a lamp?",
+            "kicker": "COMMON DARTER",
+            "start": 0,
+            "end": 1,
+            "asset": "darter_reference"
+          }
+        ],
+        "speech": "Why do insects circle a lamp instead of flying straight to it?",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "For many flying insects,",
+          "the bright sky helps show which way is up."
+        ],
+        "shots": [
+          {
+            "kind": "li_sky",
+            "title": "The sky is a guide",
+            "kicker": "UPWARD LIGHT",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "For many flying insects, the bright sky helps show which way is up.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "They tend to keep the top",
+          "of their body facing the brighter region."
+        ],
+        "shots": [
+          {
+            "kind": "li_sky",
+            "title": "Which way is up?",
+            "kicker": "DORSAL LIGHT RESPONSE",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "They tend to keep the top of their body facing the brighter region.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "But a lamp beside them",
+          "can make that same response tilt their body sideways."
+        ],
+        "shots": [
+          {
+            "kind": "li_bank",
+            "title": "The light moves sideways",
+            "kicker": "REAR VIEW",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "But a lamp beside them can make that same response tilt their body sideways.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Researchers tracked insects in three dimensions",
+          "around lights using cameras and tiny markers."
+        ],
+        "shots": [
+          {
+            "kind": "li_track",
+            "title": "Tracking body orientation",
+            "kicker": "LABORATORY MOTION CAPTURE",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Researchers tracked insects in three dimensions around lights using cameras and tiny markers.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "They mostly flew across the direction of the light,",
+          "rather than straight toward it."
+        ],
+        "shots": [
+          {
+            "kind": "li_orbit",
+            "title": "Across, not straight toward",
+            "kicker": "TOP VIEW",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "They mostly flew across the direction of the light, rather than straight toward it.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Banking toward the lamp can keep",
+          "turning an insect around the source."
+        ],
+        "shots": [
+          {
+            "kind": "li_orbit",
+            "title": "A circle around the source",
+            "kicker": "PROPOSED LOCAL MECHANISM",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Banking toward the lamp can keep turning an insect around the source.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "With a light underneath, some insects",
+          "even turned upside down and crashed."
+        ],
+        "shots": [
+          {
+            "kind": "li_invert",
+            "title": "A misleading cue from below",
+            "kicker": "REAR VIEW",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "With a light underneath, some insects even turned upside down and crashed.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "When researchers spread light above them",
+          "instead, flight paths were more direct."
+        ],
+        "shots": [
+          {
+            "kind": "li_canopy",
+            "title": "Diffuse light above",
+            "kicker": "FIELD LIGHT COMPARISON",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "When researchers spread light above them instead, flight paths were more direct.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Not every insect responded in the same way,",
+          "and attraction from far away was not tested."
+        ],
+        "shots": [
+          {
+            "kind": "li_scope",
+            "title": "The limit of the finding",
+            "kicker": "LOCAL FLIGHT ONLY",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Not every insect responded in the same way, and attraction from far away was not tested.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "A lamp can trap a passing insect",
+          "by disrupting its sense of which way is up."
+        ],
+        "shots": [
+          {
+            "kind": "closing",
+            "title": "A disrupted sense of up",
+            "kicker": "SPECIES REFERENCE",
+            "start": 0,
+            "end": 1,
+            "asset": "darter_reference"
+          }
+        ],
+        "speech": "A lamp can trap a passing insect by disrupting its sense of which way is up.",
+        "pause_after": 0.2
+      }
+    ],
+    "logo": {
+      "asset": "assets/branding/toxic-tales-logo.json",
+      "sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "placement": "Actual owner-verified Toxic Tales flask/plant/Asellus logo upper-left from first frame, phone safe, no collisions",
+      "forbid": [
+        "footer",
+        "progress bar",
+        "field notes"
+      ],
+      "credits_in_caption": true
+    },
+    "motion": {
+      "schema_version": 1,
+      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b"
+    }
+  },
+  "editorial_story": {
+    "audience": "General audiences interested in animal behaviour and ecology.",
+    "subject": "Flying insects; Common Darter dragonfly reference.",
+    "setting": "Artificial lights in field recordings and controlled laboratory flight arena.",
+    "opening_context": "A recognisable insect and the familiar puzzle of circling a lamp.",
+    "normal_expectation": "The bright upper visual field can help an insect maintain upright flight.",
+    "story_selection": "Explain the local flight-control mechanism using orientation and trajectory evidence, not long-distance attraction.",
+    "decisive_limit": "Some species did not respond as others did; distance-dependent attraction not tested.",
+    "question": "Why do insects circle artificial lights?",
+    "why_it_matters": "Artificial lighting changes a sensory cue used in flight, revealing why the same useful response can disrupt movement.",
+    "narrative_arc": "Question, normal sky cue, lateral light and banking, measured orientation, circular path, inversion, overhead light comparison, exceptions and local payoff.",
+    "closing_payoff": "A nearby lamp can disrupt an insect's orientation response and trap a passing insect in a circular path.",
+    "context_sources": [
+      {
+        "citation": "Fabian et al. (2024)",
+        "url": "https://doi.org/10.1038/s41467-024-44785-3",
+        "scope": "Normal dorsal-light response, field observations, lab orientation and light direction comparisons, and limitations."
+      },
+      {
+        "citation": "Kieran Roy Powell, CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+        "scope": "Common Darter species reference only."
+      }
+    ],
+    "reporting_method": "Complete official cached main text and primary study methods/results reviewed; correction check and independently pinned photo. No supplemental movie or data reuse.",
+    "visual_plan": [
+      {
+        "segment": 1,
+        "visual": "portrait",
+        "purpose": "Species reference introduces an actual insect without implying a recorded lamp encounter.",
+        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 2,
+        "visual": "li_sky",
+        "purpose": "A rear-view insect stays level with the dorsal direction pointing toward diffuse overhead light.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 3,
+        "visual": "li_sky",
+        "purpose": "A labeled dorsal direction arrow distinguishes the insect's back from the direction of flight.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 4,
+        "visual": "li_bank",
+        "purpose": "Animate the rear-view silhouette banking toward a lateral light; this shows attitude, not a measured angle.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 5,
+        "visual": "li_track",
+        "purpose": "Conceptual marker and camera diagram, not actual apparatus reconstruction; markers on thorax.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 6,
+        "visual": "li_orbit",
+        "purpose": "Separate tangent flight arrow and inward light-direction arrow in a conceptual top view.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 7,
+        "visual": "li_orbit",
+        "purpose": "Animate an illustrative tangent moving around the lamp; no speed, trajectory measurements, or universal behavior implied.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 8,
+        "visual": "li_invert",
+        "purpose": "Illustrate changing dorsal orientation toward light underneath, not a measured crash path.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 9,
+        "visual": "li_canopy",
+        "purpose": "Show broad overhead illumination and an illustrative straighter path, not a measured trajectory.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 10,
+        "visual": "li_scope",
+        "purpose": "Separate lamp-near region from untested distant region without inventing a measured distance.",
+        "source_or_concept": "Original conceptual illustration based on primary study.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      },
+      {
+        "segment": 11,
+        "visual": "closing",
+        "purpose": "Return to the reference dragonfly and explicitly answer the opening question with a local mechanism.",
+        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "accuracy_note": "No recorded experiment footage, measured paths, rates, angles or distances."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "TT-016-REEL",
+      "format": "REEL",
+      "publication_date": "2026-12-18T10:00:00+01:00",
+      "caption": "Why do insects circle artificial lights? In laboratory motion capture, many tested dragonflies and moths flew across the direction of point lights, tilting their backs toward the source. Field recordings and overhead versus below-light comparisons support a disruption of flight orientation. A simple guidance model reproduced the motifs. Some species behaved differently, and long-distance attraction was not tested. Repeated flight tracks are not independent animals.\n\nFabian et al. (2024), Nature Communications. DOI: 10.1038/s41467-024-44785-3\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719/\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-016.html\nPhoto: Kieran Roy Powell, CC BY 4.0, species reference only: https://commons.wikimedia.org/wiki/File:Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg\nLicence: https://creativecommons.org/licenses/by/4.0/\nOriginal conceptual animation, not measured flight paths or experiment footage; synthetic neural narration.\n#ToxicTales #Insects #LightPollution #AnimalBehaviour #Ecology"
+    }
+  ],
+  "editorial_review": {
+    "standard": "story-first-v1",
+    "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+    "reviewed_at": "2026-12-08T12:26:12.210Z",
+    "reviewer": "8 December publisher pre-render editorial review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "Recognisable Common Darter image and plain opening question establish the puzzle immediately; no logo lead-in.",
+        "basis": "Segments 1–2 and reviewed species-reference image in preproduction."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "The normal sky cue explains why a nearby sideways light matters; measured local direction precedes a proposed mechanism and an overhead-light comparison.",
+        "basis": "Introduction, Results Figs. 2–5, paired segments 2–9."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Separate rear-view banking and inversion from top-view orbit; arrows distinguish the dorsal cue, light direction and tangent. Animate these relationships without presenting measurements; all conceptual diagrams labelled.",
+        "basis": "Storyboard and source-specific renderer plan; final encoded visual review still mandatory."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "Closing directly answers the lamp-circling puzzle as disrupted orientation, not a teaser or universal attraction claim.",
+        "basis": "Segments 1, 7 and 11; Discussion."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "Explicit exceptions and untested long-distance attraction; the lab and field methods and qualitative model do not establish an exclusive mechanism.",
+        "basis": "Results exceptions, Fig. 6 and Discussion; evidence record."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "A nearby lamp can disrupt the way insects orient their bodies during flight, making them circle rather than steer directly toward it.",
+        "basis": "Local mechanism only; species and range limitations remain."
+      }
+    }
+  }
+}
