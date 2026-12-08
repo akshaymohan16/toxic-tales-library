@@ -58,6 +58,19 @@ class Visuals(PreviousVisuals):
         self.type.text(im,'SPECIES REFERENCE - NOT STUDY FOOTAGE',540,1410,29,nature.MUTED,anchor='mm')
         return im
 
+    def cover(self):
+        # The inherited 112px cover title wraps into the enlarged reference photo.
+        # Use the same safe title band as the opening, without touching shared renderers.
+        plan=self.ep['production']
+        im=self.gradient_photo(plan['cover_asset'],0,plan.get('cover_focus'))
+        self.brand(im)
+        self.type.text(im,plan['cover_kicker'].upper(),82,270,27,nature.ICE,weight=750)
+        self.type.block(im,plan['cover_title'],74,335,78,nature.PAPER,width=920,
+                        face='display',weight=600,leading=1.02,max_lines=1)
+        self.type.block(im,plan['cover_subtitle'],82,1490,46,nature.PAPER,width=880,
+                        weight=600,max_lines=2)
+        return im
+
     @staticmethod
     def _lamp(d,x,y,r=42):
         for j in range(12):

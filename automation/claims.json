@@ -1815,7 +1815,7 @@
     },
     "production:2026-12-18": {
       "owner_run_id": "publisher:2026-12-08T17:13:04Z",
-      "phase": "cover_layout_repair",
+      "phase": "cover_repair_committed_pending_run",
       "status": "active",
       "claimed_at": "2026-12-08T17:16:53.221Z",
       "expires_at": "2026-12-08T18:16:53.221Z",
@@ -1917,7 +1917,51 @@
           }
         ]
       },
-      "released_at": "2026-12-08T15:26:33.780Z"
+      "released_at": "2026-12-08T15:26:33.780Z",
+      "prior_completed_export_review": {
+        "episode_id": "TT-016",
+        "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+        "run_id": 48093626088,
+        "actual_jobs": [
+          {
+            "id": 147573680233,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 147576038047,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 147576838274,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review_artifact_id": 16181653985,
+        "pages_artifact_id": 16183556597,
+        "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
+        "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
+        "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
+        "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
+        "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
+        "package_members_verified": 59,
+        "duration_seconds": 47.791667,
+        "final_asr_similarity": 1,
+        "review_decision": "hold",
+        "observed_at": "2026-12-08T17:17:39.260Z",
+        "findings": [
+          "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
+          "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
+          "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
+        ],
+        "listening_review_claimed": false,
+        "moving_playback_review_claimed": false
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",

@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T15:27:11.390Z",
+  "updated_at": "2026-12-08T17:17:39.260Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "26 live provider records reconciled. Dec 11 and 15 paired reservations preserved. Dec 18 TT-016 exact export reviewed and held for visual quality; isolated repair committed, no provider write.",
+  "decision": "TT-016 repaired export reviewed; cover overlap requires isolated repair. 26 provider records matched; no new writes.",
   "quota": {
     "month": "2026-12",
     "observed_used": 6,
@@ -127,7 +127,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
+  "automatic_next_step": "Locate new TT-016 cover repair build from source commit and inspect exact export; do not approve until cover and all gates pass.",
   "notification_delivery": "TT-013 paired publication alert prepared; push/email delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 19,
@@ -4267,47 +4267,44 @@
   },
   "tt016_prior_export_review": {
     "episode_id": "TT-016",
-    "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
-    "run_id": 48059631882,
-    "job_id": 147454029724,
-    "status": "completed_success_export_review_failed",
-    "conclusion": "success",
+    "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+    "run_id": 48093626088,
     "actual_jobs": [
       {
-        "job_id": 147454029724,
+        "id": 147573680233,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 147457870428,
+        "id": 147576038047,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 147458136566,
+        "id": 147576838274,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "review_artifact_id": 16168151547,
-    "pages_artifact_id": 16168335369,
-    "public_files_verified": 83,
-    "review_decision": "hold",
-    "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
-    "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
-    "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
-    "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+    "review_artifact_id": 16181653985,
+    "pages_artifact_id": 16183556597,
+    "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
+    "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
+    "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
+    "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
+    "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
     "package_members_verified": 59,
     "duration_seconds": 47.791667,
     "final_asr_similarity": 1,
-    "observed_at": "2026-12-08T15:26:33.780Z",
+    "review_decision": "hold",
+    "observed_at": "2026-12-08T17:17:39.260Z",
     "findings": [
-      "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
-      "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
-      "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+      "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
+      "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
+      "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
     ],
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
