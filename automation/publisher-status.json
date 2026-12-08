@@ -1,24 +1,26 @@
 {
   "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T06:32:48.394Z",
+  "updated_at": "2026-12-08T09:14:41.1530135Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-015 verified pair complete; TT-016 Dec 18 candidate review started, not approved.",
+  "decision": "TT-013 PUBLISHED both destinations, exact public links verified; Dec 11 and 15 pairs reserved; Dec 18 in production.",
   "quota": {
     "month": "2026-12",
-    "observed_used": 4,
+    "observed_used": 6,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T06:29:17.186Z",
-    "observed_at": "2026-12-08T06:29:17.186Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
+    "observed_at": "2026-12-08T09:14:41.1530135Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
       "instagram:-3457936756704131454",
-      "youtube:2876102014332980537"
+      "youtube:2876102014332980537",
+      "instagram:-5881816934589576936",
+      "youtube:-2307420234595024717"
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -31,7 +33,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "4 PUBLISHED, 6 verified existing reservations, 8 remaining regular destinations, 0 uncertain writes: 18/20."
+    "observation_detail": "6 PUBLISHED, 4 verified existing reservations, 8 remaining regular destinations, 0 uncertain writes: 18/20."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -60,9 +62,11 @@
       "TT-010-REEL",
       "TT-010-YOUTUBE-SHORT",
       "TT-012-REEL",
-      "TT-012-YOUTUBE-SHORT"
+      "TT-012-YOUTUBE-SHORT",
+      "TT-013-REEL",
+      "TT-013-YOUTUBE-SHORT"
     ],
-    "latest_delivery": "New TT-012 paired publication alert prepared",
+    "latest_delivery": "New TT-013 paired publication alert prepared",
     "delivery_status": "ChatGPT task push/email settings unknown; owner notification emitted only for positively confirmed PUBLISHED, never merely scheduled."
   },
   "next_batch": {
@@ -75,7 +79,7 @@
     "verified_destination_receipts": 4,
     "producer_due": "2026-12-06T10:00:00+01:00",
     "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "READY: four exact provider reservations verified",
+    "status": "READY: two published and two verified future reservations",
     "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
@@ -88,10 +92,12 @@
     "current_render_run": 46505952881,
     "missed_destinations": 0,
     "future_missing_destinations": 0,
-    "reserved_destination_receipts": 4,
-    "published_destination_receipts": 0,
-    "checked_at": "2026-12-08T06:28:10.992Z",
-    "calendar_checked_at": "2026-12-08T06:28:10.992Z"
+    "reserved_destination_receipts": 2,
+    "published_destination_receipts": 2,
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
+    "complete": true,
+    "remaining_missing_destinations": 0
   },
   "recurring_tasks": [
     {
@@ -121,13 +127,11 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "TT-016 provisional science review recorded at automation/qa/tt-016-preproduction.json. Pin independently licensed species-reference bytes, inspect actual image and attribution; then develop evidence/script and new isolated renderer, build once and review exact export under all existing gates. Dec 18 pair remains missing; no provider write until release and quota checks.",
-  "notification_delivery": "TT-015 creation alert prepared for both verified reservations; no new publication identities.",
-  "scheduled_posts_returned": 6,
-  "published_provider_receipts": 17,
+  "automatic_next_step": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write.",
+  "notification_delivery": "TT-013 paired publication alert prepared; push/email delivery unverified.",
+  "scheduled_posts_returned": 4,
+  "published_provider_receipts": 19,
   "scheduled_post_ids": [
-    "448126694",
-    "448127529",
     "448936130",
     "448936643",
     "458896338",
@@ -140,7 +144,7 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 48002490479,
+    "latest_watchdog_run": 48003128754,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 47882983651,
     "latest_build_verified_steps": [
@@ -150,7 +154,7 @@
     ],
     "latest_paper_retrieval_run": 47762266438,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-08T06:26:29.382Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-08T09:14:41.1530135Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -177,7 +181,7 @@
     "last_verified_archive_build_conclusion": "success",
     "upcoming_week_receipts": 4,
     "upcoming_week_expected": 4,
-    "latest_asset_pin_run": 47787977683,
+    "latest_asset_pin_run": 48027361916,
     "latest_asset_pin_conclusion": "success",
     "last_inspected_watchdog_run": 47860153409,
     "last_inspected_watchdog_conclusion": "success",
@@ -187,7 +191,7 @@
     "tests_run_again_after_this_commit": true,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 147260733348,
+    "latest_watchdog_job": 147262809945,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "pass",
@@ -574,7 +578,10 @@
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
       "observed_at": "2026-12-08T06:29:17.186Z"
-    }
+    },
+    "tt013_public_youtube_verification_run": 48027361962,
+    "tt013_public_youtube_verification_job": 147343294893,
+    "tt013_public_youtube_verification_conclusion": "success"
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -585,7 +592,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-08T06:29:17.186Z",
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -594,8 +601,8 @@
     },
     "timezone": "Europe/Vienna",
     "calendar_entries": 10,
-    "published_destinations": 4,
-    "scheduled_destinations": 6,
+    "published_destinations": 6,
+    "scheduled_destinations": 4,
     "inactive_drafts": 0,
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
@@ -606,29 +613,29 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 146771746432,
+      "independent_public_verification_job": 147262809945,
       "independent_public_verification_basis": "Actual watchdog 47860153409 log reports independent public YouTube Short verification; Metricool ERROR unchanged.",
       "retry_allowed": false,
-      "independent_verification_run": 47860153409,
-      "independent_verification_job": 146771746432,
+      "independent_verification_run": 48003128754,
+      "independent_verification_job": 147262809945,
       "independent_verification_at": "2026-12-07T15:56:23.0221165Z",
-      "independent_public_verification_run": 47860153409,
-      "current_public_check_note": "Actual watchdog log independently verified public Short; provider ERROR preserved.",
-      "independent_public_verification_at": "2026-12-07T15:56:23.0221165Z"
+      "independent_public_verification_run": 48003128754,
+      "current_public_check_note": "Actual completed watchdog verified public Short; provider ERROR remains unchanged.",
+      "independent_public_verification_at": "2026-12-08T06:33:01.3773022Z"
     },
     "weekly_slots": [
       {
         "date": "2026-12-08T10:00:00+01:00",
         "network": "instagram",
         "found": true,
-        "status": "scheduled",
+        "status": "published",
         "metricool_uuid": "-5881816934589576936"
       },
       {
         "date": "2026-12-08T10:00:00+01:00",
         "network": "youtube",
         "found": true,
-        "status": "scheduled",
+        "status": "published",
         "metricool_uuid": "-2307420234595024717"
       },
       {
@@ -648,17 +655,16 @@
     ],
     "weekly_receipts": 4,
     "missing_destinations": 0,
-    "provider_writes": 2,
-    "new_releases": [
-      "TT-015"
+    "provider_writes": 0,
+    "new_releases": [],
+    "new_confirmed_published_keys": [
+      "instagram:-5881816934589576936",
+      "youtube:-2307420234595024717"
     ],
-    "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [
-      "production:2026-12-18"
-    ],
-    "active_production_owner": "publisher:2026-12-08T06:29:17.186Z",
+    "active_production_claims": [],
+    "active_production_owner": null,
     "production_claim_expires_at": null,
     "tt010_render_failure": {
       "workflow_run": 45359215067,
@@ -669,14 +675,14 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 48002490479,
-      "job_id": 147260733348,
+      "run_id": 48003128754,
+      "job_id": 147262809945,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-08T06:29:17.186Z"
+      "observed_at": "2026-12-08T06:33:01.3773022Z"
     },
     "latest_archive_workflow": {
       "run_id": 47859863969,
@@ -713,7 +719,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 10,
-    "source": "Full November/December calendar 26/26 matched, 20 snapshots identical and 6 legacy without snapshots; both TT-015 receipts independently read back and all five source/provider bytes verified.",
+    "source": "Full November/December calendar 26/26 matched, 18 unchanged metadata snapshots, two exact expected TT-013 PUBLISHED transitions and six legacy records without snapshots.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -726,7 +732,7 @@
       "458896338",
       "458896799"
     ],
-    "calendar_repeat_attempt": "26 entries matched; 4 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
+    "calendar_repeat_attempt": "26 entries matched; 6 December PUBLISHED, 4 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
@@ -1836,11 +1842,40 @@
         "decision": "pass"
       },
       "observed_at": "2026-12-08T06:28:10.992Z"
+    },
+    "tt013_publication_verification": {
+      "run_id": 48027361962,
+      "job_id": 147343294893,
+      "artifact_id": 16152960656,
+      "conclusion": "success",
+      "checked_at": "2026-12-08T09:14:41.1530135Z",
+      "verified": [
+        {
+          "platform": "instagram",
+          "metricool_id": "448126694",
+          "metricool_uuid": "-5881816934589576936",
+          "provider_status": "PUBLISHED",
+          "public_url": "https://www.instagram.com/reel/Dgrouu9SmZ0/",
+          "published_confirmed_at": "2026-12-08T09:14:41.1530135Z",
+          "verified_readback": true,
+          "provider_bytes_verified": true
+        },
+        {
+          "platform": "youtube",
+          "metricool_id": "448127529",
+          "metricool_uuid": "-2307420234595024717",
+          "provider_status": "PUBLISHED",
+          "public_url": "https://www.youtube.com/shorts/FtvvMlvGRvg",
+          "published_confirmed_at": "2026-12-08T09:14:41.1530135Z",
+          "verified_readback": true,
+          "provider_bytes_verified": true
+        }
+      ]
     }
   },
   "claim_coordination": {
-    "checked_at": "2026-12-08T06:32:48.394Z",
-    "status": "TT-015 claims complete; Dec 18 research claim released after recorded main-text review.",
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
+    "status": "TT-016 reference pin complete; production claim safely released for next phase.",
     "active_competing_claims": 0,
     "active_claim_keys": [],
     "active_claims": [],
@@ -1867,7 +1902,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -1878,7 +1913,7 @@
       "cap": 20,
       "projected_month_destinations": 18
     },
-    "status": "READY: four exact provider reservations verified",
+    "status": "READY: two published and two verified future reservations",
     "earliest_slot": null,
     "candidate": "TT-012 octopus chemical-trail navigation",
     "prior_failed_review": {
@@ -2084,19 +2119,23 @@
         "platform": "instagram",
         "metricool_id": "448126694",
         "metricool_uuid": "-5881816934589576936",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-08T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.instagram.com/reel/Dgrouu9SmZ0/",
+        "published_confirmed_at": "2026-12-08T09:14:41.1530135Z"
       },
       {
         "platform": "youtube",
         "metricool_id": "448127529",
         "metricool_uuid": "-2307420234595024717",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-08T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.youtube.com/shorts/FtvvMlvGRvg",
+        "published_confirmed_at": "2026-12-08T09:14:41.1530135Z"
       },
       {
         "platform": "instagram",
@@ -2148,7 +2187,7 @@
       "observed_at": "2026-12-06T20:16:03.372Z",
       "next_action": "Archive verified; no further publication update needed."
     },
-    "checked_at": "2026-12-07T20:20:35.482Z",
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
@@ -2191,7 +2230,9 @@
       "verified_at": "2026-12-06T20:18:24.882726+00:00",
       "observed_at": "2026-12-07T06:13:30.312Z",
       "next_action": "Archive verified; no further publication update needed."
-    }
+    },
+    "published_destination_receipts": 2,
+    "reserved_destination_receipts": 2
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -2202,18 +2243,18 @@
       "2026-12-11T10:00:00+01:00"
     ],
     "required_destinations": 4,
-    "confirmed_metricool_reservations": 4,
+    "confirmed_metricool_reservations": 2,
     "missing_destinations": 0,
     "deadline": "Monday 7 December evening check",
-    "status": "4 scheduled provider receipts verified",
+    "status": "READY: two published and two verified future reservations",
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "published_destination_receipts": 0,
-    "reserved_destination_receipts": 4,
-    "checked_at": "2026-12-08T06:28:10.992Z",
-    "calendar_checked_at": "2026-12-08T06:28:10.992Z"
+    "published_destination_receipts": 2,
+    "reserved_destination_receipts": 2,
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z"
   },
   "next_week_completeness": {
     "week_start": "2026-12-07",
@@ -2221,11 +2262,11 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-08T06:28:10.992Z",
-    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
-    "published_destination_receipts": 0,
-    "reserved_destination_receipts": 4,
-    "status": "4 scheduled provider receipts verified"
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
+    "published_destination_receipts": 2,
+    "reserved_destination_receipts": 2,
+    "status": "READY: two published and two verified future reservations"
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -2242,8 +2283,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-08T06:32:48.394Z",
-  "last_checked_at": "2026-12-08T06:32:48.394Z",
+  "last_run_at": "2026-12-08T09:14:41.1530135Z",
+  "last_checked_at": "2026-12-08T09:14:41.1530135Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -2404,10 +2445,10 @@
     "next_action": "Archive exact public verification complete."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-08T06:28:10.992Z",
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
     "calendar_entries": 26,
     "all_provider_entries_matched": true,
-    "provider_writes": 2,
+    "provider_writes": 0,
     "legacy_metadata_snapshots_missing": 6
   },
   "forward_buffer": {
@@ -2416,10 +2457,10 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-08T06:28:10.992Z",
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
     "reason": "TT-013 and TT-014 both exact-byte verified reservations completed; no missing destination in the following week.",
     "active_production_claim": null,
-    "status": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
+    "status": "READY: two published and two verified future reservations",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -2470,7 +2511,7 @@
       "job_id": 146522859534,
       "observed_at": "2026-12-07T09:15:08.521Z"
     },
-    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
     "next_action": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
     "pending_build": {
       "episode_id": "TT-015",
@@ -2662,19 +2703,23 @@
         "platform": "instagram",
         "metricool_id": "448126694",
         "metricool_uuid": "-5881816934589576936",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-08T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.instagram.com/reel/Dgrouu9SmZ0/",
+        "published_confirmed_at": "2026-12-08T09:14:41.1530135Z"
       },
       {
         "platform": "youtube",
         "metricool_id": "448127529",
         "metricool_uuid": "-2307420234595024717",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-08T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "public_url": "https://www.youtube.com/shorts/FtvvMlvGRvg",
+        "published_confirmed_at": "2026-12-08T09:14:41.1530135Z"
       },
       {
         "platform": "instagram",
@@ -3303,13 +3348,15 @@
       "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
       "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
       "reviewed_at": "2026-12-07T17:49:56.032Z"
-    }
+    },
+    "published_destination_receipts": 2,
+    "reserved_destination_receipts": 2
   },
   "previous_month_quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-08T06:26:29.382Z",
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "observed_at": "2026-12-08T09:14:41.1530135Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -3372,7 +3419,7 @@
     "complete": false,
     "remaining_missing_destinations": 2,
     "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
-    "checked_at": "2026-12-08T06:32:48.394Z",
+    "checked_at": "2026-12-08T09:14:41.1530135Z",
     "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -3434,7 +3481,7 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "TT-016 provisional science review recorded at automation/qa/tt-016-preproduction.json. Pin independently licensed species-reference bytes, inspect actual image and attribution; then develop evidence/script and new isolated renderer, build once and review exact export under all existing gates. Dec 18 pair remains missing; no provider write until release and quota checks.",
+    "next_action": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write.",
     "pending_build": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -3740,7 +3787,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
+    "calendar_checked_at": "2026-12-08T09:14:41.1530135Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -3879,7 +3926,23 @@
     },
     "reserved_destination_receipts": 2,
     "published_destination_receipts": 0,
-    "tt016_preproduction": "automation/qa/tt-016-preproduction.json"
+    "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
+    "tt016_reference_pin": {
+      "status": "completed_success_log_reviewed",
+      "episode_id": "TT-016",
+      "request_path": "automation/qa/tt-016-asset-request.json",
+      "workflow": ".github/workflows/tt016-reference-pin.yml",
+      "source_commit": "c48fe919809a1d73818c04c7d7b32bce4adfb8f4",
+      "run_id": 48027361916,
+      "job_id": 147343294484,
+      "request_sha256": "ac5d5878e97fcaf80626da613ca193cd0d423a70d12918834c944ab947801d3a",
+      "asset_sha256": "2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403",
+      "asset_bytes": 3091142,
+      "licence": "CC BY 4.0",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+      "observed_at": "2026-12-08T09:14:33.1739155Z",
+      "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
+    }
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",

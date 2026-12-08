@@ -1815,8 +1815,8 @@
     },
     "production:2026-12-18": {
       "owner_run_id": "publisher:2026-12-08T09:10:59Z",
-      "phase": "reference_pin",
-      "status": "active",
+      "phase": "reference_pin_complete",
+      "status": "released",
       "claimed_at": "2026-12-08T09:10:59Z",
       "expires_at": "2026-12-08T11:10:59Z",
       "publication_date": "2026-12-18T10:00:00+01:00",
@@ -1829,10 +1829,28 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Pin reviewed CC BY dragonfly reference asset; no submission intent or provider write.",
-      "released_at": "2026-12-08T06:32:48.394Z"
+      "next_action": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write.",
+      "released_at": "2026-12-08T09:14:41.1530135Z",
+      "episode_id": "TT-016",
+      "doi": "10.1038/s41467-024-44785-3",
+      "reference_pin": {
+        "status": "completed_success_log_reviewed",
+        "episode_id": "TT-016",
+        "request_path": "automation/qa/tt-016-asset-request.json",
+        "workflow": ".github/workflows/tt016-reference-pin.yml",
+        "source_commit": "c48fe919809a1d73818c04c7d7b32bce4adfb8f4",
+        "run_id": 48027361916,
+        "job_id": 147343294484,
+        "request_sha256": "ac5d5878e97fcaf80626da613ca193cd0d423a70d12918834c944ab947801d3a",
+        "asset_sha256": "2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403",
+        "asset_bytes": 3091142,
+        "licence": "CC BY 4.0",
+        "asset_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+        "observed_at": "2026-12-08T09:14:33.1739155Z",
+        "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T09:10:59Z"
+  "updated_at": "2026-12-08T09:14:41.1530135Z"
 }

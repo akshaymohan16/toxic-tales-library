@@ -46,8 +46,31 @@
     "creator": "Kieran Roy Powell",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "scope": "Species reference only; not study footage; attribution and changes required; source page licence read, exact bytes and suitability not yet pinned or inspected."
+    "scope": "Species reference only; viewed Commons original: resting dorsal dragonfly, body and wings clear, wing tips partly cropped; not study footage. Attribution and crop/pan disclosure required.",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+    "exact_sha256": "2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403",
+    "bytes": 3091142,
+    "reference_pin_run": 48027361916,
+    "reference_pin_job": 147343294484,
+    "reviewed_at": "2026-12-08T09:14:41.1530135Z"
   },
   "proposed_story": "Why do insects circle lamps? Show side light banking, overhead light orientation and inversion over a lamp in original explanatory diagrams; label illustrations, no measured paths. Close with local mechanism and species/range caveat.",
-  "release_approved": false
+  "release_approved": false,
+  "reference_pin": {
+    "status": "completed_success_log_reviewed",
+    "episode_id": "TT-016",
+    "request_path": "automation/qa/tt-016-asset-request.json",
+    "workflow": ".github/workflows/tt016-reference-pin.yml",
+    "source_commit": "c48fe919809a1d73818c04c7d7b32bce4adfb8f4",
+    "run_id": 48027361916,
+    "job_id": 147343294484,
+    "request_sha256": "ac5d5878e97fcaf80626da613ca193cd0d423a70d12918834c944ab947801d3a",
+    "asset_sha256": "2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403",
+    "asset_bytes": 3091142,
+    "licence": "CC BY 4.0",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+    "observed_at": "2026-12-08T09:14:33.1739155Z",
+    "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
+  },
+  "next_action": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write."
 }
