@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-08T17:18:33.293Z",
+  "updated_at": "2026-12-08T20:18:10.235Z",
   "timezone": "Europe/Vienna",
-  "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 TT-016 cover repair building",
+  "status": "partial",
   "required_success": {
     "distinct_papers": 2,
     "instagram_reels": 2,
@@ -37,13 +37,17 @@
       "date": "2026-12-18T10:00:00+01:00",
       "platform": "instagram",
       "format": "REEL",
-      "status": "missing"
+      "status": "missing",
+      "episode_id": "TT-016",
+      "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20"
     },
     {
       "date": "2026-12-18T10:00:00+01:00",
       "platform": "youtube",
       "format": "SHORT",
-      "status": "missing"
+      "status": "missing",
+      "episode_id": "TT-016",
+      "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20"
     }
   ],
   "provider_reconciliation": {
@@ -53,7 +57,7 @@
     "complete": false,
     "remaining_missing_destinations": 2,
     "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
-    "checked_at": "2026-12-08T17:18:33.293Z",
+    "checked_at": "2026-12-08T20:18:10.235Z",
     "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -443,7 +447,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-08T12:20:58.710Z",
+    "calendar_checked_at": "2026-12-08T20:18:10.235Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -594,7 +598,7 @@
       "cap": 20,
       "projected_month_destinations": 18
     },
-    "brand_id": "7937614",
+    "brand_id": 7937614,
     "timezone": "Europe/Vienna",
     "months": {
       "2026-11": 16,
@@ -775,7 +779,18 @@
         "metricool_uuid": "8208963178835168797",
         "provider_status": "PENDING"
       }
-    ]
+    ],
+    "november_entries": 16,
+    "december_entries": 10,
+    "matched_provider_entries": 26,
+    "full_metadata_snapshots_matched": 20,
+    "legacy_partial_metadata": 6,
+    "december_published": 6,
+    "december_reserved": 4,
+    "december_projected": 18,
+    "cap": 20,
+    "missing_next_week_destinations": 2,
+    "note": "TT-009 original ERROR retained; watchdog 48116711712 independently confirms public Short. TT-002 retired and TT-003 rejected drafts preserved."
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -927,7 +942,7 @@
     "observed_at": "2026-12-08T06:28:10.992Z"
   },
   "owner_action_blocker": null,
-  "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
+  "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
   "latest_post_reconciliation_verification": {
     "run_id": 48093626021,
     "job_id": 147573677931,
@@ -960,62 +975,51 @@
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "run_id": 48116523825,
     "job_id": 147655318540,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed_success",
+    "conclusion": "success",
     "actual_jobs": [
       {
         "id": 147655318540,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147658128517,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147660174468,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
-    "observed_at": "2026-12-08T17:18:33.293Z",
-    "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
-    "prior_failed_review": {
-      "episode_id": "TT-016",
-      "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
-      "run_id": 48093626088,
-      "actual_jobs": [
-        {
-          "id": 147573680233,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 147576038047,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 147576838274,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "review_artifact_id": 16181653985,
-      "pages_artifact_id": 16183556597,
-      "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
-      "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
-      "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
-      "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
-      "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
-      "package_members_verified": 59,
-      "duration_seconds": 47.791667,
-      "final_asr_similarity": 1,
-      "review_decision": "hold",
-      "observed_at": "2026-12-08T17:17:39.260Z",
-      "findings": [
-        "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
-        "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
-        "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
-      ],
-      "listening_review_claimed": false,
-      "moving_playback_review_claimed": false
-    }
+    "review_artifact_id": 16194375010,
+    "pages_artifact_id": 16194620015,
+    "live_verification_artifact_id": 16192038904,
+    "review_index_sha256": "082845aa655ac4b2a8fa7c28fe36f05665a078a3fd8fe74362e0e51153f43823",
+    "manifest_sha256": "050aae488486b773484f34967f9eb9aa9bef6bcb4ad1ab4911b4988e8b1ae3fa",
+    "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+    "video_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+    "cover_sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+    "package_members_verified": 59,
+    "duration_seconds": 47.791667,
+    "max_shot_seconds": 5.619,
+    "final_asr_similarity": 1,
+    "review_decision": "pass",
+    "findings": [
+      "59 package member hashes, exact index and manifest, Pages video/cover SHA verified. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final, contact sheet and corrected cover at phone scale. Cover heading fits one line above enlarged dragonfly reference; no title/photo overlap. Primary captions and logo clear; secondary schematic labels small but readable on inspection. Neutral fades, bank and roll correction, perpendicular velocity/orbit arrows, inversion and direct canopy motion explain the mechanism rather than depict measured tracks. No continuous playback claim.",
+      "47.791667 s H264 1080x1920 24 fps AAC, complete ffmpeg decode clean; max shot 5.619 s. All segment and final ASR similarity 1.0; critical qualifiers and negation preserved. Kokoro af_heart, -16.16 LUFS, -4.92 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+      "Fabian et al. 2024 PMC10827719, DOI 10.1038/s41467-024-44785-3; read cached main text, methods, results, discussion, figure captions and official retrieval report 47762266438, request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. Field stereo and laboratory motion capture: many tested insects fly transverse to nearby light and tilt dorsally toward it; overhead diffuse light allows more direct flight, below-light inversion occurs, model supports local disruption. Repeated tracks not independent animals, species and wavelength exceptions, low wind and reflective larger insect bias, no long-distance attraction test or universal mechanism. No supplementary raw tracks or footage used or reviewed; main text sufficient. Fresh December 8 publisher/PMC/PubMed DOI/title correction check no focal notice found. Separate commentary correction not focal. Common Darter photo Kieran Roy Powell CC BY 4.0, pinned SHA 2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403, species reference not experiment. Original conceptual illustrations, synthetic narration, actual logo. Public archive HTML inspected, DOI/full text/limitations/credits match."
+    ],
+    "observed_at": "2026-12-08T20:18:10.235Z",
+    "reviewed_at": "2026-12-08T20:18:10.235Z",
+    "source_record_sha256": "e5cf295ffb6461d78712e242b3a25487d71b3a3bb66ff95fa349a80188634ab2",
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false
   },
   "tt016_prior_export_review": {
     "episode_id": "TT-016",
@@ -1060,5 +1064,66 @@
     ],
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
+  },
+  "tt016_exact_export_review": {
+    "episode_id": "TT-016",
+    "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+    "run_id": 48116523825,
+    "job_id": 147655318540,
+    "status": "completed_success",
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "id": 147655318540,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147658128517,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147660174468,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "review_artifact_id": 16194375010,
+    "pages_artifact_id": 16194620015,
+    "live_verification_artifact_id": 16192038904,
+    "review_index_sha256": "082845aa655ac4b2a8fa7c28fe36f05665a078a3fd8fe74362e0e51153f43823",
+    "manifest_sha256": "050aae488486b773484f34967f9eb9aa9bef6bcb4ad1ab4911b4988e8b1ae3fa",
+    "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+    "video_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+    "cover_sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+    "package_members_verified": 59,
+    "duration_seconds": 47.791667,
+    "max_shot_seconds": 5.619,
+    "final_asr_similarity": 1,
+    "review_decision": "pass",
+    "findings": [
+      "59 package member hashes, exact index and manifest, Pages video/cover SHA verified. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final, contact sheet and corrected cover at phone scale. Cover heading fits one line above enlarged dragonfly reference; no title/photo overlap. Primary captions and logo clear; secondary schematic labels small but readable on inspection. Neutral fades, bank and roll correction, perpendicular velocity/orbit arrows, inversion and direct canopy motion explain the mechanism rather than depict measured tracks. No continuous playback claim.",
+      "47.791667 s H264 1080x1920 24 fps AAC, complete ffmpeg decode clean; max shot 5.619 s. All segment and final ASR similarity 1.0; critical qualifiers and negation preserved. Kokoro af_heart, -16.16 LUFS, -4.92 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+      "Fabian et al. 2024 PMC10827719, DOI 10.1038/s41467-024-44785-3; read cached main text, methods, results, discussion, figure captions and official retrieval report 47762266438, request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. Field stereo and laboratory motion capture: many tested insects fly transverse to nearby light and tilt dorsally toward it; overhead diffuse light allows more direct flight, below-light inversion occurs, model supports local disruption. Repeated tracks not independent animals, species and wavelength exceptions, low wind and reflective larger insect bias, no long-distance attraction test or universal mechanism. No supplementary raw tracks or footage used or reviewed; main text sufficient. Fresh December 8 publisher/PMC/PubMed DOI/title correction check no focal notice found. Separate commentary correction not focal. Common Darter photo Kieran Roy Powell CC BY 4.0, pinned SHA 2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403, species reference not experiment. Original conceptual illustrations, synthetic narration, actual logo. Public archive HTML inspected, DOI/full text/limitations/credits match."
+    ],
+    "observed_at": "2026-12-08T20:18:10.235Z",
+    "reviewed_at": "2026-12-08T20:18:10.235Z",
+    "source_record_sha256": "e5cf295ffb6461d78712e242b3a25487d71b3a3bb66ff95fa349a80188634ab2",
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false
+  },
+  "tt016_pending_release_deployment": {
+    "episode_id": "TT-016",
+    "status": "release_commit_workflow_pending",
+    "review_run": 48116523825,
+    "review_artifact_id": 16194375010,
+    "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+    "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+    "observed_at": "2026-12-08T20:18:10.235Z",
+    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass."
   }
 }

@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-08T17:18:33.293Z",
+  "updated_at": "2026-12-08T20:18:10.235Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published and two verified future reservations",
   "required_success": {
@@ -67,7 +67,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-08T12:20:58.710Z",
+    "calendar_checked_at": "2026-12-08T20:18:10.235Z",
     "month_budget": {
       "month": "2026-12",
       "published": 6,
@@ -79,7 +79,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-08T17:18:33.293Z",
+    "checked_at": "2026-12-08T20:18:10.235Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -231,7 +231,7 @@
       }
     },
     "remaining_missing_destinations": 0,
-    "earliest_missing_slot": null,
+    "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
     "latest_readiness_workflow": {
       "run_id": 47860153409,
       "job_id": 146771746432,
@@ -327,7 +327,7 @@
     "full_month_calendar_verified": true,
     "projected_month_destinations": 18,
     "provider_writes": 0,
-    "brand_id": "7937614",
+    "brand_id": 7937614,
     "timezone": "Europe/Vienna",
     "months": {
       "2026-11": 16,
@@ -508,7 +508,18 @@
         "metricool_uuid": "8208963178835168797",
         "provider_status": "PENDING"
       }
-    ]
+    ],
+    "november_entries": 16,
+    "december_entries": 10,
+    "matched_provider_entries": 26,
+    "full_metadata_snapshots_matched": 20,
+    "legacy_partial_metadata": 6,
+    "december_published": 6,
+    "december_reserved": 4,
+    "december_projected": 18,
+    "cap": 20,
+    "missing_next_week_destinations": 2,
+    "note": "TT-009 original ERROR retained; watchdog 48116711712 independently confirms public Short. TT-002 retired and TT-003 rejected drafts preserved."
   },
   "owner_action_blocker": null,
   "pending_paper_retrieval": {

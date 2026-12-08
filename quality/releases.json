@@ -2852,5 +2852,253 @@
       "qa/tt-015-review-shot-13-plus-070.jpg"
     ],
     "release_note": "Exact completed build/deploy/public verification run 47882983651; compact artifact 16089336483, Pages artifact 16087763259, public verification 16089760636. Public source page SHA ceb4d9749e76487224273729f6968cf0d6cda340eb6866a6bd12ba12e6c41a85 matched extracted page. Independent review passes; post-release deployment and live queue verification required before provider submission."
+  },
+  "TT-016": {
+    "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+    "files": {
+      "media/tt-016-insect-light-orientation-0179f63252f0.mp4": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+      "media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db"
+    },
+    "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+    "reviewer": "December 8 late publisher independent exact-export review, separate run from source editor",
+    "reviewed_at": "2026-12-08T20:18:10.235Z",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+    "decision": "release",
+    "episode_id": "TT-016",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+    "media_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+    "verification_run": 48116523825,
+    "duration_seconds": 47.791667,
+    "reviewed_contact_sheet": "qa/tt-016-contact.jpg",
+    "scientific_review": "Fabian et al. 2024 PMC10827719, DOI 10.1038/s41467-024-44785-3; read cached main text, methods, results, discussion, figure captions and official retrieval report 47762266438, request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. Field stereo and laboratory motion capture: many tested insects fly transverse to nearby light and tilt dorsally toward it; overhead diffuse light allows more direct flight, below-light inversion occurs, model supports local disruption. Repeated tracks not independent animals, species and wavelength exceptions, low wind and reflective larger insect bias, no long-distance attraction test or universal mechanism. No supplementary raw tracks or footage used or reviewed; main text sufficient. Fresh December 8 publisher/PMC/PubMed DOI/title correction check no focal notice found. Separate commentary correction not focal. Common Darter photo Kieran Roy Powell CC BY 4.0, pinned SHA 2012b0ae6a051337daebc728ef1a084714a8dc40eda581c79ca7cd47d288d403, species reference not experiment. Original conceptual illustrations, synthetic narration, actual logo. Public archive HTML inspected, DOI/full text/limitations/credits match.",
+    "visual_review": "59 package member hashes, exact index and manifest, Pages video/cover SHA verified. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final, contact sheet and corrected cover at phone scale. Cover heading fits one line above enlarged dragonfly reference; no title/photo overlap. Primary captions and logo clear; secondary schematic labels small but readable on inspection. Neutral fades, bank and roll correction, perpendicular velocity/orbit arrows, inversion and direct canopy motion explain the mechanism rather than depict measured tracks. No continuous playback claim.",
+    "audio_review": "47.791667 s H264 1080x1920 24 fps AAC, complete ffmpeg decode clean; max shot 5.619 s. All segment and final ASR similarity 1.0; critical qualifiers and negation preserved. Kokoro af_heart, -16.16 LUFS, -4.92 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+    "narrative_review": "Question about circling a lamp, bright-sky orientation and side-light disruption, laboratory evidence, inversion and overhead comparison, explicit local limitation and payoff.",
+    "final_editorial_review": {
+      "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+      "files": {
+        "media/tt-016-insect-light-orientation-0179f63252f0.mp4": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+        "media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db"
+      },
+      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+      "reviewer": "December 8 late publisher independent exact-export review, separate run from source editor",
+      "reviewed_at": "2026-12-08T20:18:10.235Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+      "decision": "pass",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Recognizable dragonfly and immediate circling question.",
+          "basis": "Opening 0/1s and cover"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Sky cue, bank disruption, evidence, orbit, inversion, overhead comparison, limitation, payoff form coherent progression.",
+          "basis": "All 11 shot samples and ASR"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Rear-view dorsal arrows and top-view orthogonal velocity distinguish orientation and travel.",
+          "basis": "Shots 2–9 early/midpoints"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "Disrupted sense of up explains local circling.",
+          "basis": "Last two shots"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "Species differ and long distance not tested.",
+          "basis": "Shot 10 and ASR"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "A nearby lamp can disrupt the insect's normal bright-sky orientation cue.",
+          "basis": "Final shot and caption"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+      "files": {
+        "media/tt-016-insect-light-orientation-0179f63252f0.mp4": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+        "media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db"
+      },
+      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+      "reviewer": "December 8 late publisher independent exact-export review, separate run from source editor",
+      "reviewed_at": "2026-12-08T20:18:10.235Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+      "decision": "pass",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Actual green Toxic Tales logo retained.",
+          "basis": "Opening and all scene samples"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Logo and title clear of art and captions.",
+          "basis": "All shots and cover"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "Corrected cover fits without overlap; no conflicting transitions.",
+          "basis": "Cover and boundaries"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Captions legible; secondary labels small but intact.",
+          "basis": "Midpoints and early frames"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "Limits included in narration and captions.",
+          "basis": "Shot 10"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Conceptual views and not measured flight paths labelled.",
+          "basis": "Diagram panels"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Common Darter marked species reference, not study footage.",
+          "basis": "Opening and final"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+      "files": {
+        "media/tt-016-insect-light-orientation-0179f63252f0.mp4": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+        "media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db"
+      },
+      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+      "reviewer": "December 8 late publisher independent exact-export review, separate run from source editor",
+      "reviewed_at": "2026-12-08T20:18:10.235Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+      "decision": "pass",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "271fe94494820976493ac5241d9485308965d18fb0a656a41a588aa84ae7f143",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "Exact encoded MP4 full decode plus early/mid/boundary/open/final frames and ASR; no uninterrupted playback.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Titles settle and stay separate from captions.",
+          "basis": "Early samples"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "Fades do not mix conflicting captions or diagrams.",
+          "basis": "20 boundary frames"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Sky roll correction, lateral banking, orbit position, inversion and canopy travel visually explain mechanism.",
+          "basis": "Early/mid samples"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Reference image shown enlarged with safe crop; no suggestion of experimental footage.",
+          "basis": "Opening and ending"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "No invented speeds, angles or measured paths.",
+          "basis": "Conceptual diagram labels"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "Transcript and visual samples consistent.",
+          "basis": "All segments and final ASR"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "082845aa655ac4b2a8fa7c28fe36f05665a078a3fd8fe74362e0e51153f43823",
+    "inspected_frame_paths": [
+      "qa/tt-016-contact.jpg",
+      "qa/tt-016-opening-0s.jpg",
+      "qa/tt-016-opening-1s.jpg",
+      "qa/tt-016-final-frame.jpg",
+      "media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg",
+      "qa/tt-016-shot-01.jpg",
+      "qa/tt-016-shot-02.jpg",
+      "qa/tt-016-shot-03.jpg",
+      "qa/tt-016-shot-04.jpg",
+      "qa/tt-016-shot-05.jpg",
+      "qa/tt-016-shot-06.jpg",
+      "qa/tt-016-shot-07.jpg",
+      "qa/tt-016-shot-08.jpg",
+      "qa/tt-016-shot-09.jpg",
+      "qa/tt-016-shot-10.jpg",
+      "qa/tt-016-shot-11.jpg",
+      "qa/tt-016-shot-01-early-0.18s.jpg",
+      "qa/tt-016-shot-01-early-0.70s.jpg",
+      "qa/tt-016-shot-02-early-0.18s.jpg",
+      "qa/tt-016-shot-02-early-0.70s.jpg",
+      "qa/tt-016-shot-03-early-0.18s.jpg",
+      "qa/tt-016-shot-03-early-0.70s.jpg",
+      "qa/tt-016-shot-04-early-0.18s.jpg",
+      "qa/tt-016-shot-04-early-0.70s.jpg",
+      "qa/tt-016-shot-05-early-0.18s.jpg",
+      "qa/tt-016-shot-05-early-0.70s.jpg",
+      "qa/tt-016-shot-06-early-0.18s.jpg",
+      "qa/tt-016-shot-06-early-0.70s.jpg",
+      "qa/tt-016-shot-07-early-0.18s.jpg",
+      "qa/tt-016-shot-07-early-0.70s.jpg",
+      "qa/tt-016-shot-08-early-0.18s.jpg",
+      "qa/tt-016-shot-08-early-0.70s.jpg",
+      "qa/tt-016-shot-09-early-0.18s.jpg",
+      "qa/tt-016-shot-09-early-0.70s.jpg",
+      "qa/tt-016-shot-10-early-0.18s.jpg",
+      "qa/tt-016-shot-10-early-0.70s.jpg",
+      "qa/tt-016-shot-11-early-0.18s.jpg",
+      "qa/tt-016-shot-11-early-0.70s.jpg",
+      "qa/tt-016-boundary-01-before.jpg",
+      "qa/tt-016-boundary-01-after.jpg",
+      "qa/tt-016-boundary-02-before.jpg",
+      "qa/tt-016-boundary-02-after.jpg",
+      "qa/tt-016-boundary-03-before.jpg",
+      "qa/tt-016-boundary-03-after.jpg",
+      "qa/tt-016-boundary-04-before.jpg",
+      "qa/tt-016-boundary-04-after.jpg",
+      "qa/tt-016-boundary-05-before.jpg",
+      "qa/tt-016-boundary-05-after.jpg",
+      "qa/tt-016-boundary-06-before.jpg",
+      "qa/tt-016-boundary-06-after.jpg",
+      "qa/tt-016-boundary-07-before.jpg",
+      "qa/tt-016-boundary-07-after.jpg",
+      "qa/tt-016-boundary-08-before.jpg",
+      "qa/tt-016-boundary-08-after.jpg",
+      "qa/tt-016-boundary-09-before.jpg",
+      "qa/tt-016-boundary-09-after.jpg",
+      "qa/tt-016-boundary-10-before.jpg",
+      "qa/tt-016-boundary-10-after.jpg"
+    ],
+    "release_note": "Exact independent review of build 48116523825 artifact 16194375010, Pages 16194620015 and anonymous public report 16192038904; post-release deployment and live queue verification required before submission."
   }
 }
