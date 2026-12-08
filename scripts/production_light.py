@@ -51,12 +51,11 @@ class Visuals(PreviousVisuals):
         im=self.background.copy()
         photo=self.photos.get(key)
         if photo is None: raise ValueError('Missing pinned Common Darter reference')
-        d=ImageDraw.Draw(im)
-        d.rounded_rectangle((45,745,1035,1300),radius=30,fill=DARK,outline=ICE,width=4)
-        sized=ImageOps.contain(photo,(930,520),Image.Resampling.LANCZOS)
+        # Large intact portrait, without an empty enclosing panel; retain wings and abdomen.
+        sized=ImageOps.contain(photo,(990,930),Image.Resampling.LANCZOS)
         drift=int(6*(motion.ease(max(0,min(1,t/7)))-.5))
-        im.paste(sized,((nature.W-sized.width)//2+drift,760+(520-sized.height)//2))
-        self.type.text(im,'SPECIES REFERENCE - NOT STUDY FOOTAGE',540,1360,29,nature.MUTED,anchor='mm')
+        im.paste(sized,((nature.W-sized.width)//2+drift,450+(930-sized.height)//2))
+        self.type.text(im,'SPECIES REFERENCE - NOT STUDY FOOTAGE',540,1410,29,nature.MUTED,anchor='mm')
         return im
 
     @staticmethod
@@ -102,7 +101,9 @@ class Visuals(PreviousVisuals):
             if kind=='li_sky':
                 for xx in range(250,831,145):
                     d.rounded_rectangle((xx-58,785,xx+58,815),radius=12,fill=GOLD)
-                self._rear(d,x,y,0,t,1.08)
+                # Second shot demonstrates correction of roll, not a measured angle or rate.
+                angle=math.radians(24)*(1-q) if shot and shot.get('title')=='Which way is up?' else 0
+                self._rear(d,x,y,angle,t,1.08)
                 self.type.text(im,'LIGHT ABOVE',540,850,33,GOLD,anchor='mm')
                 self.type.text(im,'BACK TOWARD SKY',540,1220,37,ICE,anchor='mm')
             elif kind=='li_bank':
@@ -129,7 +130,7 @@ class Visuals(PreviousVisuals):
             self.type.text(im,'THORAX MARKERS',540,1205,34,nature.PAPER,anchor='mm')
             self._note(im,'SCHEMATIC MOTION CAPTURE - NOT EXACT APPARATUS')
         elif kind=='li_orbit':
-            cx,cy,r=540,1020,204
+            cx,cy,r=540,930,190
             self._lamp(d,cx,cy,40)
             d.ellipse((cx-r,cy-r,cx+r,cy+r),outline='#547d86',width=5)
             a=-.65+q*1.65

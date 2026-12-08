@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-08T12:20:58.710Z",
+  "observed_at": "2026-12-08T15:26:33.780Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -30,8 +30,8 @@
     "observed_used": 6,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T12:20:58.710Z",
-    "observed_at": "2026-12-08T12:20:58.710Z",
+    "calendar_checked_at": "2026-12-08T15:26:33.780Z",
+    "observed_at": "2026-12-08T15:26:33.780Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -54,7 +54,7 @@
     "observation_detail": "6 PUBLISHED, 4 verified existing reservations, 8 remaining regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-08T12:20:58.710Z",
+    "checked_at": "2026-12-08T15:26:33.780Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -174,7 +174,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 10,
-    "source": "Full November/December calendar 26/26 matched, 18 unchanged metadata snapshots, two exact expected TT-013 PUBLISHED transitions and six legacy records without snapshots.",
+    "source": "Complete November and December live calendar: 26 identities matched; all available metadata snapshots compared.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -1326,6 +1326,53 @@
           "provider_bytes_verified": true
         }
       ]
+    },
+    "tt016_export_review": {
+      "episode_id": "TT-016",
+      "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+      "run_id": 48059631882,
+      "job_id": 147454029724,
+      "status": "completed_success_export_review_failed",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 147454029724,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 147457870428,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 147458136566,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16168151547,
+      "pages_artifact_id": 16168335369,
+      "public_files_verified": 83,
+      "review_decision": "hold",
+      "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
+      "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
+      "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
+      "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+      "package_members_verified": 59,
+      "duration_seconds": 47.791667,
+      "final_asr_similarity": 1,
+      "observed_at": "2026-12-08T15:26:33.780Z",
+      "findings": [
+        "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
+        "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
+        "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+      ],
+      "listening_review_claimed": false,
+      "moving_playback_review_claimed": false
     }
   },
   "pending_build": {
@@ -1340,9 +1387,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-08T12:28:33.798Z",
-  "last_provider_reconciled_at": "2026-12-08T12:20:58.710Z",
-  "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved.",
+  "updated_at": "2026-12-08T15:26:33.780Z",
+  "last_provider_reconciled_at": "2026-12-08T15:26:33.780Z",
+  "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1652,24 +1699,59 @@
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-016",
-    "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+    "status": "repair_committed_awaiting_workflow_id",
+    "conclusion": null,
     "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
     "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
-    "run_id": 48059631882,
-    "job_id": 147454029724,
-    "status": "in_progress",
-    "conclusion": null,
-    "actual_jobs": [
-      {
-        "job_id": 147454029724,
-        "name": "build",
-        "status": "in_progress",
-        "conclusion": null
-      }
-    ],
-    "current_step": "Install free offline tools",
-    "observed_at": "2026-12-08T12:28:33.798Z",
-    "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved."
+    "prior_failed_review": {
+      "episode_id": "TT-016",
+      "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+      "run_id": 48059631882,
+      "job_id": 147454029724,
+      "status": "completed_success_export_review_failed",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 147454029724,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 147457870428,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 147458136566,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16168151547,
+      "pages_artifact_id": 16168335369,
+      "public_files_verified": 83,
+      "review_decision": "hold",
+      "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
+      "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
+      "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
+      "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+      "package_members_verified": 59,
+      "duration_seconds": 47.791667,
+      "final_asr_similarity": 1,
+      "observed_at": "2026-12-08T15:26:33.780Z",
+      "findings": [
+        "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
+        "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
+        "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+      ],
+      "listening_review_claimed": false,
+      "moving_playback_review_claimed": false
+    },
+    "observed_at": "2026-12-08T15:26:33.780Z",
+    "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint."
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
@@ -1953,23 +2035,105 @@
   },
   "tt016_pending_build": {
     "episode_id": "TT-016",
-    "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+    "status": "repair_committed_awaiting_workflow_id",
+    "conclusion": null,
     "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
     "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+    "prior_failed_review": {
+      "episode_id": "TT-016",
+      "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+      "run_id": 48059631882,
+      "job_id": 147454029724,
+      "status": "completed_success_export_review_failed",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 147454029724,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 147457870428,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 147458136566,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16168151547,
+      "pages_artifact_id": 16168335369,
+      "public_files_verified": 83,
+      "review_decision": "hold",
+      "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
+      "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
+      "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
+      "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+      "package_members_verified": 59,
+      "duration_seconds": 47.791667,
+      "final_asr_similarity": 1,
+      "observed_at": "2026-12-08T15:26:33.780Z",
+      "findings": [
+        "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
+        "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
+        "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+      ],
+      "listening_review_claimed": false,
+      "moving_playback_review_claimed": false
+    },
+    "observed_at": "2026-12-08T15:26:33.780Z",
+    "next_action": "Inspect new TT-016 visual repair build from the commit that records this hold; retrieve exact compact package and MP4, verify hashes and re-review all visual/audio/science/rights gates, then release and independently verify public deployment before reservations. Never submit failed fingerprint."
+  },
+  "tt016_prior_export_review": {
+    "episode_id": "TT-016",
+    "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
     "run_id": 48059631882,
     "job_id": 147454029724,
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed_success_export_review_failed",
+    "conclusion": "success",
     "actual_jobs": [
       {
         "job_id": 147454029724,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 147457870428,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 147458136566,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
-    "current_step": "Install free offline tools",
-    "observed_at": "2026-12-08T12:28:33.798Z",
-    "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved."
+    "review_artifact_id": 16168151547,
+    "pages_artifact_id": 16168335369,
+    "public_files_verified": 83,
+    "review_decision": "hold",
+    "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
+    "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
+    "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
+    "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+    "package_members_verified": 59,
+    "duration_seconds": 47.791667,
+    "final_asr_similarity": 1,
+    "observed_at": "2026-12-08T15:26:33.780Z",
+    "findings": [
+      "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
+      "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
+      "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+    ],
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false
   }
 }
