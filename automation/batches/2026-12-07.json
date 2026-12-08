@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-08T06:26:29.382Z",
+  "updated_at": "2026-12-08T06:28:10.992Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four exact provider reservations verified",
   "required_success": {
@@ -63,7 +63,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
     "month_budget": {
       "month": "2026-12",
       "published": 4,
@@ -75,7 +75,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-08T06:26:29.382Z",
+    "checked_at": "2026-12-08T06:28:10.992Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -368,7 +368,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
+  "next_action": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -912,7 +912,7 @@
   },
   "tt015_pending_provider_byte_verification": {
     "episode_id": "TT-015",
-    "status": "requested",
+    "status": "success",
     "request": {
       "repository": "akshaymohan16/toxic-tales-library",
       "brand_id": "7937614",
@@ -948,6 +948,77 @@
       ]
     },
     "requested_at": "2026-12-08T06:26:29.382Z",
-    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+    "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+    "run_id": 48002264810,
+    "job_id": 147259986438,
+    "artifact_id": 16140553855,
+    "report": {
+      "checked_at": "2026-12-08T06:26:46.837131+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-015",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+          "role": "source_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:44.015398+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "http_status": 200,
+          "bytes": 396430,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:44.149691+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:45.201645+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "http_status": 200,
+          "bytes": 396430,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:45.922383+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:46.837096+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    },
+    "observed_at": "2026-12-08T06:28:10.992Z"
   }
 }

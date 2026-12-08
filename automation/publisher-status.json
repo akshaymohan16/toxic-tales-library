@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T06:26:29.382Z",
+  "updated_at": "2026-12-08T06:28:10.992Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-015 both December 15 provider reservations exist and independently match settings; provider hosted SHA verification requested. December 18 remains unreserved.",
+  "decision": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
   "quota": {
     "month": "2026-12",
     "observed_used": 4,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
-    "observed_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
+    "observed_at": "2026-12-08T06:28:10.992Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -31,7 +31,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "4 PUBLISHED, 6 existing reservations (2 TT-015 pending hosted hash), 8 remaining regular destinations, 0 additional uncertain writes: 18/20."
+    "observation_detail": "4 PUBLISHED, 6 verified existing reservations, 8 remaining regular destinations, 0 uncertain writes: 18/20."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -90,8 +90,8 @@
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 4,
     "published_destination_receipts": 0,
-    "checked_at": "2026-12-08T06:26:29.382Z",
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z"
+    "checked_at": "2026-12-08T06:28:10.992Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z"
   },
   "recurring_tasks": [
     {
@@ -121,8 +121,8 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
-  "notification_delivery": "No new publication or creation identities; all four December published destinations already reported.",
+  "automatic_next_step": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
+  "notification_delivery": "TT-015 creation alert prepared for both verified reservations; no new publication identities.",
   "scheduled_posts_returned": 6,
   "published_provider_receipts": 17,
   "scheduled_post_ids": [
@@ -441,6 +441,124 @@
       "site_manifest_artifact_id": 16100890490,
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
+    },
+    "tt015_provider_byte_verification": {
+      "episode_id": "TT-015",
+      "status": "success",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          }
+        ]
+      },
+      "requested_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+      "run_id": 48002264810,
+      "job_id": 147259986438,
+      "artifact_id": 16140553855,
+      "report": {
+        "checked_at": "2026-12-08T06:26:46.837131+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.015398+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.149691+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.201645+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.922383+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:46.837096+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "observed_at": "2026-12-08T06:28:10.992Z"
+    },
+    "latest_provider_byte_verification_run": 48002264810,
+    "tt015_transient_readiness_incident": {
+      "run_id": 48002264861,
+      "job_id": 147259985522,
+      "conclusion": "failure",
+      "cause": "TT-015-YOUTUBE-SHORT: hosted YouTube media hash verification missing; watchdog correctly failed while hash verification pending; exact byte workflow subsequently passed, evidence now recorded; recheck after commit."
     }
   },
   "current_one_off": {
@@ -452,7 +570,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-08T06:26:29.382Z",
+    "checked_at": "2026-12-08T06:28:10.992Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -578,7 +696,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 10,
-    "source": "Full November and December Metricool calendars: 26 matching UUID records; 20 full snapshots match, 6 legacy without snapshots; both TT-015 reservations independently read back, hosted SHA pending.",
+    "source": "Full November/December calendar 26/26 matched, 20 snapshots identical and 6 legacy without snapshots; both TT-015 receipts independently read back and all five source/provider bytes verified.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -636,7 +754,7 @@
         "published_confirmed_at": "2026-11-27T09:18:39.423Z"
       }
     ],
-    "provider_byte_verification_run": 45480222208,
+    "provider_byte_verification_run": 48002264810,
     "provider_byte_verification_report": {
       "checked_at": "2026-11-24T20:23:08.943313+00:00",
       "repository": "akshaymohan16/toxic-tales-library",
@@ -1326,7 +1444,7 @@
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID in public channel page verified by GitHub Actions 47304572923. yt-dlp returned video unavailable; oEmbed verification passed; no playback claimed."
     },
     "legacy_metadata_snapshot_missing": 6,
-    "next_calendar_week_missing_destinations": 4,
+    "next_calendar_week_missing_destinations": 2,
     "next_calendar_week_start": "2026-12-14",
     "tt015_render_attempt": {
       "episode_id": "TT-015",
@@ -1577,7 +1695,8 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": false
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
       },
       {
         "platform": "youtube",
@@ -1586,12 +1705,13 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": false
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
       }
     ],
     "tt015_pending_provider_byte_verification": {
       "episode_id": "TT-015",
-      "status": "requested",
+      "status": "success",
       "request": {
         "repository": "akshaymohan16/toxic-tales-library",
         "brand_id": "7937614",
@@ -1627,17 +1747,85 @@
         ]
       },
       "requested_at": "2026-12-08T06:26:29.382Z",
-      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+      "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+      "run_id": 48002264810,
+      "job_id": 147259986438,
+      "artifact_id": 16140553855,
+      "report": {
+        "checked_at": "2026-12-08T06:26:46.837131+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.015398+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.149691+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.201645+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.922383+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:46.837096+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "observed_at": "2026-12-08T06:28:10.992Z"
     }
   },
   "claim_coordination": {
-    "checked_at": "2026-12-08T06:26:29.382Z",
-    "status": "CAS claims and intents independently read back; both writes matched calendar; hosted SHA verification pending.",
+    "checked_at": "2026-12-08T06:28:10.992Z",
+    "status": "TT-015 production and submission claims complete, both receipt UUIDs and exact provider media hashes matched.",
     "active_competing_claims": 0,
-    "active_claim_keys": [
-      "submission:instagram:2026-12-15T10:00:Europe/Vienna",
-      "submission:youtube:2026-12-15T10:00:Europe/Vienna"
-    ],
+    "active_claim_keys": [],
     "active_claims": [],
     "completed_claims": [
       "production:2026-12-01",
@@ -1651,7 +1839,10 @@
       "submission:youtube:2026-12-08T10:00:Europe/Vienna",
       "production:2026-12-11",
       "submission:instagram:2026-12-11T10:00:Europe/Vienna",
-      "submission:youtube:2026-12-11T10:00:Europe/Vienna"
+      "submission:youtube:2026-12-11T10:00:Europe/Vienna",
+      "production:2026-12-15",
+      "submission:instagram:2026-12-15T10:00:Europe/Vienna",
+      "submission:youtube:2026-12-15T10:00:Europe/Vienna"
     ]
   },
   "following_week_readiness": {
@@ -2004,8 +2195,8 @@
     "remaining_missing_destinations": 0,
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
-    "checked_at": "2026-12-08T06:26:29.382Z",
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z"
+    "checked_at": "2026-12-08T06:28:10.992Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z"
   },
   "next_week_completeness": {
     "week_start": "2026-12-07",
@@ -2013,8 +2204,8 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-08T06:26:29.382Z",
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "checked_at": "2026-12-08T06:28:10.992Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
     "status": "4 scheduled provider receipts verified"
@@ -2034,8 +2225,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-08T06:26:29.382Z",
-  "last_checked_at": "2026-12-08T06:26:29.382Z",
+  "last_run_at": "2026-12-08T06:28:10.992Z",
+  "last_checked_at": "2026-12-08T06:28:10.992Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -2196,7 +2387,7 @@
     "next_action": "Archive exact public verification complete."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-08T06:26:29.382Z",
+    "checked_at": "2026-12-08T06:28:10.992Z",
     "calendar_entries": 26,
     "all_provider_entries_matched": true,
     "provider_writes": 2,
@@ -2208,10 +2399,10 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-08T06:26:29.382Z",
+    "checked_at": "2026-12-08T06:28:10.992Z",
     "reason": "TT-013 and TT-014 both exact-byte verified reservations completed; no missing destination in the following week.",
     "active_production_claim": null,
-    "status": "TT-015 both December 15 provider reservations exist and independently match settings; provider hosted SHA verification requested. December 18 remains unreserved.",
+    "status": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-07.json",
     "pending_paper_retrieval": {
       "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -2262,8 +2453,8 @@
       "job_id": 146522859534,
       "observed_at": "2026-12-07T09:15:08.521Z"
     },
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
-    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
+    "next_action": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
     "pending_build": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -2448,7 +2639,7 @@
       },
       "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
     },
-    "provider_receipts_pending_hash": 2,
+    "provider_receipts_pending_hash": 0,
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -3160,12 +3351,12 @@
   "next_calendar_week_readiness": {
     "week_start": "2026-12-14",
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 0,
+    "verified_destination_receipts": 2,
     "complete": false,
-    "remaining_missing_destinations": 4,
-    "earliest_missing_slot": "2026-12-15T10:00:00+01:00",
-    "checked_at": "2026-12-08T06:26:29.382Z",
-    "status": "PARTIAL: 2 TT-015 receipts read back pending hosted SHA; December 18 unreserved",
+    "remaining_missing_destinations": 2,
+    "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
+    "checked_at": "2026-12-08T06:28:10.992Z",
+    "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
     "working_candidate": {
@@ -3226,7 +3417,7 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
+    "next_action": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
     "pending_build": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -3532,7 +3723,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -3541,7 +3732,8 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": false
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
       },
       {
         "platform": "youtube",
@@ -3550,15 +3742,16 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": false
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
       }
     ],
-    "provider_receipts_pending_hash": 2,
+    "provider_receipts_pending_hash": 0,
     "unreserved_destinations": 2,
     "earliest_unreserved_slot": "2026-12-18T10:00:00+01:00",
     "pending_provider_byte_verification": {
       "episode_id": "TT-015",
-      "status": "requested",
+      "status": "success",
       "request": {
         "repository": "akshaymohan16/toxic-tales-library",
         "brand_id": "7937614",
@@ -3594,8 +3787,81 @@
         ]
       },
       "requested_at": "2026-12-08T06:26:29.382Z",
-      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
-    }
+      "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+      "run_id": 48002264810,
+      "job_id": 147259986438,
+      "artifact_id": 16140553855,
+      "report": {
+        "checked_at": "2026-12-08T06:26:46.837131+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.015398+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.149691+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.201645+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.922383+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:46.837096+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "observed_at": "2026-12-08T06:28:10.992Z"
+    },
+    "reserved_destination_receipts": 2,
+    "published_destination_receipts": 0
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -3637,7 +3903,7 @@
   },
   "tt015_pending_provider_byte_verification": {
     "episode_id": "TT-015",
-    "status": "requested",
+    "status": "success",
     "request": {
       "repository": "akshaymohan16/toxic-tales-library",
       "brand_id": "7937614",
@@ -3673,6 +3939,77 @@
       ]
     },
     "requested_at": "2026-12-08T06:26:29.382Z",
-    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+    "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+    "run_id": 48002264810,
+    "job_id": 147259986438,
+    "artifact_id": 16140553855,
+    "report": {
+      "checked_at": "2026-12-08T06:26:46.837131+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-015",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+          "role": "source_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:44.015398+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "http_status": 200,
+          "bytes": 396430,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:44.149691+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:45.201645+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "http_status": 200,
+          "bytes": 396430,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:45.922383+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:46.837096+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    },
+    "observed_at": "2026-12-08T06:28:10.992Z"
   }
 }

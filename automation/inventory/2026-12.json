@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-08T06:26:29.382Z",
+  "observed_at": "2026-12-08T06:28:10.992Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -30,8 +30,8 @@
     "observed_used": 4,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T06:26:29.382Z",
-    "observed_at": "2026-12-08T06:26:29.382Z",
+    "calendar_checked_at": "2026-12-08T06:28:10.992Z",
+    "observed_at": "2026-12-08T06:28:10.992Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -49,10 +49,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "4 PUBLISHED, 6 existing reservations (2 TT-015 pending hosted hash), 8 remaining regular destinations, 0 additional uncertain writes: 18/20."
+    "observation_detail": "4 PUBLISHED, 6 verified existing reservations, 8 remaining regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-08T06:26:29.382Z",
+    "checked_at": "2026-12-08T06:28:10.992Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -178,7 +178,7 @@
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 10,
-    "source": "Full November and December Metricool calendars: 26 matching UUID records; 20 full snapshots match, 6 legacy without snapshots; both TT-015 reservations independently read back, hosted SHA pending.",
+    "source": "Full November/December calendar 26/26 matched, 20 snapshots identical and 6 legacy without snapshots; both TT-015 receipts independently read back and all five source/provider bytes verified.",
     "provider_ids": [
       "441454695",
       "441455191",
@@ -236,7 +236,7 @@
         "published_confirmed_at": "2026-11-27T09:18:39.423Z"
       }
     ],
-    "provider_byte_verification_run": 45480222208,
+    "provider_byte_verification_run": 48002264810,
     "provider_byte_verification_report": {
       "checked_at": "2026-11-24T20:23:08.943313+00:00",
       "repository": "akshaymohan16/toxic-tales-library",
@@ -926,7 +926,7 @@
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID in public channel page verified by GitHub Actions 47304572923. yt-dlp returned video unavailable; oEmbed verification passed; no playback claimed."
     },
     "legacy_metadata_snapshot_missing": 6,
-    "next_calendar_week_missing_destinations": 4,
+    "next_calendar_week_missing_destinations": 2,
     "next_calendar_week_start": "2026-12-14",
     "tt015_render_attempt": {
       "episode_id": "TT-015",
@@ -1177,7 +1177,8 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": false
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
       },
       {
         "platform": "youtube",
@@ -1186,12 +1187,13 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": false
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
       }
     ],
     "tt015_pending_provider_byte_verification": {
       "episode_id": "TT-015",
-      "status": "requested",
+      "status": "success",
       "request": {
         "repository": "akshaymohan16/toxic-tales-library",
         "brand_id": "7937614",
@@ -1227,7 +1229,78 @@
         ]
       },
       "requested_at": "2026-12-08T06:26:29.382Z",
-      "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+      "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+      "run_id": 48002264810,
+      "job_id": 147259986438,
+      "artifact_id": 16140553855,
+      "report": {
+        "checked_at": "2026-12-08T06:26:46.837131+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.015398+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.149691+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.201645+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.922383+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:46.837096+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "observed_at": "2026-12-08T06:28:10.992Z"
     }
   },
   "pending_build": {
@@ -1242,9 +1315,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-08T06:26:29.382Z",
-  "last_provider_reconciled_at": "2026-12-08T06:26:29.382Z",
-  "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches.",
+  "updated_at": "2026-12-08T06:28:10.992Z",
+  "last_provider_reconciled_at": "2026-12-08T06:28:10.992Z",
+  "next_action": "TT-015 exact MP4 and Instagram cover hosted copies verified; both Dec 15 reservations complete. Produce the earliest still-missing pair for Dec 18 using eligible distinct-paper reserve.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1750,7 +1823,7 @@
   },
   "tt015_pending_provider_byte_verification": {
     "episode_id": "TT-015",
-    "status": "requested",
+    "status": "success",
     "request": {
       "repository": "akshaymohan16/toxic-tales-library",
       "brand_id": "7937614",
@@ -1786,6 +1859,77 @@
       ]
     },
     "requested_at": "2026-12-08T06:26:29.382Z",
-    "next_action": "Inspect actual verify-provider-media workflow job and full JSON report. Both destinations exist; never resubmit. Finalize only after each hosted SHA matches."
+    "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+    "run_id": 48002264810,
+    "job_id": 147259986438,
+    "artifact_id": 16140553855,
+    "report": {
+      "checked_at": "2026-12-08T06:26:46.837131+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-015",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+          "role": "source_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:44.015398+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "http_status": 200,
+          "bytes": 396430,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:44.149691+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:45.201645+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "http_status": 200,
+          "bytes": 396430,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:45.922383+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "http_status": 200,
+          "bytes": 4041642,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-08T06:26:46.837096+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    },
+    "observed_at": "2026-12-08T06:28:10.992Z"
   }
 }
