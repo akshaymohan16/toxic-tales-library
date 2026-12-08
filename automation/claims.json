@@ -1814,13 +1814,13 @@
       "provider_byte_verification_run": 48002264810
     },
     "production:2026-12-18": {
-      "owner_run_id": "publisher:2026-12-08T09:10:59Z",
-      "phase": "reference_pin_complete",
-      "status": "released",
-      "claimed_at": "2026-12-08T09:10:59Z",
-      "expires_at": "2026-12-08T11:10:59Z",
+      "owner_run_id": "publisher:2026-12-08T12:22:05.291Z",
+      "phase": "source_specific_production",
+      "status": "active",
+      "claimed_at": "2026-12-08T12:22:05.291Z",
+      "expires_at": "2026-12-08T14:22:05.291Z",
       "publication_date": "2026-12-18T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-08T09:10:59Z",
+      "reconciled_calendar_at": "2026-12-08T12:20:58.710Z",
       "working_candidate": {
         "pmcid": "PMC10827719",
         "doi": "10.1038/s41467-024-44785-3"
@@ -1829,7 +1829,7 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write.",
+      "next_action": "Create source-specific flight orientation renderer and pinned TT-016 episode; no provider write before independent exact export review.",
       "released_at": "2026-12-08T09:14:41.1530135Z",
       "episode_id": "TT-016",
       "doi": "10.1038/s41467-024-44785-3",
@@ -1852,5 +1852,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T09:14:41.1530135Z"
+  "updated_at": "2026-12-08T12:22:05.291Z"
 }
