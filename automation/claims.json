@@ -1814,13 +1814,13 @@
       "provider_byte_verification_run": 48002264810
     },
     "production:2026-12-18": {
-      "owner_run_id": "publisher:2026-12-08T12:22:05.291Z",
-      "phase": "awaiting_exact_render_review",
-      "status": "released",
-      "claimed_at": "2026-12-08T12:22:05.291Z",
-      "expires_at": "2026-12-08T14:22:05.291Z",
+      "owner_run_id": "publisher:2026-12-08T15:19:15Z",
+      "phase": "exact_export_visual_repair",
+      "status": "active",
+      "claimed_at": "2026-12-08T15:25:05.850Z",
+      "expires_at": "2026-12-08T17:19:15Z",
       "publication_date": "2026-12-18T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-08T12:20:58.710Z",
+      "reconciled_calendar_at": "2026-12-08T15:19:15Z",
       "working_candidate": {
         "pmcid": "PMC10827719",
         "doi": "10.1038/s41467-024-44785-3"
@@ -1829,8 +1829,7 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved.",
-      "released_at": "2026-12-08T12:28:33.798Z",
+      "next_action": "Repair observed TT-016 visual composition defects only; no release or provider writes.",
       "episode_id": "TT-016",
       "doi": "10.1038/s41467-024-44785-3",
       "reference_pin": {
@@ -1875,5 +1874,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T12:28:33.798Z"
+  "updated_at": "2026-12-08T15:25:05.850Z"
 }
