@@ -1814,13 +1814,13 @@
       "provider_byte_verification_run": 48002264810
     },
     "production:2026-12-18": {
-      "owner_run_id": "publisher:2026-12-08T06:29:17.186Z",
-      "phase": "research_handoff",
-      "status": "released",
-      "claimed_at": "2026-12-08T06:29:17.186Z",
-      "expires_at": "2026-12-08T08:29:17.186Z",
+      "owner_run_id": "publisher:2026-12-08T09:10:59Z",
+      "phase": "reference_pin",
+      "status": "active",
+      "claimed_at": "2026-12-08T09:10:59Z",
+      "expires_at": "2026-12-08T11:10:59Z",
       "publication_date": "2026-12-18T10:00:00+01:00",
-      "reconciled_calendar_at": "2026-12-08T06:29:17.186Z",
+      "reconciled_calendar_at": "2026-12-08T09:10:59Z",
       "working_candidate": {
         "pmcid": "PMC10827719",
         "doi": "10.1038/s41467-024-44785-3"
@@ -1829,10 +1829,10 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "TT-016 provisional science review recorded at automation/qa/tt-016-preproduction.json. Pin independently licensed species-reference bytes, inspect actual image and attribution; then develop evidence/script and new isolated renderer, build once and review exact export under all existing gates. Dec 18 pair remains missing; no provider write until release and quota checks.",
+      "next_action": "Pin reviewed CC BY dragonfly reference asset; no submission intent or provider write.",
       "released_at": "2026-12-08T06:32:48.394Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T06:29:17.186Z"
+  "updated_at": "2026-12-08T09:10:59Z"
 }
