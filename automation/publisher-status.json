@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T17:17:39.260Z",
+  "updated_at": "2026-12-08T17:18:33.293Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-016 repaired export reviewed; cover overlap requires isolated repair. 26 provider records matched; no new writes.",
+  "decision": "All 26 provider records match available ledger metadata; TT-016 exact repaired export held for cover title/photo overlap. Isolated cover repair committed and new build in progress; no provider write.",
   "quota": {
     "month": "2026-12",
     "observed_used": 6,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T15:26:33.780Z",
-    "observed_at": "2026-12-08T15:26:33.780Z",
+    "calendar_checked_at": "2026-12-08T17:18:33.293Z",
+    "observed_at": "2026-12-08T17:18:33.293Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -94,8 +94,8 @@
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 2,
     "published_destination_receipts": 2,
-    "checked_at": "2026-12-08T12:20:58.710Z",
-    "calendar_checked_at": "2026-12-08T12:20:58.710Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
+    "calendar_checked_at": "2026-12-08T17:18:33.293Z",
     "complete": true,
     "remaining_missing_destinations": 0
   },
@@ -127,7 +127,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Locate new TT-016 cover repair build from source commit and inspect exact export; do not approve until cover and all gates pass.",
+  "automatic_next_step": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
   "notification_delivery": "TT-013 paired publication alert prepared; push/email delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 19,
@@ -144,9 +144,9 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 48059631939,
+    "latest_watchdog_run": 48093626021,
     "latest_watchdog_conclusion": "success",
-    "latest_build_run": 48059631882,
+    "latest_build_run": 48116523825,
     "latest_build_verified_steps": [
       "Set up job",
       "Run actions/checkout@v6",
@@ -160,7 +160,7 @@
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
     "claim_ownership_verified": true,
-    "latest_verified_build_run": 47882983651,
+    "latest_verified_build_run": 48093626088,
     "latest_verified_build_conclusion": "success",
     "later_same_source_deployment_run": 43848353452,
     "later_same_source_deployment_status": "completed_success",
@@ -192,7 +192,7 @@
     "tests_run_again_after_this_commit": true,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 147454030065,
+    "latest_watchdog_job": 147573677931,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "pass",
@@ -407,7 +407,7 @@
       "observed_at": "2026-12-08T09:17:03.7899936Z"
     },
     "latest_build_status": "in_progress",
-    "latest_archive_verification_job": 147458136566,
+    "latest_archive_verification_job": 147576838274,
     "latest_archive_public_files_verified": 83,
     "tt015_release_deployment": {
       "episode_id": "TT-015",
@@ -631,7 +631,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-08T15:26:33.780Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
     "month": "2026-12",
     "brand_id": "7937614",
     "accounts": {
@@ -754,19 +754,165 @@
     },
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
-    "provider_uuids_count": 10,
+    "provider_uuids_count": 26,
     "source": "Complete November and December live calendar: 26 identities matched; all available metadata snapshots compared.",
     "provider_ids": [
-      "441454695",
-      "441455191",
-      "443040774",
-      "443041366",
-      "448126694",
-      "448127529",
-      "448936130",
-      "448936643",
-      "458896338",
-      "458896799"
+      {
+        "post_id": "TT-002-REEL",
+        "metricool_id": "419869962",
+        "metricool_uuid": "-3158597333632725768",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-002-CAROUSEL",
+        "metricool_id": "420045577",
+        "metricool_uuid": "3228865276435317523",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-003-REEL",
+        "metricool_id": "420062745",
+        "metricool_uuid": "6027580248989713344",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-004-REEL",
+        "metricool_id": "420123422",
+        "metricool_uuid": "8432780738091634663",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-REEL",
+        "metricool_id": "420178205",
+        "metricool_uuid": "2386175407143797944",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-CAROUSEL",
+        "metricool_id": "420683055",
+        "metricool_uuid": "-7609883982228992318",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-REEL",
+        "metricool_id": "421493009",
+        "metricool_uuid": "-5193152553705388348",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-REEL",
+        "metricool_id": "426842509",
+        "metricool_uuid": "-6872348896682359981",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-YOUTUBE-SHORT",
+        "metricool_id": "421493849",
+        "metricool_uuid": "4422280930322105807",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-YOUTUBE-SHORT",
+        "metricool_id": "426850040",
+        "metricool_uuid": "-6561054799073883973",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-REEL",
+        "metricool_id": "426945585",
+        "metricool_uuid": "3555893508354493617",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-YOUTUBE-SHORT",
+        "metricool_id": "426946098",
+        "metricool_uuid": "-6895101637645415437",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-REEL",
+        "metricool_id": "429844048",
+        "metricool_uuid": "1927625585550052374",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-YOUTUBE-SHORT",
+        "metricool_id": "429844729",
+        "metricool_uuid": "3828607998694999530",
+        "provider_status": "ERROR"
+      },
+      {
+        "post_id": "TT-011-REEL",
+        "metricool_id": "440852560",
+        "metricool_uuid": "9000973347991669964",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-011-YOUTUBE-SHORT",
+        "metricool_id": "440852965",
+        "metricool_uuid": "8728566144872038894",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-REEL",
+        "metricool_id": "441454695",
+        "metricool_uuid": "5350388857459918883",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-YOUTUBE-SHORT",
+        "metricool_id": "441455191",
+        "metricool_uuid": "-1947402672798085253",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-REEL",
+        "metricool_id": "443040774",
+        "metricool_uuid": "-3457936756704131454",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-YOUTUBE-SHORT",
+        "metricool_id": "443041366",
+        "metricool_uuid": "2876102014332980537",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-REEL",
+        "metricool_id": "448126694",
+        "metricool_uuid": "-5881816934589576936",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-YOUTUBE-SHORT",
+        "metricool_id": "448127529",
+        "metricool_uuid": "-2307420234595024717",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-014-REEL",
+        "metricool_id": "448936130",
+        "metricool_uuid": "-1315898713251099208",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-014-YOUTUBE-SHORT",
+        "metricool_id": "448936643",
+        "metricool_uuid": "8063498417663332158",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-REEL",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-YOUTUBE-SHORT",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING"
+      }
     ],
     "calendar_repeat_attempt": "26 entries matched; 6 December PUBLISHED, 4 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "missed_destinations": 0,
@@ -1910,50 +2056,59 @@
     },
     "tt016_export_review": {
       "episode_id": "TT-016",
-      "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
-      "run_id": 48059631882,
-      "job_id": 147454029724,
-      "status": "completed_success_export_review_failed",
-      "conclusion": "success",
+      "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+      "run_id": 48093626088,
       "actual_jobs": [
         {
-          "job_id": 147454029724,
+          "id": 147573680233,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 147457870428,
+          "id": 147576038047,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 147458136566,
+          "id": 147576838274,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "review_artifact_id": 16168151547,
-      "pages_artifact_id": 16168335369,
-      "public_files_verified": 83,
-      "review_decision": "hold",
-      "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
-      "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
-      "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
-      "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+      "review_artifact_id": 16181653985,
+      "pages_artifact_id": 16183556597,
+      "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
+      "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
+      "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
+      "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
+      "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
       "package_members_verified": 59,
       "duration_seconds": 47.791667,
       "final_asr_similarity": 1,
-      "observed_at": "2026-12-08T15:26:33.780Z",
+      "review_decision": "hold",
+      "observed_at": "2026-12-08T17:17:39.260Z",
       "findings": [
-        "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
-        "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
-        "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+        "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
+        "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
+        "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
       ],
       "listening_review_claimed": false,
       "moving_playback_review_claimed": false
+    },
+    "months": {
+      "2026-11": 16,
+      "2026-12": 10
+    },
+    "metadata_snapshots_matched": 20,
+    "projected_month_destinations": 18,
+    "tt009_provider_status": "ERROR",
+    "tt009_public_probe": {
+      "run_id": 48093626021,
+      "job_id": 147573677931,
+      "conclusion": "success"
     }
   },
   "claim_coordination": {
@@ -1985,7 +2140,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-08T15:26:33.780Z",
+    "calendar_checked_at": "2026-12-08T17:18:33.293Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -2270,7 +2425,7 @@
       "observed_at": "2026-12-06T20:16:03.372Z",
       "next_action": "Archive verified; no further publication update needed."
     },
-    "checked_at": "2026-12-08T15:26:33.780Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
@@ -2345,8 +2500,8 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-08T15:26:33.780Z",
-    "calendar_checked_at": "2026-12-08T15:26:33.780Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
+    "calendar_checked_at": "2026-12-08T17:18:33.293Z",
     "published_destination_receipts": 2,
     "reserved_destination_receipts": 2,
     "status": "READY: two published and two verified future reservations"
@@ -2366,8 +2521,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-08T15:27:11.390Z",
-  "last_checked_at": "2026-12-08T15:27:11.390Z",
+  "last_run_at": "2026-12-08T17:18:33.293Z",
+  "last_checked_at": "2026-12-08T17:18:33.293Z",
   "pending_release_deployment": {
     "episode_id": "TT-014",
     "status": "completed_success",
@@ -2527,11 +2682,193 @@
     "next_action": "TT-013 paired receipt archive build, deployment and public verification completed; inspect report for details."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-08T15:26:33.780Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
     "calendar_entries": 26,
     "all_provider_entries_matched": true,
     "provider_writes": 0,
-    "legacy_metadata_snapshots_missing": 6
+    "legacy_metadata_snapshots_missing": 6,
+    "brand_id": "7937614",
+    "timezone": "Europe/Vienna",
+    "months": {
+      "2026-11": 16,
+      "2026-12": 10
+    },
+    "provider_uuids_count": 26,
+    "metadata_snapshots_matched": 20,
+    "legacy_metadata_snapshot_missing": 6,
+    "published_destinations": 6,
+    "scheduled_destinations": 4,
+    "projected_month_destinations": 18,
+    "earliest_future_unreserved_slot": "2026-12-18T10:00:00+01:00",
+    "next_calendar_week_missing_destinations": 2,
+    "owner_action_blockers": [],
+    "historical_missed_slots": [
+      "2026-11-24T10:00:00+01:00"
+    ],
+    "tt009_provider_status": "ERROR",
+    "tt009_public_probe": {
+      "run_id": 48093626021,
+      "job_id": 147573677931,
+      "conclusion": "success"
+    },
+    "provider_ids": [
+      {
+        "post_id": "TT-002-REEL",
+        "metricool_id": "419869962",
+        "metricool_uuid": "-3158597333632725768",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-002-CAROUSEL",
+        "metricool_id": "420045577",
+        "metricool_uuid": "3228865276435317523",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-003-REEL",
+        "metricool_id": "420062745",
+        "metricool_uuid": "6027580248989713344",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-004-REEL",
+        "metricool_id": "420123422",
+        "metricool_uuid": "8432780738091634663",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-REEL",
+        "metricool_id": "420178205",
+        "metricool_uuid": "2386175407143797944",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-CAROUSEL",
+        "metricool_id": "420683055",
+        "metricool_uuid": "-7609883982228992318",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-REEL",
+        "metricool_id": "421493009",
+        "metricool_uuid": "-5193152553705388348",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-REEL",
+        "metricool_id": "426842509",
+        "metricool_uuid": "-6872348896682359981",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-YOUTUBE-SHORT",
+        "metricool_id": "421493849",
+        "metricool_uuid": "4422280930322105807",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-YOUTUBE-SHORT",
+        "metricool_id": "426850040",
+        "metricool_uuid": "-6561054799073883973",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-REEL",
+        "metricool_id": "426945585",
+        "metricool_uuid": "3555893508354493617",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-YOUTUBE-SHORT",
+        "metricool_id": "426946098",
+        "metricool_uuid": "-6895101637645415437",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-REEL",
+        "metricool_id": "429844048",
+        "metricool_uuid": "1927625585550052374",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-YOUTUBE-SHORT",
+        "metricool_id": "429844729",
+        "metricool_uuid": "3828607998694999530",
+        "provider_status": "ERROR"
+      },
+      {
+        "post_id": "TT-011-REEL",
+        "metricool_id": "440852560",
+        "metricool_uuid": "9000973347991669964",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-011-YOUTUBE-SHORT",
+        "metricool_id": "440852965",
+        "metricool_uuid": "8728566144872038894",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-REEL",
+        "metricool_id": "441454695",
+        "metricool_uuid": "5350388857459918883",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-YOUTUBE-SHORT",
+        "metricool_id": "441455191",
+        "metricool_uuid": "-1947402672798085253",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-REEL",
+        "metricool_id": "443040774",
+        "metricool_uuid": "-3457936756704131454",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-YOUTUBE-SHORT",
+        "metricool_id": "443041366",
+        "metricool_uuid": "2876102014332980537",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-REEL",
+        "metricool_id": "448126694",
+        "metricool_uuid": "-5881816934589576936",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-YOUTUBE-SHORT",
+        "metricool_id": "448127529",
+        "metricool_uuid": "-2307420234595024717",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-014-REEL",
+        "metricool_id": "448936130",
+        "metricool_uuid": "-1315898713251099208",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-014-YOUTUBE-SHORT",
+        "metricool_id": "448936643",
+        "metricool_uuid": "8063498417663332158",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-REEL",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-YOUTUBE-SHORT",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING"
+      }
+    ]
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
@@ -3437,8 +3774,8 @@
   "previous_month_quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-08T15:26:33.780Z",
-    "calendar_checked_at": "2026-12-08T15:26:33.780Z",
+    "observed_at": "2026-12-08T17:18:33.293Z",
+    "calendar_checked_at": "2026-12-08T17:18:33.293Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -3501,7 +3838,7 @@
     "complete": false,
     "remaining_missing_destinations": 2,
     "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
-    "checked_at": "2026-12-08T15:26:33.780Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
     "status": "PARTIAL: Dec 15 both reserved, Dec 18 missing; TT-016 visual repair pending",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -3564,73 +3901,68 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
+    "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
     "pending_build": {
       "episode_id": "TT-016",
+      "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+      "run_id": 48116523825,
+      "job_id": 147655318540,
       "status": "in_progress",
       "conclusion": null,
-      "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
-      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+      "actual_jobs": [
+        {
+          "id": 147655318540,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-08T17:18:33.293Z",
+      "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
       "prior_failed_review": {
         "episode_id": "TT-016",
-        "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
-        "run_id": 48059631882,
-        "job_id": 147454029724,
-        "status": "completed_success_export_review_failed",
-        "conclusion": "success",
+        "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+        "run_id": 48093626088,
         "actual_jobs": [
           {
-            "job_id": 147454029724,
+            "id": 147573680233,
             "name": "build",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "job_id": 147457870428,
+            "id": 147576038047,
             "name": "deploy",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "job_id": 147458136566,
+            "id": 147576838274,
             "name": "verify-public-media",
             "status": "completed",
             "conclusion": "success"
           }
         ],
-        "review_artifact_id": 16168151547,
-        "pages_artifact_id": 16168335369,
-        "public_files_verified": 83,
-        "review_decision": "hold",
-        "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
-        "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
-        "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
-        "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+        "review_artifact_id": 16181653985,
+        "pages_artifact_id": 16183556597,
+        "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
+        "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
+        "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
+        "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
+        "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
         "package_members_verified": 59,
         "duration_seconds": 47.791667,
         "final_asr_similarity": 1,
-        "observed_at": "2026-12-08T15:26:33.780Z",
+        "review_decision": "hold",
+        "observed_at": "2026-12-08T17:17:39.260Z",
         "findings": [
-          "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
-          "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
-          "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+          "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
+          "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
+          "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
         ],
         "listening_review_claimed": false,
         "moving_playback_review_claimed": false
-      },
-      "observed_at": "2026-12-08T15:27:11.390Z",
-      "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
-      "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
-      "run_id": 48093626088,
-      "job_id": 147573680233,
-      "actual_jobs": [
-        {
-          "job_id": 147573680233,
-          "name": "build",
-          "status": "in_progress",
-          "conclusion": null
-        }
-      ]
+      }
     },
     "prior_failed_render": {
       "episode_id": "TT-015",
@@ -3892,7 +4224,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-08T15:26:33.780Z",
+    "calendar_checked_at": "2026-12-08T17:18:33.293Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -4200,70 +4532,65 @@
   },
   "tt016_pending_build": {
     "episode_id": "TT-016",
+    "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+    "run_id": 48116523825,
+    "job_id": 147655318540,
     "status": "in_progress",
     "conclusion": null,
-    "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
-    "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+    "actual_jobs": [
+      {
+        "id": 147655318540,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-08T17:18:33.293Z",
+    "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
     "prior_failed_review": {
       "episode_id": "TT-016",
-      "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
-      "run_id": 48059631882,
-      "job_id": 147454029724,
-      "status": "completed_success_export_review_failed",
-      "conclusion": "success",
+      "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+      "run_id": 48093626088,
       "actual_jobs": [
         {
-          "job_id": 147454029724,
+          "id": 147573680233,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 147457870428,
+          "id": 147576038047,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 147458136566,
+          "id": 147576838274,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "review_artifact_id": 16168151547,
-      "pages_artifact_id": 16168335369,
-      "public_files_verified": 83,
-      "review_decision": "hold",
-      "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
-      "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
-      "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
-      "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
+      "review_artifact_id": 16181653985,
+      "pages_artifact_id": 16183556597,
+      "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
+      "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
+      "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
+      "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
+      "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
       "package_members_verified": 59,
       "duration_seconds": 47.791667,
       "final_asr_similarity": 1,
-      "observed_at": "2026-12-08T15:26:33.780Z",
+      "review_decision": "hold",
+      "observed_at": "2026-12-08T17:17:39.260Z",
       "findings": [
-        "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
-        "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
-        "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
+        "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
+        "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
+        "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
       ],
       "listening_review_claimed": false,
       "moving_playback_review_claimed": false
-    },
-    "observed_at": "2026-12-08T15:27:11.390Z",
-    "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
-    "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
-    "run_id": 48093626088,
-    "job_id": 147573680233,
-    "actual_jobs": [
-      {
-        "job_id": 147573680233,
-        "name": "build",
-        "status": "in_progress",
-        "conclusion": null
-      }
-    ]
+    }
   },
   "tt016_prior_export_review": {
     "episode_id": "TT-016",
@@ -4308,5 +4635,6 @@
     ],
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
-  }
+  },
+  "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations."
 }

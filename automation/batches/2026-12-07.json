@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-08T12:20:58.710Z",
+  "updated_at": "2026-12-08T17:18:33.293Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published and two verified future reservations",
   "required_success": {
@@ -79,7 +79,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-08T12:20:58.710Z",
+    "checked_at": "2026-12-08T17:18:33.293Z",
     "calendar_entries": 8,
     "provider_receipts": [
       {
@@ -326,7 +326,189 @@
     },
     "full_month_calendar_verified": true,
     "projected_month_destinations": 18,
-    "provider_writes": 0
+    "provider_writes": 0,
+    "brand_id": "7937614",
+    "timezone": "Europe/Vienna",
+    "months": {
+      "2026-11": 16,
+      "2026-12": 10
+    },
+    "provider_uuids_count": 26,
+    "all_provider_entries_matched": true,
+    "metadata_snapshots_matched": 20,
+    "legacy_metadata_snapshot_missing": 6,
+    "published_destinations": 6,
+    "scheduled_destinations": 4,
+    "earliest_future_unreserved_slot": "2026-12-18T10:00:00+01:00",
+    "next_calendar_week_missing_destinations": 2,
+    "owner_action_blockers": [],
+    "historical_missed_slots": [
+      "2026-11-24T10:00:00+01:00"
+    ],
+    "tt009_provider_status": "ERROR",
+    "tt009_public_probe": {
+      "run_id": 48093626021,
+      "job_id": 147573677931,
+      "conclusion": "success"
+    },
+    "provider_ids": [
+      {
+        "post_id": "TT-002-REEL",
+        "metricool_id": "419869962",
+        "metricool_uuid": "-3158597333632725768",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-002-CAROUSEL",
+        "metricool_id": "420045577",
+        "metricool_uuid": "3228865276435317523",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-003-REEL",
+        "metricool_id": "420062745",
+        "metricool_uuid": "6027580248989713344",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-004-REEL",
+        "metricool_id": "420123422",
+        "metricool_uuid": "8432780738091634663",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-REEL",
+        "metricool_id": "420178205",
+        "metricool_uuid": "2386175407143797944",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-CAROUSEL",
+        "metricool_id": "420683055",
+        "metricool_uuid": "-7609883982228992318",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-REEL",
+        "metricool_id": "421493009",
+        "metricool_uuid": "-5193152553705388348",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-REEL",
+        "metricool_id": "426842509",
+        "metricool_uuid": "-6872348896682359981",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-YOUTUBE-SHORT",
+        "metricool_id": "421493849",
+        "metricool_uuid": "4422280930322105807",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-YOUTUBE-SHORT",
+        "metricool_id": "426850040",
+        "metricool_uuid": "-6561054799073883973",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-REEL",
+        "metricool_id": "426945585",
+        "metricool_uuid": "3555893508354493617",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-YOUTUBE-SHORT",
+        "metricool_id": "426946098",
+        "metricool_uuid": "-6895101637645415437",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-REEL",
+        "metricool_id": "429844048",
+        "metricool_uuid": "1927625585550052374",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-YOUTUBE-SHORT",
+        "metricool_id": "429844729",
+        "metricool_uuid": "3828607998694999530",
+        "provider_status": "ERROR"
+      },
+      {
+        "post_id": "TT-011-REEL",
+        "metricool_id": "440852560",
+        "metricool_uuid": "9000973347991669964",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-011-YOUTUBE-SHORT",
+        "metricool_id": "440852965",
+        "metricool_uuid": "8728566144872038894",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-REEL",
+        "metricool_id": "441454695",
+        "metricool_uuid": "5350388857459918883",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-YOUTUBE-SHORT",
+        "metricool_id": "441455191",
+        "metricool_uuid": "-1947402672798085253",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-REEL",
+        "metricool_id": "443040774",
+        "metricool_uuid": "-3457936756704131454",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-YOUTUBE-SHORT",
+        "metricool_id": "443041366",
+        "metricool_uuid": "2876102014332980537",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-REEL",
+        "metricool_id": "448126694",
+        "metricool_uuid": "-5881816934589576936",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-YOUTUBE-SHORT",
+        "metricool_id": "448127529",
+        "metricool_uuid": "-2307420234595024717",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-014-REEL",
+        "metricool_id": "448936130",
+        "metricool_uuid": "-1315898713251099208",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-014-YOUTUBE-SHORT",
+        "metricool_id": "448936643",
+        "metricool_uuid": "8063498417663332158",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-REEL",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-YOUTUBE-SHORT",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING"
+      }
+    ]
   },
   "owner_action_blocker": null,
   "pending_paper_retrieval": {
@@ -375,7 +557,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "TT-016 source and reference byte pin verified. Build original flight-orientation diagrams, narration and evidence in a new additive renderer; then independent exact-export review, archive and both Dec 18 reservations. No provider intent or write.",
+  "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
