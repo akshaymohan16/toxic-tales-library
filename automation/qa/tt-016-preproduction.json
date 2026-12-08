@@ -1,0 +1,53 @@
+{
+  "reviewed_at": "2026-12-08T06:32:48.394Z",
+  "episode_id": "TT-016",
+  "decision": "provisional_science_eligible_not_release_approved",
+  "paper": {
+    "pmcid": "PMC10827719",
+    "doi": "10.1038/s41467-024-44785-3",
+    "title": "Why flying insects gather at artificial light",
+    "authors": "Fabian et al.",
+    "year": 2024,
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827719/",
+    "official_retrieval_run": 47762266438,
+    "request_sha256": "7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8",
+    "cached_text": "research/fulltext/PMC10827719/article.txt",
+    "text_sha256": "85724fbe2a8702b27a7f45c16f51e23da1ee0a515ac5b3337c71df26138c8c27",
+    "main_text_review": "Introduction, results, discussion, methods, simulation and data availability read; supplementary raw files not read. No numerical claims dependent on supplements, no experimental movie or measured trajectory reuse planned."
+  },
+  "claims": [
+    {
+      "claim": "Near point lights, insects generally flew perpendicular to the light and tilted their dorsal axis toward it; this can lead to orbiting.",
+      "evidence": "Results motion capture, Fig. 2 and Fig. 3; field video motifs; methods motion capture."
+    },
+    {
+      "claim": "Bright sky normally provides a cue for upright orientation; artificial light from the side can cause banking and light from below can cause inversion.",
+      "evidence": "Discussion dorsal-light response, field light direction manipulation and small insect laboratory experiments; explanatory hypothesis supported by orientation measurements."
+    },
+    {
+      "claim": "Diffuse light above led to more direct flight than a point light in tested conditions.",
+      "evidence": "Results sky-like artificial light restores normal flight, Fig. 4–5."
+    }
+  ],
+  "limits": [
+    "Local light entrapment, not tested long-distance attraction; do not claim all insects or wavelengths respond identically. Vinegar flies and oleander hawkmoths exceptions under some tested conditions.",
+    "Field video motifs partly subjective; tracking biased toward larger reflective insects and low wind, repeated trajectory samples not independent individuals.",
+    "Model simplified flight dynamics; supportive explanation, not proof of exclusive mechanism. Do not equate illustrative animation with measured trajectories.",
+    "Avoid raw counts and percentages where not necessary; no unreviewed supplementary-only claims."
+  ],
+  "correction_check": {
+    "checked_at": "2026-12-08T06:32:48.394Z",
+    "publisher": "https://www.nature.com/articles/s41467-024-44785-3",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/38291028/",
+    "finding": "No focal correction/retraction located in publisher/PubMed and targeted DOI search. Separate JEB commentary correction DOI 10.1242/jeb.247826 explicitly corrects commentary, not focal primary paper; do not reproduce lunar navigation error."
+  },
+  "candidate_asset": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
+    "creator": "Kieran Roy Powell",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Species reference only; not study footage; attribution and changes required; source page licence read, exact bytes and suitability not yet pinned or inspected."
+  },
+  "proposed_story": "Why do insects circle lamps? Show side light banking, overhead light orientation and inversion over a lamp in original explanatory diagrams; label illustrations, no measured paths. Close with local mechanism and species/range caveat.",
+  "release_approved": false
+}
