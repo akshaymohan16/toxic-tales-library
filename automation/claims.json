@@ -1413,7 +1413,7 @@
     },
     "submission:instagram:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
-      "phase": "intent_persisted",
+      "phase": "scheduled_pending_hash",
       "status": "active",
       "claimed_at": "2026-12-08T06:23:37.974Z",
       "expires_at": "2026-12-08T06:48:37.974Z",
@@ -1424,8 +1424,10 @@
       "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
       "submission_intent_written": true,
       "intent_path": "automation/instagram/TT-015-intent.json",
-      "provider_writes": 0,
-      "next_action": "Re-read claim, refresh full month and brand before submission; reconcile any uncertain write before retry."
+      "provider_writes": 1,
+      "next_action": "Preserve receipt; verify hosted MP4 and cover exact SHA via workflow before ready claim.",
+      "metricool_uuid": "5343518701117984295",
+      "metricool_id": "458896338"
     },
     "submission:youtube:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
