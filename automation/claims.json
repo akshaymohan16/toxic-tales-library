@@ -1815,8 +1815,8 @@
     },
     "production:2026-12-18": {
       "owner_run_id": "publisher:2026-12-08T12:22:05.291Z",
-      "phase": "source_committed_pending_render",
-      "status": "active",
+      "phase": "awaiting_exact_render_review",
+      "status": "released",
       "claimed_at": "2026-12-08T12:22:05.291Z",
       "expires_at": "2026-12-08T14:22:05.291Z",
       "publication_date": "2026-12-18T10:00:00+01:00",
@@ -1829,8 +1829,8 @@
       "paper_request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
       "submission_intent_written": false,
       "provider_writes": 0,
-      "next_action": "Inspect exact new TT-016 render jobs; on success retrieve review package and exact encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and science/rights; no release or submissions until pass.",
-      "released_at": "2026-12-08T09:14:41.1530135Z",
+      "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved.",
+      "released_at": "2026-12-08T12:28:33.798Z",
       "episode_id": "TT-016",
       "doi": "10.1038/s41467-024-44785-3",
       "reference_pin": {
@@ -1850,9 +1850,30 @@
         "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
       },
       "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
-      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b"
+      "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+      "pending_build": {
+        "episode_id": "TT-016",
+        "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+        "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+        "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+        "run_id": 48059631882,
+        "job_id": 147454029724,
+        "status": "in_progress",
+        "conclusion": null,
+        "actual_jobs": [
+          {
+            "job_id": 147454029724,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "current_step": "Install free offline tools",
+        "observed_at": "2026-12-08T12:28:33.798Z",
+        "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-08T12:26:12.210Z"
+  "updated_at": "2026-12-08T12:28:33.798Z"
 }

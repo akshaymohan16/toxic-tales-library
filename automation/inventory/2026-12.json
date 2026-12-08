@@ -1340,9 +1340,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-08T12:20:58.710Z",
+  "updated_at": "2026-12-08T12:28:33.798Z",
   "last_provider_reconciled_at": "2026-12-08T12:20:58.710Z",
-  "next_action": "TT-016: source and reference byte pin verified. Prepare source-specific flight-orientation animation, narration and evidence, then independently review exact encoded export and verify public deployment before either Dec 18 reservation.",
+  "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1651,49 +1651,25 @@
     }
   },
   "forward_buffer_pending_build": {
-    "episode_id": "TT-015",
-    "status": "completed_success",
-    "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
-    "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
-    "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
-    "run_id": 47882983651,
-    "job_id": 146852408587,
-    "conclusion": "success",
+    "episode_id": "TT-016",
+    "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+    "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+    "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+    "run_id": 48059631882,
+    "job_id": 147454029724,
+    "status": "in_progress",
+    "conclusion": null,
     "actual_jobs": [
       {
-        "job_id": 146852408587,
+        "job_id": 147454029724,
         "name": "build",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 146857838464,
-        "name": "deploy",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 146859233075,
-        "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
+        "status": "in_progress",
+        "conclusion": null
       }
     ],
-    "observed_at": "2026-12-07T20:20:35.482Z",
-    "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
-    "review_artifact_id": 16089336483,
-    "pages_artifact_id": 16087763259,
-    "public_verification_artifact_id": 16089760636,
-    "review_decision": "pass",
-    "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
-    "review_index_sha256": "ea9f34d57681075c940820701792d1e7c6d493ebdef9e520d246886b5b11c8cd",
-    "manifest_sha256": "e63e9038ed4951550c638d4a28c278413507d6c9e205498ef179a39f81a50e2e",
-    "video_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
-    "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
-    "duration_seconds": 56.041667,
-    "max_shot_seconds": 6.536,
-    "package_members_verified": 69,
-    "final_asr_similarity": 0.9830508474576272
+    "current_step": "Install free offline tools",
+    "observed_at": "2026-12-08T12:28:33.798Z",
+    "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved."
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
@@ -1757,14 +1733,14 @@
     "TT-013-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 48002490479,
-    "job_id": 147260733348,
+    "run_id": 48059631939,
+    "job_id": 147454030065,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-08T06:29:17.186Z"
+    "observed_at": "2026-12-08T12:28:33.798Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -1974,5 +1950,26 @@
     "asset_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sympetrum_striolatum_Lincolnshire_2026_Dorsal.jpg",
     "observed_at": "2026-12-08T09:14:33.1739155Z",
     "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
+  },
+  "tt016_pending_build": {
+    "episode_id": "TT-016",
+    "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
+    "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
+    "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
+    "run_id": 48059631882,
+    "job_id": 147454029724,
+    "status": "in_progress",
+    "conclusion": null,
+    "actual_jobs": [
+      {
+        "job_id": 147454029724,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "current_step": "Install free offline tools",
+    "observed_at": "2026-12-08T12:28:33.798Z",
+    "next_action": "Resume exact TT-016 run 48059631882 at commit 9e0a6602fd991c055802c177c07020f19620e2d3; inspect actual job logs and retrieve exact compact review artifact and encoded MP4 upon completion. Independently inspect all scenes, transitions, opening, cover, audio/ASR, source/rights and public verification. Repair any actual gate failure; no provider intent/write until all gates pass. Dec 18 pair remains unreserved."
   }
 }
