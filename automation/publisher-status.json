@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T20:18:10.235Z",
+  "updated_at": "2026-12-08T20:18:42.294Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -620,6 +620,12 @@
       ],
       "verification_job": 147451989407,
       "observed_at": "2026-12-08T12:28:33.798Z"
+    },
+    "tt016_post_release_watchdog": {
+      "run_id": 48152205201,
+      "job_id": 147782006414,
+      "status": "completed",
+      "conclusion": "success"
     }
   },
   "current_one_off": {
@@ -2538,13 +2544,23 @@
   "last_checked_at": "2026-12-08T20:18:10.235Z",
   "pending_release_deployment": {
     "episode_id": "TT-016",
-    "status": "release_commit_workflow_pending",
+    "status": "in_progress",
     "review_run": 48116523825,
     "review_artifact_id": 16194375010,
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-    "observed_at": "2026-12-08T20:18:10.235Z",
-    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass."
+    "observed_at": "2026-12-08T20:18:42.294Z",
+    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+    "release_commit": "6d68d223564703439bbde3cd9c079117ecc99551",
+    "run_id": 48152205178,
+    "actual_jobs": [
+      {
+        "id": 147782007851,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   },
   "pending_provider_byte_verification": {
     "episode_id": "TT-014",
@@ -4183,13 +4199,23 @@
     },
     "pending_release_deployment": {
       "episode_id": "TT-016",
-      "status": "release_commit_workflow_pending",
+      "status": "in_progress",
       "review_run": 48116523825,
       "review_artifact_id": 16194375010,
       "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
       "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-      "observed_at": "2026-12-08T20:18:10.235Z",
-      "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass."
+      "observed_at": "2026-12-08T20:18:42.294Z",
+      "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+      "release_commit": "6d68d223564703439bbde3cd9c079117ecc99551",
+      "run_id": 48152205178,
+      "actual_jobs": [
+        {
+          "id": 147782007851,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "calendar_checked_at": "2026-12-08T17:18:33.293Z",
     "provider_receipts": [
@@ -4646,12 +4672,22 @@
   },
   "tt016_pending_release_deployment": {
     "episode_id": "TT-016",
-    "status": "release_commit_workflow_pending",
+    "status": "in_progress",
     "review_run": 48116523825,
     "review_artifact_id": 16194375010,
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-    "observed_at": "2026-12-08T20:18:10.235Z",
-    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass."
+    "observed_at": "2026-12-08T20:18:42.294Z",
+    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+    "release_commit": "6d68d223564703439bbde3cd9c079117ecc99551",
+    "run_id": 48152205178,
+    "actual_jobs": [
+      {
+        "id": 147782007851,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }
