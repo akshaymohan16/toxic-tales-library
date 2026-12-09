@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-09T12:41:56.635Z",
+  "updated_at": "2026-12-09T15:12:06.005Z",
   "timezone": "Europe/Vienna",
   "status": "ready",
   "required_success": {
@@ -63,7 +63,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-09T12:41:56.635Z",
+    "checked_at": "2026-12-09T15:12:06.005Z",
     "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -453,7 +453,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-09T12:41:56.635Z",
+    "calendar_checked_at": "2026-12-09T15:12:06.005Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -598,8 +598,8 @@
     "month_budget": {
       "month": "2026-12",
       "published": 6,
-      "existing_commitments": 4,
-      "remaining_regular_destinations": 8,
+      "existing_commitments": 6,
+      "remaining_regular_destinations": 6,
       "projected": 18,
       "cap": 20,
       "projected_month_destinations": 18
@@ -828,14 +828,14 @@
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
     "latest_readiness_workflow": {
-      "run_id": 48268591533,
-      "job_id": 148180256805,
+      "run_id": 48304305188,
+      "job_id": 148304532917,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-09T12:41:56.635Z"
+      "observed_at": "2026-12-09T15:12:06.005Z"
     },
     "latest_archive_workflow": {
       "run_id": 48243617861,
@@ -1026,14 +1026,14 @@
   "owner_action_blocker": null,
   "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "latest_post_reconciliation_verification": {
-    "run_id": 48268591533,
-    "job_id": 148180256805,
+    "run_id": 48304305188,
+    "job_id": 148304532917,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-09T12:41:56.635Z"
+    "observed_at": "2026-12-09T15:12:06.005Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
@@ -1329,34 +1329,34 @@
     }
   },
   "post_receipt_archive_deployment": {
-    "run_id": 48268591517,
-    "source_commit": "0aea14923b08277d36f6590a9c5ccfcbc38ae900",
+    "run_id": 48304305175,
+    "source_commit": "f261504b1dea6346acbc99923985a43edb00ed26",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 148180258657,
+        "job_id": 148304531383,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 148181062459,
+        "job_id": 148305403874,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 148181308970,
+        "job_id": 148305665347,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 148181308970,
+    "verification_job": 148305665347,
     "public_files_verified": 83,
-    "verified_at": "2026-12-09T09:16:01.257757+00:00",
-    "observed_at": "2026-12-09T12:41:56.635Z",
+    "verified_at": "2026-12-09T12:44:36.326931+00:00",
+    "observed_at": "2026-12-09T15:12:06.005Z",
     "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
   }
 }
