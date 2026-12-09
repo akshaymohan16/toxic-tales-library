@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-09T06:23:58.936Z",
+  "observed_at": "2026-12-09T06:25:14.846Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -32,8 +32,8 @@
     "observed_used": 6,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-09T06:23:58.936Z",
-    "observed_at": "2026-12-09T06:23:58.936Z",
+    "calendar_checked_at": "2026-12-09T06:25:14.846Z",
+    "observed_at": "2026-12-09T06:25:14.846Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -53,10 +53,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "6 PUBLISHED, 6 reservations (2 TT-016 pending hosted byte checks), 6 remaining regular destinations, 0 uncertain writes: 18/20."
+    "observation_detail": "6 PUBLISHED, 6 verified existing reservations, 6 remaining regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-09T06:23:58.936Z",
+    "checked_at": "2026-12-09T06:25:14.846Z",
     "calendar_entries": 28,
     "all_provider_entries_matched": true,
     "provider_writes": 2,
@@ -255,7 +255,8 @@
         "provider_status": "PENDING"
       }
     ],
-    "tt016_hosted_byte_verification_pending": true
+    "tt016_hosted_byte_verification_pending": false,
+    "provider_byte_verification_run": 48243450711
   },
   "pending_build": {
     "episode_id": "TT-012",
@@ -269,9 +270,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-09T06:23:58.936Z",
-  "last_provider_reconciled_at": "2026-12-09T06:23:58.936Z",
-  "next_action": "Inspect matching verify-provider-media workflow and complete exact source/provider hash report before readiness and creation alert. Never resubmit existing UUIDs.",
+  "updated_at": "2026-12-09T06:25:14.846Z",
+  "last_provider_reconciled_at": "2026-12-09T06:25:14.846Z",
+  "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -290,11 +291,11 @@
   },
   "pending_provider_byte_verification": {
     "episode_id": "TT-016",
-    "status": "request_committed_workflow_pending",
+    "status": "completed_success",
     "request_path": "automation/media-verification-request.json",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-    "observed_at": "2026-12-09T06:23:58.936Z",
+    "observed_at": "2026-12-09T06:25:14.846Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -309,7 +310,78 @@
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4"
       }
     ],
-    "next_action": "Inspect matching verify-provider-media workflow and complete exact source/provider hash report before readiness and creation alert. Never resubmit existing UUIDs."
+    "next_action": "Both exact hosted videos and Instagram cover passed; preserve both reservations; no further submit.",
+    "run_id": 48243450711,
+    "job_id": 148095957898,
+    "artifact_id": 16256281420,
+    "conclusion": "success",
+    "report": {
+      "checked_at": "2026-12-09T06:24:16.504054+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-016",
+      "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+      "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0.mp4": {
+          "role": "source_video",
+          "expected_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "http_status": 200,
+          "bytes": 4596554,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:13.708537+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "http_status": 200,
+          "bytes": 716312,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:13.950525+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-8104182558945356477.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "http_status": 200,
+          "bytes": 4596554,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:14.981115+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-8104182558945356477.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-10568320883698090333.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "http_status": 200,
+          "bytes": 716312,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:15.700703+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-10568320883698090333.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "http_status": 200,
+          "bytes": 4596554,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:16.504016+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    }
   },
   "pending_paper_retrieval": {
     "run": 45586075305,
@@ -1042,11 +1114,11 @@
   },
   "tt016_pending_provider_byte_verification": {
     "episode_id": "TT-016",
-    "status": "request_committed_workflow_pending",
+    "status": "completed_success",
     "request_path": "automation/media-verification-request.json",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-    "observed_at": "2026-12-09T06:23:58.936Z",
+    "observed_at": "2026-12-09T06:25:14.846Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -1061,6 +1133,77 @@
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4"
       }
     ],
-    "next_action": "Inspect matching verify-provider-media workflow and complete exact source/provider hash report before readiness and creation alert. Never resubmit existing UUIDs."
+    "next_action": "Both exact hosted videos and Instagram cover passed; preserve both reservations; no further submit.",
+    "run_id": 48243450711,
+    "job_id": 148095957898,
+    "artifact_id": 16256281420,
+    "conclusion": "success",
+    "report": {
+      "checked_at": "2026-12-09T06:24:16.504054+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-016",
+      "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+      "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0.mp4": {
+          "role": "source_video",
+          "expected_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "http_status": 200,
+          "bytes": 4596554,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:13.708537+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "http_status": 200,
+          "bytes": 716312,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:13.950525+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-8104182558945356477.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "http_status": 200,
+          "bytes": 4596554,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:14.981115+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-8104182558945356477.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-10568320883698090333.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "sha256": "2f1c81dfcffe47c97116d760fa657645574b586961e4955d0b3338eb704756db",
+          "http_status": 200,
+          "bytes": 716312,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:15.700703+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-10568320883698090333.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
+          "http_status": 200,
+          "bytes": 4596554,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-09T06:24:16.504016+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    }
   }
 }
