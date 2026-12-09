@@ -1948,23 +1948,62 @@
       },
       "pending_release_deployment": {
         "episode_id": "TT-016",
-        "status": "in_progress",
+        "status": "completed_success",
         "review_run": 48116523825,
         "review_artifact_id": 16194375010,
         "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
         "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-        "observed_at": "2026-12-08T20:18:42.294Z",
-        "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+        "observed_at": "2026-12-09T06:22:13.261Z",
+        "next_action": "Submit exact approved media only under separate owned intents and independent readback.",
         "release_commit": "6d68d223564703439bbde3cd9c079117ecc99551",
         "run_id": 48152205178,
         "actual_jobs": [
           {
             "id": 147782007851,
             "name": "build",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 147782794604,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 147783087101,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
           }
-        ]
+        ],
+        "public_files_verified": 83,
+        "site_manifest_artifact_id": 16210762672,
+        "public_verification_artifact_id": 16208949667,
+        "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
+      },
+      "pending_provider_byte_verification": {
+        "episode_id": "TT-016",
+        "status": "request_committed_workflow_pending",
+        "request_path": "automation/media-verification-request.json",
+        "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
+        "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
+        "observed_at": "2026-12-09T06:23:58.936Z",
+        "provider_receipts": [
+          {
+            "platform": "instagram",
+            "metricool_id": "460377538",
+            "metricool_uuid": "-2472284229531450266",
+            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-8104182558945356477.mp4"
+          },
+          {
+            "platform": "youtube",
+            "metricool_id": "460377930",
+            "metricool_uuid": "-1216548662823860835",
+            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14950445507748937744.mp4"
+          }
+        ],
+        "next_action": "Inspect matching verify-provider-media workflow and complete exact source/provider hash report before readiness and creation alert. Never resubmit existing UUIDs."
       }
     },
     "submission:instagram:2026-12-18T10:00:Europe/Vienna": {
@@ -1986,7 +2025,7 @@
     },
     "submission:youtube:2026-12-18T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-09T06:22:13.261Z",
-      "phase": "intent_persisted_before_write",
+      "phase": "receipt_readback_pending_bytes",
       "claimed_at": "2026-12-09T06:22:13.261Z",
       "expires_at": "2026-12-09T06:52:13.261Z",
       "episode_id": "TT-016",
@@ -1995,10 +2034,13 @@
       "publication_date": "2026-12-18T10:00:00+01:00",
       "doi": "10.1038/s41467-024-44785-3",
       "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-      "status": "active",
-      "intent": "automation/youtube/TT-016-intent.json"
+      "status": "completed",
+      "intent": "automation/youtube/TT-016-intent.json",
+      "metricool_uuid": "-1216548662823860835",
+      "metricool_id": "460377930",
+      "completed_at": "2026-12-09T06:23:58.936Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-09T06:22:48.310Z"
+  "updated_at": "2026-12-09T06:23:58.936Z"
 }
