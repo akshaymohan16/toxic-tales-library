@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-09T09:13:37.023Z",
+  "observed_at": "2026-12-09T12:41:56.635Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -32,8 +32,8 @@
     "observed_used": 6,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-09T09:13:37.023Z",
-    "observed_at": "2026-12-09T09:13:37.023Z",
+    "calendar_checked_at": "2026-12-09T12:41:56.635Z",
+    "observed_at": "2026-12-09T12:41:56.635Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -56,7 +56,7 @@
     "observation_detail": "6 PUBLISHED, 6 verified existing reservations, 6 remaining regular destinations, 0 uncertain writes: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-09T09:13:37.023Z",
+    "checked_at": "2026-12-09T12:41:56.635Z",
     "calendar_entries": 12,
     "all_provider_entries_matched": true,
     "provider_writes": 0,
@@ -81,14 +81,14 @@
     ],
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": {
-      "run_id": 48243617816,
-      "job_id": 148096521015,
+      "run_id": 48268591533,
+      "job_id": 148180256805,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-09T09:13:37.023Z"
+      "observed_at": "2026-12-09T12:41:56.635Z"
     },
     "provider_ids": [
       {
@@ -262,7 +262,7 @@
     ],
     "tt016_hosted_byte_verification_pending": false,
     "provider_byte_verification_run": 48243450711,
-    "calendar_checked_at": "2026-12-09T09:13:37.023Z",
+    "calendar_checked_at": "2026-12-09T12:41:56.635Z",
     "matched_provider_entries": 28,
     "full_metadata_snapshots_matched": 22,
     "legacy_partial_metadata": 6,
@@ -284,51 +284,52 @@
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
     "latest_readiness_workflow": {
-      "run_id": 48243617816,
-      "job_id": 148096521015,
+      "run_id": 48268591533,
+      "job_id": 148180256805,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-09T09:13:37.023Z"
+      "observed_at": "2026-12-09T12:41:56.635Z"
     },
     "latest_archive_workflow": {
-      "run_id": 48243617861,
-      "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
+      "run_id": 48268591517,
+      "source_commit": "0aea14923b08277d36f6590a9c5ccfcbc38ae900",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 148097077350,
+          "job_id": 148180258657,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 148097628028,
+          "job_id": 148181062459,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 148097821644,
+          "job_id": 148181308970,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 148097821644,
+      "verification_job": 148181308970,
       "public_files_verified": 83,
-      "verified_at": "2026-12-09T06:28:42.456064+00:00",
-      "observed_at": "2026-12-09T09:13:37.023Z",
-      "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
+      "verified_at": "2026-12-09T09:16:01.257757+00:00",
+      "observed_at": "2026-12-09T12:41:56.635Z",
+      "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
     },
-    "source": "Complete November and December live calendar: 28 identities matched; all 22 available full metadata snapshots compared. Six legacy records lack full snapshots.",
+    "source": "Complete November and December live calendar: 28 identities matched; all 22 available full metadata snapshots compared. Six legacy records lack full historical snapshots.",
     "calendar_repeat_attempt": "28 entries matched; 6 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "weekly_receipts": 4,
     "missing_destinations": 0,
-    "future_missing_destinations": 0
+    "future_missing_destinations": 0,
+    "note": "Original TT-009 ERROR retained; watchdog 48268591533 independently verified public Short. Historical missed pair and retired/rejected drafts preserved."
   },
   "pending_build": {
     "episode_id": "TT-012",
@@ -342,8 +343,8 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-09T09:13:37.023Z",
-  "last_provider_reconciled_at": "2026-12-09T09:13:37.023Z",
+  "updated_at": "2026-12-09T12:41:56.635Z",
+  "last_provider_reconciled_at": "2026-12-09T12:41:56.635Z",
   "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "tt010_release_review": {
     "decision": "pass",
@@ -511,35 +512,35 @@
     "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 48243617861,
-    "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
+    "run_id": 48268591517,
+    "source_commit": "0aea14923b08277d36f6590a9c5ccfcbc38ae900",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 148097077350,
+        "job_id": 148180258657,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 148097628028,
+        "job_id": 148181062459,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 148097821644,
+        "job_id": 148181308970,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 148097821644,
+    "verification_job": 148181308970,
     "public_files_verified": 83,
-    "verified_at": "2026-12-09T06:28:42.456064+00:00",
-    "observed_at": "2026-12-09T09:13:37.023Z",
-    "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
+    "verified_at": "2026-12-09T09:16:01.257757+00:00",
+    "observed_at": "2026-12-09T12:41:56.635Z",
+    "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
@@ -548,8 +549,8 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-07T17:49:56.032Z",
-    "calendar_checked_at": "2026-12-07T17:49:56.032Z",
+    "checked_at": "2026-12-09T12:41:56.635Z",
+    "calendar_checked_at": "2026-12-09T12:41:56.635Z",
     "status": "READY: four exact provider reservations verified",
     "provider_receipts": [
       {
@@ -609,7 +610,7 @@
       "observed_at": "2026-12-07T17:49:56.032Z",
       "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved."
     },
-    "next_action": "Resume exact TT-015 meaningful-motion repair run 47882983651 at commit 9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68. Inspect actual jobs/logs; if successful retrieve exact compact review artifact and Pages MP4, verify SHA and independently inspect all scenes/transitions, opening/cover/audio/ASR, source/rights and public deployment. Confirm explanatory motion, duration and <=8s shots without changing counts. Do not restart finished build; no provider intent/write until all gates pass. Dec 15 then Dec 18 remain unreserved.",
+    "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
     "prior_motion_export_review": {
       "episode_id": "TT-015",
       "status": "completed_success_export_review_failed",
@@ -784,14 +785,14 @@
     "TT-013-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 48243617816,
-    "job_id": 148096521015,
+    "run_id": 48268591533,
+    "job_id": 148180256805,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-09T09:13:37.023Z"
+    "observed_at": "2026-12-09T12:41:56.635Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
