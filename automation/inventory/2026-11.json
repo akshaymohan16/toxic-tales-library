@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-07T20:20:35.482Z",
+  "observed_at": "2026-12-09T09:13:37.023Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -52,7 +52,7 @@
   "analytics_note": "Reel analytics still returned empty rows despite a positively confirmed published Reel. Use provider receipt and planner counter; do not misclassify this as zero publications.",
   "checked_policy_url": "https://help.metricool.com/main-differences-between-free-and-paid-plans-bl0v9",
   "scheduled_post_ids": [],
-  "calendar_reconciled_on": "2026-12-07",
+  "calendar_reconciled_on": "2026-12-09",
   "draft_ids": [
     "420045577",
     "420062745"
@@ -65,14 +65,14 @@
   "new_scheduling_conditions": "Further work remains subject to per-slot CAS claim, full-month quota and exact release/rights/byte/readback checks",
   "provider_confirmed_publications": 13,
   "known_usage_lower_bound": 13,
-  "last_calendar_readback": "2026-12-07T17:49:56.032Z",
+  "last_calendar_readback": "2026-12-09T09:13:37.023Z",
   "pending_release_ids": [],
   "quota_refresh_blocked_since": null,
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-07T20:20:35.482Z",
-    "calendar_checked_at": "2026-12-07T20:20:35.482Z",
+    "observed_at": "2026-12-09T09:13:37.023Z",
+    "calendar_checked_at": "2026-12-09T09:13:37.023Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -129,7 +129,7 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-07T20:20:35.482Z",
+    "checked_at": "2026-12-09T09:13:37.023Z",
     "month": "2026-11",
     "brand_id": "7937614",
     "accounts": {
@@ -209,70 +209,221 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 47860153409,
-      "job_id": 146771746432,
+      "run_id": 48243617816,
+      "job_id": 148096521015,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T17:49:56.032Z"
+      "observed_at": "2026-12-09T09:13:37.023Z"
     },
     "latest_archive_workflow": {
-      "run_id": 47859863969,
-      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "run_id": 48243617861,
+      "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "id": 146770739009,
+          "job_id": 148097077350,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 146772519978,
+          "job_id": 148097628028,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 146774676187,
+          "job_id": 148097821644,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 146774676187,
-      "public_files_verified": 79,
-      "report_artifact_id": 16079081390,
-      "verified_at": "2026-12-07T16:01:04.741722+00:00",
-      "observed_at": "2026-12-07T17:49:56.032Z",
-      "next_action": "Exact archive public verification passed; TT-015 export independently held for meaningful motion."
+      "verification_job": 148097821644,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-09T06:28:42.456064+00:00",
+      "observed_at": "2026-12-09T09:13:37.023Z",
+      "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
     },
     "last_pre_change_successful_archive_workflow": 47696568549,
     "complete_month_metricool_reconciliation": true,
-    "provider_uuids_count": 16,
-    "source": "Complete November and December live calendars; all 24 IDs/UUIDs, dates, status, flags, saved media and available metadata match. Six legacy entries lack historical metadata snapshots.",
+    "provider_uuids_count": 28,
+    "source": "Complete November and December live calendar: 28 identities matched; all 22 available full metadata snapshots compared. Six legacy records lack full snapshots.",
     "provider_ids": [
-      "419869962",
-      "420045577",
-      "420062745",
-      "420123422",
-      "420178205",
-      "420683055",
-      "421493009",
-      "421493849",
-      "426842509",
-      "426850040",
-      "426945585",
-      "426946098",
-      "429844048",
-      "429844729",
-      "440852560",
-      "440852965"
+      {
+        "post_id": "TT-002-REEL",
+        "metricool_id": "419869962",
+        "metricool_uuid": "-3158597333632725768",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-002-CAROUSEL",
+        "metricool_id": "420045577",
+        "metricool_uuid": "3228865276435317523",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-003-REEL",
+        "metricool_id": "420062745",
+        "metricool_uuid": "6027580248989713344",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-004-REEL",
+        "metricool_id": "420123422",
+        "metricool_uuid": "8432780738091634663",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-REEL",
+        "metricool_id": "420178205",
+        "metricool_uuid": "2386175407143797944",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-005-CAROUSEL",
+        "metricool_id": "420683055",
+        "metricool_uuid": "-7609883982228992318",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-REEL",
+        "metricool_id": "421493009",
+        "metricool_uuid": "-5193152553705388348",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-006-YOUTUBE-SHORT",
+        "metricool_id": "421493849",
+        "metricool_uuid": "4422280930322105807",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-REEL",
+        "metricool_id": "426842509",
+        "metricool_uuid": "-6872348896682359981",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-YOUTUBE-SHORT",
+        "metricool_id": "426850040",
+        "metricool_uuid": "-6561054799073883973",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-REEL",
+        "metricool_id": "426945585",
+        "metricool_uuid": "3555893508354493617",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-008-YOUTUBE-SHORT",
+        "metricool_id": "426946098",
+        "metricool_uuid": "-6895101637645415437",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-REEL",
+        "metricool_id": "429844048",
+        "metricool_uuid": "1927625585550052374",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-009-YOUTUBE-SHORT",
+        "metricool_id": "429844729",
+        "metricool_uuid": "3828607998694999530",
+        "provider_status": "ERROR"
+      },
+      {
+        "post_id": "TT-011-REEL",
+        "metricool_id": "440852560",
+        "metricool_uuid": "9000973347991669964",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-011-YOUTUBE-SHORT",
+        "metricool_id": "440852965",
+        "metricool_uuid": "8728566144872038894",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-REEL",
+        "metricool_id": "441454695",
+        "metricool_uuid": "5350388857459918883",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-010-YOUTUBE-SHORT",
+        "metricool_id": "441455191",
+        "metricool_uuid": "-1947402672798085253",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-REEL",
+        "metricool_id": "443040774",
+        "metricool_uuid": "-3457936756704131454",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-012-YOUTUBE-SHORT",
+        "metricool_id": "443041366",
+        "metricool_uuid": "2876102014332980537",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-REEL",
+        "metricool_id": "448126694",
+        "metricool_uuid": "-5881816934589576936",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-013-YOUTUBE-SHORT",
+        "metricool_id": "448127529",
+        "metricool_uuid": "-2307420234595024717",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-014-REEL",
+        "metricool_id": "448936130",
+        "metricool_uuid": "-1315898713251099208",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-014-YOUTUBE-SHORT",
+        "metricool_id": "448936643",
+        "metricool_uuid": "8063498417663332158",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-REEL",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-015-YOUTUBE-SHORT",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-016-REEL",
+        "metricool_id": "460377538",
+        "metricool_uuid": "-2472284229531450266",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-016-YOUTUBE-SHORT",
+        "metricool_id": "460377930",
+        "metricool_uuid": "-1216548662823860835",
+        "provider_status": "PENDING"
+      }
     ],
-    "calendar_repeat_attempt": "24 entries matched ledger; 4 December PUBLISHED, 4 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
+    "calendar_repeat_attempt": "28 entries matched; 6 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "tt011_encoded_review": {
@@ -942,7 +1093,7 @@
       "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; account analytics returned no rows. No independent page playback claimed.",
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL, pinned channel ID in public channel page verified by GitHub Actions 46615209189. yt-dlp blocked by bot check; no playback claimed."
     },
-    "earliest_future_unreserved_slot": "2026-12-15T10:00:00+01:00",
+    "earliest_future_unreserved_slot": "2026-12-22T10:00:00+01:00",
     "historical_missed_slots": [
       "2026-11-24T10:00:00+01:00"
     ],
@@ -1007,7 +1158,7 @@
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID in public channel page verified by GitHub Actions 47304572923. yt-dlp returned video unavailable; oEmbed verification passed; no playback claimed."
     },
     "legacy_metadata_snapshot_missing": 6,
-    "next_calendar_week_missing_destinations": 4,
+    "next_calendar_week_missing_destinations": 0,
     "next_calendar_week_start": "2026-12-14",
     "tt015_render_attempt": {
       "episode_id": "TT-015",
@@ -1185,7 +1336,39 @@
       "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
       "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
       "reviewed_at": "2026-12-07T17:49:56.032Z"
-    }
+    },
+    "calendar_checked_at": "2026-12-09T09:13:37.023Z",
+    "months": {
+      "2026-11": 16,
+      "2026-12": 12
+    },
+    "matched_provider_entries": 28,
+    "metadata_snapshots_matched": 22,
+    "full_metadata_snapshots_matched": 22,
+    "legacy_metadata_snapshots_missing": 6,
+    "legacy_partial_metadata": 6,
+    "november_entries": 16,
+    "december_entries": 12,
+    "december_published": 6,
+    "december_reserved": 6,
+    "december_projected": 18,
+    "projected_month_destinations": 14,
+    "cap": 20,
+    "next_calendar_week_unreserved_destinations": 0,
+    "missing_next_week_destinations": 0,
+    "earliest_missing_slot": null,
+    "tt009_provider_status": "ERROR",
+    "tt009_public_probe": {
+      "run_id": 48243617816,
+      "job_id": 148096521015,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-09T09:13:37.023Z"
+    },
+    "tt016_hosted_byte_verification_pending": false
   },
   "provider_warning_ids": [
     "429844729"
@@ -1205,8 +1388,8 @@
       "retry_permitted": false,
       "public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
       "public_metadata_verified": true,
-      "public_metadata_verification_run": 47696568589,
-      "last_checked_at": "2026-12-07T06:13:30.312Z"
+      "public_metadata_verification_run": 48243617816,
+      "last_checked_at": "2026-12-09T09:13:37.023Z"
     }
   ],
   "pending_release_deployment": {
@@ -1218,16 +1401,16 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-12-07T20:20:35.482Z",
-  "last_provider_reconciled_at": "2026-12-07T20:20:35.482Z",
+  "updated_at": "2026-12-09T09:13:37.023Z",
+  "last_provider_reconciled_at": "2026-12-09T09:13:37.023Z",
   "latest_post_reconciliation_verification": {
-    "run_id": 47860153409,
-    "job_id": 146771746432,
+    "run_id": 48243617816,
+    "job_id": 148096521015,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-07T17:49:56.032Z"
+    "observed_at": "2026-12-09T09:13:37.023Z"
   }
 }

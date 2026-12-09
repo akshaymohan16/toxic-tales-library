@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-09T06:25:14.846Z",
+  "updated_at": "2026-12-09T09:13:37.023Z",
   "timezone": "Europe/Vienna",
   "status": "ready",
   "required_success": {
@@ -62,8 +62,8 @@
     "verified_destination_receipts": 2,
     "complete": false,
     "remaining_missing_destinations": 2,
-    "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
-    "checked_at": "2026-12-09T06:25:14.846Z",
+    "earliest_missing_slot": null,
+    "checked_at": "2026-12-09T09:13:37.023Z",
     "status": "PARTIAL: TT-015 both exact Dec 15 reservations verified; Dec 18 missing",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -453,7 +453,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "calendar_checked_at": "2026-12-08T20:18:10.235Z",
+    "calendar_checked_at": "2026-12-09T09:13:37.023Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -594,7 +594,7 @@
     "published_destination_receipts": 0,
     "full_month_calendar_verified": true,
     "projected_month_destinations": 18,
-    "provider_writes": 2,
+    "provider_writes": 0,
     "month_budget": {
       "month": "2026-12",
       "published": 6,
@@ -624,9 +624,14 @@
     ],
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": {
-      "run_id": 48093626021,
-      "job_id": 147573677931,
-      "conclusion": "success"
+      "run_id": 48243617816,
+      "job_id": 148096521015,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-09T09:13:37.023Z"
     },
     "provider_ids": [
       {
@@ -672,15 +677,15 @@
         "provider_status": "PUBLISHED"
       },
       {
-        "post_id": "TT-007-REEL",
-        "metricool_id": "426842509",
-        "metricool_uuid": "-6872348896682359981",
-        "provider_status": "PUBLISHED"
-      },
-      {
         "post_id": "TT-006-YOUTUBE-SHORT",
         "metricool_id": "421493849",
         "metricool_uuid": "4422280930322105807",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-REEL",
+        "metricool_id": "426842509",
+        "metricool_uuid": "-6872348896682359981",
         "provider_status": "PUBLISHED"
       },
       {
@@ -799,20 +804,75 @@
       }
     ],
     "november_entries": 16,
-    "december_entries": 10,
-    "matched_provider_entries": 26,
-    "full_metadata_snapshots_matched": 20,
+    "december_entries": 12,
+    "matched_provider_entries": 28,
+    "full_metadata_snapshots_matched": 22,
     "legacy_partial_metadata": 6,
     "december_published": 6,
-    "december_reserved": 4,
+    "december_reserved": 6,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
+    "missing_next_week_destinations": 0,
     "note": "TT-009 original ERROR retained; watchdog 48116711712 independently confirms public Short. TT-002 retired and TT-003 rejected drafts preserved.",
-    "calendar_entries": 28,
+    "calendar_entries": 12,
     "legacy_metadata_snapshots_missing": 6,
     "tt016_hosted_byte_verification_pending": false,
-    "provider_byte_verification_run": 48243450711
+    "provider_byte_verification_run": 48243450711,
+    "complete_month_metricool_reconciliation": true,
+    "next_calendar_week_unreserved_destinations": 0,
+    "new_releases": [],
+    "new_confirmed_published_keys": [],
+    "active_production_claims": [],
+    "active_production_owner": null,
+    "production_claim_expires_at": null,
+    "tt007_published_both": true,
+    "tt008_published_both_at_exact_14_10": true,
+    "latest_readiness_workflow": {
+      "run_id": 48243617816,
+      "job_id": 148096521015,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-09T09:13:37.023Z"
+    },
+    "latest_archive_workflow": {
+      "run_id": 48243617861,
+      "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 148097077350,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 148097628028,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 148097821644,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 148097821644,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-09T06:28:42.456064+00:00",
+      "observed_at": "2026-12-09T09:13:37.023Z",
+      "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
+    },
+    "source": "Complete November and December live calendar: 28 identities matched; all 22 available full metadata snapshots compared. Six legacy records lack full snapshots.",
+    "calendar_repeat_attempt": "28 entries matched; 6 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
+    "weekly_receipts": 4,
+    "missing_destinations": 0,
+    "future_missing_destinations": 0
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -966,14 +1026,14 @@
   "owner_action_blocker": null,
   "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "latest_post_reconciliation_verification": {
-    "run_id": 48093626021,
-    "job_id": 147573677931,
+    "run_id": 48243617816,
+    "job_id": 148096521015,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-08T15:27:11.390Z"
+    "observed_at": "2026-12-09T09:13:37.023Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
@@ -1267,5 +1327,36 @@
       "passed": true,
       "decision": "pass"
     }
+  },
+  "post_receipt_archive_deployment": {
+    "run_id": 48243617861,
+    "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
+    "status": "completed_success",
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "job_id": 148097077350,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 148097628028,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 148097821644,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "verification_job": 148097821644,
+    "public_files_verified": 83,
+    "verified_at": "2026-12-09T06:28:42.456064+00:00",
+    "observed_at": "2026-12-09T09:13:37.023Z",
+    "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
   }
 }

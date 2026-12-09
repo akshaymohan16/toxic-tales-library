@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-08T20:18:10.235Z",
+  "updated_at": "2026-12-09T09:13:37.023Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published and two verified future reservations",
   "required_success": {
@@ -67,7 +67,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-08T20:18:10.235Z",
+    "calendar_checked_at": "2026-12-09T09:13:37.023Z",
     "month_budget": {
       "month": "2026-12",
       "published": 6,
@@ -79,8 +79,8 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-08T20:18:10.235Z",
-    "calendar_entries": 8,
+    "checked_at": "2026-12-09T09:13:37.023Z",
+    "calendar_entries": 12,
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -231,16 +231,16 @@
       }
     },
     "remaining_missing_destinations": 0,
-    "earliest_missing_slot": "2026-12-18T10:00:00+01:00",
+    "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 47860153409,
-      "job_id": 146771746432,
+      "run_id": 48243617816,
+      "job_id": 148096521015,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-07T17:49:56.032Z"
+      "observed_at": "2026-12-09T09:13:37.023Z"
     },
     "readiness_evidence_repair": {
       "checked_at": "2026-12-04T17:20:52.091Z",
@@ -331,25 +331,30 @@
     "timezone": "Europe/Vienna",
     "months": {
       "2026-11": 16,
-      "2026-12": 10
+      "2026-12": 12
     },
-    "provider_uuids_count": 26,
+    "provider_uuids_count": 28,
     "all_provider_entries_matched": true,
-    "metadata_snapshots_matched": 20,
+    "metadata_snapshots_matched": 22,
     "legacy_metadata_snapshot_missing": 6,
     "published_destinations": 6,
-    "scheduled_destinations": 4,
-    "earliest_future_unreserved_slot": "2026-12-18T10:00:00+01:00",
-    "next_calendar_week_missing_destinations": 2,
+    "scheduled_destinations": 6,
+    "earliest_future_unreserved_slot": "2026-12-22T10:00:00+01:00",
+    "next_calendar_week_missing_destinations": 0,
     "owner_action_blockers": [],
     "historical_missed_slots": [
       "2026-11-24T10:00:00+01:00"
     ],
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": {
-      "run_id": 48093626021,
-      "job_id": 147573677931,
-      "conclusion": "success"
+      "run_id": 48243617816,
+      "job_id": 148096521015,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-09T09:13:37.023Z"
     },
     "provider_ids": [
       {
@@ -395,15 +400,15 @@
         "provider_status": "PUBLISHED"
       },
       {
-        "post_id": "TT-007-REEL",
-        "metricool_id": "426842509",
-        "metricool_uuid": "-6872348896682359981",
-        "provider_status": "PUBLISHED"
-      },
-      {
         "post_id": "TT-006-YOUTUBE-SHORT",
         "metricool_id": "421493849",
         "metricool_uuid": "4422280930322105807",
+        "provider_status": "PUBLISHED"
+      },
+      {
+        "post_id": "TT-007-REEL",
+        "metricool_id": "426842509",
+        "metricool_uuid": "-6872348896682359981",
         "provider_status": "PUBLISHED"
       },
       {
@@ -507,19 +512,78 @@
         "metricool_id": "458896799",
         "metricool_uuid": "8208963178835168797",
         "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-016-REEL",
+        "metricool_id": "460377538",
+        "metricool_uuid": "-2472284229531450266",
+        "provider_status": "PENDING"
+      },
+      {
+        "post_id": "TT-016-YOUTUBE-SHORT",
+        "metricool_id": "460377930",
+        "metricool_uuid": "-1216548662823860835",
+        "provider_status": "PENDING"
       }
     ],
     "november_entries": 16,
-    "december_entries": 10,
-    "matched_provider_entries": 26,
-    "full_metadata_snapshots_matched": 20,
+    "december_entries": 12,
+    "matched_provider_entries": 28,
+    "full_metadata_snapshots_matched": 22,
     "legacy_partial_metadata": 6,
     "december_published": 6,
-    "december_reserved": 4,
+    "december_reserved": 6,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
-    "note": "TT-009 original ERROR retained; watchdog 48116711712 independently confirms public Short. TT-002 retired and TT-003 rejected drafts preserved."
+    "missing_next_week_destinations": 0,
+    "note": "TT-009 original ERROR retained; watchdog 48116711712 independently confirms public Short. TT-002 retired and TT-003 rejected drafts preserved.",
+    "legacy_metadata_snapshots_missing": 6,
+    "complete_month_metricool_reconciliation": true,
+    "next_calendar_week_unreserved_destinations": 0,
+    "new_releases": [],
+    "new_confirmed_published_keys": [],
+    "active_production_claims": [],
+    "active_production_owner": null,
+    "production_claim_expires_at": null,
+    "tt007_published_both": true,
+    "tt008_published_both_at_exact_14_10": true,
+    "latest_archive_workflow": {
+      "run_id": 48243617861,
+      "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 148097077350,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 148097628028,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 148097821644,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 148097821644,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-09T06:28:42.456064+00:00",
+      "observed_at": "2026-12-09T09:13:37.023Z",
+      "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
+    },
+    "source": "Complete November and December live calendar: 28 identities matched; all 22 available full metadata snapshots compared. Six legacy records lack full snapshots.",
+    "calendar_repeat_attempt": "28 entries matched; 6 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
+    "weekly_receipts": 4,
+    "missing_destinations": 0,
+    "future_missing_destinations": 0,
+    "tt016_hosted_byte_verification_pending": false
   },
   "owner_action_blocker": null,
   "pending_paper_retrieval": {
@@ -535,7 +599,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "Inspect actual matching push workflow job and ASSET_PIN_RESULT; pin exact bytes, then implement original source-specific scenes using additive versioned entrypoint, preserving all prior releases. No provider intent or write.",
+  "next_step": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -568,7 +632,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "Resume exact TT-016 cover repair build 48116523825 (source a385a120beac1b60dd35a8800d5a0b33e448b14e). Inspect actual jobs/logs, exact package, MP4, cover, all scene/transition samples and science/rights; approve only after full pass and verify deployed release before both Dec 18 reservations.",
+  "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -957,35 +1021,35 @@
     "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 48027775786,
-    "source_commit": "bbc083e13cf128a2c40a9021b545bd6319f0b9c2",
+    "run_id": 48243617861,
+    "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 147344690640,
+        "job_id": 148097077350,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 147345486468,
+        "job_id": 148097628028,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 147345874031,
+        "job_id": 148097821644,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 147345874031,
-    "site_manifest_artifact_id": 16151374301,
-    "pages_artifact_id": 16152027717,
-    "observed_at": "2026-12-08T09:19:45.202708+00:00",
-    "next_action": "TT-013 paired receipt archive build, deployment and public verification completed; inspect report for details."
+    "verification_job": 148097821644,
+    "public_files_verified": 83,
+    "verified_at": "2026-12-09T06:28:42.456064+00:00",
+    "observed_at": "2026-12-09T09:13:37.023Z",
+    "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-015",
@@ -1253,5 +1317,15 @@
         "provider_bytes_verified": true
       }
     ]
+  },
+  "latest_post_reconciliation_verification": {
+    "run_id": 48243617816,
+    "job_id": 148096521015,
+    "conclusion": "success",
+    "tests_passed": 121,
+    "policy_enforcer": "pass",
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-09T09:13:37.023Z"
   }
 }
