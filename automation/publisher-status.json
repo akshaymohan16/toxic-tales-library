@@ -1,19 +1,19 @@
 {
-  "checked_on": "2026-12-08",
-  "updated_at": "2026-12-08T20:18:42.294Z",
+  "checked_on": "2026-12-09",
+  "updated_at": "2026-12-09T06:22:13.261Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-016 independent exact export pass; release committed, post-release verification outstanding; no provider submissions.",
+  "decision": "TT-016 public exact-byte deployment verified; two separate submission intents persisted, no provider write yet.",
   "quota": {
     "month": "2026-12",
     "observed_used": 6,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-08T20:18:10.235Z",
-    "observed_at": "2026-12-08T20:18:10.235Z",
+    "calendar_checked_at": "2026-12-09T06:22:13.261Z",
+    "observed_at": "2026-12-09T06:22:13.261Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -127,7 +127,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+  "automatic_next_step": "Submit exact approved media only under separate owned intents and independent readback.",
   "notification_delivery": "TT-013 paired publication alert prepared; push/email delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 19,
@@ -2540,27 +2540,43 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-08T20:18:10.235Z",
-  "last_checked_at": "2026-12-08T20:18:10.235Z",
+  "last_run_at": "2026-12-09T06:22:13.261Z",
+  "last_checked_at": "2026-12-09T06:22:13.261Z",
   "pending_release_deployment": {
     "episode_id": "TT-016",
-    "status": "in_progress",
+    "status": "completed_success",
     "review_run": 48116523825,
     "review_artifact_id": 16194375010,
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-    "observed_at": "2026-12-08T20:18:42.294Z",
-    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+    "observed_at": "2026-12-09T06:22:13.261Z",
+    "next_action": "Submit exact approved media only under separate owned intents and independent readback.",
     "release_commit": "6d68d223564703439bbde3cd9c079117ecc99551",
     "run_id": 48152205178,
     "actual_jobs": [
       {
         "id": 147782007851,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147782794604,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147783087101,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "public_files_verified": 83,
+    "site_manifest_artifact_id": 16210762672,
+    "public_verification_artifact_id": 16208949667,
+    "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
   },
   "pending_provider_byte_verification": {
     "episode_id": "TT-014",
@@ -4672,22 +4688,38 @@
   },
   "tt016_pending_release_deployment": {
     "episode_id": "TT-016",
-    "status": "in_progress",
+    "status": "completed_success",
     "review_run": 48116523825,
     "review_artifact_id": 16194375010,
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
     "fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
-    "observed_at": "2026-12-08T20:18:42.294Z",
-    "next_action": "TT-016 exact cover-repaired export approved in this release commit; inspect its actual post-release workflow build/deploy/public verification, confirm approved media and queue and then re-reconcile December, CAS submission claims and both separate intents/readbacks. Do not rerender or submit before all gates pass.",
+    "observed_at": "2026-12-09T06:22:13.261Z",
+    "next_action": "Submit exact approved media only under separate owned intents and independent readback.",
     "release_commit": "6d68d223564703439bbde3cd9c079117ecc99551",
     "run_id": 48152205178,
     "actual_jobs": [
       {
         "id": 147782007851,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147782794604,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 147783087101,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "public_files_verified": 83,
+    "site_manifest_artifact_id": 16210762672,
+    "public_verification_artifact_id": 16208949667,
+    "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
   }
 }
