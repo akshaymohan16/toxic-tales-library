@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-09T17:12:59.361Z",
+  "updated_at": "2026-12-09T20:17:07Z",
   "timezone": "Europe/Vienna",
   "status": "READY: two published and two verified future reservations",
   "required_success": {
@@ -67,7 +67,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-09T17:12:59.361Z",
+    "calendar_checked_at": "2026-12-09T20:17:07Z",
     "month_budget": {
       "month": "2026-12",
       "published": 6,
@@ -79,7 +79,7 @@
     },
     "status": "READY: four exact provider reservations verified",
     "earliest_slot": null,
-    "checked_at": "2026-12-09T17:12:59.361Z",
+    "checked_at": "2026-12-09T20:17:07Z",
     "calendar_entries": 12,
     "provider_receipts": [
       {
@@ -233,14 +233,14 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 48333367705,
-      "job_id": 148407620479,
+      "run_id": 48358903334,
+      "job_id": 148499673656,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-09T17:12:59.361Z"
+      "observed_at": "2026-12-09T20:17:07Z"
     },
     "readiness_evidence_repair": {
       "checked_at": "2026-12-04T17:20:52.091Z",
@@ -347,14 +347,14 @@
     ],
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": {
-      "run_id": 48243617816,
-      "job_id": 148096521015,
+      "run_id": 48358903334,
+      "job_id": 148499673656,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-09T09:13:37.023Z"
+      "observed_at": "2026-12-09T20:17:07Z"
     },
     "provider_ids": [
       {
@@ -536,7 +536,7 @@
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 0,
-    "note": "TT-009 original ERROR retained; watchdog 48116711712 independently confirms public Short. TT-002 retired and TT-003 rejected drafts preserved.",
+    "note": "No new reservations or publication changes; six legacy records lack full historical metadata snapshots. TT-008 exact dates and identities match; stored authorization timestamp differs from narrative acknowledgment timestamp, left unchanged.",
     "legacy_metadata_snapshots_missing": 6,
     "complete_month_metricool_reconciliation": true,
     "next_calendar_week_unreserved_destinations": 0,
@@ -548,42 +548,1228 @@
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
     "latest_archive_workflow": {
-      "run_id": 48243617861,
-      "source_commit": "40e14e7a85e53cde9c2240c1ac8f6dd9b6b6b722",
+      "run_id": 48358903574,
+      "source_commit": "82e03ac321bca8fc1dfdd7b2e31feb6a45dca59d",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 148097077350,
+          "job_id": 148499674081,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 148097628028,
+          "job_id": 148500735439,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 148097821644,
+          "job_id": 148501069571,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 148097821644,
+      "verification_job": 148501069571,
       "public_files_verified": 83,
-      "verified_at": "2026-12-09T06:28:42.456064+00:00",
-      "observed_at": "2026-12-09T09:13:37.023Z",
-      "next_action": "Post-TT-016 reservation archive verified; no further archive change required."
+      "verified_at": "2026-12-09T17:15:32.598730+00:00",
+      "observed_at": "2026-12-09T20:17:07Z",
+      "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
     },
-    "source": "Complete November and December live calendar: 28 identities matched; all 22 available full metadata snapshots compared. Six legacy records lack full snapshots.",
+    "source": "Fresh complete November and December Metricool calendar; prior snapshots and exact release/hosted-byte records matched; actual completed workflow jobs and logs inspected.",
     "calendar_repeat_attempt": "28 entries matched; 6 December PUBLISHED, 6 PENDING; 13 November PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "weekly_receipts": 4,
     "missing_destinations": 0,
     "future_missing_destinations": 0,
-    "tt016_hosted_byte_verification_pending": false
+    "tt016_hosted_byte_verification_pending": false,
+    "month": "2026-12",
+    "accounts": {
+      "instagram": "toxic_tales_eco",
+      "youtube": "UCDvftxMMdtGSntm-ezcPfCg"
+    },
+    "inactive_drafts": 0,
+    "tt009_youtube": {
+      "id": "429844729",
+      "uuid": "3828607998694999530",
+      "provider_status": "ERROR",
+      "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
+      "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
+      "public_title_channel_independently_rechecked_this_run": true,
+      "independent_public_verification_job": 148499673656,
+      "independent_public_verification_basis": "Actual watchdog 48358903334 log verified public Short; provider ERROR retained.",
+      "retry_allowed": false,
+      "independent_verification_run": 48358903334,
+      "independent_verification_job": 148499673656,
+      "independent_verification_at": "2026-12-09T17:13:30.1304518Z",
+      "independent_public_verification_run": 48358903334,
+      "current_public_check_note": "Actual completed watchdog log confirms existing public Short; provider ERROR retained.",
+      "independent_public_verification_at": "2026-12-09T17:13:30.1304518Z"
+    },
+    "weekly_slots": [
+      {
+        "date": "2026-12-08T10:00:00+01:00",
+        "network": "instagram",
+        "found": true,
+        "status": "published",
+        "metricool_uuid": "-5881816934589576936"
+      },
+      {
+        "date": "2026-12-08T10:00:00+01:00",
+        "network": "youtube",
+        "found": true,
+        "status": "published",
+        "metricool_uuid": "-2307420234595024717"
+      },
+      {
+        "date": "2026-12-11T10:00:00+01:00",
+        "network": "instagram",
+        "found": true,
+        "status": "scheduled",
+        "metricool_uuid": "-1315898713251099208"
+      },
+      {
+        "date": "2026-12-11T10:00:00+01:00",
+        "network": "youtube",
+        "found": true,
+        "status": "scheduled",
+        "metricool_uuid": "8063498417663332158"
+      }
+    ],
+    "history_preserved": true,
+    "tt010_render_failure": {
+      "workflow_run": 45359215067,
+      "job_id": 138324658456,
+      "step": "Build reviewed stories and media",
+      "reason": "After caption repair, final transcript exact critical term narrow absent; spoken source had narrower",
+      "status": "source_repaired_exact_token_new_build_queued",
+      "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
+    },
+    "last_pre_change_successful_archive_workflow": 47696568549,
+    "missed_destinations": 0,
+    "tt011_encoded_review": {
+      "decision": "pass",
+      "workflow_run": 45442959490,
+      "artifact_id": 14945356483,
+      "pages_artifact_id": 14945980220,
+      "fingerprint": "f156a514cc518e12f08c08bdf0a03ff39ab795f44fe841c6e890dae110b5e63d",
+      "review_index_sha256": "237ad6800ff7580e73cef30ac72b0fdb1fc2d18bdcd4a879459c4a4dbb680bca",
+      "finding": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed."
+    },
+    "pending_release_deployment": {
+      "run_id": 45479451775,
+      "status": "success",
+      "public_files_verified": 63,
+      "public_verification_job": 138749499734,
+      "site_manifest_artifact_id": 14959938192,
+      "pages_artifact_id": 14959793328,
+      "next_action": "Completed; exact reservations remain verified."
+    },
+    "friday_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "440852560",
+        "metricool_uuid": "9000973347991669964",
+        "provider_status": "PUBLISHED",
+        "publication_date": "2026-11-27T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "public_url": "https://www.instagram.com/reel/DgPUQkkh_PB/",
+        "published_confirmed_at": "2026-11-27T09:18:39.423Z"
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "440852965",
+        "metricool_uuid": "8728566144872038894",
+        "provider_status": "PUBLISHED",
+        "publication_date": "2026-11-27T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "public_url": "https://www.youtube.com/shorts/r6OJ_k8AEpI",
+        "published_confirmed_at": "2026-11-27T09:18:39.423Z"
+      }
+    ],
+    "provider_byte_verification_run": 48002264810,
+    "provider_byte_verification_report": {
+      "checked_at": "2026-11-24T20:23:08.943313+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-011",
+      "release_fingerprint": "f156a514cc518e12f08c08bdf0a03ff39ab795f44fe841c6e890dae110b5e63d",
+      "source_commit": "3f1c9ac6096814ea6e672d68838cfb2358c5018a",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51.mp4": {
+          "role": "source_video",
+          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "http_status": 200,
+          "bytes": 4253313,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:05.076808+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "http_status": 200,
+          "bytes": 562307,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:05.215494+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202611/7937614-file-12873546604193653243.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "http_status": 200,
+          "bytes": 4253313,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:06.688146+00:00",
+          "final_url": "https://static.metricool.com/planner/202611/7937614-file-12873546604193653243.mp4"
+        },
+        "https://static.metricool.com/planner/202611/7937614-file-13069895286347312778.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "http_status": 200,
+          "bytes": 562307,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:07.611660+00:00",
+          "final_url": "https://static.metricool.com/planner/202611/7937614-file-13069895286347312778.jpeg"
+        },
+        "https://static.metricool.com/planner/202611/7937614-file-4755174382419663693.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "http_status": 200,
+          "bytes": 4253313,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:08.943274+00:00",
+          "final_url": "https://static.metricool.com/planner/202611/7937614-file-4755174382419663693.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    },
+    "tt010_current_review": {
+      "decision": "pass",
+      "reviewed_at": "2026-11-25T09:23:51.957Z",
+      "run_id": 45559585742,
+      "artifact_id": 14996559413,
+      "pages_artifact_id": 14996723933,
+      "fingerprint": "b5705f3b4e8396feacb16daa5e796eef8a06977d0b5a4976a891ff98e4d01132",
+      "review_index_sha256": "1acc972615d83eb185c5a750221cd0730d23890927f76d4fe3e45a8b5fd64940",
+      "mp4_sha256": "04e29205cbf0dacd4d3fd49b7e393c22ff19a0a4e3a1cfcf9177b98830763933",
+      "package_hashes_verified": 79,
+      "findings": [
+        "Verified 79 compact-package member hashes and exact review index; actual Pages artifact MP4 SHA matched and decoded without errors. Inspected all 15 midpoint frames, 28 before/after boundary frames, 30 early 0.18/0.70s samples, opening 0/1s, closing and cover, at phone scale. Independently extracted 13 more exact MP4 frames during both stone sequences: the floating reward remains at surface as water rises after stone contact; high-wide and low-narrow comparison correctly shown. Initial stone approaches small label closely but does not obscure meaning. Whole-art fades avoid overlapping claims; logo, captions, photograph provenance visible. No uninterrupted moving playback claimed.",
+        "Actual 52.000s H264/AAC 1080x1920 24fps file fully decoded with ffmpeg without errors; manifest eight segment transcripts and final encoded ASR reviewed, final similarity 0.9863945578231292, exact narrow and other critical words/negations preserved, 50-50 transcription equivalent to fifty-fifty. Kokoro af_heart speed 1.04, output -16.09 LUFS, -4.41 dBTP, LRA 1.70. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+        "Re-read cached PMC3966847 main text and exact Methods/Results lines 60–104; successful official retrieval run 44930526923 retrieve job 136925976750 contains matching request SHA 10f4c16474a6aed371a9c98bc59538d97f79bcaf27433d036ca5d7b75414fddb. Metadata XML SHA 474963b983846ed67d8e0dcc88185aac92ebf091f88912fbdc6a32c204219be3. Six trained birds, 6/5/4 by tasks, 20 trials/task, water 76.3%, sinking 88%, solid 89%, high-wide 86.8%; narrow first choice 56% p=.27, connected U-tube 48.9% p=.79. Both narrow/wide rewards obtainable in task 4; only high-wide functional in task 5. Fixed order, motivation loss, perceptual layout and alternative learning explanations limit generalization. No supplementary individual data or footage used; main text sufficient for claims. Fresh PLOS DOI, PubMed and targeted correction/retraction search found no focal notice. Commons Corvus moneduloides, Sarramea, New Caledonia 1.jpg identifies benkeen iNaturalist photo 586262751 CC0 1.0; manifest exact creator-file download hash 3807578f3a93cdaa7bd009921f58b522907871235d7d711ce2bdd9c18aa2ecb9 matches pinned asset. Inspected archived research HTML with DOI, full-text, limits and credit links."
+      ]
+    },
+    "next_week_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "instagram",
+        "metricool_id": "460377538",
+        "metricool_uuid": "-2472284229531450266",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-18T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "460377930",
+        "metricool_uuid": "-1216548662823860835",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-18T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      }
+    ],
+    "tt012_preproduction": {
+      "paper": {
+        "run": 45586075305,
+        "job": 139107970419,
+        "status": "completed_success",
+        "request_sha256": "cc5918e0f3d2a8c709e794930ca4683f8f7d0474612dac0bda00094896761db0",
+        "selected_pmcid": "PMC12507230",
+        "doi": "10.1371/journal.pone.0330262",
+        "source_note": "automation/qa/tt-012-preproduction.md"
+      },
+      "asset": {
+        "run": 45612112717,
+        "job": 139198028238,
+        "conclusion": "success",
+        "request_sha256": "c9c9cc31589e78d8646d43c9558192654116e941001be2f72ae26df1535e716f",
+        "sha256": "2275ff9bdf5c671211d7df892c607306d092921454a0862deb61c43039f6b275",
+        "bytes": 671495,
+        "licence": "CC BY 4.0",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Octopus_rubescens_189172764.jpg"
+      }
+    },
+    "tt012_pending_build": {
+      "episode_id": "TT-012",
+      "status": "completed_success",
+      "source_commit": "f541b89808293577d71f23774ccf64ee34de3a07",
+      "review_artifact_id": 15059991687,
+      "render_run_id": 45693639317,
+      "observed_at": "2026-11-26T09:19:08.716Z",
+      "next_action": "Released and both reservations verified; no further build needed.",
+      "run_id": 45693639317,
+      "job_id": 139485258744,
+      "conclusion": "success"
+    },
+    "tt012_encoded_review": {
+      "decision": "pass",
+      "checked_at": "2026-11-26T09:19:08.716Z",
+      "workflow_run": 45693639317,
+      "artifact_id": 15059991687,
+      "pages_artifact_id": 15060080890,
+      "fingerprint": "f7b58b0f402e2f595aeefffbcc9bfe6f775069d1bf49dfc88260e7dbb25367dd",
+      "video_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+      "cover_sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1",
+      "encoded_review_index_sha256": "b3816502ed4a569cafa64dbae820bfcc064c2c364f78560e6e9b8b3dd5ffb004",
+      "findings": [
+        "Verified 74 member hashes and exact review index; Pages MP4 and cover SHA matched. Independently inspected all 14 shot midpoints, 26 before/after boundary images, 28 early transition samples, opening 0/1s, final and cover at phone scale. Previous literal linebreak defect absent. 31 inside/10 outside stays together and fades as a whole, no overlapping claims. Current points downstream, approach upstream; conceptual motion and reference photo distinct. Actual logo and clear captions. No continuous moving playback claimed.",
+        "Exact 48.900-second H264 1080x1920 24fps AAC file decoded with ffmpeg without errors. Max shot 4.90032s. Nine segment transcripts and final encoded ASR checked: similarity 0.9641434262948207; critical words and negations retained. Kokoro af_heart speed 1.04; -15.98 LUFS, -4.19 dBTP, LRA 1.60. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
+        "Official retrieval run 45586075305 job 139107970419, matching request cc5918e0f3d2a8c709e794930ca4683f8f7d0474612dac0bda00094896761db0. Cached PMC12507230 full main text and prior complete reading record reviewed; Methods and Results/Discussion rechecked. Five octopuses in three-station discrimination; separate single-station 5 males analyzed, 9 tested, 4 excluded. 31 inside and 10 outside of 41 successful feeding approaches; repeated events not individuals. Proxy beads estimate plume rather than directly measuring dissolved cue. Arms/suckers plausible, sensory organs not isolated, wild generalization not tested. Fresh PLOS and PubMed correction/retraction search found no focal notice. No supplementary binary used or needed for these main text claims. Will Sides species reference photo verified Commons CC BY 4.0, pinned asset SHA 2275ff9bdf5c671211d7df892c607306d092921454a0862deb61c43039f6b275; source archive HTML DOI/full text/limits/credit inspected."
+      ]
+    },
+    "tt012_pending_release_deployment": {
+      "episode_id": "TT-012",
+      "status": "completed_success",
+      "run_id": 45791031167,
+      "release_commit": "6b23beff5b4030f4438d4bc24789405685906392",
+      "verification_job": 139816198669,
+      "report_artifact_id": 15103812323,
+      "manifest_artifact_id": 15102838530,
+      "cancelled_superseded_run": 45790953759
+    },
+    "tt012_provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "443040774",
+        "metricool_uuid": "-3457936756704131454",
+        "provider_status": "PUBLISHED",
+        "publication_date": "2026-12-04T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "public_url": "https://www.instagram.com/reel/DghVxOfK0rP/",
+        "published_confirmed_at": "2026-12-04T09:15:37.273Z"
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "443041366",
+        "metricool_uuid": "2876102014332980537",
+        "provider_status": "PUBLISHED",
+        "publication_date": "2026-12-04T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "public_url": "https://www.youtube.com/shorts/z0ScK2TkD8U",
+        "published_confirmed_at": "2026-12-04T09:15:37.273Z"
+      }
+    ],
+    "tt012_provider_byte_verification": {
+      "episode_id": "TT-012",
+      "status": "success",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-012",
+        "release_fingerprint": "f7b58b0f402e2f595aeefffbcc9bfe6f775069d1bf49dfc88260e7dbb25367dd",
+        "source_commit": "f541b89808293577d71f23774ccf64ee34de3a07",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-012-octopus-chemical-trails-f7b58b0f402e.mp4",
+            "role": "source_video",
+            "expected_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-012-octopus-chemical-trails-f7b58b0f402e_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-12157122023855230111.mp4",
+            "role": "provider_video",
+            "expected_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-13209154862061591396.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-5165761842555020266.mp4",
+            "role": "provider_video",
+            "expected_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202"
+          }
+        ]
+      },
+      "run_id": 45818843362,
+      "job_id": 139905502163,
+      "artifact_id": 15116801061,
+      "report": {
+        "checked_at": "2026-11-26T12:21:22.682653+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-012",
+        "release_fingerprint": "f7b58b0f402e2f595aeefffbcc9bfe6f775069d1bf49dfc88260e7dbb25367dd",
+        "source_commit": "f541b89808293577d71f23774ccf64ee34de3a07",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-012-octopus-chemical-trails-f7b58b0f402e.mp4": {
+            "role": "source_video",
+            "expected_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+            "sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+            "http_status": 200,
+            "bytes": 4363454,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-26T12:21:18.237072+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-012-octopus-chemical-trails-f7b58b0f402e.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-012-octopus-chemical-trails-f7b58b0f402e_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1",
+            "sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1",
+            "http_status": 200,
+            "bytes": 574209,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-26T12:21:18.696763+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-012-octopus-chemical-trails-f7b58b0f402e_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-12157122023855230111.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+            "sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+            "http_status": 200,
+            "bytes": 4363454,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-26T12:21:20.182849+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-12157122023855230111.mp4"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-13209154862061591396.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1",
+            "sha256": "37cd7f632d64fbc3493ce55aae36a5a937958e49576909aeaa6e1c2d4509aed1",
+            "http_status": 200,
+            "bytes": 574209,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-26T12:21:21.259464+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-13209154862061591396.jpeg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-5165761842555020266.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+            "sha256": "f687178fcced512e482c15e666cd0b1aa34b19929dfa4fd3cc3ea3a6a6815202",
+            "http_status": 200,
+            "bytes": 4363454,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-26T12:21:22.682615+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-5165761842555020266.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "requested_at": "2026-11-26T12:21:03.868Z",
+      "next_action": "Both reservations and provider bytes verified; preserve and confirm actual publication after due time."
+    },
+    "tt011_publication_verification": {
+      "checked_at": "2026-11-27T09:18:39.423Z",
+      "instagram": {
+        "decision": "provider_public_permalink_confirmed",
+        "url": "https://www.instagram.com/reel/DgPUQkkh_PB/",
+        "checked_at": "2026-11-27T09:18:39.423Z",
+        "verification_basis": "Authorized brand account independently confirmed, fresh Metricool PUBLISHED plus exact public Reel permalink, caption/DOI and previously SHA-matched provider video. Direct anonymous page fetch unavailable; Instagram analytics returned no rows. No independent anonymous playback or public-page inspection claimed."
+      },
+      "youtube": {
+        "decision": "pass",
+        "url": "https://www.youtube.com/shorts/r6OJ_k8AEpI",
+        "video_id": "r6OJ_k8AEpI",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "title": "How Do You Know a Spider Is Asleep? | Toxic Tales",
+        "checked_at": "2026-11-27T09:17:27.409693+00:00",
+        "verification_basis": "Public YouTube oEmbed exact approved title, @toxic_tales_eco author URL and pinned channel ID in public channel page. yt-dlp bot blocked; no playback claimed.",
+        "public_oembed_title_match": true,
+        "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+        "public_channel_page_id_match": true,
+        "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/45972447095",
+        "workflow_job": 140415902142,
+        "artifact_id": 15185901300
+      }
+    },
+    "tt013_provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "448126694",
+        "metricool_uuid": "-5881816934589576936",
+        "provider_status": "PENDING",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "publication_date": "2026-12-08T10:00:00+01:00"
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "448127529",
+        "metricool_uuid": "-2307420234595024717",
+        "provider_status": "PENDING",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "publication_date": "2026-12-08T10:00:00+01:00"
+      }
+    ],
+    "tt013_provider_byte_verification": {
+      "episode_id": "TT-013",
+      "status": "success",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-013",
+        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4",
+            "role": "source_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4",
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4",
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb"
+          }
+        ]
+      },
+      "requested_at": "2026-11-30T17:21:46.840Z",
+      "next_action": "Both reservations and exact provider bytes verified; preserve and confirm actual publication after due time.",
+      "run_id": 46472480823,
+      "job_id": 142037766337,
+      "artifact_id": 15403098210,
+      "report": {
+        "checked_at": "2026-11-30T17:22:15.607847+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-013",
+        "release_fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
+        "source_commit": "cd75e97824e1d07ce8b9c1a93b47bba38a55a07b",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4": {
+            "role": "source_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:11.972818+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "http_status": 200,
+            "bytes": 535764,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:12.144971+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-013-frog-foot-flagging-17be9f51b5a7_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:13.441689+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-8915965441231146012.mp4"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
+            "http_status": 200,
+            "bytes": 535764,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:14.326998+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-10984247428614569894.jpeg"
+          },
+          "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
+            "http_status": 200,
+            "bytes": 4269168,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-11-30T17:22:15.607808+00:00",
+            "final_url": "https://static.metricool.com/planner/202611/7937614-file-2049482179556822327.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      }
+    },
+    "tt014_encoded_review": {
+      "decision": "pass",
+      "checked_at": "2026-12-01T06:52:26.395Z",
+      "workflow_run": 46505952881,
+      "artifact_id": 15420742253,
+      "pages_artifact_id": 15421545216,
+      "fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+      "video_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+      "cover_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+      "encoded_review_index_sha256": "eae59ee356bd35fe704d23d6fd62c22d134f47c4133e257a6356ade4709e114a",
+      "manifest_sha256": "d3480b235a275bc746dbccdd4380687e09b1fd7b4fbae79dd1ae8a4e85b481fe",
+      "findings": [
+        "All 59 compact-review member hashes independently verified; exact manifest and index match Pages artifact. At phone scale inspected all 11 shot midpoints, 20 boundary before/after images, 22 early 0.18/0.70s samples, contact sheet, opening 0/1s, final frame and cover. Recognizable species reference clearly marked, not experimental footage. Logo clear and consistent; no prohibited footer/progress, essential captions legible. Organ diagram shows cyan exposed patch narrowing/rotation, conceptual not recorded motion. Whole-scene neutral fade keeps numeric claims separate; five luminous/three nonluminous are fish counts; 100% to ~19% explicitly relative blink frequency. Nonrandom and pre-existing condition caveats visible; payoff not proof of attraction. Modest native reference photo resolution and small secondary labels, still intelligible. No continuous playback claimed.",
+        "Exact Pages MP4 decoded in full with ffmpeg without error, ffprobe H264 1080x1920 24fps 52.208008s, AAC 52.19s. Kokoro af_heart speed 1.04; -16.09 LUFS, -4.74 dBTP, LRA 1.30. Inspected 11 segment ASR (each 1.0), final encoded ASR 0.9899665551839465; 19% equivalent to nineteen percent; critical negations did not show, did not randomly, not necessarily attracts prey preserved. No perceptual listening, pronunciation certification, uninterrupted playback or original-audio comparison claimed.",
+        "Hellinger et al. 2017, DOI 10.1371/journal.pone.0170489, PMC5298212. Re-read cached full primary text and checked live publisher/PubMed notices on 2026-12-01, no focal correction/retraction found. Official retrieval 46365308338 job 141669578107 request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e; text SHA 93b61db6155f6d1334e3ca84b886ddecf751dc5056323c42c693d2f8ca6a80c3, XML SHA 2ba9e9d29c08210449e8f753d36909fe1b2c644714fb58a7006d25dd09345ce1. Five luminous and three naturally nonluminous adults in one reef tank; two five-minute live shrimp larvae periods in darkness/IR. 18.6±4.7% initial blink frequency relative to no-food dark baseline, not percent time lit; luminous fish longer open times, nonluminous did not show same response and caught fewer prey. Pre-existing degenerated organs, nonrandom allocation and nutritional history limit causal inference, one tank limits replication; no proof of attraction or wild foraging. Frozen-food red LED trial omitted. Prior full extracted S1 text reviewed in 46473912500 artifact 15403777831, request 411face1d94f08de636e7e06a4e96d5f01fde509ae054e67c14f698e93f7b7e5, supplement SHA 8b37c8496f78ae8a255119817591f58464818bff49109651c7e6f116ded9aaa1; embedded TIFF not viewed, not needed for live prey claims; no supplement footage used. Gubbi0us CC0 species photo pinned SHA 33ff70ed0486191c2a0701c6fc838b133deed5e09ee794e20a0526f515760a86; actual manifest agrees. Archive HTML inspected: DOI, full text, evidence, limitations and credit present."
+      ]
+    },
+    "tt014_provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "448936130",
+        "metricool_uuid": "-1315898713251099208",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-11T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "448936643",
+        "metricool_uuid": "8063498417663332158",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-11T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      }
+    ],
+    "tt014_provider_byte_verification": {
+      "episode_id": "TT-014",
+      "status": "success",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-014",
+        "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+        "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4",
+            "role": "source_video",
+            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4",
+            "role": "provider_video",
+            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4",
+            "role": "provider_video",
+            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
+          }
+        ]
+      },
+      "requested_at": "2026-12-01T06:58:27.697Z",
+      "run_id": 46594636056,
+      "job_id": 142460605546,
+      "artifact_id": 15460298249,
+      "report": {
+        "checked_at": "2026-12-01T06:58:50.754187+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-014",
+        "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
+        "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4": {
+            "role": "source_video",
+            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+            "sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+            "http_status": 200,
+            "bytes": 3349906,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-01T06:58:46.490183+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+            "sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+            "http_status": 200,
+            "bytes": 350681,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-01T06:58:46.695992+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+            "sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+            "http_status": 200,
+            "bytes": 3349906,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-01T06:58:48.210503+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+            "sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
+            "http_status": 200,
+            "bytes": 350681,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-01T06:58:49.288306+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+            "sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
+            "http_status": 200,
+            "bytes": 3349906,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-01T06:58:50.754128+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
+    },
+    "tt010_public_verification": {
+      "run_id": 46615209189,
+      "job_id": 142530388641,
+      "artifact_id": 15469628655,
+      "conclusion": "success",
+      "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; account analytics returned no rows. No independent page playback claimed.",
+      "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL, pinned channel ID in public channel page verified by GitHub Actions 46615209189. yt-dlp blocked by bot check; no playback claimed."
+    },
+    "historical_missed_destinations": 2,
+    "tt012_publication_verification": {
+      "run_id": 47304572923,
+      "job_id": 144944207074,
+      "artifact_id": 15825662254,
+      "conclusion": "success",
+      "instagram": "Authorized Metricool brand and Instagram account independently confirmed; PUBLISHED, exact public Reel permalink, reviewed caption/DOI and previously SHA-verified media matched. Anonymous page fetch unavailable; no independent anonymous playback claimed.",
+      "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID in public channel page verified by GitHub Actions 47304572923. yt-dlp returned video unavailable; oEmbed verification passed; no playback claimed."
+    },
+    "next_calendar_week_start": "2026-12-14",
+    "tt015_render_attempt": {
+      "episode_id": "TT-015",
+      "status": "completed_success",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "source_sha256": "61f3e7a30a6774f99ecfe59fb62b50e31f1448478b38c238075aea5f461cbc36",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "run_id": 47882983651,
+      "job_id": 146852408587,
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146852408587,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146857838464,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146859233075,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "observed_at": "2026-12-07T20:20:35.482Z",
+      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks.",
+      "review_artifact_id": 16089336483,
+      "pages_artifact_id": 16087763259,
+      "public_verification_artifact_id": 16089760636,
+      "review_decision": "pass",
+      "fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "review_index_sha256": "ea9f34d57681075c940820701792d1e7c6d493ebdef9e520d246886b5b11c8cd",
+      "manifest_sha256": "e63e9038ed4951550c638d4a28c278413507d6c9e205498ef179a39f81a50e2e",
+      "video_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 56.041667,
+      "max_shot_seconds": 6.536,
+      "package_members_verified": 69,
+      "final_asr_similarity": 0.9830508474576272
+    },
+    "tt015_prior_render_failure": {
+      "episode_id": "TT-015",
+      "status": "completed_failure",
+      "source_commit": "bfeb83275220e404e12e5c341a5699cfb2247c9c",
+      "run_id": 47788931679,
+      "job_id": 146526037517,
+      "source_sha256": "a5e9dd937a9de9b374eb5084a0e40ce554d4318e8599a2d913c6dc2ee703876f",
+      "evidence_sha256": "53a87c312b7daa2281824dea2db0166e21486b426373b016158e7dde8beee453",
+      "actual_jobs": [
+        {
+          "id": 146526037517,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 146526523266,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 146526523727,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-07T12:14:04Z",
+      "next_action": "Resume exact build 47788931679 and inspect its actual build/deploy/public verification jobs and logs. Retrieve the exact TT-015 compact review package and MP4, verify SHA and independently inspect all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Do not restart a successful build or submit until all gates pass.",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "scripts/build.py validate requires >=3 structured evidence claims; TT-015 contained two."
+    },
+    "tt015_prior_completed_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47819727998,
+      "source_commit": "f77ddefd656174b2eafe13f257b7807ddd44d86a",
+      "actual_jobs": [
+        {
+          "id": 146630831239,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 146632959622,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 146633278632,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16059808668,
+      "pages_artifact_id": 16060326318,
+      "review_index_sha256": "e3c7ac11f47c8cfbab6bc44f27ccb09ecf9dc19cdcb8edbf7ca271491ae50732",
+      "manifest_sha256": "a13f458d408a9de1ebecedd9a2f5c592502a10753ef12a3dcb9f7828b41270b0",
+      "video_sha256": "7e12a824e16755eecbcb7f871f0bb41c374b195fa625da4a66ff53328a380c68",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 40.458008,
+      "package_members_verified": 59,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.9769585253456221,
+      "review_decision": "hold",
+      "finding": "Actual encoded duration 40.458008s below explicit 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite green technical build. Prior compact package and exact Pages file SHA matched; all 22 early shot samples, 20 boundary frames and opening/cover/final sampled; neutral transitions separated claims, secondary labels small, ASR critical counts and negation preserved. No perceptual listening or continuous playback claimed. Closing lacked explicit bounded answer. Correct by adding supported context and payoff, not padding or weakening gates.",
+      "reviewed_at": "2026-12-07T15:50:01Z"
+    },
+    "tt015_prior_duration_repair_failure": {
+      "run_id": 47859157292,
+      "job_id": 146768228533,
+      "source_commit": "96b4d6d138eaca9b7ad5d40d4c4c821430d15105",
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "ValueError: Shot exceeds 8 seconds; all eleven narration segments synthesized before failure.",
+      "observed_at": "2026-12-07T15:54:40.123Z",
+      "actual_jobs": [
+        {
+          "job_id": 146768228533,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 146769594182,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 146769594870,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    "latest_tt009_public_probe": {
+      "run_id": 48358903334,
+      "job_id": 148499673656,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-09T20:17:07Z"
+    },
+    "tt015_prior_motion_export_review": {
+      "episode_id": "TT-015",
+      "status": "completed_success_export_review_failed",
+      "run_id": 47859863969,
+      "source_commit": "a93c380ea6b26132a36cb78e1d145ccdddfde3cb",
+      "actual_jobs": [
+        {
+          "job_id": 146770739009,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146772519978,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146774676187,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16077883261,
+      "pages_artifact_id": 16077609834,
+      "live_verification_artifact_id": 16079081390,
+      "site_manifest_artifact_id": 16077437681,
+      "review_index_sha256": "d2400a940ce63572bdb9456f098e6106a431cbb04a5622b720a8cc74f2fbadfd",
+      "manifest_sha256": "3f35d46e892219c55fc39cbae7621f99cfcdac675ab4238e753e5d7c1e7aae06",
+      "fingerprint": "89a9c17908c33a2a7960d020139cd88bbbcd76bdc1112e50840db9371f1b8f72",
+      "video_sha256": "0e3c26b0d3d4e458a104ccdd60503afa1e9ce83db719f7d5906e2d27a330af81",
+      "cover_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+      "duration_seconds": 56.041667,
+      "max_shot_seconds": 6.536,
+      "package_members_verified": 69,
+      "technical_decode": "pass",
+      "final_asr_similarity": 0.98305,
+      "review_decision": "hold",
+      "finding": "Actual MP4 and cover hash match review manifest; decoded cleanly, 1080x1920 24 fps, 13 shots, 56.042s. Visually inspected 13 midpoints, 24 boundary samples, 26 early samples, opening/final/cover and further exact frame samples across scenes. Captions, counts, source scope, logo, narration transcript and neutral transitions clear; no perceptual listening or continuous playback claimed. However arena split simply retitles nearly static identical diagram and count panels have no meaningful animated emphasis; repeated schematic geometry fails explanatory motion criterion. Do not approve. Repaired only unreleased production_crab.py with equal guide overlay, sequential vial outlines, contact outlines and fixed-count emphasis; not measured trajectories or changes to counts. Re-review exact new export.",
+      "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
+      "reviewed_at": "2026-12-07T17:49:56.032Z"
+    },
+    "tt015_release_deployment": {
+      "episode_id": "TT-015",
+      "status": "completed_success",
+      "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
+      "run_id": 47910088656,
+      "review_run": 47882983651,
+      "review_artifact_id": 16089336483,
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+      "observed_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Exact public queue, research HTML, MP4 and cover hashes matched. Both provider items read back; verify hosted bytes.",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 146944886858,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146945731895,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 146946012288,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 146946012288,
+      "public_files_verified": 79,
+      "report_artifact_id": 16098169621,
+      "site_manifest_artifact_id": 16100890490,
+      "pages_artifact_id": 16100366205,
+      "verified_at": "2026-12-07T20:21:45.040273+00:00"
+    },
+    "tt015_provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "458896338",
+        "metricool_uuid": "5343518701117984295",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "458896799",
+        "metricool_uuid": "8208963178835168797",
+        "provider_status": "PENDING",
+        "publication_date": "2026-12-15T10:00:00+01:00",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810
+      }
+    ],
+    "tt015_pending_provider_byte_verification": {
+      "episode_id": "TT-015",
+      "status": "success",
+      "request": {
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": [
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4",
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg",
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
+          },
+          {
+            "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
+          }
+        ]
+      },
+      "requested_at": "2026-12-08T06:26:29.382Z",
+      "next_action": "Both exact hosted media verified, preserve reservations; confirm actual PUBLISHED/live after due time. Produce distinct December 18 video.",
+      "run_id": 48002264810,
+      "job_id": 147259986438,
+      "artifact_id": 16140553855,
+      "report": {
+        "checked_at": "2026-12-08T06:26:46.837131+00:00",
+        "repository": "akshaymohan16/toxic-tales-library",
+        "brand_id": "7937614",
+        "episode_id": "TT-015",
+        "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+        "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
+        "files": {
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
+            "role": "source_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.015398+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
+          },
+          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
+            "role": "source_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:44.149691+00:00",
+            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.201645+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
+            "role": "provider_cover",
+            "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+            "http_status": 200,
+            "bytes": 396430,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:45.922383+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
+          },
+          "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4": {
+            "role": "provider_video",
+            "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+            "http_status": 200,
+            "bytes": 4041642,
+            "decision": "pass",
+            "attempts": 1,
+            "checked_at": "2026-12-08T06:26:46.837096+00:00",
+            "final_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4"
+          }
+        },
+        "passed": true,
+        "decision": "pass"
+      },
+      "observed_at": "2026-12-08T06:28:10.992Z"
+    },
+    "tt013_publication_verification": {
+      "run_id": 48027361962,
+      "job_id": 147343294893,
+      "artifact_id": 16152960656,
+      "conclusion": "success",
+      "checked_at": "2026-12-08T09:14:41.1530135Z",
+      "verified": [
+        {
+          "platform": "instagram",
+          "metricool_id": "448126694",
+          "metricool_uuid": "-5881816934589576936",
+          "provider_status": "PUBLISHED",
+          "public_url": "https://www.instagram.com/reel/Dgrouu9SmZ0/",
+          "published_confirmed_at": "2026-12-08T09:14:41.1530135Z",
+          "verified_readback": true,
+          "provider_bytes_verified": true
+        },
+        {
+          "platform": "youtube",
+          "metricool_id": "448127529",
+          "metricool_uuid": "-2307420234595024717",
+          "provider_status": "PUBLISHED",
+          "public_url": "https://www.youtube.com/shorts/FtvvMlvGRvg",
+          "published_confirmed_at": "2026-12-08T09:14:41.1530135Z",
+          "verified_readback": true,
+          "provider_bytes_verified": true
+        }
+      ]
+    },
+    "tt016_export_review": {
+      "episode_id": "TT-016",
+      "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
+      "run_id": 48093626088,
+      "actual_jobs": [
+        {
+          "id": 147573680233,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 147576038047,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 147576838274,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16181653985,
+      "pages_artifact_id": 16183556597,
+      "review_index_sha256": "5827f928b64cbb96e5873db515458b66714cd5658e641a58ea7cf5de1b5ee64f",
+      "manifest_sha256": "76878cc0dfb6630c3673db818c2e340c4a0c359746d0cdaeeba318a0d251eaea",
+      "fingerprint": "17211d8ef5322e03422ed5429c83d2eec70f1ca1c6f238c0dab6c9153460b22c",
+      "video_sha256": "82353c67b2d2eef59411e57cff4d46a6d601f61544784743f4d91c1770728523",
+      "cover_sha256": "5d56da20c921b5214a678892745288e3dde7b42b7a2a0ab1489c7e987f8b3c73",
+      "package_members_verified": 59,
+      "duration_seconds": 47.791667,
+      "final_asr_similarity": 1,
+      "review_decision": "hold",
+      "observed_at": "2026-12-08T17:17:39.260Z",
+      "findings": [
+        "Exact Pages MP4 SHA matches index; H264 1080x1920 24 fps AAC decoded fully without error. All 59 review package member hashes verified; inspected 11 midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Improved image size and separation of arrow legends; sky roll motion now shown. All scene captions, labels and transitions sampled. ASR final and segment similarity 1.0; manifest output -16.17 LUFS, -4.91 dBTP, LRA 1.50; no perceptual listening or continuous playback claimed.",
+        "Cover title wraps onto the reference photo: second line 'lamp?' overlaps the insect/image. Fail cover gate; isolated TT-016-only cover method reduces heading size to one safe line; no science/narration changes, no frozen renderer change. Fresh exact review required.",
+        "Prior paper review and exact pinned photo evidence retained. Evidence record and source reviewed; full-text and fresh correction checks remain required before release."
+      ],
+      "listening_review_claimed": false,
+      "moving_playback_review_claimed": false
+    }
   },
   "owner_action_blocker": null,
   "pending_paper_retrieval": {
@@ -1021,34 +2207,34 @@
     "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 48333367825,
-    "source_commit": "95d610c90c2abd653d77dda8aed570a96694adc1",
+    "run_id": 48358903574,
+    "source_commit": "82e03ac321bca8fc1dfdd7b2e31feb6a45dca59d",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 148407620165,
+        "job_id": 148499674081,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 148422565033,
+        "job_id": 148500735439,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 148423988067,
+        "job_id": 148501069571,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 148423988067,
+    "verification_job": 148501069571,
     "public_files_verified": 83,
-    "verified_at": "2026-12-09T15:34:19.522784+00:00",
-    "observed_at": "2026-12-09T17:12:59.361Z",
+    "verified_at": "2026-12-09T17:15:32.598730+00:00",
+    "observed_at": "2026-12-09T20:17:07Z",
     "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
   },
   "forward_buffer_pending_build": {
@@ -1319,13 +2505,13 @@
     ]
   },
   "latest_post_reconciliation_verification": {
-    "run_id": 48333367705,
-    "job_id": 148407620479,
+    "run_id": 48358903334,
+    "job_id": 148499673656,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-09T17:12:59.361Z"
+    "observed_at": "2026-12-09T20:17:07Z"
   }
 }
