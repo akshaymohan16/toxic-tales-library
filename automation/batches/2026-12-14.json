@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-10T17:18:22.073Z",
+  "updated_at": "2026-12-10T20:15:25.098Z",
   "timezone": "Europe/Vienna",
   "status": "ready",
   "required_success": {
@@ -63,7 +63,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-10T17:18:22.073Z",
+    "checked_at": "2026-12-10T20:15:25.098Z",
     "status": "ready",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -424,7 +424,7 @@
       "pages_artifact_id": 14959793328,
       "next_action": "Completed; exact reservations remain verified."
     },
-    "calendar_checked_at": "2026-12-10T17:18:22.073Z",
+    "calendar_checked_at": "2026-12-10T20:15:25.098Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -595,14 +595,14 @@
     ],
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": {
-      "run_id": 48579104064,
-      "job_id": 149267590537,
+      "run_id": 48602287976,
+      "job_id": 149351754475,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-10T17:18:22.073Z"
+      "observed_at": "2026-12-10T20:15:25.098Z"
     },
     "provider_ids": [
       "419869962",
@@ -659,44 +659,44 @@
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
     "latest_readiness_workflow": {
-      "run_id": 48579104064,
-      "job_id": 149267590537,
+      "run_id": 48602287976,
+      "job_id": 149351754475,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-10T17:18:22.073Z"
+      "observed_at": "2026-12-10T20:15:25.098Z"
     },
     "latest_archive_workflow": {
-      "run_id": 48579104138,
-      "source_commit": "ecb322fcf8ab23a7891d67a67115878cff43f82b",
+      "run_id": 48602287668,
+      "source_commit": "5798da831cc1379ed8b291d415e9209756bf1224",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 149267589731,
+          "job_id": 149351753136,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149268595178,
+          "job_id": 149353142870,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149270302902,
+          "job_id": 149356325409,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 149270302902,
+      "verification_job": 149356325409,
       "public_files_verified": 83,
-      "verified_at": "2026-12-10T15:24:37.437707+00:00",
-      "observed_at": "2026-12-10T17:18:22.073Z",
+      "verified_at": "2026-12-10T17:24:22.519535+00:00",
+      "observed_at": "2026-12-10T20:15:25.098Z",
       "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
     },
     "source": "Fresh complete November and December Metricool calendar; 22 exact full snapshots and six legacy partial receipts matched; existing release and hosted-byte records checked; actual workflow jobs and logs inspected.",
@@ -717,15 +717,15 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 149267590537,
-      "independent_public_verification_basis": "Actual watchdog 48579104064 log verified public Short; provider ERROR retained.",
+      "independent_public_verification_job": 149351754475,
+      "independent_public_verification_basis": "Actual watchdog 48602287976 log verified public Short; provider ERROR retained.",
       "retry_allowed": false,
-      "independent_verification_run": 48579104064,
-      "independent_verification_job": 149267590537,
-      "independent_verification_at": "2026-12-10T15:20:53.5195813Z",
-      "independent_public_verification_run": 48579104064,
+      "independent_verification_run": 48602287976,
+      "independent_verification_job": 149351754475,
+      "independent_verification_at": "2026-12-10T17:18:43.7553960Z",
+      "independent_public_verification_run": 48602287976,
       "current_public_check_note": "Actual completed watchdog log confirms existing public Short; provider ERROR retained.",
-      "independent_public_verification_at": "2026-12-10T15:20:53.5195813Z"
+      "independent_public_verification_at": "2026-12-10T17:18:43.7553960Z"
     },
     "weekly_slots": [
       {
@@ -766,7 +766,7 @@
       "status": "source_repaired_exact_token_new_build_queued",
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
-    "last_pre_change_successful_archive_workflow": 48579104138,
+    "last_pre_change_successful_archive_workflow": 48602287668,
     "missed_destinations": 0,
     "tt011_encoded_review": {
       "decision": "pass",
@@ -1634,14 +1634,14 @@
       ]
     },
     "latest_tt009_public_probe": {
-      "run_id": 48579104064,
-      "job_id": 149267590537,
+      "run_id": 48602287976,
+      "job_id": 149351754475,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-10T17:18:22.073Z"
+      "observed_at": "2026-12-10T20:15:25.098Z"
     },
     "tt015_prior_motion_export_review": {
       "episode_id": "TT-015",
@@ -2092,14 +2092,14 @@
   "owner_action_blocker": null,
   "next_action": "Current and following week complete; necessary reconciliation only. Earliest later unreserved regular slot December 22, outside current forward-buffer requirement.",
   "latest_post_reconciliation_verification": {
-    "run_id": 48579104064,
-    "job_id": 149267590537,
+    "run_id": 48602287976,
+    "job_id": 149351754475,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-10T17:18:22.073Z"
+    "observed_at": "2026-12-10T20:15:25.098Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
@@ -2395,34 +2395,34 @@
     }
   },
   "post_receipt_archive_deployment": {
-    "run_id": 48579104138,
-    "source_commit": "ecb322fcf8ab23a7891d67a67115878cff43f82b",
+    "run_id": 48602287668,
+    "source_commit": "5798da831cc1379ed8b291d415e9209756bf1224",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 149267589731,
+        "job_id": 149351753136,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 149268595178,
+        "job_id": 149353142870,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 149270302902,
+        "job_id": 149356325409,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 149270302902,
+    "verification_job": 149356325409,
     "public_files_verified": 83,
-    "verified_at": "2026-12-10T15:24:37.437707+00:00",
-    "observed_at": "2026-12-10T17:18:22.073Z",
+    "verified_at": "2026-12-10T17:24:22.519535+00:00",
+    "observed_at": "2026-12-10T20:15:25.098Z",
     "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
   }
 }
