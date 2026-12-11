@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-11T15:19:19.981Z",
+  "observed_at": "2026-12-11T17:19:59+00:00",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -65,14 +65,14 @@
   "new_scheduling_conditions": "Further work remains subject to per-slot CAS claim, full-month quota and exact release/rights/byte/readback checks",
   "provider_confirmed_publications": 13,
   "known_usage_lower_bound": 13,
-  "last_calendar_readback": "2026-12-11T12:16:39Z",
+  "last_calendar_readback": "2026-12-11T17:19:59+00:00",
   "pending_release_ids": [],
   "quota_refresh_blocked_since": null,
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-11T15:19:19.981Z",
-    "calendar_checked_at": "2026-12-11T15:19:19.981Z",
+    "observed_at": "2026-12-11T17:19:59+00:00",
+    "calendar_checked_at": "2026-12-11T17:19:59+00:00",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -129,7 +129,7 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-11T15:19:19.981Z",
+    "checked_at": "2026-12-11T17:19:59+00:00",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -210,47 +210,77 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 48781182567,
-      "job_id": 149969729525,
+      "run_id": 48812206151,
+      "job_id": 150078295072,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-11T15:19:19.981Z"
+      "observed_at": "2026-12-11T17:19:59+00:00"
     },
     "latest_archive_workflow": {
-      "run_id": 48781182556,
-      "source_commit": "8a97347693d188aa1eef12da3f76391ba7ff4488",
+      "run_id": 48812205950,
+      "source_commit": "eb42e1511747ad123b808ab5adbdd5cc567d25c2",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 149969727994,
+          "job_id": 150078294609,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149970375467,
+          "job_id": 150079129542,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149970751440,
+          "job_id": 150083634929,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 149970751440,
+      "verification_job": 150083634929,
       "public_files_verified": 83,
-      "verified_at": "2026-12-11T12:21:14.023969+00:00",
-      "observed_at": "2026-12-11T15:19:19.981Z",
+      "verified_at": "2026-12-11T15:27:48.015428+00:00",
+      "observed_at": "2026-12-11T17:19:59+00:00",
       "next_action": "Exact public archive verification succeeded."
     },
-    "last_pre_change_successful_archive_workflow": 48781182556,
+    "last_pre_change_successful_archive_workflow": {
+      "run_id": 48812205950,
+      "source_commit": "eb42e1511747ad123b808ab5adbdd5cc567d25c2",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 150078294609,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 150079129542,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 150083634929,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 150083634929,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-11T15:27:48.015428+00:00",
+      "observed_at": "2026-12-11T17:19:59+00:00",
+      "next_action": "Exact public archive verification succeeded."
+    },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 28,
     "source": "Fresh complete November and December Metricool calendars; 22 exact snapshots and six legacy partial receipts matched available fields. Actual preceding watchdog and archive jobs and logs inspected.",
@@ -980,35 +1010,35 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 48753785193,
-      "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
+      "run_id": 48812205950,
+      "source_commit": "eb42e1511747ad123b808ab5adbdd5cc567d25c2",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 149879197046,
+          "job_id": 150078294609,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149879939098,
+          "job_id": 150079129542,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149880137183,
+          "job_id": 150083634929,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 149880137183,
+      "verification_job": 150083634929,
       "public_files_verified": 83,
-      "verified_at": "2026-12-11T09:33:08.065305+00:00",
-      "observed_at": "2026-12-11T12:16:39Z",
-      "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
+      "verified_at": "2026-12-11T15:27:48.015428+00:00",
+      "observed_at": "2026-12-11T17:19:59+00:00",
+      "next_action": "Exact public archive verification succeeded."
     },
     "tt012_publication_verification": {
       "run_id": 47304572923,
@@ -1170,14 +1200,15 @@
       ]
     },
     "latest_tt009_public_probe": {
-      "run_id": 48781182567,
-      "job_id": 149969729525,
+      "run_id": 48812206151,
+      "job_id": 150078295072,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-11T15:19:19.981Z"
+      "observed_at": "2026-12-11T15:19:19.981Z",
+      "checked_at": "2026-12-11T17:19:59+00:00"
     },
     "tt015_prior_motion_export_review": {
       "episode_id": "TT-015",
@@ -1485,7 +1516,7 @@
       "public_tt009_probe": "pass",
       "observed_at": "2026-12-11T15:19:19.981Z"
     },
-    "calendar_checked_at": "2026-12-11T15:19:19.981Z",
+    "calendar_checked_at": "2026-12-11T17:19:59+00:00",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -1613,8 +1644,8 @@
       "retry_permitted": false,
       "public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
       "public_metadata_verified": true,
-      "public_metadata_verification_run": 48579104064,
-      "last_checked_at": "2026-12-10T17:18:22.073Z"
+      "public_metadata_verification_run": 48812206151,
+      "last_checked_at": "2026-12-11T17:19:59+00:00"
     }
   ],
   "pending_release_deployment": {
@@ -1626,16 +1657,16 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-12-11T15:19:19.981Z",
-  "last_provider_reconciled_at": "2026-12-11T15:19:19.981Z",
+  "updated_at": "2026-12-11T17:19:59+00:00",
+  "last_provider_reconciled_at": "2026-12-11T17:19:59+00:00",
   "latest_post_reconciliation_verification": {
-    "run_id": 48781182567,
-    "job_id": 149969729525,
+    "run_id": 48812206151,
+    "job_id": 150078295072,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-11T15:19:19.981Z"
+    "observed_at": "2026-12-11T17:19:59+00:00"
   }
 }
