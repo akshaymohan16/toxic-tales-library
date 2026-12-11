@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-07",
   "created_on": "2026-11-30",
-  "updated_at": "2026-12-11T09:23:32Z",
+  "updated_at": "2026-12-11T12:16:39Z",
   "timezone": "Europe/Vienna",
   "status": "READY: four confirmed publications",
   "required_success": {
@@ -72,7 +72,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-11T09:23:32Z",
+    "calendar_checked_at": "2026-12-11T12:16:39Z",
     "month_budget": {
       "month": "2026-12",
       "published": 6,
@@ -84,7 +84,7 @@
     },
     "status": "READY: four confirmed publications",
     "earliest_slot": null,
-    "checked_at": "2026-12-11T09:23:32Z",
+    "checked_at": "2026-12-11T12:16:39Z",
     "calendar_entries": 12,
     "provider_receipts": [
       {
@@ -242,13 +242,14 @@
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
-      "run_id": 48753593580,
-      "job_id": 149875241394,
-      "conclusion": "failure",
+      "run_id": 48753786584,
+      "job_id": 149875890380,
+      "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
-      "readiness_errors": 1,
-      "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-11T12:16:39Z"
     },
     "readiness_evidence_repair": {
       "checked_at": "2026-12-04T17:20:52.091Z",
@@ -271,35 +272,35 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 48512234999,
-      "source_commit": "8e38e64f1f5a5413cd7456cd0b8bbfaa38412fe2",
+      "run_id": 48753785193,
+      "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 149033137229,
+          "job_id": 149879197046,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149033948273,
+          "job_id": 149879939098,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149034697724,
+          "job_id": 149880137183,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 149034697724,
+      "verification_job": 149880137183,
       "public_files_verified": 83,
-      "verified_at": "2026-12-10T09:16:03.353399+00:00",
-      "observed_at": "2026-12-10T12:17:27.594Z",
-      "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
+      "verified_at": "2026-12-11T09:33:08.065305+00:00",
+      "observed_at": "2026-12-11T12:16:39Z",
+      "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
     },
     "post_receipt_archive_deployment": {
       "run_id": 48637817302,
@@ -355,14 +356,14 @@
     ],
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": {
-      "run_id": 48637817260,
-      "job_id": 149478860092,
+      "run_id": 48753786584,
+      "job_id": 149875890380,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-11T06:15:50.000Z"
+      "observed_at": "2026-12-11T12:16:39Z"
     },
     "provider_ids": [
       "419869962",
@@ -404,50 +405,47 @@
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 0,
-    "note": "All 28 provider receipts unchanged. TT-014 is PENDING before its 10:00 due time. No publication or submission action; next week fully reserved. Prior public confirmations and SHA evidence preserved. TT-008 authorization timestamp discrepancy remains historical.",
+    "note": "Live November and December calendar: all 28 entries matched, 22 exact full snapshots, six legacy partial receipts matched available fields. No new publication identities. December 8 published + 4 reserved + 6 remaining planned =18/20. TT-014 archive deployment and post-confirmation watchdog succeeded.",
     "legacy_metadata_snapshots_missing": 6,
     "complete_month_metricool_reconciliation": true,
     "next_calendar_week_unreserved_destinations": 0,
     "new_releases": [],
-    "new_confirmed_published_keys": [
-      "instagram:-1315898713251099208",
-      "youtube:8063498417663332158"
-    ],
+    "new_confirmed_published_keys": [],
     "active_production_claims": [],
     "active_production_owner": null,
     "production_claim_expires_at": null,
     "tt007_published_both": true,
     "tt008_published_both_at_exact_14_10": true,
     "latest_archive_workflow": {
-      "run_id": 48727290134,
-      "source_commit": "a8d8a4e38a97b5cfea051db453fdd1e18251ee4a",
+      "run_id": 48753785193,
+      "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 149787793789,
+          "job_id": 149879197046,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149788460275,
+          "job_id": 149879939098,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 149791087378,
+          "job_id": 149880137183,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 149791087378,
+      "verification_job": 149880137183,
       "public_files_verified": 83,
-      "verified_at": "2026-12-11T06:27:09.696596+00:00",
-      "observed_at": "2026-12-11T09:19:32+00:00",
-      "next_action": "New TT-014 publication links require archive update; verify new deployment."
+      "verified_at": "2026-12-11T09:33:08.065305+00:00",
+      "observed_at": "2026-12-11T12:16:39Z",
+      "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
     },
     "source": "Fresh complete November and December Metricool calendars; metadata compared excluding changing provider status, original identities and dates matched; prior actual workflow logs inspected.",
     "calendar_repeat_attempt": "28 entries; December 8 PUBLISHED, 4 PENDING; November 13 PUBLISHED, 1 ERROR, 2 inactive drafts.",
@@ -518,7 +516,37 @@
       "status": "source_repaired_exact_token_new_build_queued",
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
-    "last_pre_change_successful_archive_workflow": 48637817302,
+    "last_pre_change_successful_archive_workflow": {
+      "run_id": 48753785193,
+      "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 149879197046,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 149879939098,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 149880137183,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 149880137183,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-11T09:33:08.065305+00:00",
+      "observed_at": "2026-12-11T12:16:39Z",
+      "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
+    },
     "missed_destinations": 0,
     "tt011_encoded_review": {
       "decision": "pass",
@@ -1345,14 +1373,14 @@
       ]
     },
     "latest_tt009_public_probe": {
-      "run_id": 48637817260,
-      "job_id": 149478860092,
+      "run_id": 48753786584,
+      "job_id": 149875890380,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-11T06:15:50.000Z"
+      "observed_at": "2026-12-11T12:16:39Z"
     },
     "tt015_prior_motion_export_review": {
       "episode_id": "TT-015",
@@ -1652,7 +1680,7 @@
         "reason": "TT-009 thumbnail-only ERROR, existing public Short verified; no retry or owner action."
       }
     ],
-    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
+    "next_action": "Current week published on both networks; next calendar week has four exact-byte verified reservations. December 22 is the earliest later unreserved regular slot. Necessary reconciliation only; no duplicate or backfill.",
     "tt014_publication_verification": {
       "status": "completed_success",
       "instagram": {
@@ -1695,7 +1723,48 @@
         "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
       },
       "archive_run_with_instagram_only": 48753593428,
-      "next_action": "Build and verify archive with both confirmed URLs."
+      "next_action": "Both URLs deployed and verified; no further repair.",
+      "archive_verification": {
+        "run_id": 48753785193,
+        "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
+        "status": "completed_success",
+        "conclusion": "success",
+        "actual_jobs": [
+          {
+            "job_id": 149879197046,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 149879939098,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 149880137183,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "verification_job": 149880137183,
+        "public_files_verified": 83,
+        "verified_at": "2026-12-11T09:33:08.065305+00:00",
+        "observed_at": "2026-12-11T12:16:39Z",
+        "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
+      },
+      "post_confirmation_watchdog": {
+        "run_id": 48753786584,
+        "job_id": 149875890380,
+        "conclusion": "success",
+        "tests_passed": 121,
+        "policy_enforcer": "pass",
+        "readiness_errors": 0,
+        "public_tt009_probe": "pass",
+        "observed_at": "2026-12-11T12:16:39Z"
+      }
     }
   },
   "owner_action_blocker": null,
@@ -1712,7 +1781,7 @@
     "report_path": "automation/paper-retrieval-report.json",
     "next_action": "Verify exact request and cached XML/text byte hashes in read-only pin job; finish source-specific storyboard, asset and correction checks; render only after fresh source review."
   },
-  "next_step": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
+  "next_step": "Current week published on both networks; next calendar week has four exact-byte verified reservations. December 22 is the earliest later unreserved regular slot. Necessary reconciliation only; no duplicate or backfill.",
   "pending_reference_pin": {
     "status": "completed_success",
     "run_id": 46389909944,
@@ -1745,7 +1814,7 @@
     ],
     "next_action": "Reconcile live slots and acquire production claim; implement TT-013 source-specific frog scenes from reviewed evidence and pinned reference, then render and independently inspect exact export. Do not schedule until all gates pass. Finish TT-014 source/rights and supplement review."
   },
-  "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
+  "next_action": "Current week published on both networks; next calendar week has four exact-byte verified reservations. December 22 is the earliest later unreserved regular slot. Necessary reconciliation only; no duplicate or backfill.",
   "pending_build": {
     "episode_id": "TT-013",
     "status": "completed_success",
@@ -2139,35 +2208,35 @@
     "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 48637817302,
-    "source_commit": "6f1bb988a7307eecb6425f6b5b2a6cf403b9084b",
+    "run_id": 48753785193,
+    "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 149478860271,
+        "job_id": 149879197046,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 149479837027,
+        "job_id": 149879939098,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 149480968062,
+        "job_id": 149880137183,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 149480968062,
+    "verification_job": 149880137183,
     "public_files_verified": 83,
-    "verified_at": "2026-12-10T20:18:55.796776+00:00",
-    "observed_at": "2026-12-11T06:15:50.000Z",
-    "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
+    "verified_at": "2026-12-11T09:33:08.065305+00:00",
+    "observed_at": "2026-12-11T12:16:39Z",
+    "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-015",
@@ -2437,13 +2506,14 @@
     ]
   },
   "latest_post_reconciliation_verification": {
-    "run_id": 48753593580,
-    "job_id": 149875241394,
-    "conclusion": "failure",
+    "run_id": 48753786584,
+    "job_id": 149875890380,
+    "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
-    "readiness_errors": 1,
-    "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-11T12:16:39Z"
   },
   "tt014_publication_verification": {
     "status": "completed_success",
@@ -2487,6 +2557,47 @@
       "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
     },
     "archive_run_with_instagram_only": 48753593428,
-    "next_action": "Build and verify archive with both confirmed URLs."
+    "next_action": "Both URLs deployed and verified; no further repair.",
+    "archive_verification": {
+      "run_id": 48753785193,
+      "source_commit": "11d3b438eed532dc39c88fe88ae9ce0774d4d2ac",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 149879197046,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 149879939098,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 149880137183,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verification_job": 149880137183,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-11T09:33:08.065305+00:00",
+      "observed_at": "2026-12-11T12:16:39Z",
+      "next_action": "Both TT-014 social URLs committed and exact public archive verification passed."
+    },
+    "post_confirmation_watchdog": {
+      "run_id": 48753786584,
+      "job_id": 149875890380,
+      "conclusion": "success",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass",
+      "observed_at": "2026-12-11T12:16:39Z"
+    }
   }
 }
