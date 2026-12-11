@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-11",
-  "updated_at": "2026-12-11T09:19:32+00:00",
+  "updated_at": "2026-12-11T09:23:32Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -12,8 +12,8 @@
     "observed_used": 8,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
-    "observed_at": "2026-12-11T09:19:32+00:00",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
+    "observed_at": "2026-12-11T09:23:32Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -35,7 +35,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "8 provider PUBLISHED (one independent YouTube confirmation pending), 4 reservations, 6 remaining regular destinations, no uncertain submissions: 18/20."
+    "observation_detail": "8 PUBLISHED, 4 verified reservations, 6 remaining regular destinations, no uncertain submissions: 18/20."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -78,10 +78,10 @@
       "2026-12-11T10:00:00+01:00"
     ],
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 3,
+    "verified_destination_receipts": 4,
     "producer_due": "2026-12-06T10:00:00+01:00",
     "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "Three confirmed publications; one provider PUBLISHED awaiting independent YouTube verification",
+    "status": "READY: four confirmed publications",
     "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
@@ -95,14 +95,14 @@
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 0,
-    "published_destination_receipts": 3,
-    "checked_at": "2026-12-11T09:19:32+00:00",
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
-    "complete": false,
+    "published_destination_receipts": 4,
+    "checked_at": "2026-12-11T09:23:32Z",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
+    "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
-    "pending_public_verification_destinations": 1
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
+    "pending_public_verification_destinations": 0
   },
   "recurring_tasks": [
     {
@@ -132,10 +132,10 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
+  "automatic_next_step": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
   "notification_delivery": "TT-013 paired publication alert prepared; push/email delivery unverified.",
   "scheduled_posts_returned": 4,
-  "published_provider_receipts": 20,
+  "published_provider_receipts": 21,
   "scheduled_post_ids": [
     "458896338",
     "458896799",
@@ -149,8 +149,8 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 48727290084,
-    "latest_watchdog_conclusion": "success",
+    "latest_watchdog_run": 48753593580,
+    "latest_watchdog_conclusion": "failure",
     "latest_build_run": 48116523825,
     "latest_build_verified_steps": [
       "Set up job",
@@ -160,7 +160,7 @@
     ],
     "latest_paper_retrieval_run": 47762266438,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-11T09:19:32+00:00",
+    "fresh_live_metricool_reconciliation_at": "2026-12-11T09:23:32Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -177,7 +177,7 @@
     "last_successful_deployment_run": 48727290134,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "Prior tests and archive successful; new TT-014 public metadata request and post-update readiness/deployment outstanding.",
+    "latest_new_workflow_result": "TT-014 public metadata completed successfully; prior watchdog correctly failed on pending confirmation; new receipt commit triggers readiness and paired archive update.",
     "youtube_public_verification_run": 47860153409,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Actual watchdog 47860153409 log reports independent public YouTube Short verification; Metricool ERROR unchanged.",
@@ -189,15 +189,15 @@
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 48027361916,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 48727290084,
-    "last_inspected_watchdog_conclusion": "success",
+    "last_inspected_watchdog_run": 48753593580,
+    "last_inspected_watchdog_conclusion": "failure",
     "latest_archive_build_run": 48727290134,
     "latest_archive_verification": "completed_success",
     "last_test_count_from_workflow": 121,
     "tests_run_again_after_this_commit": false,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 149787793811,
+    "latest_watchdog_job": 149875241394,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "pass",
@@ -620,6 +620,19 @@
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
       "observed_at": "2026-12-10T12:17:27.594Z"
+    },
+    "tt014_public_youtube_verification_run": 48753593489,
+    "tt014_public_youtube_verification_job": 149875240527,
+    "tt014_public_youtube_verification_conclusion": "success",
+    "tt014_public_youtube_verification_artifact": 16505126180,
+    "tt014_pending_readiness_repair": {
+      "run_id": 48753593580,
+      "job_id": 149875241394,
+      "conclusion": "failure",
+      "tests_passed": 121,
+      "policy_enforcer": "pass",
+      "readiness_errors": 1,
+      "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
     }
   },
   "current_one_off": {
@@ -631,7 +644,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-11T09:19:32+00:00",
+    "checked_at": "2026-12-11T09:23:32Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -688,7 +701,7 @@
         "date": "2026-12-11T10:00:00+01:00",
         "network": "youtube",
         "found": true,
-        "status": "pending_confirmation",
+        "status": "published",
         "metricool_uuid": "8063498417663332158",
         "provider_status": "PUBLISHED"
       }
@@ -698,7 +711,8 @@
     "provider_writes": 0,
     "new_releases": [],
     "new_confirmed_published_keys": [
-      "instagram:-1315898713251099208"
+      "instagram:-1315898713251099208",
+      "youtube:8063498417663332158"
     ],
     "history_preserved": true,
     "owner_action_blockers": [],
@@ -714,14 +728,13 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 48727290084,
-      "job_id": 149787793811,
-      "conclusion": "success",
+      "run_id": 48753593580,
+      "job_id": 149875241394,
+      "conclusion": "failure",
       "tests_passed": 121,
       "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-11T09:19:32+00:00"
+      "readiness_errors": 1,
+      "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
     },
     "latest_archive_workflow": {
       "run_id": 48727290134,
@@ -1989,7 +2002,7 @@
       "public_tt009_probe": "pass",
       "observed_at": "2026-12-11T06:15:50.000Z"
     },
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -2013,7 +2026,7 @@
       }
     ],
     "tt014_publication_verification": {
-      "status": "partial_confirmation",
+      "status": "completed_success",
       "instagram": {
         "uuid": "-1315898713251099208",
         "public_url": "https://www.instagram.com/reel/DgzXL_9Pp95/",
@@ -2024,24 +2037,39 @@
         "uuid": "8063498417663332158",
         "public_url": "https://www.youtube.com/shorts/pnuQzGkjS4c",
         "provider_status": "PUBLISHED",
-        "status": "independent_verification_pending",
-        "request_path": "automation/youtube-public-verification-request.json",
-        "request": {
-          "repository": "akshaymohan16/toxic-tales-library",
-          "episode_id": "TT-014",
-          "post_id": "TT-014-YOUTUBE-SHORT",
-          "metricool_uuid": "8063498417663332158",
+        "status": "completed_success",
+        "run_id": 48753593489,
+        "job_id": 149875240527,
+        "artifact_id": 16505126180,
+        "proof": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/pnuQzGkjS4c",
           "video_id": "pnuQzGkjS4c",
-          "public_url": "https://www.youtube.com/shorts/pnuQzGkjS4c",
           "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
           "title": "Why Do Flashlight Fish Blink Less When Feeding? | Toxic Tales",
-          "doi": "10.1371/journal.pone.0170489",
-          "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84"
+          "checked_at": "2026-12-11T09:23:29.761158+00:00",
+          "verification_basis": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID independently verified by GitHub Actions 48753593489. yt-dlp blocked by bot check; no playback claimed.",
+          "public_oembed_title_match": true,
+          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+          "public_channel_page_id_match": true,
+          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/48753593489",
+          "workflow_job": 149875240527,
+          "artifact_id": 16505126180
         }
       },
-      "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission."
+      "prior_pending_watchdog": {
+        "run_id": 48753593580,
+        "job_id": 149875241394,
+        "conclusion": "failure",
+        "tests_passed": 121,
+        "policy_enforcer": "pass",
+        "readiness_errors": 1,
+        "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
+      },
+      "archive_run_with_instagram_only": 48753593428,
+      "next_action": "Build and verify archive with both confirmed URLs."
     },
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission."
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate."
   },
   "claim_coordination": {
     "checked_at": "2026-12-11T06:15:50.000Z",
@@ -2070,9 +2098,9 @@
   "following_week_readiness": {
     "week_start": "2026-12-07",
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 3,
-    "complete": false,
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
+    "verified_destination_receipts": 4,
+    "complete": true,
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -2083,7 +2111,7 @@
       "cap": 20,
       "projected_month_destinations": 18
     },
-    "status": "Three confirmed publications; one provider PUBLISHED awaiting independent YouTube verification",
+    "status": "READY: four confirmed publications",
     "earliest_slot": null,
     "candidate": "TT-012 octopus chemical-trail navigation",
     "prior_failed_review": {
@@ -2357,7 +2385,7 @@
       "observed_at": "2026-12-10T12:17:27.594Z",
       "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
     },
-    "checked_at": "2026-12-11T09:19:32+00:00",
+    "checked_at": "2026-12-11T09:23:32Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
@@ -2401,10 +2429,10 @@
       "observed_at": "2026-12-11T06:15:50.000Z",
       "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
     },
-    "published_destination_receipts": 3,
+    "published_destination_receipts": 4,
     "reserved_destination_receipts": 0,
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
-    "pending_public_verification_destinations": 1
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
+    "pending_public_verification_destinations": 0
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -2425,25 +2453,25 @@
     "remaining_missing_destinations": 0,
     "published_destination_receipts": 2,
     "reserved_destination_receipts": 2,
-    "checked_at": "2026-12-11T09:19:32+00:00",
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
+    "checked_at": "2026-12-11T09:23:32Z",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
     "earliest_missing_slot": null,
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission."
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate."
   },
   "next_week_completeness": {
     "week_start": "2026-12-07",
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 3,
-    "complete": false,
+    "verified_destination_receipts": 4,
+    "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-11T09:19:32+00:00",
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
-    "published_destination_receipts": 3,
+    "checked_at": "2026-12-11T09:23:32Z",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
+    "published_destination_receipts": 4,
     "reserved_destination_receipts": 0,
-    "status": "Three confirmed publications; one provider PUBLISHED awaiting independent YouTube verification",
+    "status": "READY: four confirmed publications",
     "earliest_missing_slot": null,
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
-    "pending_public_verification_destinations": 1
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
+    "pending_public_verification_destinations": 0
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -2460,8 +2488,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-11T09:19:32+00:00",
-  "last_checked_at": "2026-12-11T09:19:32+00:00",
+  "last_run_at": "2026-12-11T09:23:32Z",
+  "last_checked_at": "2026-12-11T09:23:32Z",
   "pending_release_deployment": {
     "episode_id": "TT-016",
     "status": "completed_success",
@@ -2624,7 +2652,7 @@
     "next_action": "Archive exact public verification complete; no receipt or archive content changes necessary."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-11T09:19:32+00:00",
+    "checked_at": "2026-12-11T09:23:32Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -2681,7 +2709,7 @@
         "date": "2026-12-11T10:00:00+01:00",
         "network": "youtube",
         "found": true,
-        "status": "pending_confirmation",
+        "status": "published",
         "metricool_uuid": "8063498417663332158",
         "provider_status": "PUBLISHED"
       }
@@ -2691,7 +2719,8 @@
     "provider_writes": 0,
     "new_releases": [],
     "new_confirmed_published_keys": [
-      "instagram:-1315898713251099208"
+      "instagram:-1315898713251099208",
+      "youtube:8063498417663332158"
     ],
     "history_preserved": true,
     "owner_action_blockers": [],
@@ -2707,14 +2736,13 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 48727290084,
-      "job_id": 149787793811,
-      "conclusion": "success",
+      "run_id": 48753593580,
+      "job_id": 149875241394,
+      "conclusion": "failure",
       "tests_passed": 121,
       "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-11T09:19:32+00:00"
+      "readiness_errors": 1,
+      "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
     },
     "latest_archive_workflow": {
       "run_id": 48727290134,
@@ -3982,7 +4010,7 @@
       "public_tt009_probe": "pass",
       "observed_at": "2026-12-11T06:15:50.000Z"
     },
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -4006,7 +4034,7 @@
       }
     ],
     "tt014_publication_verification": {
-      "status": "partial_confirmation",
+      "status": "completed_success",
       "instagram": {
         "uuid": "-1315898713251099208",
         "public_url": "https://www.instagram.com/reel/DgzXL_9Pp95/",
@@ -4017,24 +4045,39 @@
         "uuid": "8063498417663332158",
         "public_url": "https://www.youtube.com/shorts/pnuQzGkjS4c",
         "provider_status": "PUBLISHED",
-        "status": "independent_verification_pending",
-        "request_path": "automation/youtube-public-verification-request.json",
-        "request": {
-          "repository": "akshaymohan16/toxic-tales-library",
-          "episode_id": "TT-014",
-          "post_id": "TT-014-YOUTUBE-SHORT",
-          "metricool_uuid": "8063498417663332158",
+        "status": "completed_success",
+        "run_id": 48753593489,
+        "job_id": 149875240527,
+        "artifact_id": 16505126180,
+        "proof": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/pnuQzGkjS4c",
           "video_id": "pnuQzGkjS4c",
-          "public_url": "https://www.youtube.com/shorts/pnuQzGkjS4c",
           "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
           "title": "Why Do Flashlight Fish Blink Less When Feeding? | Toxic Tales",
-          "doi": "10.1371/journal.pone.0170489",
-          "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84"
+          "checked_at": "2026-12-11T09:23:29.761158+00:00",
+          "verification_basis": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID independently verified by GitHub Actions 48753593489. yt-dlp blocked by bot check; no playback claimed.",
+          "public_oembed_title_match": true,
+          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+          "public_channel_page_id_match": true,
+          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/48753593489",
+          "workflow_job": 149875240527,
+          "artifact_id": 16505126180
         }
       },
-      "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission."
+      "prior_pending_watchdog": {
+        "run_id": 48753593580,
+        "job_id": 149875241394,
+        "conclusion": "failure",
+        "tests_passed": 121,
+        "policy_enforcer": "pass",
+        "readiness_errors": 1,
+        "reason": "TT-014 YouTube was pending independent verification at snapshot; now verified by completed public metadata workflow 48753593489. Recheck new committed receipts."
+      },
+      "archive_run_with_instagram_only": 48753593428,
+      "next_action": "Build and verify archive with both confirmed URLs."
     },
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission."
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate."
   },
   "forward_buffer": {
     "week_start": "2026-12-07",
@@ -4042,7 +4085,7 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-11T09:19:32+00:00",
+    "checked_at": "2026-12-11T09:23:32Z",
     "reason": "TT-013 and TT-014 both exact-byte verified reservations completed; no missing destination in the following week.",
     "active_production_claim": null,
     "status": "READY: two published and two verified future reservations",
@@ -4096,8 +4139,8 @@
       "job_id": 146522859534,
       "observed_at": "2026-12-07T09:15:08.521Z"
     },
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
     "pending_build": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -5004,7 +5047,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-11T09:19:32+00:00",
+    "checked_at": "2026-12-11T09:23:32Z",
     "status": "READY: four exact-byte verified reservations",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -5067,7 +5110,7 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
+    "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
     "pending_build": {
       "episode_id": "TT-016",
       "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -5377,7 +5420,7 @@
       "public_verification_artifact_id": 16208949667,
       "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
     },
-    "calendar_checked_at": "2026-12-11T09:19:32+00:00",
+    "calendar_checked_at": "2026-12-11T09:23:32Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -5777,7 +5820,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "TT-014 provider PUBLISHED on both networks. Instagram receipt confirmed; resume exact TT-014 YouTube public metadata request before marking YouTube verified or alerting. December 15/18 fully reserved; earliest unreserved slot December 22. No resubmission.",
+  "next_action": "TT-014 paired publication verified. Current and following week complete; necessary reconciliation only. December 22 earliest later unreserved regular slot. Verify paired social-link archive deployment and post-confirmation watchdog; no duplicate.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
