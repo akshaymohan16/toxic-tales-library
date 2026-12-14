@@ -2128,16 +2128,16 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "publisher:2026-12-14T12:17:16.595Z",
-      "phase": "source_specific_production",
+      "phase": "source_committed_awaiting_actual_build",
       "claimed_at": "2026-12-14T12:17:16.595Z",
-      "expires_at": "2026-12-14T12:47:16.595Z",
+      "expires_at": "2026-12-14T12:21:57.929Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "active",
+      "status": "released_for_dependency_handoff",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
+      "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2187,9 +2187,18 @@
           }
         ],
         "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
+      },
+      "released_at": "2026-12-14T12:21:57.929Z",
+      "source_sha256": "7db508099af694d983ff98b9e6c3282e0bcd9a5cbc12bdfb939714d71663eb62",
+      "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+      "pending_build": {
+        "status": "awaiting_push_trigger",
+        "source_path": "episodes/tt-017.json",
+        "entrypoint": "scripts/build_noise.py",
+        "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing."
       }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T12:17:16.595Z"
+  "updated_at": "2026-12-14T12:21:57.929Z"
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T09:24:06.680Z",
+  "checked_at": "2026-12-14T12:21:57.929Z",
   "episode_id": "TT-017",
   "candidate": {
     "pmcid": "PMC4109949",
@@ -83,7 +83,7 @@
   ],
   "asset_status": "Both source/rights pages and displayed reference images reviewed; exact original byte hashes pinned in completed run; no final encoded media reviewed.",
   "story_plan": "Hook: same sound, different response. Show labelled species references, conceptual two-track playback, model bird moving above tank, response latency as qualitative comparison (not simulated measured paths). Explain no clear noise effect on response occurrence, contrast latency, end with tank/fitness limitation. Original schematic motion; no simulated noise presented as study recordings.",
-  "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet.",
+  "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing.",
   "reference_pin": {
     "status": "completed_success",
     "run_id": 49253224276,
@@ -159,5 +159,50 @@
       ]
     ],
     "visual_limits": "All movement conceptual, no raw trajectories, no measured response seconds, no claimed authentic ship recording. Review narration, scene timing and independent actual export."
+  },
+  "status": "source_specific_pre_render_editorial_review_pass_not_release",
+  "source_path": "episodes/tt-017.json",
+  "source_evidence": "evidence/tt-017.md",
+  "source_sha256": "7db508099af694d983ff98b9e6c3282e0bcd9a5cbc12bdfb939714d71663eb62",
+  "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+  "production_entrypoint": "scripts/build_noise.py",
+  "pre_render_review": {
+    "standard": "story-first-v1",
+    "source_sha256": "7db508099af694d983ff98b9e6c3282e0bcd9a5cbc12bdfb939714d71663eb62",
+    "reviewed_at": "2026-12-14T12:21:57.929Z",
+    "reviewer": "14 December publisher pre-render source and storyboard review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "Actual stickleback photo and a plain question about the same underwater noise introduce the puzzle; second frame identifies minnow rather than assuming viewers know the species.",
+        "basis": "Segments 1-2, two prior-reviewed pinned photos."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "Within-fish playback comparison establishes the evidence before distinguishing response occurrence and timing; species contrast answers the opening rather than generalising a noise effect.",
+        "basis": "Methods counterbalanced protocol, Results GLMM and Cox interaction; segments 3-9."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Storyboard distinguishes recordings, counterbalanced order, overhead model, two outcomes and species-specific qualitative findings; no time axis or invented spectra. Photo plan identifies both species and preserves original aspect ratios.",
+        "basis": "Per-segment plan, motion scene design and exact pinned reference metadata; encoded quality remains unassessed."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "The conclusion returns to the two fish, answers the timing question and rules out the inference of improved survival.",
+        "basis": "Segments 1, 8, 9 and 12."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "Nonsignificance is phrased as no statistically clear change; possible alertness is not established, and field acoustics and real predators were not tested.",
+        "basis": "Results Fig. 3, Discussion and segments 7, 9-12."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "With added ship-noise playback, sticklebacks responded sooner while minnows showed no clear timing change.",
+        "basis": "The laboratory experiment measured reactions to a model gull, not survival."
+      }
+    }
   }
 }

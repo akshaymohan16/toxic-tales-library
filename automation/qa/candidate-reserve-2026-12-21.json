@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-14T09:24:06.680Z",
   "week_start": "2026-12-21",
-  "status": "focal_main_text_reviewed_provisional_selection",
+  "status": "focal_source_pre_render_reviewed_not_release",
   "candidates": [
     {
       "pmcid": "PMC4109949",
@@ -47,7 +47,7 @@
   ],
   "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
   "approval": false,
-  "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet.",
+  "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing.",
   "working_candidate": {
     "pmcid": "PMC4109949",
     "doi": "10.1371/journal.pone.0102946",
@@ -76,5 +76,12 @@
       }
     ],
     "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
+  },
+  "updated_at": "2026-12-14T12:21:57.929Z",
+  "pending_build": {
+    "status": "awaiting_push_trigger",
+    "source_path": "episodes/tt-017.json",
+    "entrypoint": "scripts/build_noise.py",
+    "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing."
   }
 }

@@ -1,0 +1,524 @@
+{
+  "id": "TT-017",
+  "slug": "tt-017-fish-noise-antipredator",
+  "title": "Same underwater noise, different fish responses",
+  "hook": "Can the same underwater noise change two fish in different ways?",
+  "doi": "10.1371/journal.pone.0102946",
+  "paper_title": "Increased Noise Levels Have Different Impacts on the Anti-Predator Behaviour of Two Sympatric Fish Species",
+  "citation": "Voellmy et al. (2014), PLOS ONE 9(7): e102946",
+  "tags": [
+    "fish",
+    "noise pollution",
+    "antipredator behaviour",
+    "ecology"
+  ],
+  "summary": "Added ship-noise playback changed response latency differently in two sympatric fish species. Sticklebacks responded sooner; minnows showed no statistically clear latency change.",
+  "evidence_note": "Repeated measures on 35 focal sticklebacks and 27 focal minnows; model gull and artificial tank sound field; no survival measurement or established mechanism.",
+  "source_url": "https://doi.org/10.1371/journal.pone.0102946",
+  "review_status": "full_primary_main_text_checked",
+  "publication_enabled": true,
+  "is_ai_generated": true,
+  "batch_id": "2026-12-21",
+  "slides": [],
+  "evidence_file": "evidence/tt-017.md",
+  "checks": {
+    "full_text": true,
+    "design": true,
+    "findings": true,
+    "limitations": true,
+    "rights": true
+  },
+  "evidence": {
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109949/",
+    "checked_at": "2026-12-14",
+    "design": "35 focal sticklebacks, 27 focal minnows; each tested twice in counterbalanced order, ambient vs additional ship-noise playback, same harbour origin, overhead model gull stimulus; observer watched muted coded video. Eight ship recordings and nine ambient recordings; tracks reused 2–5 times per species. Mixed models accounted for repeated individual measures; censored nonresponders in latency analysis.",
+    "claims": [
+      {
+        "claim": "The two species can share habitats and predator guilds.",
+        "location": "Introduction, study species ecology."
+      },
+      {
+        "claim": "35 focal sticklebacks and 27 focal minnows each received both ambient and added ship-noise playback in counterbalanced order; response to an overhead model gull was scored from muted coded video.",
+        "location": "Methods: Study animals, Playback treatments, Experimental protocol; Fig. 2."
+      },
+      {
+        "claim": "Noise did not clearly change response occurrence (OR 0.91, CI 0.39-2.13, p=0.828).",
+        "location": "Results: response probability GLMM."
+      },
+      {
+        "claim": "The latency effect differed by species (interaction p=0.016): sticklebacks responded sooner with extra noise (p=0.009), minnows showed no statistically clear change (p=0.245).",
+        "location": "Results: mixed Cox model; Figure 3."
+      },
+      {
+        "claim": "Increased vigilance or alertness is a possibility, not established; tank sound field differs from nature and survival was not measured.",
+        "location": "Introduction and Discussion, field limitations and possible mechanisms."
+      }
+    ],
+    "limitations": [
+      "Artificial tank playback and high particle motion, near-field only; visual model not actual predation; no survival measurement, no proven vigilance mechanism, no inference that noise is beneficial. Unknown sex and nonbreeding adults. No raw-data reanalysis or supplementary footage claimed; main results sufficient for these claims. Raw XLS S1 not read; do not generate measured curves or individual trajectories.",
+      "Repeated trials are not independent fish; playback tracks were reused; nonresponders were right-censored in latency models.",
+      "No statistically clear minnow latency effect does not establish equivalence. No real predator, predation or survival outcome."
+    ],
+    "correction_check": "14 December 2026 same-day prior targeted DOI/title, PLOS, PubMed and PMC check found no focal correction, retraction or expression of concern; refresh before final release.",
+    "access_note": "Official PMC retrieval 49226685052; matched request, XML and text hashes. Complete cached focal main text read. Raw XLS not reanalysed or relied on for additional claims."
+  },
+  "production": {
+    "renderer": "nature-motion-10",
+    "scene_family": "fish-noise-antipredator-2014",
+    "editorial_style": "science-journalism",
+    "editorial_standard": "story-first-v1",
+    "visual_standard": "nature-visuals-v1",
+    "branding_standard": "toxic-tales-branding-v1",
+    "script_author": "14 December publisher source and motion editor",
+    "voice_speed": 1.04,
+    "cover_asset": "stickleback_reference",
+    "cover_focus": [
+      0.5,
+      0.5
+    ],
+    "cover_kicker": "THREE-SPINED STICKLEBACK",
+    "cover_title": "Same noise?",
+    "cover_subtitle": "Two fish, different responses",
+    "takeaway": "The same ship-noise playback altered the timing of responses differently across fish species; no survival benefit or mechanism was established.",
+    "critical_terms": [
+      "noise",
+      "fish",
+      "sticklebacks",
+      "minnows",
+      "responded",
+      "not",
+      "survival"
+    ],
+    "assets": [
+      {
+        "id": "stickleback_reference",
+        "filename": "gasterosteus-aculeatus-krisp-ccby.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg",
+        "creator": "Holger Krisp",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Aspect-ratio-preserving containment and gentle editorial pan; species reference only, not experiment footage.",
+        "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "minnow_reference",
+        "filename": "phoxinus-phoxinus-crockford-ccby.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Phoxinus_phoxinus_664929836.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_664929836.jpg",
+        "creator": "Nicola Crockford",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Aspect-ratio-preserving containment and gentle editorial pan; species reference only, not experiment footage.",
+        "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "captions": [
+          "Can the same underwater noise",
+          "change two fish in different ways?"
+        ],
+        "shots": [
+          {
+            "kind": "portrait",
+            "title": "Same noise, different fish?",
+            "title_size": 68,
+            "kicker": "THREE-SPINED STICKLEBACK",
+            "start": 0,
+            "end": 1,
+            "asset": "stickleback_reference"
+          }
+        ],
+        "speech": "Can the same underwater noise change two fish in different ways?",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Sticklebacks and minnows can share waters",
+          "and face similar predators."
+        ],
+        "shots": [
+          {
+            "kind": "portrait",
+            "title": "Neighbours in the water",
+            "title_size": 68,
+            "kicker": "EUROPEAN MINNOW",
+            "start": 0,
+            "end": 1,
+            "asset": "minnow_reference"
+          }
+        ],
+        "speech": "Sticklebacks and minnows can share waters and face similar predators.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Researchers played harbour recordings",
+          "with or without a passing ship."
+        ],
+        "shots": [
+          {
+            "kind": "no_playback",
+            "title": "Two sound conditions",
+            "title_size": 68,
+            "kicker": "CONTROLLED PLAYBACK",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Researchers played harbour recordings with or without a passing ship.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Each fish experienced both sound conditions,",
+          "in different orders."
+        ],
+        "shots": [
+          {
+            "kind": "no_order",
+            "title": "The same fish, twice",
+            "title_size": 68,
+            "kicker": "COUNTERBALANCED TRIALS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Each fish experienced both sound conditions, in different orders.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "A model gull moved overhead.",
+          "Cameras recorded the first startle or freeze."
+        ],
+        "shots": [
+          {
+            "kind": "no_gull",
+            "title": "A simulated predator",
+            "title_size": 68,
+            "kicker": "MODEL GULL",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "A model gull moved overhead. Cameras recorded the first startle or freeze.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "They tested thirty-five sticklebacks",
+          "and twenty-seven minnows."
+        ],
+        "shots": [
+          {
+            "kind": "no_sample",
+            "title": "Two sets of focal fish",
+            "title_size": 68,
+            "kicker": "SAMPLE SIZES",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "They tested thirty-five sticklebacks and twenty-seven minnows.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Noise did not clearly change",
+          "whether the fish responded at all."
+        ],
+        "shots": [
+          {
+            "kind": "no_endpoint",
+            "title": "Whether they responded",
+            "title_size": 68,
+            "kicker": "RESPONSE OCCURRENCE",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Noise did not clearly change whether the fish responded at all.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "But sticklebacks responded sooner",
+          "during ship-noise playback."
+        ],
+        "shots": [
+          {
+            "kind": "no_stickleback",
+            "title": "Sticklebacks: sooner",
+            "title_size": 68,
+            "kicker": "RESPONSE LATENCY",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "But sticklebacks responded sooner during ship-noise playback.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Minnows showed no statistically clear",
+          "change in response time."
+        ],
+        "shots": [
+          {
+            "kind": "no_minnow",
+            "title": "Minnows: less clear",
+            "title_size": 68,
+            "kicker": "RESPONSE LATENCY",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Minnows showed no statistically clear change in response time.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Faster reactions might reflect greater alertness,",
+          "but the experiment did not establish why."
+        ],
+        "shots": [
+          {
+            "kind": "no_mechanism",
+            "title": "Why react sooner?",
+            "title_size": 68,
+            "kicker": "POSSIBLE EXPLANATION",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Faster reactions might reflect greater alertness, but the experiment did not establish why.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "Sound in a tank differs from open water,",
+          "and there was no real predator."
+        ],
+        "shots": [
+          {
+            "kind": "no_scope",
+            "title": "A tank is not a river",
+            "title_size": 68,
+            "kicker": "LIMIT OF THE EXPERIMENT",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "Sound in a tank differs from open water, and there was no real predator.",
+        "pause_after": 0.2
+      },
+      {
+        "captions": [
+          "The same noise changed response timing differently.",
+          "It did not demonstrate better survival."
+        ],
+        "shots": [
+          {
+            "kind": "no_pair",
+            "title": "Different responses",
+            "title_size": 68,
+            "kicker": "SAME NOISE, TWO SPECIES",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "speech": "The same noise changed response timing differently. It did not demonstrate better survival.",
+        "pause_after": 0.2
+      }
+    ],
+    "logo": {
+      "asset": "assets/branding/toxic-tales-logo.json",
+      "sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "placement": "Actual owner-verified Toxic Tales flask/plant/Asellus logo upper-left from first frame, phone safe, no collisions",
+      "forbid": [
+        "footer",
+        "progress bar",
+        "field notes"
+      ],
+      "credits_in_caption": true
+    },
+    "motion": {
+      "schema_version": 1,
+      "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64"
+    }
+  },
+  "editorial_story": {
+    "audience": "General audiences interested in fish, noise pollution and animal behaviour.",
+    "subject": "Three-spined sticklebacks and European minnows.",
+    "setting": "Controlled aquatic tank playbacks of harbour recordings with a model gull overhead.",
+    "opening_context": "Recognisable stickleback opens a concrete question about whether the same sound changes two fish differently, then the minnow is identified.",
+    "normal_expectation": "These species can co-occur and face similar predators; an identical playback does not imply identical behaviour.",
+    "story_selection": "Use the contrast between response occurrence and latency and between the two species; separate possible explanations from the observation.",
+    "decisive_limit": "A nonsignificant effect in minnows is not evidence of identical responses; artificial sound field and model predator do not measure survival.",
+    "question": "Can the same underwater noise change two fish in different ways?",
+    "why_it_matters": "One source of noise can influence the timing of threat responses in different species differently; ecological consequences are not yet established.",
+    "narrative_arc": "Two fish, shared predator context, matched repeated playback experiment, model gull, samples, response occurrence, contrasting timing findings, uncertain mechanism, field and survival limits.",
+    "closing_payoff": "Same experimental noise, different response timing; survival was not measured.",
+    "context_sources": [
+      {
+        "citation": "Voellmy et al. (2014), PLOS ONE 9(7): e102946",
+        "url": "https://doi.org/10.1371/journal.pone.0102946",
+        "scope": "Species context, playback design, behaviour results, alternative mechanisms and limitations."
+      },
+      {
+        "citation": "Holger Krisp (CC BY 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg",
+        "scope": "Species reference only."
+      },
+      {
+        "citation": "Nicola Crockford (CC BY 4.0)",
+        "url": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_664929836.jpg",
+        "scope": "Species reference only."
+      }
+    ],
+    "reporting_method": "Earlier same-day official full-text retrieval and correction screening, prior photo inspection and pin verification, focal methods/results and discussion re-read during production. No supplement data analysis or study recordings used.",
+    "visual_plan": [
+      {
+        "segment": 1,
+        "visual": "portrait",
+        "purpose": "Recognisable three-spined stickleback immediately introduces the animal and question.",
+        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 2,
+        "visual": "portrait",
+        "purpose": "Second species reference makes clear which two animals are compared.",
+        "source_or_concept": "Exact pinned CC BY 4.0 species photo.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 3,
+        "visual": "no_playback",
+        "purpose": "Underwater speaker and labelled alternative recordings explain the treatment.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 4,
+        "visual": "no_order",
+        "purpose": "Two counterbalanced sequences show within-individual rather than independent treatment groups.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 5,
+        "visual": "no_gull",
+        "purpose": "Animate a silhouette crossing above a schematic tank; mark response endpoint and camera.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 6,
+        "visual": "no_sample",
+        "purpose": "Both exact focal sample counts remain fixed, with species labels; no invented animal grid.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 7,
+        "visual": "no_endpoint",
+        "purpose": "Separate response versus no response from timing; explicitly show no clear treatment effect without invented proportions.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 8,
+        "visual": "no_stickleback",
+        "purpose": "Reveal qualitative earlier-response finding during added ship noise with no quantitative time scale.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 9,
+        "visual": "no_minnow",
+        "purpose": "Contrast the uncertain minnow finding against the stickleback finding; uncertainty is not equivalence.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 10,
+        "visual": "no_mechanism",
+        "purpose": "A question mark separates the observed response from possible greater alertness; no causal mechanism claimed.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 11,
+        "visual": "no_scope",
+        "purpose": "Distinguish artificial tank playback and model predator from untested natural conditions.",
+        "source_or_concept": "Original source-specific conceptual drawing based on reported design/findings.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      },
+      {
+        "segment": 12,
+        "visual": "no_pair",
+        "purpose": "Return to both reference photographs and conclude with the explicit survival limitation.",
+        "source_or_concept": "Both exact pinned species photos, distinct labels.",
+        "accuracy_note": "No recorded experiment footage, calibrated sound pressure, measured trajectories, response seconds or invented survival outcome."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "TT-017-REEL",
+      "format": "REEL",
+      "publication_date": "2026-12-22T10:00:00+01:00",
+      "caption": "Can the same underwater noise affect two species differently? In repeated, counterbalanced tank trials, 35 focal three-spined sticklebacks and 27 focal European minnows experienced ambient and added ship-noise recordings and a model gull overhead. Added noise did not clearly change response occurrence, but sticklebacks reacted sooner and minnows showed no statistically clear change in latency. The tank sound field and model predator limit generalisation; faster responses do not establish greater vigilance or better survival.\n\nVoellmy et al. (2014), PLOS ONE 9(7): e102946. DOI: 10.1371/journal.pone.0102946\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC4109949/\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-017.html\nSpecies-reference photos: Holger Krisp, https://commons.wikimedia.org/wiki/File:Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg; Nicola Crockford, https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_664929836.jpg; both CC BY 4.0: https://creativecommons.org/licenses/by/4.0/\nOriginal conceptual animation, not experiment footage or original recordings; synthetic neural narration.\n#ToxicTales #Fish #NoisePollution #AnimalBehaviour #Ecology"
+    }
+  ],
+  "editorial_review": {
+    "standard": "story-first-v1",
+    "source_sha256": "7db508099af694d983ff98b9e6c3282e0bcd9a5cbc12bdfb939714d71663eb62",
+    "reviewed_at": "2026-12-14T12:21:57.929Z",
+    "reviewer": "14 December publisher pre-render source and storyboard review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "Actual stickleback photo and a plain question about the same underwater noise introduce the puzzle; second frame identifies minnow rather than assuming viewers know the species.",
+        "basis": "Segments 1-2, two prior-reviewed pinned photos."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "Within-fish playback comparison establishes the evidence before distinguishing response occurrence and timing; species contrast answers the opening rather than generalising a noise effect.",
+        "basis": "Methods counterbalanced protocol, Results GLMM and Cox interaction; segments 3-9."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Storyboard distinguishes recordings, counterbalanced order, overhead model, two outcomes and species-specific qualitative findings; no time axis or invented spectra. Photo plan identifies both species and preserves original aspect ratios.",
+        "basis": "Per-segment plan, motion scene design and exact pinned reference metadata; encoded quality remains unassessed."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "The conclusion returns to the two fish, answers the timing question and rules out the inference of improved survival.",
+        "basis": "Segments 1, 8, 9 and 12."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "Nonsignificance is phrased as no statistically clear change; possible alertness is not established, and field acoustics and real predators were not tested.",
+        "basis": "Results Fig. 3, Discussion and segments 7, 9-12."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "With added ship-noise playback, sticklebacks responded sooner while minnows showed no clear timing change.",
+        "basis": "The laboratory experiment measured reactions to a model gull, not survival."
+      }
+    }
+  }
+}

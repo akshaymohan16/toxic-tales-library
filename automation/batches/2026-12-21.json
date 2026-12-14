@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-14T12:17:16.595Z",
+  "updated_at": "2026-12-14T12:21:57.929Z",
   "timezone": "Europe/Vienna",
-  "status": "incomplete_reference_pin_completed_production_resumed",
+  "status": "incomplete_tt017_source_committed_awaiting_build",
   "required_success": 4,
   "slots": [
     {
@@ -38,7 +38,7 @@
     "calendar_checked_at": "2026-12-14T12:17:16.595Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "status": "INCOMPLETE: pinned references; 4 missing destinations",
+    "status": "INCOMPLETE: 4 missing destinations; TT-017 source ready for render",
     "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved."
   },
   "owner_action_blocker": null,
@@ -62,7 +62,7 @@
     "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
     "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
   },
-  "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
+  "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing.",
   "latest_post_reconciliation_verification": {
     "run_id": 49253781354,
     "job_id": 151530180716,
@@ -123,5 +123,11 @@
       }
     ],
     "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
+  },
+  "pending_build": {
+    "status": "awaiting_push_trigger",
+    "source_path": "episodes/tt-017.json",
+    "entrypoint": "scripts/build_noise.py",
+    "next_action": "TT-017 source, evidence and additive motion dispatcher authored under owned claim. Inspect actual push-triggered build/deploy/public verification and retrieve exact encoded review package; independent final review still mandatory. No release or provider writes. December 25 remains missing."
   }
 }
