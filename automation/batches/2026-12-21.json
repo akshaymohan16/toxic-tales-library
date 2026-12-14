@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-14T06:23:32.256Z",
+  "updated_at": "2026-12-14T06:25:21.826Z",
   "timezone": "Europe/Vienna",
-  "status": "incomplete_paper_retrieval_requested",
+  "status": "incomplete_paper_retrieval_in_progress",
   "required_success": 4,
   "slots": [
     {
@@ -45,9 +45,37 @@
   "pending_paper_retrieval": {
     "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "requested_pending_workflow",
+    "status": "in_progress",
     "requested_at": "2026-12-14T06:23:32.256Z",
-    "next_action": "Read matching retrieval run/report and complete cached articles, check current notices and separate visual rights; choose unused eligible source."
+    "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+    "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+    "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
+    "run_id": 49226685052,
+    "test_job_id": 151440667413,
+    "test_conclusion": "success",
+    "retrieve_job_id": 151440752184,
+    "retrieve_status": "in_progress",
+    "observed_at": "2026-12-14T06:25:21.826Z"
   },
-  "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs."
+  "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+  "latest_post_reconciliation_verification": {
+    "run_id": 49226685096,
+    "job_id": 151440666845,
+    "conclusion": "success",
+    "tests_passed": 121,
+    "policy_enforcer": "pass",
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-14T06:25:21.826Z"
+  },
+  "pending_archive_verification": {
+    "run_id": 49226685194,
+    "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+    "build_job_id": 151440667363,
+    "status": "in_progress",
+    "conclusion": null,
+    "observed_at": "2026-12-14T06:25:21.826Z",
+    "recovers_failed_run_id": 49158288691,
+    "next_action": "Inspect actual build/deploy/public verification jobs; no approved bytes changed."
+  }
 }

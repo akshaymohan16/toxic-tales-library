@@ -2128,18 +2128,35 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-14T06:18:59Z",
-      "phase": "paper_retrieval_requested",
+      "phase": "awaiting_paper_retrieval_handoff",
       "claimed_at": "2026-12-14T06:18:59Z",
-      "expires_at": "2026-12-14T10:18:59Z",
+      "expires_at": "2026-12-14T06:25:21.826Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "active",
+      "status": "released_for_dependency_handoff",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "Read matching retrieval run/report and complete cached articles, check current notices and separate visual rights; choose unused eligible source."
+      "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+      "released_at": "2026-12-14T06:25:21.826Z",
+      "pending_paper_retrieval": {
+        "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+        "request_path": "automation/paper-retrieval-request.json",
+        "status": "in_progress",
+        "requested_at": "2026-12-14T06:23:32.256Z",
+        "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+        "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+        "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
+        "run_id": 49226685052,
+        "test_job_id": 151440667413,
+        "test_conclusion": "success",
+        "retrieve_job_id": 151440752184,
+        "retrieve_status": "in_progress",
+        "observed_at": "2026-12-14T06:25:21.826Z"
+      },
+      "provider_write_occurred": false
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T06:23:32.256Z"
+  "updated_at": "2026-12-14T06:25:21.826Z"
 }

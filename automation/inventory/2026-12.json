@@ -134,11 +134,9 @@
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [
-      "production:2026-12-22"
-    ],
-    "active_production_owner": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-14T06:18:59Z",
-    "production_claim_expires_at": "2026-12-14T10:18:59Z",
+    "active_production_claims": [],
+    "active_production_owner": null,
+    "production_claim_expires_at": null,
     "tt010_render_failure": {
       "workflow_run": 45359215067,
       "job_id": 138324658456,
@@ -148,43 +146,24 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49208026593,
-      "job_id": 151380920164,
+      "run_id": 49226685096,
+      "job_id": 151440666845,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T06:23:32.256Z"
+      "observed_at": "2026-12-14T06:25:21.826Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49158288691,
-      "source_commit": "43aa6d51fa938bb9257acc2af5dba3dc0a1720bf",
-      "status": "completed_failure",
-      "conclusion": "failure",
-      "actual_jobs": [
-        {
-          "job_id": 151220900818,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151221335050,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "job_id": 151223782553,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "skipped"
-        }
-      ],
-      "observed_at": "2026-12-14T06:23:32.256Z",
-      "reason": "Pages deployment remained queued until action timed out; completed build is not failed. Last verified archive run 49139832301. New push triggers recovery; no approved media changes.",
-      "next_action": "Inspect actual new deployment and verify-public-media jobs. If deployment fails again, retry failed jobs only."
+      "run_id": 49226685194,
+      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+      "build_job_id": 151440667363,
+      "status": "in_progress",
+      "conclusion": null,
+      "observed_at": "2026-12-14T06:25:21.826Z",
+      "recovers_failed_run_id": 49158288691,
+      "next_action": "Inspect actual build/deploy/public verification jobs; no approved bytes changed."
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -946,9 +925,14 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "status": "recovery_push_pending",
-      "failed_run_id": 49158288691,
-      "next_action": "Inspect newly triggered deployment"
+      "run_id": 49226685194,
+      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+      "build_job_id": 151440667363,
+      "status": "in_progress",
+      "conclusion": null,
+      "observed_at": "2026-12-14T06:25:21.826Z",
+      "recovers_failed_run_id": 49158288691,
+      "next_action": "Inspect actual build/deploy/public verification jobs; no approved bytes changed."
     },
     "tt012_publication_verification": {
       "run_id": 47304572923,
@@ -1520,7 +1504,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs."
+    "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build."
   },
   "pending_build": {
     "episode_id": "TT-012",
@@ -1534,9 +1518,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-14T06:23:32.256Z",
+  "updated_at": "2026-12-14T06:25:21.826Z",
   "last_provider_reconciled_at": "2026-12-14T06:23:32.256Z",
-  "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs.",
+  "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1742,7 +1726,7 @@
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
     "checked_at": "2026-12-14T06:23:32.256Z",
     "calendar_checked_at": "2026-12-14T06:23:32.256Z",
-    "status": "INCOMPLETE: candidate retrieval requested, no approval or provider reservations",
+    "status": "INCOMPLETE: candidate retrieval in progress; zero reservations",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -1813,7 +1797,7 @@
       "observed_at": "2026-12-13T17:20:42.039Z",
       "next_action": "Completed successful render; TT-015 released and both exact-byte reservations verified. Do not rerender."
     },
-    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs.",
+    "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
     "prior_motion_export_review": {
       "episode_id": "TT-015",
       "status": "completed_success_export_review_failed",
@@ -1860,13 +1844,20 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "active_production_claim": "production:2026-12-22",
     "pending_paper_retrieval": {
       "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "requested_pending_workflow",
+      "status": "in_progress",
       "requested_at": "2026-12-14T06:23:32.256Z",
-      "next_action": "Read matching retrieval run/report and complete cached articles, check current notices and separate visual rights; choose unused eligible source."
+      "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+      "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
+      "run_id": 49226685052,
+      "test_job_id": 151440667413,
+      "test_conclusion": "success",
+      "retrieve_job_id": 151440752184,
+      "retrieve_status": "in_progress",
+      "observed_at": "2026-12-14T06:25:21.826Z"
     }
   },
   "forward_buffer_pending_build": {
@@ -2000,14 +1991,14 @@
     "TT-014-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49208026593,
-    "job_id": 151380920164,
+    "run_id": 49226685096,
+    "job_id": 151440666845,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-14T06:23:32.256Z"
+    "observed_at": "2026-12-14T06:25:21.826Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
