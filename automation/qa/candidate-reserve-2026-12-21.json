@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-14T09:24:06.680Z",
   "week_start": "2026-12-21",
-  "status": "focal_source_pre_render_reviewed_not_release",
+  "status": "focal_repaired_render_in_progress_not_release",
   "candidates": [
     {
       "pmcid": "PMC4109949",
@@ -47,7 +47,7 @@
   ],
   "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
   "approval": false,
-  "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing.",
+  "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
   "working_candidate": {
     "pmcid": "PMC4109949",
     "doi": "10.1371/journal.pone.0102946",
@@ -77,10 +77,10 @@
     ],
     "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
   },
-  "updated_at": "2026-12-14T12:24:46.089Z",
+  "updated_at": "2026-12-14T12:25:32.028Z",
   "pending_build": {
     "episode_id": "TT-017",
-    "status": "awaiting_push_trigger",
+    "status": "in_progress",
     "source_path": "episodes/tt-017.json",
     "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
     "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -113,6 +113,18 @@
       ]
     },
     "repair": "Equivalent combined focal sample (62) in speech; 35 and 27 retained in labelled visual and research record. No lowered gate.",
-    "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing."
+    "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
+    "source_commit": "f44c193f6025283b9f724d6047171bf4bc520476",
+    "run_id": 49285632399,
+    "job_id": 151639435786,
+    "actual_jobs": [
+      {
+        "job_id": 151639435786,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-14T12:25:32.028Z"
   }
 }

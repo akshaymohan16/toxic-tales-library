@@ -146,44 +146,44 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49253781354,
-      "job_id": 151530180716,
+      "run_id": 49285132778,
+      "job_id": 151637704953,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T12:17:16.595Z"
+      "observed_at": "2026-12-14T12:25:32.028Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49253781474,
-      "source_commit": "f1760cc8faa317af8c9d4ec66a7b4e92282b5586",
+      "run_id": 49284291317,
+      "source_commit": "0707bb8f6dbd8d76ca49739bce9a9cb471f702a0",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 151530181240,
+          "job_id": 151634792747,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151531409687,
+          "job_id": 151635758815,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151531600360,
+          "job_id": 151635983870,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 151531600360,
+      "verification_job": 151635983870,
       "public_files_verified": 83,
-      "verified_at": "2026-12-14T09:27:08.565616+00:00",
-      "observed_at": "2026-12-14T12:17:16.595Z"
+      "verified_at": "2026-12-14T12:19:44.400200+00:00",
+      "observed_at": "2026-12-14T12:25:32.028Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -1528,7 +1528,7 @@
   },
   "pending_build": {
     "episode_id": "TT-017",
-    "status": "awaiting_push_trigger",
+    "status": "in_progress",
     "source_path": "episodes/tt-017.json",
     "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
     "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -1561,11 +1561,23 @@
       ]
     },
     "repair": "Equivalent combined focal sample (62) in speech; 35 and 27 retained in labelled visual and research record. No lowered gate.",
-    "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing."
+    "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
+    "source_commit": "f44c193f6025283b9f724d6047171bf4bc520476",
+    "run_id": 49285632399,
+    "job_id": 151639435786,
+    "actual_jobs": [
+      {
+        "job_id": 151639435786,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-14T12:25:32.028Z"
   },
-  "updated_at": "2026-12-14T12:24:46.089Z",
+  "updated_at": "2026-12-14T12:25:32.028Z",
   "last_provider_reconciled_at": "2026-12-14T12:17:16.595Z",
-  "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing.",
+  "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1940,71 +1952,53 @@
     "missing_destinations": 4
   },
   "forward_buffer_pending_build": {
-    "episode_id": "TT-016",
+    "episode_id": "TT-017",
     "status": "in_progress",
-    "conclusion": null,
-    "source_sha256": "29ae0523e6aa148bfb6751345b9c9be6e9b70f54a9b1e7faf90c77c9b61f1225",
-    "evidence_sha256": "7a4a046e814512ba270b226c7296243807fddb6529184123ced18d49ab4be83b",
-    "prior_failed_review": {
-      "episode_id": "TT-016",
-      "source_commit": "9e0a6602fd991c055802c177c07020f19620e2d3",
-      "run_id": 48059631882,
-      "job_id": 147454029724,
-      "status": "completed_success_export_review_failed",
-      "conclusion": "success",
+    "source_path": "episodes/tt-017.json",
+    "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
+    "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+    "entrypoint": "scripts/build_noise.py",
+    "prior_failed_build": {
+      "run_id": 49285132798,
+      "job_id": 151637704247,
+      "source_commit": "9b8487a9b66ba8715e32f92bd550efd1209ad3d4",
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Segment 6 ASR recognized 'They tested 35 stick -labacs and 27 minnows.'; unchanged 0.86 threshold correctly rejected.",
+      "observed_at": "2026-12-14T12:24:46.089Z",
       "actual_jobs": [
         {
-          "job_id": 147454029724,
+          "job_id": 151637704247,
           "name": "build",
-          "status": "completed",
-          "conclusion": "success"
+          "conclusion": "failure"
         },
         {
-          "job_id": 147457870428,
+          "job_id": 151638686693,
           "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
+          "conclusion": "skipped"
         },
         {
-          "job_id": 147458136566,
+          "job_id": 151638687287,
           "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
+          "conclusion": "skipped"
         }
-      ],
-      "review_artifact_id": 16168151547,
-      "pages_artifact_id": 16168335369,
-      "public_files_verified": 83,
-      "review_decision": "hold",
-      "fingerprint": "5f4aafb246277430449c3ef6b4ed8893bfab01e86817f87694055f60083789c5",
-      "review_index_sha256": "9b86fe34b7b698f62e52ed4b3763e715c9e7e4bbd2fe91cdf5ca0f15a1fd1dac",
-      "video_sha256": "5e9f194981bd855aa7c9cf4aef8306fa6d60ab18ee85dc6f8672fcd91e1523cd",
-      "cover_sha256": "2162a91a7a1a5e66e0f03c986289b7fa946d885cb45ea3af926a0af91d70d182",
-      "package_members_verified": 59,
-      "duration_seconds": 47.791667,
-      "final_asr_similarity": 1,
-      "observed_at": "2026-12-08T15:26:33.780Z",
-      "findings": [
-        "Artifact and exact package hashes verified; exact Pages MP4 decoded in full, H264 1080x1920 24fps AAC. Inspected 11 shot midpoints, 22 early samples, 20 boundary frames, opening 0/1s, final and cover. Fades preserve separate claims. Manifest segment and final ASR similarity 1.0; -16.16 LUFS, -4.92 dBTP, LRA 1.50; Kokoro af_heart. No perceptual listening or continuous playback claimed.",
-        "Full main-text review and evidence/rights checked, DOI 10.1038/s41467-024-44785-3, official retrieval 47762266438; no focal correction located. Near-light flight is not long-range attraction, taxa exceptions and conceptual/non-measured scenes retained. CC BY 4.0 pinned Common Darter photo credited.",
-        "Hold: opening/closing and cover show a small photo floating in a large empty frame, contrary to visual standard. Orbit arrow can overlap direction label. Repeated sky scene has weak explanatory motion. Repair isolated unreleased renderer only: larger intact photo with no empty panel, separate orbit geometry from labels, demonstrate roll correction in second sky scene. No scientific claims, prior release or frozen renderer altered. New exact export requires independent re-review."
-      ],
-      "listening_review_claimed": false,
-      "moving_playback_review_claimed": false
+      ]
     },
-    "observed_at": "2026-12-08T15:27:11.390Z",
-    "next_action": "Resume exact repaired TT-016 run 48093626088, inspect actual jobs and logs, retrieve its exact compact review package and encoded MP4, verify SHA, all scenes, transitions, opening/cover/audio/ASR and evidence/rights. Only after independent pass release and verify public deployment before both Dec 18 reservations.",
-    "source_commit": "1c740f8b46ee1de309c89d7e72b47ad9e96ec724",
-    "run_id": 48093626088,
-    "job_id": 147573680233,
+    "repair": "Equivalent combined focal sample (62) in speech; 35 and 27 retained in labelled visual and research record. No lowered gate.",
+    "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
+    "source_commit": "f44c193f6025283b9f724d6047171bf4bc520476",
+    "run_id": 49285632399,
+    "job_id": 151639435786,
     "actual_jobs": [
       {
-        "job_id": 147573680233,
+        "job_id": 151639435786,
         "name": "build",
         "status": "in_progress",
         "conclusion": null
       }
-    ]
+    ],
+    "observed_at": "2026-12-14T12:25:32.028Z"
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
@@ -2070,14 +2064,14 @@
     "TT-014-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49253781354,
-    "job_id": 151530180716,
+    "run_id": 49285132778,
+    "job_id": 151637704953,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-14T12:17:16.595Z"
+    "observed_at": "2026-12-14T12:25:32.028Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",

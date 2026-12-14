@@ -83,7 +83,7 @@
   ],
   "asset_status": "Both source/rights pages and displayed reference images reviewed; exact original byte hashes pinned in completed run; no final encoded media reviewed.",
   "story_plan": "Hook: same sound, different response. Show labelled species references, conceptual two-track playback, model bird moving above tank, response latency as qualitative comparison (not simulated measured paths). Explain no clear noise effect on response occurrence, contrast latency, end with tank/fitness limitation. Original schematic motion; no simulated noise presented as study recordings.",
-  "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing.",
+  "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
   "reference_pin": {
     "status": "completed_success",
     "run_id": 49253224276,
@@ -160,7 +160,7 @@
     ],
     "visual_limits": "All movement conceptual, no raw trajectories, no measured response seconds, no claimed authentic ship recording. Review narration, scene timing and independent actual export."
   },
-  "status": "narration_repaired_not_release",
+  "status": "repaired_render_in_progress_not_release",
   "source_path": "episodes/tt-017.json",
   "source_evidence": "evidence/tt-017.md",
   "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
@@ -205,10 +205,10 @@
       }
     }
   },
-  "updated_at": "2026-12-14T12:24:46.089Z",
+  "updated_at": "2026-12-14T12:25:32.028Z",
   "pending_build": {
     "episode_id": "TT-017",
-    "status": "awaiting_push_trigger",
+    "status": "in_progress",
     "source_path": "episodes/tt-017.json",
     "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
     "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -241,6 +241,18 @@
       ]
     },
     "repair": "Equivalent combined focal sample (62) in speech; 35 and 27 retained in labelled visual and research record. No lowered gate.",
-    "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing."
+    "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
+    "source_commit": "f44c193f6025283b9f724d6047171bf4bc520476",
+    "run_id": 49285632399,
+    "job_id": 151639435786,
+    "actual_jobs": [
+      {
+        "job_id": 151639435786,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-14T12:25:32.028Z"
   }
 }

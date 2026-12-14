@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-14T12:24:46.089Z",
+  "updated_at": "2026-12-14T12:25:32.028Z",
   "timezone": "Europe/Vienna",
-  "status": "incomplete_tt017_narration_repair",
+  "status": "incomplete_tt017_repaired_build_in_progress",
   "required_success": 4,
   "slots": [
     {
@@ -38,8 +38,8 @@
     "calendar_checked_at": "2026-12-14T12:17:16.595Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "status": "INCOMPLETE: 4 missing destinations; TT-017 source ready for render",
-    "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved."
+    "status": "INCOMPLETE: four missing destinations; repaired build in progress",
+    "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved."
   },
   "owner_action_blocker": null,
   "production_claim": "production:2026-12-22",
@@ -62,46 +62,46 @@
     "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
     "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
   },
-  "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing.",
+  "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49253781354,
-    "job_id": 151530180716,
+    "run_id": 49285132778,
+    "job_id": 151637704953,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-14T12:17:16.595Z"
+    "observed_at": "2026-12-14T12:25:32.028Z"
   },
   "pending_archive_verification": {
-    "run_id": 49253781474,
-    "source_commit": "f1760cc8faa317af8c9d4ec66a7b4e92282b5586",
+    "run_id": 49284291317,
+    "source_commit": "0707bb8f6dbd8d76ca49739bce9a9cb471f702a0",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 151530181240,
+        "job_id": 151634792747,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151531409687,
+        "job_id": 151635758815,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151531600360,
+        "job_id": 151635983870,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 151531600360,
+    "verification_job": 151635983870,
     "public_files_verified": 83,
-    "verified_at": "2026-12-14T09:27:08.565616+00:00",
-    "observed_at": "2026-12-14T12:17:16.595Z"
+    "verified_at": "2026-12-14T12:19:44.400200+00:00",
+    "observed_at": "2026-12-14T12:25:32.028Z"
   },
   "pending_reference_pin": {
     "status": "completed_success",
@@ -126,7 +126,7 @@
   },
   "pending_build": {
     "episode_id": "TT-017",
-    "status": "awaiting_push_trigger",
+    "status": "in_progress",
     "source_path": "episodes/tt-017.json",
     "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
     "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -159,6 +159,18 @@
       ]
     },
     "repair": "Equivalent combined focal sample (62) in speech; 35 and 27 retained in labelled visual and research record. No lowered gate.",
-    "next_action": "Inspect actual repaired TT-017 build jobs and exact encoded package before release. If failure repair actual fault; do not restart successful build. December 25 still missing."
+    "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
+    "source_commit": "f44c193f6025283b9f724d6047171bf4bc520476",
+    "run_id": 49285632399,
+    "job_id": 151639435786,
+    "actual_jobs": [
+      {
+        "job_id": 151639435786,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-14T12:25:32.028Z"
   }
 }
