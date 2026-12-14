@@ -2128,7 +2128,7 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "publisher:2026-12-14T15:18:00Z",
-      "phase": "repair_second_asr_failure",
+      "phase": "second_narration_repair_source_committed",
       "claimed_at": "2026-12-14T15:18:00Z",
       "expires_at": "2026-12-14T17:18:00Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
@@ -2137,7 +2137,7 @@
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
+      "next_action": "Inspect actual push-triggered repair build; do not approve until exact export review.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2189,7 +2189,7 @@
         "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
       },
       "released_at": "2026-12-14T12:24:46.089Z",
-      "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
+      "source_sha256": "e93a5b6baeb6e3dbab6c2b691da078f89bfe1f5bf771afac4e1534655d4a15ba",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
       "pending_build": {
         "episode_id": "TT-017",
@@ -2268,7 +2268,33 @@
         ]
       },
       "recovery_checked_at": "2026-12-14T15:18:00Z",
-      "recovery_note": "Live full November and December calendar read: no December 22 receipts; prior production claim released; actual second render failed segment 8 ASR."
+      "recovery_note": "Live full November and December calendar read: no December 22 receipts; prior production claim released; actual second render failed segment 8 ASR.",
+      "second_failed_build": {
+        "run_id": 49285632399,
+        "job_id": 151639435786,
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 8 ASR recognized 'But stick -la -backs responded sooner during ship noise playback.' The unchanged 0.86 threshold correctly rejected it.",
+        "observed_at": "2026-12-14T15:19:00Z",
+        "actual_jobs": [
+          {
+            "job_id": 151639435786,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151640475517,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151640476927,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
