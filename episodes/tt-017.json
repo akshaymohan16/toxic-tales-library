@@ -70,7 +70,7 @@
     "visual_standard": "nature-visuals-v1",
     "branding_standard": "toxic-tales-branding-v1",
     "script_author": "14 December publisher source and motion editor",
-    "voice_speed": 1.04,
+    "voice_speed": 0.94,
     "cover_asset": "stickleback_reference",
     "cover_focus": [
       0.5,
@@ -143,8 +143,8 @@
       },
       {
         "captions": [
-          "Sticklebacks and minnows can share waters",
-          "and face similar predators."
+          "Three-spined sticklebacks and minnows",
+          "can share waters."
         ],
         "shots": [
           {
@@ -157,7 +157,7 @@
             "asset": "minnow_reference"
           }
         ],
-        "speech": "Sticklebacks and minnows can share waters and face similar predators.",
+        "speech": "Three-spined sticklebacks and minnows can share waters.",
         "pause_after": 0.2
       },
       {
@@ -252,8 +252,8 @@
       },
       {
         "captions": [
-          "For this species, the response",
-          "came sooner with extra ship noise."
+          "The sticklebacks responded sooner",
+          "with extra ship noise."
         ],
         "shots": [
           {
@@ -265,7 +265,7 @@
             "end": 1
           }
         ],
-        "speech": "For this species, the response came sooner with extra ship noise.",
+        "speech": "The sticklebacks responded sooner with extra ship noise.",
         "pause_after": 0.2
       },
       {
@@ -484,9 +484,9 @@
   ],
   "editorial_review": {
     "standard": "story-first-v1",
-    "source_sha256": "e93a5b6baeb6e3dbab6c2b691da078f89bfe1f5bf771afac4e1534655d4a15ba",
-    "reviewed_at": "2026-12-14T15:19:00Z",
-    "reviewer": "14 December publisher narration repair source review",
+    "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
+    "reviewed_at": "2026-12-14T17:12:46Z",
+    "reviewer": "14 December publisher targeted pronunciation source review",
     "decision": "pass",
     "checks": {
       "cold_viewer": {
@@ -496,7 +496,7 @@
       },
       "story": {
         "decision": "pass",
-        "finding": "Within-fish playback comparison establishes the evidence before distinguishing response occurrence and timing; species contrast answers the opening rather than generalising a noise effect. Segment 8 now refers to the visibly labelled stickleback to avoid the repeated neural speech recognition error while preserving the contrast and the ship-noise condition.",
+        "finding": "Within-fish playback comparison establishes the evidence before distinguishing occurrence and timing. Segment 2 uses the common name three-spined sticklebacks in context and segment 8 explicitly names the species again. Slower neural voice speed 0.94 is within the allowed natural range; both segment and final encoded critical-term checks are unchanged. Combined focal sample 62 = 35 + 27, both component counts retained visually.",
         "basis": "Methods counterbalanced protocol, Results GLMM and Cox interaction; segments 3-9. Combined focal sample 62 = 35 + 27, both component counts retained visually."
       },
       "visuals": {
@@ -516,7 +516,7 @@
       },
       "retelling": {
         "decision": "pass",
-        "finding": "With extra ship noise, the visually identified sticklebacks responded sooner; minnows showed no statistically clear timing change.",
+        "finding": "With extra ship noise, sticklebacks responded sooner; minnows showed no statistically clear timing change.",
         "basis": "The laboratory experiment measured reactions to a model gull, not survival."
       }
     }
