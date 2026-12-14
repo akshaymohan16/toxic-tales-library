@@ -2128,16 +2128,16 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "publisher:2026-12-14T20:20:38.698Z",
-      "phase": "alternate_candidate_recovery",
+      "phase": "failed_source_parked_alternate_screened",
       "claimed_at": "2026-12-14T20:20:38.698Z",
-      "expires_at": "2026-12-14T21:20:38.698Z",
+      "expires_at": "2026-12-14T20:21:27.477Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "active",
+      "status": "released_for_dependency_handoff",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2160,12 +2160,12 @@
       "provider_write_occurred": false,
       "doi": "10.1371/journal.pone.0102946",
       "working_candidate": {
-        "pmcid": "PMC4109949",
-        "doi": "10.1371/journal.pone.0102946",
-        "title": "Increased Noise Levels Have Different Impacts on the Anti-Predator Behaviour of Two Sympatric Fish Species",
-        "paper_text_sha256": "cb192780d806ed7ef99e7f392e029e0ad6975495a5d5af15d145c1285d28502b",
-        "paper_xml_sha256": "003702982f6f4e505b98178d6f3ec56d40facc0bca9727b74adacfa69c6ada81",
-        "status": "provisional_editorial_selection_not_release"
+        "pmcid": "PMC11623786",
+        "doi": "10.1371/journal.pone.0313814",
+        "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
+        "status": "provisional_alternate_main_text_examined_not_approved",
+        "paper_text_sha256_reported": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
+        "paper_xml_sha256_reported": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
       },
       "pending_reference_pin": {
         "status": "completed_success",
@@ -2188,12 +2188,12 @@
         ],
         "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
       },
-      "released_at": "2026-12-14T17:17:39.581Z",
+      "released_at": "2026-12-14T20:21:27.477Z",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
       "pending_build": {
         "episode_id": "TT-017",
-        "status": "in_progress",
+        "status": "completed_failure",
         "source_path": "episodes/tt-017.json",
         "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
         "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -2234,12 +2234,24 @@
           {
             "job_id": 151852688793,
             "name": "build",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151853920159,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151853922322,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "skipped"
           }
         ],
-        "observed_at": "2026-12-14T17:17:39.581Z",
-        "conclusion": null,
+        "observed_at": "2026-12-14T20:21:27.477Z",
+        "conclusion": "failure",
         "second_failed_build": {
           "run_id": 49285632399,
           "job_id": 151639435786,
@@ -2277,7 +2289,11 @@
           "observed_at": "2026-12-14T17:12:46Z",
           "duplicate_run_id": 49320606939,
           "duplicate_job_id": 151763988384
-        }
+        },
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
+        "disposition": "parked_unreleased_no_further_render",
+        "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
       },
       "prior_failed_build": {
         "run_id": 49285132798,
@@ -2349,5 +2365,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T20:20:38.698Z"
+  "updated_at": "2026-12-14T20:21:27.477Z"
 }

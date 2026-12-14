@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-14T17:17:39.581Z",
+  "updated_at": "2026-12-14T20:21:27.477Z",
   "timezone": "Europe/Vienna",
-  "status": "incomplete_tt017_repaired_build_in_progress",
+  "status": "incomplete_alternate_candidate_review",
   "required_success": 4,
   "slots": [
     {
@@ -34,15 +34,15 @@
     "complete": false,
     "remaining_missing_destinations": 4,
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
-    "checked_at": "2026-12-14T17:17:39.581Z",
-    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
+    "checked_at": "2026-12-14T20:21:27.477Z",
+    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "status": "INCOMPLETE: 0/4 reservations; TT-017 repaired build in progress",
-    "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+    "status": "INCOMPLETE: 0/4; fish-noise candidate parked; alternate snail candidate provisional",
+    "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
     "pending_build": {
       "episode_id": "TT-017",
-      "status": "in_progress",
+      "status": "completed_failure",
       "source_path": "episodes/tt-017.json",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -83,12 +83,24 @@
         {
           "job_id": 151852688793,
           "name": "build",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 151853920159,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 151853922322,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
         }
       ],
-      "observed_at": "2026-12-14T17:17:39.581Z",
-      "conclusion": null,
+      "observed_at": "2026-12-14T20:21:27.477Z",
+      "conclusion": "failure",
       "second_failed_build": {
         "run_id": 49285632399,
         "job_id": 151639435786,
@@ -126,11 +138,259 @@
         "observed_at": "2026-12-14T17:12:46Z",
         "duplicate_run_id": 49320606939,
         "duplicate_job_id": 151763988384
-      }
+      },
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
+      "disposition": "parked_unreleased_no_further_render",
+      "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
+    },
+    "working_candidate": {
+      "pmcid": "PMC11623786",
+      "doi": "10.1371/journal.pone.0313814",
+      "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
+      "status": "provisional_alternate_main_text_examined_not_approved",
+      "paper_text_sha256_reported": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
+      "paper_xml_sha256_reported": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
     }
   },
   "owner_action_blocker": null,
-  "production_claim": "production:2026-12-22",
+  "production_claim": {
+    "owner_run_id": "publisher:2026-12-14T20:20:38.698Z",
+    "phase": "failed_source_parked_alternate_screened",
+    "claimed_at": "2026-12-14T20:20:38.698Z",
+    "expires_at": "2026-12-14T20:21:27.477Z",
+    "publication_date": "2026-12-22T10:00:00+01:00",
+    "status": "released_for_dependency_handoff",
+    "episode_id": "TT-017",
+    "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
+    "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
+    "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
+    "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
+    "pending_paper_retrieval": {
+      "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "completed_success",
+      "requested_at": "2026-12-14T06:23:32.256Z",
+      "next_action": "Verified exact request SHA and focal PMC4109949 text/XML SHA. Full focal main text read; raw-data supplement not needed for the bounded reported model results; remaining candidates not approved.",
+      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+      "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
+      "run_id": 49226685052,
+      "test_job_id": 151440667413,
+      "test_conclusion": "success",
+      "retrieve_job_id": 151440752184,
+      "retrieve_status": "completed",
+      "observed_at": "2026-12-14T09:20:22.446Z",
+      "conclusion": "success",
+      "retrieve_conclusion": "success",
+      "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
+      "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
+    },
+    "provider_write_occurred": false,
+    "doi": "10.1371/journal.pone.0102946",
+    "working_candidate": {
+      "pmcid": "PMC11623786",
+      "doi": "10.1371/journal.pone.0313814",
+      "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
+      "status": "provisional_alternate_main_text_examined_not_approved",
+      "paper_text_sha256_reported": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
+      "paper_xml_sha256_reported": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
+    },
+    "pending_reference_pin": {
+      "status": "completed_success",
+      "run_id": 49253224276,
+      "job_id": 151528279880,
+      "source_commit": "85e837f72eef57ac4586c496d4225f72d1fc0c65",
+      "request_sha256": "47b404b7d4dc31d771463e0d2333005c49df2aa5a78046be1d6371a6e57c4767",
+      "observed_at": "2026-12-14T09:24:06.680Z",
+      "assets": [
+        {
+          "species": "Gasterosteus aculeatus",
+          "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
+          "bytes": 5160003
+        },
+        {
+          "species": "Phoxinus phoxinus",
+          "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
+          "bytes": 1459575
+        }
+      ],
+      "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
+    },
+    "released_at": "2026-12-14T20:21:27.477Z",
+    "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
+    "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+    "pending_build": {
+      "episode_id": "TT-017",
+      "status": "completed_failure",
+      "source_path": "episodes/tt-017.json",
+      "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
+      "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+      "entrypoint": "scripts/build_noise.py",
+      "prior_failed_build": {
+        "run_id": 49285132798,
+        "job_id": 151637704247,
+        "source_commit": "9b8487a9b66ba8715e32f92bd550efd1209ad3d4",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 6 ASR recognized 'They tested 35 stick -labacs and 27 minnows.'; unchanged 0.86 threshold correctly rejected.",
+        "observed_at": "2026-12-14T12:24:46.089Z",
+        "actual_jobs": [
+          {
+            "job_id": 151637704247,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151638686693,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151638687287,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      },
+      "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 151853920159,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 151853922322,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-14T20:21:27.477Z",
+      "conclusion": "failure",
+      "second_failed_build": {
+        "run_id": 49285632399,
+        "job_id": 151639435786,
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 8 ASR recognized 'But stick -la -backs responded sooner during ship noise playback.' The unchanged 0.86 threshold correctly rejected it.",
+        "observed_at": "2026-12-14T15:19:00Z",
+        "actual_jobs": [
+          {
+            "job_id": 151639435786,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151640475517,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151640476927,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      },
+      "third_failed_build": {
+        "run_id": 49320300818,
+        "job_id": 151761393633,
+        "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
+        "observed_at": "2026-12-14T17:12:46Z",
+        "duplicate_run_id": 49320606939,
+        "duplicate_job_id": 151763988384
+      },
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
+      "disposition": "parked_unreleased_no_further_render",
+      "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
+    },
+    "prior_failed_build": {
+      "run_id": 49285132798,
+      "job_id": 151637704247,
+      "source_commit": "9b8487a9b66ba8715e32f92bd550efd1209ad3d4",
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Segment 6 ASR recognized 'They tested 35 stick -labacs and 27 minnows.'; unchanged 0.86 threshold correctly rejected.",
+      "observed_at": "2026-12-14T12:24:46.089Z",
+      "actual_jobs": [
+        {
+          "job_id": 151637704247,
+          "name": "build",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 151638686693,
+          "name": "deploy",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 151638687287,
+          "name": "verify-public-media",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    "recovery_checked_at": "2026-12-14T17:12:46Z",
+    "recovery_note": "Live full November and December calendar matched ledger UUIDs and statuses; no December 22 receipts; previous claim released. Fourth narration render failed. Acquire alternate candidate recovery; no provider write.",
+    "second_failed_build": {
+      "run_id": 49285632399,
+      "job_id": 151639435786,
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Segment 8 ASR recognized 'But stick -la -backs responded sooner during ship noise playback.' The unchanged 0.86 threshold correctly rejected it.",
+      "observed_at": "2026-12-14T15:19:00Z",
+      "actual_jobs": [
+        {
+          "job_id": 151639435786,
+          "name": "build",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 151640475517,
+          "name": "deploy",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 151640476927,
+          "name": "verify-public-media",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    "third_failed_build": {
+      "run_id": 49320300818,
+      "job_id": 151761393633,
+      "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+      "status": "completed_failure",
+      "conclusion": "failure",
+      "failure_step": "Build reviewed stories and media",
+      "failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
+      "observed_at": "2026-12-14T17:12:46Z",
+      "duplicate_run_id": 49320606939,
+      "duplicate_job_id": 151763988384
+    }
+  },
   "pending_paper_retrieval": {
     "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
     "request_path": "automation/paper-retrieval-request.json",
@@ -150,7 +410,7 @@
     "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
     "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
   },
-  "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+  "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
   "latest_post_reconciliation_verification": {
     "run_id": 49320606790,
     "job_id": 151762506602,
@@ -214,7 +474,7 @@
   },
   "pending_build": {
     "episode_id": "TT-017",
-    "status": "in_progress",
+    "status": "completed_failure",
     "source_path": "episodes/tt-017.json",
     "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
     "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -255,12 +515,24 @@
       {
         "job_id": 151852688793,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "job_id": 151853920159,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "job_id": 151853922322,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "skipped"
       }
     ],
-    "observed_at": "2026-12-14T17:17:39.581Z",
-    "conclusion": null,
+    "observed_at": "2026-12-14T20:21:27.477Z",
+    "conclusion": "failure",
     "second_failed_build": {
       "run_id": 49285632399,
       "job_id": 151639435786,
@@ -298,6 +570,10 @@
       "observed_at": "2026-12-14T17:12:46Z",
       "duplicate_run_id": 49320606939,
       "duplicate_job_id": 151763988384
-    }
+    },
+    "failure_step": "Build reviewed stories and media",
+    "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
+    "disposition": "parked_unreleased_no_further_render",
+    "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
   }
 }

@@ -3107,9 +3107,9 @@
     "TT-014-REEL",
     "TT-014-YOUTUBE-SHORT"
   ],
-  "last_provider_reconciled_at": "2026-12-14T17:17:39.581Z",
+  "last_provider_reconciled_at": "2026-12-14T20:21:27.477Z",
   "last_provider_reconciliation": {
-    "checked_at": "2026-12-14T17:17:39.581Z",
+    "checked_at": "2026-12-14T20:21:27.477Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -3130,10 +3130,10 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 151762506602,
-      "independent_public_verification_basis": "Actual completed watchdog 49320606790 log reports independent public Short verification; Metricool ERROR unchanged.",
+      "independent_public_verification_job": 151853450307,
+      "independent_public_verification_basis": "Completed watchdog log: Public YouTube Short verified; Metricool thumbnail-only warning.",
       "retry_allowed": false,
-      "independent_verification_run": 49285774773,
+      "independent_verification_run": 49345887308,
       "independent_verification_job": 151639917367,
       "independent_verification_at": "2026-12-14T09:24:23.6075505Z",
       "independent_public_verification_run": 49320606790,
@@ -3181,7 +3181,7 @@
     "weekly_receipts": 4,
     "missing_destinations": 0,
     "provider_writes": 0,
-    "new_releases": 0,
+    "new_releases": [],
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
@@ -3197,44 +3197,15 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49320606790,
-      "job_id": 151762506602,
+      "run_id": 49345887308,
+      "job_id": 151853450307,
       "conclusion": "success",
-      "tests_passed": 121,
-      "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T17:17:39.581Z"
+      "automation_tests": 121
     },
     "latest_archive_workflow": {
-      "run_id": 49253781474,
-      "source_commit": "f1760cc8faa317af8c9d4ec66a7b4e92282b5586",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 151530181240,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151531409687,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151531600360,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 151531600360,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-14T09:27:08.565616+00:00",
-      "observed_at": "2026-12-14T12:17:16.595Z"
+      "run_id": 49345887263,
+      "conclusion": "failure",
+      "note": "Actual run conclusion; exact failed job not yet separately inspected."
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -4463,7 +4434,7 @@
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": "pass",
-    "calendar_checked_at": "2026-12-14T15:21:27.466Z",
+    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -4570,22 +4541,114 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
+    "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
     "tt017_failed_build": {
-      "run_id": 49320300818,
-      "job_id": 151761393633,
-      "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+      "episode_id": "TT-017",
       "status": "completed_failure",
+      "source_path": "episodes/tt-017.json",
+      "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
+      "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+      "entrypoint": "scripts/build_noise.py",
+      "prior_failed_build": {
+        "run_id": 49285132798,
+        "job_id": 151637704247,
+        "source_commit": "9b8487a9b66ba8715e32f92bd550efd1209ad3d4",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 6 ASR recognized 'They tested 35 stick -labacs and 27 minnows.'; unchanged 0.86 threshold correctly rejected.",
+        "observed_at": "2026-12-14T12:24:46.089Z",
+        "actual_jobs": [
+          {
+            "job_id": 151637704247,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151638686693,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151638687287,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      },
+      "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 151853920159,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 151853922322,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-14T20:21:27.477Z",
       "conclusion": "failure",
+      "second_failed_build": {
+        "run_id": 49285632399,
+        "job_id": 151639435786,
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 8 ASR recognized 'But stick -la -backs responded sooner during ship noise playback.' The unchanged 0.86 threshold correctly rejected it.",
+        "observed_at": "2026-12-14T15:19:00Z",
+        "actual_jobs": [
+          {
+            "job_id": 151639435786,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151640475517,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151640476927,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      },
+      "third_failed_build": {
+        "run_id": 49320300818,
+        "job_id": 151761393633,
+        "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
+        "observed_at": "2026-12-14T17:12:46Z",
+        "duplicate_run_id": 49320606939,
+        "duplicate_job_id": 151763988384
+      },
       "failure_step": "Build reviewed stories and media",
-      "failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
-      "observed_at": "2026-12-14T17:12:46Z",
-      "duplicate_run_id": 49320606939,
-      "duplicate_job_id": 151763988384
+      "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
+      "disposition": "parked_unreleased_no_further_render",
+      "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
     }
   },
   "last_live_reconciliation": {
-    "checked_at": "2026-12-14T17:17:39.581Z",
+    "checked_at": "2026-12-14T20:21:27.477Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -4606,10 +4669,10 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 151762506602,
-      "independent_public_verification_basis": "Actual completed watchdog 49320606790 log reports independent public Short verification; Metricool ERROR unchanged.",
+      "independent_public_verification_job": 151853450307,
+      "independent_public_verification_basis": "Completed watchdog log: Public YouTube Short verified; Metricool thumbnail-only warning.",
       "retry_allowed": false,
-      "independent_verification_run": 49285774773,
+      "independent_verification_run": 49345887308,
       "independent_verification_job": 151639917367,
       "independent_verification_at": "2026-12-14T09:24:23.6075505Z",
       "independent_public_verification_run": 49320606790,
@@ -4657,7 +4720,7 @@
     "weekly_receipts": 4,
     "missing_destinations": 0,
     "provider_writes": 0,
-    "new_releases": 0,
+    "new_releases": [],
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
@@ -4673,44 +4736,15 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49320606790,
-      "job_id": 151762506602,
+      "run_id": 49345887308,
+      "job_id": 151853450307,
       "conclusion": "success",
-      "tests_passed": 121,
-      "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T17:17:39.581Z"
+      "automation_tests": 121
     },
     "latest_archive_workflow": {
-      "run_id": 49253781474,
-      "source_commit": "f1760cc8faa317af8c9d4ec66a7b4e92282b5586",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 151530181240,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151531409687,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151531600360,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 151531600360,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-14T09:27:08.565616+00:00",
-      "observed_at": "2026-12-14T12:17:16.595Z"
+      "run_id": 49345887263,
+      "conclusion": "failure",
+      "note": "Actual run conclusion; exact failed job not yet separately inspected."
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -5939,7 +5973,7 @@
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": "pass",
-    "calendar_checked_at": "2026-12-14T15:21:27.466Z",
+    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -6046,18 +6080,110 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
+    "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
     "tt017_failed_build": {
-      "run_id": 49320300818,
-      "job_id": 151761393633,
-      "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+      "episode_id": "TT-017",
       "status": "completed_failure",
+      "source_path": "episodes/tt-017.json",
+      "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
+      "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
+      "entrypoint": "scripts/build_noise.py",
+      "prior_failed_build": {
+        "run_id": 49285132798,
+        "job_id": 151637704247,
+        "source_commit": "9b8487a9b66ba8715e32f92bd550efd1209ad3d4",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 6 ASR recognized 'They tested 35 stick -labacs and 27 minnows.'; unchanged 0.86 threshold correctly rejected.",
+        "observed_at": "2026-12-14T12:24:46.089Z",
+        "actual_jobs": [
+          {
+            "job_id": 151637704247,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151638686693,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151638687287,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      },
+      "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 151853920159,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 151853922322,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-14T20:21:27.477Z",
       "conclusion": "failure",
+      "second_failed_build": {
+        "run_id": 49285632399,
+        "job_id": 151639435786,
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Segment 8 ASR recognized 'But stick -la -backs responded sooner during ship noise playback.' The unchanged 0.86 threshold correctly rejected it.",
+        "observed_at": "2026-12-14T15:19:00Z",
+        "actual_jobs": [
+          {
+            "job_id": 151639435786,
+            "name": "build",
+            "conclusion": "failure"
+          },
+          {
+            "job_id": 151640475517,
+            "name": "deploy",
+            "conclusion": "skipped"
+          },
+          {
+            "job_id": 151640476927,
+            "name": "verify-public-media",
+            "conclusion": "skipped"
+          }
+        ]
+      },
+      "third_failed_build": {
+        "run_id": 49320300818,
+        "job_id": 151761393633,
+        "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+        "status": "completed_failure",
+        "conclusion": "failure",
+        "failure_step": "Build reviewed stories and media",
+        "failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
+        "observed_at": "2026-12-14T17:12:46Z",
+        "duplicate_run_id": 49320606939,
+        "duplicate_job_id": 151763988384
+      },
       "failure_step": "Build reviewed stories and media",
-      "failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
-      "observed_at": "2026-12-14T17:12:46Z",
-      "duplicate_run_id": 49320606939,
-      "duplicate_job_id": 151763988384
+      "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
+      "disposition": "parked_unreleased_no_further_render",
+      "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
     }
   }
 }
