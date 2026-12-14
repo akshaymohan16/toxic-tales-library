@@ -121,7 +121,7 @@ class Visuals(PreviousVisuals):
             if lit:
                 for x in (480,540,600):
                     d.line((540,640,x,730),fill=GOLD,width=3)
-            self._label(im,'LIGHT' if lit else 'DARK',540,675,32,GOLD if lit else ICE)
+            self._label(im,'LIGHT' if lit else 'DARK',720,604,36,GOLD if lit else ICE)
             self._arena(d,(300,760,780,1240),lit)
             self._snail(d,540,985,1.05,t)
             d.rounded_rectangle((820,885,930,955),radius=12,fill=DARK,outline=ICE,width=3)
@@ -170,7 +170,7 @@ class Visuals(PreviousVisuals):
             if kind=='sn_direction':
                 self._arrow(d,620,970,745,970,ICE,5)
                 self._arrow(d,410,970,280,970,ICE,5)
-                self._label(im,'7 CM EXIT RADIUS',510,700,34,ICE)
+                self._label(im,'7 CM EXIT RADIUS',510,610,38,ICE)
             else:
                 self._label(im,'NO CLEAR BIAS',510,800,45,GOLD)
                 self._label(im,'TOWARD OR AWAY',510,1160,37,ICE)
