@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-14T20:29:51.442Z",
+  "updated_at": "2026-12-14T20:33:12.648Z",
   "timezone": "Europe/Vienna",
-  "status": "incomplete_tt018_render_in_progress",
+  "status": "incomplete_tt018_visual_repair_rendering",
   "required_success": 4,
   "slots": [
     {
@@ -38,37 +38,69 @@
     "calendar_checked_at": "2026-12-14T20:21:27.477Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "status": "INCOMPLETE: 0/4; TT-018 source-specific render in progress; December 22 earliest missing pair",
-    "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet.",
+    "status": "INCOMPLETE: 0/4; TT-018 first export rejected; visual repair rendering",
+    "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
     "pending_build": {
       "episode_id": "TT-018",
       "status": "in_progress",
       "source_path": "episodes/tt-018.json",
       "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
       "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
-      "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
       "entrypoint": "scripts/build_snail.py",
-      "run_id": 49385018612,
-      "job_id": 151993607850,
+      "run_id": 49385979724,
+      "job_id": 151997015452,
       "conclusion": null,
       "actual_jobs": [
         {
-          "job_id": 151993607850,
+          "job_id": 151997015452,
           "name": "build",
           "status": "in_progress",
           "conclusion": null,
-          "active_step": "Build reviewed stories and media"
+          "active_step": "Run actions/cache@v4"
         }
       ],
-      "observed_at": "2026-12-14T20:29:51.442Z",
-      "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet."
+      "observed_at": "2026-12-14T20:33:12.648Z",
+      "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes.",
+      "prior_failed_review": {
+        "status": "failed_independent_visual_gate",
+        "episode_id": "TT-018",
+        "run_id": 49385018612,
+        "job_id": 151993607850,
+        "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+        "artifact_id": 16806945549,
+        "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
+        "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
+        "package_hashes_verified": 59,
+        "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
+        "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
+        "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
+        "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
+        "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
+        "findings": [
+          "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
+          "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
+        ],
+        "reported_audio": {
+          "duration": 46.7,
+          "final_script_similarity": 0.9826989619377162,
+          "min_segment_similarity": 0.9333,
+          "loudness_lufs": -16.01,
+          "final_peak_db": -4.7
+        },
+        "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
+        "release": false,
+        "observed_at": "2026-12-14T20:33:12.648Z",
+        "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
+      }
     },
     "working_candidate": {
       "pmcid": "PMC11623786",
       "doi": "10.1371/journal.pone.0313814",
       "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
       "episode_id": "TT-018",
-      "status": "source_and_rights_reviewed_rendering_no_release",
+      "status": "first_export_rejected_visual_repair_rendering",
       "paper_text_sha256": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
       "paper_xml_sha256": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
     },
@@ -215,12 +247,43 @@
       "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
       "disposition": "parked_unreleased_no_further_render",
       "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
+    },
+    "tt018_prior_export_review": {
+      "status": "failed_independent_visual_gate",
+      "episode_id": "TT-018",
+      "run_id": 49385018612,
+      "job_id": 151993607850,
+      "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+      "artifact_id": 16806945549,
+      "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
+      "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
+      "package_hashes_verified": 59,
+      "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
+      "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
+      "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
+      "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
+      "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
+      "findings": [
+        "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
+        "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
+      ],
+      "reported_audio": {
+        "duration": 46.7,
+        "final_script_similarity": 0.9826989619377162,
+        "min_segment_similarity": 0.9333,
+        "loudness_lufs": -16.01,
+        "final_peak_db": -4.7
+      },
+      "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
+      "release": false,
+      "observed_at": "2026-12-14T20:33:12.648Z",
+      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
     }
   },
   "owner_action_blocker": null,
   "production_claim": {
     "key": "production:2026-12-22",
-    "owner_run_id": "publisher:2026-12-14T20:22:35.585Z",
+    "owner_run_id": "publisher:2026-12-14T20:31:41.694Z",
     "status": "released",
     "episode_id": "TT-018",
     "pending_build": {
@@ -229,22 +292,54 @@
       "source_path": "episodes/tt-018.json",
       "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
       "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
-      "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
       "entrypoint": "scripts/build_snail.py",
-      "run_id": 49385018612,
-      "job_id": 151993607850,
+      "run_id": 49385979724,
+      "job_id": 151997015452,
       "conclusion": null,
       "actual_jobs": [
         {
-          "job_id": 151993607850,
+          "job_id": 151997015452,
           "name": "build",
           "status": "in_progress",
           "conclusion": null,
-          "active_step": "Build reviewed stories and media"
+          "active_step": "Run actions/cache@v4"
         }
       ],
-      "observed_at": "2026-12-14T20:29:51.442Z",
-      "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet."
+      "observed_at": "2026-12-14T20:33:12.648Z",
+      "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes.",
+      "prior_failed_review": {
+        "status": "failed_independent_visual_gate",
+        "episode_id": "TT-018",
+        "run_id": 49385018612,
+        "job_id": 151993607850,
+        "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+        "artifact_id": 16806945549,
+        "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
+        "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
+        "package_hashes_verified": 59,
+        "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
+        "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
+        "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
+        "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
+        "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
+        "findings": [
+          "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
+          "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
+        ],
+        "reported_audio": {
+          "duration": 46.7,
+          "final_script_similarity": 0.9826989619377162,
+          "min_segment_similarity": 0.9333,
+          "loudness_lufs": -16.01,
+          "final_peak_db": -4.7
+        },
+        "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
+        "release": false,
+        "observed_at": "2026-12-14T20:33:12.648Z",
+        "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
+      }
     }
   },
   "pending_paper_retrieval": {
@@ -266,41 +361,42 @@
     "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
     "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
   },
-  "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet.",
+  "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49385018445,
+    "run_id": 49385524813,
     "conclusion": "success",
     "tests": 121
   },
   "pending_archive_verification": {
-    "run_id": 49383820763,
-    "source_commit": "7ed916b367384ac1893179c774910c6c0e51ed04",
+    "run_id": 49385018612,
+    "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 151989356767,
+        "job_id": 151993607850,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151990775839,
+        "job_id": 151995668199,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151991079697,
+        "job_id": 151995978830,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 151991079697,
-    "public_files_verified": 83,
-    "verified_at": "2026-12-14T20:24:33.889430+00:00",
-    "observed_at": "2026-12-14T20:29:51.442Z"
+    "verification_job": 151995978830,
+    "public_files_verified": 87,
+    "verified_at": "2026-12-14T20:31:28.527480+00:00",
+    "observed_at": "2026-12-14T20:33:12.648Z",
+    "note": "Public bytes verified, but TT-018 candidate independently rejected; no release or scheduling."
   },
   "pending_reference_pin": {
     "status": "completed_success",
@@ -328,22 +424,54 @@
     "source_path": "episodes/tt-018.json",
     "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
     "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
-    "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
     "entrypoint": "scripts/build_snail.py",
-    "run_id": 49385018612,
-    "job_id": 151993607850,
+    "run_id": 49385979724,
+    "job_id": 151997015452,
     "conclusion": null,
     "actual_jobs": [
       {
-        "job_id": 151993607850,
+        "job_id": 151997015452,
         "name": "build",
         "status": "in_progress",
         "conclusion": null,
-        "active_step": "Build reviewed stories and media"
+        "active_step": "Run actions/cache@v4"
       }
     ],
-    "observed_at": "2026-12-14T20:29:51.442Z",
-    "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet."
+    "observed_at": "2026-12-14T20:33:12.648Z",
+    "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+    "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes.",
+    "prior_failed_review": {
+      "status": "failed_independent_visual_gate",
+      "episode_id": "TT-018",
+      "run_id": 49385018612,
+      "job_id": 151993607850,
+      "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+      "artifact_id": 16806945549,
+      "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
+      "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
+      "package_hashes_verified": 59,
+      "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
+      "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
+      "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
+      "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
+      "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
+      "findings": [
+        "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
+        "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
+      ],
+      "reported_audio": {
+        "duration": 46.7,
+        "final_script_similarity": 0.9826989619377162,
+        "min_segment_similarity": 0.9333,
+        "loudness_lufs": -16.01,
+        "final_peak_db": -4.7
+      },
+      "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
+      "release": false,
+      "observed_at": "2026-12-14T20:33:12.648Z",
+      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
+    }
   },
   "tt017_failed_build": {
     "episode_id": "TT-017",
@@ -448,5 +576,36 @@
     "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
     "disposition": "parked_unreleased_no_further_render",
     "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
+  },
+  "tt018_prior_export_review": {
+    "status": "failed_independent_visual_gate",
+    "episode_id": "TT-018",
+    "run_id": 49385018612,
+    "job_id": 151993607850,
+    "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+    "artifact_id": 16806945549,
+    "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
+    "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
+    "package_hashes_verified": 59,
+    "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
+    "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
+    "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
+    "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
+    "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
+    "findings": [
+      "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
+      "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
+    ],
+    "reported_audio": {
+      "duration": 46.7,
+      "final_script_similarity": 0.9826989619377162,
+      "min_segment_similarity": 0.9333,
+      "loudness_lufs": -16.01,
+      "final_peak_db": -4.7
+    },
+    "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
+    "release": false,
+    "observed_at": "2026-12-14T20:33:12.648Z",
+    "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
   }
 }
