@@ -2127,14 +2127,14 @@
       "provider_byte_verification_run": 48243450711
     },
     "production:2026-12-22": {
-      "owner_run_id": "publisher:2026-12-14T20:20:38.698Z",
-      "phase": "failed_source_parked_alternate_screened",
-      "claimed_at": "2026-12-14T20:20:38.698Z",
-      "expires_at": "2026-12-14T20:21:27.477Z",
+      "owner_run_id": "publisher:2026-12-14T20:22:35.585Z",
+      "phase": "alternate_reference_and_cache_pin",
+      "claimed_at": "2026-12-14T20:22:35.585Z",
+      "expires_at": "2026-12-14T21:22:35.585Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "released_for_dependency_handoff",
-      "episode_id": "TT-017",
-      "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
+      "status": "active",
+      "episode_id": "TT-018",
+      "reason": "Same run fresh live reconciliation confirmed no receipts for December 22; parked TT-017 has no provider write. Alternate study identified and reference photograph inspected.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
       "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
@@ -2158,7 +2158,7 @@
         "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
       },
       "provider_write_occurred": false,
-      "doi": "10.1371/journal.pone.0102946",
+      "doi": "10.1371/journal.pone.0313814",
       "working_candidate": {
         "pmcid": "PMC11623786",
         "doi": "10.1371/journal.pone.0313814",
@@ -2365,5 +2365,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T20:21:27.477Z"
+  "updated_at": "2026-12-14T20:22:35.585Z"
 }
