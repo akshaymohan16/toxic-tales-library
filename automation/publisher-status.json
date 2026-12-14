@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-14",
-  "updated_at": "2026-12-14T17:12:46Z",
+  "updated_at": "2026-12-14T17:17:39.581Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Current week 4 verified reservations; next week 0/4, TT-017 third failure repaired; no provider writes.",
+  "decision": "Current week 4 verified reservations; next week 0/4, TT-017 repaired build in progress; no provider writes.",
   "quota": {
     "month": "2026-12",
     "observed_used": 8,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-14T17:12:46Z",
-    "observed_at": "2026-12-14T17:12:46Z",
+    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
+    "observed_at": "2026-12-14T17:17:39.581Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -132,7 +132,7 @@
   ],
   "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
   "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+  "automatic_next_step": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
   "notification_delivery": "TT-014 paired publication alert already prepared; no new publication identity; push/email delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 21,
@@ -151,7 +151,7 @@
     "provider_byte_verification_run": 46594636056,
     "latest_watchdog_run": 49320606790,
     "latest_watchdog_conclusion": "success",
-    "latest_build_run": 49320300818,
+    "latest_build_run": 49345674598,
     "latest_build_verified_steps": [
       "Set up job",
       "Run actions/checkout@v6",
@@ -159,10 +159,10 @@
     ],
     "latest_paper_retrieval_run": 49226685052,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-14T17:12:46Z",
-    "latest_build_conclusion": "failure",
-    "latest_build_failure_step": "Build reviewed stories and media",
-    "latest_build_failure_cause": "Critical scientific term absent from final transcript: sticklebacks. Both actual runs 49320300818 and 49320606939 failed identically; no review package or deployment generated.",
+    "fresh_live_metricool_reconciliation_at": "2026-12-14T17:17:39.581Z",
+    "latest_build_conclusion": null,
+    "latest_build_failure_step": null,
+    "latest_build_failure_cause": null,
     "claim_ownership_verified": true,
     "latest_verified_build_run": 48093626088,
     "latest_verified_build_conclusion": "success",
@@ -200,7 +200,7 @@
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "pass",
-    "checked_at": "2026-12-14T17:12:46Z",
+    "checked_at": "2026-12-14T17:17:39.581Z",
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual completed watchdog log: public Short independently verified, thumbnail ERROR retained.",
     "readiness_rechecked_this_commit": false,
@@ -412,9 +412,9 @@
     },
     "pending_post_update_watchdog": {
       "status": "pending_push_trigger",
-      "next_action": "Inspect actual watchdog for source repair commit."
+      "next_action": "Inspect actual watchdog for handoff commit."
     },
-    "latest_build_status": "completed_failure",
+    "latest_build_status": "in_progress",
     "latest_archive_verification_job": 151162512608,
     "latest_archive_public_files_verified": 83,
     "tt015_release_deployment": {
@@ -679,7 +679,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-14T17:12:46Z",
+    "checked_at": "2026-12-14T17:17:39.581Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -700,15 +700,15 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 151639917367,
-      "independent_public_verification_basis": "Completed watchdog log verified public Short title/channel; Metricool ERROR retained.",
+      "independent_public_verification_job": 151762506602,
+      "independent_public_verification_basis": "Actual completed watchdog 49320606790 log reports independent public Short verification; Metricool ERROR unchanged.",
       "retry_allowed": false,
       "independent_verification_run": 49285774773,
       "independent_verification_job": 151639917367,
-      "independent_verification_at": "2026-12-14T03:50:03.2627729Z",
-      "independent_public_verification_run": 49285774773,
+      "independent_verification_at": "2026-12-14T09:24:23.6075505Z",
+      "independent_public_verification_run": 49320606790,
       "current_public_check_note": "Actual completed watchdog log independently verified public Short title/channel; Metricool ERROR retained.",
-      "independent_public_verification_at": "2026-12-14T03:50:03.2627729Z"
+      "independent_public_verification_at": "2026-12-14T15:21:49.8514805Z"
     },
     "weekly_slots": [
       {
@@ -767,47 +767,44 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49285774773,
-      "job_id": 151639917367,
+      "run_id": 49320606790,
+      "job_id": 151762506602,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T15:21:27.466Z"
+      "observed_at": "2026-12-14T17:17:39.581Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49226685194,
-      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-      "build_job_id": 151440667363,
+      "run_id": 49253781474,
+      "source_commit": "f1760cc8faa317af8c9d4ec66a7b4e92282b5586",
       "status": "completed_success",
       "conclusion": "success",
-      "observed_at": "2026-12-14T09:20:22.446Z",
-      "recovers_failed_run_id": 49158288691,
-      "next_action": "Pages recovery completed; 83 public files verified.",
       "actual_jobs": [
         {
-          "job_id": 151440667363,
+          "job_id": 151530181240,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151441340907,
+          "job_id": 151531409687,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151441482617,
+          "job_id": 151531600360,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 151441482617,
+      "verification_job": 151531600360,
       "public_files_verified": 83,
-      "verified_at": "2026-12-14T06:26:20.856196+00:00"
+      "verified_at": "2026-12-14T09:27:08.565616+00:00",
+      "observed_at": "2026-12-14T12:17:16.595Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -842,7 +839,7 @@
     },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 28,
-    "source": "Complete November and December calendar: 28 matching IDs and UUIDs, 22 exact snapshots and six legacy partial receipts matching status/media; both accounts confirmed.",
+    "source": "Fresh complete November and December Metricool calendar: 28 matching IDs and UUIDs, 22 exact full snapshots and six legacy partial receipts matching status/media; both authorized accounts confirmed.",
     "provider_ids": [
       "419869962",
       "420045577",
@@ -1569,14 +1566,9 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 49226685194,
-      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-      "build_job_id": 151440667363,
-      "status": "in_progress",
-      "conclusion": null,
-      "observed_at": "2026-12-14T06:25:21.826Z",
-      "recovers_failed_run_id": 49158288691,
-      "next_action": "Inspect actual build/deploy/public verification jobs; no approved bytes changed."
+      "status": "recovery_push_pending",
+      "failed_run_id": 49158288691,
+      "next_action": "Inspect newly triggered deployment"
     },
     "tt012_publication_verification": {
       "run_id": 47304572923,
@@ -2148,7 +2140,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+    "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
     "tt017_failed_build": {
       "run_id": 49320300818,
       "job_id": 151761393633,
@@ -2195,7 +2187,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 0,
     "complete": false,
-    "calendar_checked_at": "2026-12-14T17:12:46Z",
+    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -2206,7 +2198,7 @@
       "cap": 20,
       "projected_month_destinations": 18
     },
-    "status": "INCOMPLETE: 0/4 reservations; TT-017 exact critical-term failure repaired; build pending",
+    "status": "INCOMPLETE: 0/4 reservations; TT-017 repaired build in progress",
     "earliest_slot": null,
     "candidate": "TT-012 octopus chemical-trail navigation",
     "prior_failed_review": {
@@ -2221,7 +2213,7 @@
     },
     "pending_build": {
       "episode_id": "TT-017",
-      "status": "awaiting_push_trigger",
+      "status": "in_progress",
       "source_path": "episodes/tt-017.json",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -2254,12 +2246,19 @@
         ]
       },
       "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
-      "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
-      "source_commit": null,
-      "run_id": null,
-      "job_id": null,
-      "actual_jobs": [],
-      "observed_at": "2026-12-14T17:12:46Z",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-14T17:17:39.581Z",
       "conclusion": null,
       "second_failed_build": {
         "run_id": 49285632399,
@@ -2559,7 +2558,7 @@
       "observed_at": "2026-12-13T20:14:16.894Z",
       "next_action": "Exact public archive verification succeeded."
     },
-    "checked_at": "2026-12-14T17:12:46Z",
+    "checked_at": "2026-12-14T17:17:39.581Z",
     "remaining_missing_destinations": 4,
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
     "latest_readiness_workflow": {
@@ -2605,7 +2604,7 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+    "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "pmcid": "PMC4109949",
@@ -2792,13 +2791,13 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "remaining_missing_destinations": 4,
-    "checked_at": "2026-12-14T17:12:46Z",
-    "calendar_checked_at": "2026-12-14T17:12:46Z",
+    "checked_at": "2026-12-14T17:17:39.581Z",
+    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "status": "INCOMPLETE: 0/4 reservations; TT-017 exact critical-term failure repaired; build pending",
+    "status": "INCOMPLETE: 0/4 reservations; TT-017 repaired build in progress",
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
-    "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+    "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
@@ -2851,7 +2850,7 @@
     "missing_destinations": 4,
     "pending_build": {
       "episode_id": "TT-017",
-      "status": "awaiting_push_trigger",
+      "status": "in_progress",
       "source_path": "episodes/tt-017.json",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -2884,12 +2883,19 @@
         ]
       },
       "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
-      "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
-      "source_commit": null,
-      "run_id": null,
-      "job_id": null,
-      "actual_jobs": [],
-      "observed_at": "2026-12-14T17:12:46Z",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-14T17:17:39.581Z",
       "conclusion": null,
       "second_failed_build": {
         "run_id": 49285632399,
@@ -2946,8 +2952,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-14T17:12:46Z",
-  "last_checked_at": "2026-12-14T17:12:46Z",
+  "last_run_at": "2026-12-14T17:17:39.581Z",
+  "last_checked_at": "2026-12-14T17:17:39.581Z",
   "pending_release_deployment": {
     "episode_id": "TT-016",
     "status": "completed_success",
@@ -4564,9 +4570,9 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
-    "checked_at": "2026-12-14T17:12:46Z",
+    "checked_at": "2026-12-14T17:17:39.581Z",
     "reason": "Both December 22 and 25 pairs remain unreserved.",
-    "status": "INCOMPLETE: 0/4 reservations; TT-017 exact critical-term failure repaired; build pending",
+    "status": "INCOMPLETE: 0/4 reservations; TT-017 repaired build in progress",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "pending_paper_retrieval": {
       "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
@@ -4617,11 +4623,11 @@
       ],
       "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
     },
-    "calendar_checked_at": "2026-12-14T17:12:46Z",
-    "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
+    "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
     "pending_build": {
       "episode_id": "TT-017",
-      "status": "awaiting_push_trigger",
+      "status": "in_progress",
       "source_path": "episodes/tt-017.json",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -4654,12 +4660,19 @@
         ]
       },
       "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
-      "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
-      "source_commit": null,
-      "run_id": null,
-      "job_id": null,
-      "actual_jobs": [],
-      "observed_at": "2026-12-14T17:12:46Z",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-14T17:17:39.581Z",
       "conclusion": null,
       "second_failed_build": {
         "run_id": 49285632399,
@@ -5589,8 +5602,8 @@
     "complete": false,
     "remaining_missing_destinations": 4,
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
-    "checked_at": "2026-12-14T17:12:46Z",
-    "status": "INCOMPLETE: 0/4 reservations; TT-017 exact critical-term failure repaired; build pending",
+    "checked_at": "2026-12-14T17:17:39.581Z",
+    "status": "INCOMPLETE: 0/4 reservations; TT-017 repaired build in progress",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
     "working_candidate": {
@@ -5635,10 +5648,10 @@
       ],
       "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
     },
-    "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+    "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
     "pending_build": {
       "episode_id": "TT-017",
-      "status": "awaiting_push_trigger",
+      "status": "in_progress",
       "source_path": "episodes/tt-017.json",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -5671,12 +5684,19 @@
         ]
       },
       "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
-      "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
-      "source_commit": null,
-      "run_id": null,
-      "job_id": null,
-      "actual_jobs": [],
-      "observed_at": "2026-12-14T17:12:46Z",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+      "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+      "run_id": 49345674598,
+      "job_id": 151852688793,
+      "actual_jobs": [
+        {
+          "job_id": 151852688793,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-14T17:17:39.581Z",
       "conclusion": null,
       "second_failed_build": {
         "run_id": 49285632399,
@@ -5975,7 +5995,7 @@
       "public_verification_artifact_id": 16208949667,
       "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
     },
-    "calendar_checked_at": "2026-12-14T17:12:46Z",
+    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -6376,7 +6396,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+  "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6590,7 +6610,7 @@
   },
   "pending_build": {
     "episode_id": "TT-017",
-    "status": "awaiting_push_trigger",
+    "status": "in_progress",
     "source_path": "episodes/tt-017.json",
     "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
     "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -6623,12 +6643,19 @@
       ]
     },
     "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
-    "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
-    "source_commit": null,
-    "run_id": null,
-    "job_id": null,
-    "actual_jobs": [],
-    "observed_at": "2026-12-14T17:12:46Z",
+    "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+    "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+    "run_id": 49345674598,
+    "job_id": 151852688793,
+    "actual_jobs": [
+      {
+        "job_id": 151852688793,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-14T17:17:39.581Z",
     "conclusion": null,
     "second_failed_build": {
       "run_id": 49285632399,
@@ -6669,5 +6696,5 @@
       "duplicate_job_id": 151763988384
     }
   },
-  "last_provider_reconciled_at": "2026-12-14T17:12:46Z"
+  "last_provider_reconciled_at": "2026-12-14T17:17:39.581Z"
 }

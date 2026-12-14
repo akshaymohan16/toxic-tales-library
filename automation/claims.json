@@ -2128,16 +2128,16 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "publisher:2026-12-14T17:12:46Z",
-      "phase": "third_narration_failure_repaired_awaiting_build",
+      "phase": "third_narration_failure_repaired_build_in_progress",
       "claimed_at": "2026-12-14T17:12:46Z",
-      "expires_at": "2026-12-14T17:12:46Z",
+      "expires_at": "2026-12-14T17:17:39.581Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
       "status": "released_for_dependency_handoff",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
+      "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2188,12 +2188,12 @@
         ],
         "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
       },
-      "released_at": "2026-12-14T17:12:46Z",
+      "released_at": "2026-12-14T17:17:39.581Z",
       "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
       "pending_build": {
         "episode_id": "TT-017",
-        "status": "awaiting_push_trigger",
+        "status": "in_progress",
         "source_path": "episodes/tt-017.json",
         "source_sha256": "c98e813831401ccf90873c338391ff7f886a2868f3e0759cba46f0f2273bce8c",
         "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
@@ -2226,12 +2226,19 @@
           ]
         },
         "repair": "Natural neural speed 0.94 and explicit common-name contexts in segments 2 and 8; unchanged critical terms, ASR thresholds, evidence, renderer, prior releases and visual scene design.",
-        "next_action": "Inspect source repair commit's actual build/deploy/verify jobs; if successful independently inspect exact TT-017 package and MP4, verify SHA/ASR/scenes/rights and corrections before reserving both December 22 slots. If pronunciation still fails, preserve rejection and select an eligible distinct reserve rather than rerunning the same source. December 25 also remains unreserved.",
-        "source_commit": null,
-        "run_id": null,
-        "job_id": null,
-        "actual_jobs": [],
-        "observed_at": "2026-12-14T17:12:46Z",
+        "next_action": "Inspect exact repaired build 49345674598, job 151852688793, source 67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If critical species name still fails, reject this attempt and choose an eligible alternate rather than rerun unchanged. December 25 remains unreserved.",
+        "source_commit": "67011e937c0547eaa68a6ffdd30a1bf85a8ab0b3",
+        "run_id": 49345674598,
+        "job_id": 151852688793,
+        "actual_jobs": [
+          {
+            "job_id": 151852688793,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "observed_at": "2026-12-14T17:17:39.581Z",
         "conclusion": null,
         "second_failed_build": {
           "run_id": 49285632399,

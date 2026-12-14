@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-14T15:21:27.466Z",
+  "updated_at": "2026-12-14T17:17:39.581Z",
   "timezone": "Europe/Vienna",
   "status": "ready",
   "required_success": {
@@ -63,7 +63,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-14T15:21:27.466Z",
+    "checked_at": "2026-12-14T17:17:39.581Z",
     "status": "READY: four exact-byte verified reservations",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -424,7 +424,7 @@
       "pages_artifact_id": 14959793328,
       "next_action": "Completed; exact reservations remain verified."
     },
-    "calendar_checked_at": "2026-12-14T15:21:27.466Z",
+    "calendar_checked_at": "2026-12-14T17:17:39.581Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -2177,14 +2177,15 @@
   "owner_action_blocker": null,
   "next_action": "Inspect actual repair build 49320300818, job 151761393633, for source commit b7f642804938640f5c4997e41c05e55006d62786; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If failed inspect logs, repair or choose eligible alternative. December 25 remains unreserved.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49285774773,
-    "job_id": 151639917367,
+    "run_id": 49320606790,
+    "job_id": 151762506602,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-14T15:21:27.466Z"
+    "observed_at": "2026-12-14T17:17:39.581Z",
+    "checked_at": "2026-12-14T17:17:39.581Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
