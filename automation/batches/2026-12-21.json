@@ -1,0 +1,53 @@
+{
+  "batch_id": "2026-12-21",
+  "created_on": "2026-12-14",
+  "updated_at": "2026-12-14T06:23:32.256Z",
+  "timezone": "Europe/Vienna",
+  "status": "incomplete_paper_retrieval_requested",
+  "required_success": 4,
+  "slots": [
+    {
+      "date": "2026-12-22T10:00:00+01:00",
+      "platform": "instagram",
+      "status": "missing_unreserved"
+    },
+    {
+      "date": "2026-12-22T10:00:00+01:00",
+      "platform": "youtube",
+      "status": "missing_unreserved"
+    },
+    {
+      "date": "2026-12-25T10:00:00+01:00",
+      "platform": "instagram",
+      "status": "missing_unreserved"
+    },
+    {
+      "date": "2026-12-25T10:00:00+01:00",
+      "platform": "youtube",
+      "status": "missing_unreserved"
+    }
+  ],
+  "provider_reconciliation": {
+    "week_start": "2026-12-21",
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "complete": false,
+    "remaining_missing_destinations": 4,
+    "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
+    "checked_at": "2026-12-14T06:23:32.256Z",
+    "calendar_checked_at": "2026-12-14T06:23:32.256Z",
+    "published_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "status": "INCOMPLETE: candidate retrieval requested, no approval or provider reservations"
+  },
+  "owner_action_blocker": null,
+  "production_claim": "production:2026-12-22",
+  "pending_paper_retrieval": {
+    "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+    "request_path": "automation/paper-retrieval-request.json",
+    "status": "requested_pending_workflow",
+    "requested_at": "2026-12-14T06:23:32.256Z",
+    "next_action": "Read matching retrieval run/report and complete cached articles, check current notices and separate visual rights; choose unused eligible source."
+  },
+  "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs."
+}

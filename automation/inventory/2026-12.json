@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-13T20:14:16.894Z",
+  "observed_at": "2026-12-14T06:23:32.256Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -32,8 +32,8 @@
     "observed_used": 8,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-13T20:14:16.894Z",
-    "observed_at": "2026-12-13T20:14:16.894Z",
+    "calendar_checked_at": "2026-12-14T06:23:32.256Z",
+    "observed_at": "2026-12-14T06:23:32.256Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -58,7 +58,7 @@
     "observation_detail": "8 PUBLISHED, 4 verified reservations, 6 remaining regular destinations, no uncertain submissions: 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-13T20:14:16.894Z",
+    "checked_at": "2026-12-14T06:23:32.256Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -79,45 +79,52 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 151119154523,
+      "independent_public_verification_job": 151380920164,
       "independent_public_verification_basis": "Completed watchdog log verified public Short title/channel; Metricool ERROR retained.",
       "retry_allowed": false,
-      "independent_verification_run": 49126431410,
-      "independent_verification_job": 151119154523,
-      "independent_verification_at": "2026-12-13T15:14:41.7787968Z",
-      "independent_public_verification_run": 49126431410,
+      "independent_verification_run": 49208026593,
+      "independent_verification_job": 151380920164,
+      "independent_verification_at": "2026-12-14T03:50:03.2627729Z",
+      "independent_public_verification_run": 49208026593,
       "current_public_check_note": "Completed watchdog log independently verified public Short; no provider mutation.",
-      "independent_public_verification_at": "2026-12-13T15:14:41.7787968Z"
+      "independent_public_verification_at": "2026-12-14T03:50:03.2627729Z"
     },
     "weekly_slots": [
       {
-        "date": "2026-12-08T10:00:00+01:00",
+        "date": "2026-12-15T10:00:00+01:00",
         "network": "instagram",
         "found": true,
-        "status": "published",
-        "metricool_uuid": "-5881816934589576936"
+        "status": "scheduled_verified",
+        "metricool_uuid": "5343518701117984295",
+        "metricool_id": "458896338",
+        "provider_status": "PENDING"
       },
       {
-        "date": "2026-12-08T10:00:00+01:00",
+        "date": "2026-12-15T10:00:00+01:00",
         "network": "youtube",
         "found": true,
-        "status": "published",
-        "metricool_uuid": "-2307420234595024717"
+        "status": "scheduled_verified",
+        "metricool_uuid": "8208963178835168797",
+        "metricool_id": "458896799",
+        "provider_status": "PENDING"
       },
       {
-        "date": "2026-12-11T10:00:00+01:00",
+        "date": "2026-12-18T10:00:00+01:00",
         "network": "instagram",
         "found": true,
-        "status": "published",
-        "metricool_uuid": "-1315898713251099208"
+        "status": "scheduled_verified",
+        "metricool_uuid": "-2472284229531450266",
+        "metricool_id": "460377538",
+        "provider_status": "PENDING"
       },
       {
-        "date": "2026-12-11T10:00:00+01:00",
+        "date": "2026-12-18T10:00:00+01:00",
         "network": "youtube",
         "found": true,
-        "status": "published",
-        "metricool_uuid": "8063498417663332158",
-        "provider_status": "PUBLISHED"
+        "status": "scheduled_verified",
+        "metricool_uuid": "-1216548662823860835",
+        "metricool_id": "460377930",
+        "provider_status": "PENDING"
       }
     ],
     "weekly_receipts": 4,
@@ -127,9 +134,11 @@
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [],
-    "active_production_owner": null,
-    "production_claim_expires_at": null,
+    "active_production_claims": [
+      "production:2026-12-22"
+    ],
+    "active_production_owner": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-14T06:18:59Z",
+    "production_claim_expires_at": "2026-12-14T10:18:59Z",
     "tt010_render_failure": {
       "workflow_run": 45359215067,
       "job_id": 138324658456,
@@ -139,45 +148,43 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49139832293,
-      "job_id": 151161932915,
+      "run_id": 49208026593,
+      "job_id": 151380920164,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-13T20:14:16.894Z"
+      "observed_at": "2026-12-14T06:23:32.256Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49139832301,
-      "source_commit": "2b400575028a6888b0e986f0be3049c69bcc0fe7",
-      "status": "completed_success",
-      "conclusion": "success",
+      "run_id": 49158288691,
+      "source_commit": "43aa6d51fa938bb9257acc2af5dba3dc0a1720bf",
+      "status": "completed_failure",
+      "conclusion": "failure",
       "actual_jobs": [
         {
-          "job_id": 151161933268,
+          "job_id": 151220900818,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151162398669,
+          "job_id": 151221335050,
           "name": "deploy",
           "status": "completed",
-          "conclusion": "success"
+          "conclusion": "failure"
         },
         {
-          "job_id": 151162512608,
+          "job_id": 151223782553,
           "name": "verify-public-media",
           "status": "completed",
-          "conclusion": "success"
+          "conclusion": "skipped"
         }
       ],
-      "verification_job": 151162512608,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-13T17:23:04.001756+00:00",
-      "observed_at": "2026-12-13T20:14:16.894Z",
-      "next_action": "Exact public archive verification succeeded."
+      "observed_at": "2026-12-14T06:23:32.256Z",
+      "reason": "Pages deployment remained queued until action timed out; completed build is not failed. Last verified archive run 49139832301. New push triggers recovery; no approved media changes.",
+      "next_action": "Inspect actual new deployment and verify-public-media jobs. If deployment fails again, retry failed jobs only."
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -212,7 +219,7 @@
     },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 28,
-    "source": "Fresh complete November and December Metricool calendars: 28 entries matched; 22 exact full snapshots and six legacy partial receipts matched available fields. No new identities. December 8 published + 4 reserved + 6 remaining planned = 18/20. Actual completed watchdog and public verification logs inspected.",
+    "source": "Fresh full November and December Metricool calendar, 28 entries matched: 22 full snapshots and six legacy partial receipts; no new identities; accounts verified; watchdog and deploy logs inspected.",
     "provider_ids": [
       "419869962",
       "420045577",
@@ -245,7 +252,7 @@
     ],
     "calendar_repeat_attempt": "28 entries; December 8 PUBLISHED, 4 PENDING; November 13 PUBLISHED, 1 ERROR, 2 inactive drafts.",
     "missed_destinations": 0,
-    "future_missing_destinations": 0,
+    "future_missing_destinations": 4,
     "tt011_encoded_review": {
       "decision": "pass",
       "workflow_run": 45442959490,
@@ -939,35 +946,9 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 49139832301,
-      "source_commit": "2b400575028a6888b0e986f0be3049c69bcc0fe7",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 151161933268,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151162398669,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151162512608,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 151162512608,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-13T17:23:04.001756+00:00",
-      "observed_at": "2026-12-13T20:14:16.894Z",
-      "next_action": "Exact public archive verification succeeded."
+      "status": "recovery_push_pending",
+      "failed_run_id": 49158288691,
+      "next_action": "Inspect newly triggered deployment"
     },
     "tt012_publication_verification": {
       "run_id": 47304572923,
@@ -978,8 +959,8 @@
       "youtube": "Public YouTube oEmbed exact title, @toxic_tales_eco author URL and pinned channel ID in public channel page verified by GitHub Actions 47304572923. yt-dlp returned video unavailable; oEmbed verification passed; no playback claimed."
     },
     "legacy_metadata_snapshot_missing": 6,
-    "next_calendar_week_missing_destinations": 0,
-    "next_calendar_week_start": "2026-12-14",
+    "next_calendar_week_missing_destinations": 4,
+    "next_calendar_week_start": "2026-12-21",
     "tt015_render_attempt": {
       "episode_id": "TT-015",
       "status": "completed_success",
@@ -1217,7 +1198,7 @@
       "pages_artifact_id": 16100366205,
       "verified_at": "2026-12-07T20:21:45.040273+00:00"
     },
-    "next_calendar_week_unreserved_destinations": 0,
+    "next_calendar_week_unreserved_destinations": 4,
     "tt015_provider_receipts": [
       {
         "platform": "instagram",
@@ -1432,7 +1413,7 @@
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": "pass",
-    "calendar_checked_at": "2026-12-13T20:14:16.894Z",
+    "calendar_checked_at": "2026-12-14T06:23:32.256Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -1442,9 +1423,9 @@
     "december_reserved": 4,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 0,
-    "earliest_missing_slot": null,
-    "note": "Fresh full November and December calendar; exact full metadata snapshot comparison and legacy available identity/receipt comparison. Current and next week complete.",
+    "missing_next_week_destinations": 4,
+    "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
+    "note": "Current week complete; next week missing both pairs; production claim acquired.",
     "legacy_metadata_snapshots_missing": 6,
     "tt016_hosted_byte_verification_pending": false,
     "open_readiness_issues": [
@@ -1539,7 +1520,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "Current week published on both networks; next calendar week has four exact-byte verified reservations. December 22 is the earliest later unreserved regular slot. Necessary reconciliation only; no duplicate or backfill."
+    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs."
   },
   "pending_build": {
     "episode_id": "TT-012",
@@ -1553,9 +1534,9 @@
     "job_id": 139485258744,
     "conclusion": "success"
   },
-  "updated_at": "2026-12-13T20:14:16.894Z",
-  "last_provider_reconciled_at": "2026-12-13T20:14:16.894Z",
-  "next_action": "Current week published on both networks; next calendar week has four exact-byte verified reservations. December 22 is the earliest later unreserved regular slot. Necessary reconciliation only; no duplicate or backfill.",
+  "updated_at": "2026-12-14T06:23:32.256Z",
+  "last_provider_reconciled_at": "2026-12-14T06:23:32.256Z",
+  "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1753,15 +1734,15 @@
     "next_action": "Exact public archive verification succeeded."
   },
   "forward_buffer": {
-    "week_start": "2026-12-07",
+    "week_start": "2026-12-21",
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "complete": true,
-    "remaining_missing_destinations": 0,
-    "earliest_missing_slot": null,
-    "checked_at": "2026-12-13T17:20:42.039Z",
-    "calendar_checked_at": "2026-12-13T17:20:42.039Z",
-    "status": "READY: four confirmed publications",
+    "verified_destination_receipts": 0,
+    "complete": false,
+    "remaining_missing_destinations": 4,
+    "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
+    "checked_at": "2026-12-14T06:23:32.256Z",
+    "calendar_checked_at": "2026-12-14T06:23:32.256Z",
+    "status": "INCOMPLETE: candidate retrieval requested, no approval or provider reservations",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -1832,7 +1813,7 @@
       "observed_at": "2026-12-13T17:20:42.039Z",
       "next_action": "Completed successful render; TT-015 released and both exact-byte reservations verified. Do not rerender."
     },
-    "next_action": "Current week published on both networks; next calendar week has four exact-byte verified reservations. December 22 is the earliest later unreserved regular slot. Necessary reconciliation only; no duplicate or backfill.",
+    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs.",
     "prior_motion_export_review": {
       "episode_id": "TT-015",
       "status": "completed_success_export_review_failed",
@@ -1877,8 +1858,16 @@
       "scientific_check": "Re-read official cached PMC10044271 article and report request SHA 7169760b837ebd130cf20d4af2511af988bb698b21c28c485a12e8289ba387f8. 16/24 vs 8/25 responder first contacts, two nonresponders, three tanks each, five days, limits and conflicting earlier work. No shell exchange or mechanism claimed. Fresh DOI correction/retraction search no focal notice; CC BY 4.0 reference photo pinned; original diagrams. Main table sufficient; raw supplement not used.",
       "reviewed_at": "2026-12-07T17:49:56.032Z"
     },
-    "published_destination_receipts": 4,
-    "reserved_destination_receipts": 0
+    "published_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "active_production_claim": "production:2026-12-22",
+    "pending_paper_retrieval": {
+      "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "requested_pending_workflow",
+      "requested_at": "2026-12-14T06:23:32.256Z",
+      "next_action": "Read matching retrieval run/report and complete cached articles, check current notices and separate visual rights; choose unused eligible source."
+    }
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-016",
@@ -2011,14 +2000,14 @@
     "TT-014-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49126431410,
-    "job_id": 151119154523,
+    "run_id": 49208026593,
+    "job_id": 151380920164,
     "conclusion": "success",
     "tests_passed": 121,
     "policy_enforcer": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass",
-    "observed_at": "2026-12-13T17:20:42.039Z"
+    "observed_at": "2026-12-14T06:23:32.256Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -2505,6 +2494,6 @@
       "decision": "pass"
     }
   },
-  "last_calendar_readback": "2026-12-13T20:14:16.894Z",
-  "calendar_reconciled_on": "2026-12-13"
+  "last_calendar_readback": "2026-12-14T06:23:32.256Z",
+  "calendar_reconciled_on": "2026-12-14"
 }
