@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-14T09:20:22.446Z",
+  "episode_id": "TT-017",
+  "candidate": {
+    "pmcid": "PMC4109949",
+    "doi": "10.1371/journal.pone.0102946",
+    "title": "Increased Noise Levels Have Different Impacts on the Anti-Predator Behaviour of Two Sympatric Fish Species",
+    "paper_text_sha256": "cb192780d806ed7ef99e7f392e029e0ad6975495a5d5af15d145c1285d28502b",
+    "paper_xml_sha256": "003702982f6f4e505b98178d6f3ec56d40facc0bca9727b74adacfa69c6ada81",
+    "status": "provisional_editorial_selection_not_release"
+  },
+  "retrieval": {
+    "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+    "request_path": "automation/paper-retrieval-request.json",
+    "status": "completed_success",
+    "requested_at": "2026-12-14T06:23:32.256Z",
+    "next_action": "Verified exact request SHA and focal PMC4109949 text/XML SHA. Full focal main text read; raw-data supplement not needed for the bounded reported model results; remaining candidates not approved.",
+    "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
+    "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
+    "run_id": 49226685052,
+    "test_job_id": 151440667413,
+    "test_conclusion": "success",
+    "retrieve_job_id": 151440752184,
+    "retrieve_status": "completed",
+    "observed_at": "2026-12-14T09:20:22.446Z",
+    "conclusion": "success",
+    "retrieve_conclusion": "success",
+    "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
+    "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
+  },
+  "approval": false,
+  "study_design": "35 focal sticklebacks, 27 focal minnows; each tested twice in counterbalanced order, ambient vs additional ship-noise playback, same harbour origin, overhead model gull stimulus; observer watched muted coded video. Eight ship recordings and nine ambient recordings; tracks reused 2–5 times per species. Mixed models accounted for repeated individual measures; censored nonresponders in latency analysis.",
+  "claims": [
+    {
+      "claim": "The noise treatment changed latency differently in the two species.",
+      "source": "Results, mixed Cox model interaction",
+      "evidence": "chi-square 5.83, p=.016"
+    },
+    {
+      "claim": "Sticklebacks responded sooner under added noise; minnows showed no statistically clear latency change.",
+      "source": "Results, Figure 3",
+      "evidence": "stickleback reported Cox relative response rate 2.13 (95% CI 1.23–3.67), p=.009; minnow 0.63 (0.29–1.36), p=.245. Do not equate hazard with twice as fast or imply equivalence."
+    },
+    {
+      "claim": "Noise did not clearly change whether fish responded.",
+      "source": "Results, response probability GLMM",
+      "evidence": "odds ratio .91 (95% CI .39–2.13), p=.828."
+    }
+  ],
+  "limits": "Artificial tank playback and high particle motion, near-field only; visual model not actual predation; no survival measurement, no proven vigilance mechanism, no inference that noise is beneficial. Unknown sex and nonbreeding adults. No raw-data reanalysis or supplementary footage claimed; main results sufficient for these claims. Raw XLS S1 not read; do not generate measured curves or individual trajectories.",
+  "correction_check": {
+    "date": "2026-12-14",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0102946",
+      "https://pubmed.ncbi.nlm.nih.gov/25058618/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109949/"
+    ],
+    "result": "Targeted DOI/title and publisher/PMC/PubMed searches returned no focal correction, retraction or expression of concern; refresh before final release."
+  },
+  "assets": [
+    {
+      "species": "Gasterosteus aculeatus",
+      "author": "Holger Krisp",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "visual_note": "Single fish side view, complete body, neutral backdrop; species reference only."
+    },
+    {
+      "species": "Phoxinus phoxinus",
+      "author": "Nicola Crockford",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_664929836.jpg",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Phoxinus_phoxinus_664929836.jpg",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "visual_note": "Shoal with clear foreground fish; species reference only, not experimental footage. Commons iNaturalistReviewBot verified licence."
+    }
+  ],
+  "asset_status": "Licence/source pages and displayed photos inspected; exact original bytes not pinned yet.",
+  "story_plan": "Hook: same sound, different response. Show labelled species references, conceptual two-track playback, model bird moving above tank, response latency as qualitative comparison (not simulated measured paths). Explain no clear noise effect on response occurrence, contrast latency, end with tank/fitness limitation. Original schematic motion; no simulated noise presented as study recordings.",
+  "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing."
+}

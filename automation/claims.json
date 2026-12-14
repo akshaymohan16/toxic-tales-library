@@ -2127,36 +2127,49 @@
       "provider_byte_verification_run": 48243450711
     },
     "production:2026-12-22": {
-      "owner_run_id": "Automation_991690d6af648191ac8037cfa96c92a0:2026-12-14T06:18:59Z",
-      "phase": "awaiting_paper_retrieval_handoff",
-      "claimed_at": "2026-12-14T06:18:59Z",
-      "expires_at": "2026-12-14T06:25:21.826Z",
+      "owner_run_id": "publisher:2026-12-14T09:20:22.446Z",
+      "phase": "paper_reviewed_asset_pin_needed",
+      "claimed_at": "2026-12-14T09:20:22.446Z",
+      "expires_at": "2026-12-14T09:50:22.446Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "released_for_dependency_handoff",
+      "status": "active",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+      "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing.",
       "released_at": "2026-12-14T06:25:21.826Z",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
-        "status": "in_progress",
+        "status": "completed_success",
         "requested_at": "2026-12-14T06:23:32.256Z",
-        "next_action": "Retrieve and inspect run 49226685052, verify exact report request hash and complete cached articles, then select and review eligible unused paper before rendering TT-017 for December 22. Reconcile Metricool before taking over this claim; no provider write occurred. Inspect archive recovery run 49226685194 before new build.",
+        "next_action": "Verified exact request SHA and focal PMC4109949 text/XML SHA. Full focal main text read; raw-data supplement not needed for the bounded reported model results; remaining candidates not approved.",
         "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
         "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
         "run_id": 49226685052,
         "test_job_id": 151440667413,
         "test_conclusion": "success",
         "retrieve_job_id": 151440752184,
-        "retrieve_status": "in_progress",
-        "observed_at": "2026-12-14T06:25:21.826Z"
+        "retrieve_status": "completed",
+        "observed_at": "2026-12-14T09:20:22.446Z",
+        "conclusion": "success",
+        "retrieve_conclusion": "success",
+        "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
+        "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
       },
-      "provider_write_occurred": false
+      "provider_write_occurred": false,
+      "doi": "10.1371/journal.pone.0102946",
+      "working_candidate": {
+        "pmcid": "PMC4109949",
+        "doi": "10.1371/journal.pone.0102946",
+        "title": "Increased Noise Levels Have Different Impacts on the Anti-Predator Behaviour of Two Sympatric Fish Species",
+        "paper_text_sha256": "cb192780d806ed7ef99e7f392e029e0ad6975495a5d5af15d145c1285d28502b",
+        "paper_xml_sha256": "003702982f6f4e505b98178d6f3ec56d40facc0bca9727b74adacfa69c6ada81",
+        "status": "provisional_editorial_selection_not_release"
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T06:25:21.826Z"
+  "updated_at": "2026-12-14T09:20:22.446Z"
 }

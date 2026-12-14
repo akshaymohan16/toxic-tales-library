@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-14T06:23:32.256Z",
+  "checked_at": "2026-12-14T09:20:22.446Z",
   "week_start": "2026-12-21",
-  "status": "metadata_screen_only_no_approval",
+  "status": "focal_main_text_reviewed_provisional_selection",
   "candidates": [
     {
       "pmcid": "PMC4109949",
       "doi": "10.1371/journal.pone.0102946",
       "source": "https://pubmed.ncbi.nlm.nih.gov/25058618/",
-      "decision": "first working candidate, pending official full text and rights",
-      "reason": "Ship noise and species-specific antipredator response; two freshwater fish species, distinct study and topic. Verify design, actual response measures, comparative inference and source licence."
+      "decision": "Provisionally selected; full focal main text and exact cache/request SHA reviewed; fresh correction search clear; two reference licence pages and displayed images checked, original bytes not pinned.",
+      "reason": "Artificial tank playback and high particle motion, near-field only; visual model not actual predation; no survival measurement, no proven vigilance mechanism, no inference that noise is beneficial. Unknown sex and nonbreeding adults. No raw-data reanalysis or supplementary footage claimed; main results sufficient for these claims. Raw XLS S1 not read; do not generate measured curves or individual trajectories."
     },
     {
       "pmcid": "PMC11623786",
@@ -47,5 +47,13 @@
   ],
   "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
   "approval": false,
-  "next_action": "Read matching retrieval run/report and complete cached articles, check current notices and separate visual rights; choose unused eligible source."
+  "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing.",
+  "working_candidate": {
+    "pmcid": "PMC4109949",
+    "doi": "10.1371/journal.pone.0102946",
+    "title": "Increased Noise Levels Have Different Impacts on the Anti-Predator Behaviour of Two Sympatric Fish Species",
+    "paper_text_sha256": "cb192780d806ed7ef99e7f392e029e0ad6975495a5d5af15d145c1285d28502b",
+    "paper_xml_sha256": "003702982f6f4e505b98178d6f3ec56d40facc0bca9727b74adacfa69c6ada81",
+    "status": "provisional_editorial_selection_not_release"
+  }
 }
