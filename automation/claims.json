@@ -2128,16 +2128,16 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "publisher:2026-12-14T15:18:00Z",
-      "phase": "second_narration_repair_source_committed",
+      "phase": "second_narration_repair_awaiting_actual_build",
       "claimed_at": "2026-12-14T15:18:00Z",
-      "expires_at": "2026-12-14T17:18:00Z",
+      "expires_at": "2026-12-14T15:21:27.466Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "active",
+      "status": "released_for_dependency_handoff",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "Inspect actual push-triggered repair build; do not approve until exact export review.",
+      "next_action": "Inspect actual repair build 49320300818, job 151761393633, for source commit b7f642804938640f5c4997e41c05e55006d62786; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If failed inspect logs, repair or choose eligible alternative. December 25 remains unreserved.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2188,14 +2188,14 @@
         ],
         "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
       },
-      "released_at": "2026-12-14T12:24:46.089Z",
+      "released_at": "2026-12-14T15:21:27.466Z",
       "source_sha256": "e93a5b6baeb6e3dbab6c2b691da078f89bfe1f5bf771afac4e1534655d4a15ba",
       "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
       "pending_build": {
         "episode_id": "TT-017",
         "status": "in_progress",
         "source_path": "episodes/tt-017.json",
-        "source_sha256": "693761b084492688e031648d49304c45c1d351a0dca2b37eb620dd338fad5917",
+        "source_sha256": "e93a5b6baeb6e3dbab6c2b691da078f89bfe1f5bf771afac4e1534655d4a15ba",
         "evidence_sha256": "7fa6e9bfa2f6ac45fa46b0db401a912a872b1334ddde3a9b8b41b6fe94d98b64",
         "entrypoint": "scripts/build_noise.py",
         "prior_failed_build": {
@@ -2225,20 +2225,47 @@
             }
           ]
         },
-        "repair": "Equivalent combined focal sample (62) in speech; 35 and 27 retained in labelled visual and research record. No lowered gate.",
-        "next_action": "Resume repaired build 49285632399, job 151639435786. Inspect completed jobs/logs; retrieve exact TT-017 compact review artifact and encoded MP4, verify SHA, independently review all gates and refresh correction evidence before any release. Do not restart a successful build. December 25 remains unreserved.",
-        "source_commit": "f44c193f6025283b9f724d6047171bf4bc520476",
-        "run_id": 49285632399,
-        "job_id": 151639435786,
+        "repair": "Segment 8 uses visually identified species, 'For this species, the response came sooner with extra ship noise.' The exact species label and result remain on screen; evidence and ASR thresholds unchanged.",
+        "next_action": "Inspect actual repair build 49320300818, job 151761393633, for source commit b7f642804938640f5c4997e41c05e55006d62786; if successful retrieve exact compact review artifact and encoded MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction evidence, release/deploy and reserve both December 22 destinations. If failed inspect logs, repair or choose eligible alternative. December 25 remains unreserved.",
+        "source_commit": "b7f642804938640f5c4997e41c05e55006d62786",
+        "run_id": 49320300818,
+        "job_id": 151761393633,
         "actual_jobs": [
           {
-            "job_id": 151639435786,
+            "job_id": 151761393633,
             "name": "build",
             "status": "in_progress",
             "conclusion": null
           }
         ],
-        "observed_at": "2026-12-14T12:25:32.028Z"
+        "observed_at": "2026-12-14T15:21:27.466Z",
+        "conclusion": null,
+        "second_failed_build": {
+          "run_id": 49285632399,
+          "job_id": 151639435786,
+          "status": "completed_failure",
+          "conclusion": "failure",
+          "failure_step": "Build reviewed stories and media",
+          "failure_cause": "Segment 8 ASR recognized 'But stick -la -backs responded sooner during ship noise playback.' The unchanged 0.86 threshold correctly rejected it.",
+          "observed_at": "2026-12-14T15:19:00Z",
+          "actual_jobs": [
+            {
+              "job_id": 151639435786,
+              "name": "build",
+              "conclusion": "failure"
+            },
+            {
+              "job_id": 151640475517,
+              "name": "deploy",
+              "conclusion": "skipped"
+            },
+            {
+              "job_id": 151640476927,
+              "name": "verify-public-media",
+              "conclusion": "skipped"
+            }
+          ]
+        }
       },
       "prior_failed_build": {
         "run_id": 49285132798,
@@ -2298,5 +2325,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T15:18:00Z"
+  "updated_at": "2026-12-14T15:21:27.466Z"
 }
