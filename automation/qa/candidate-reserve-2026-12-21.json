@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T09:20:22.446Z",
+  "checked_at": "2026-12-14T09:24:06.680Z",
   "week_start": "2026-12-21",
   "status": "focal_main_text_reviewed_provisional_selection",
   "candidates": [
@@ -7,21 +7,21 @@
       "pmcid": "PMC4109949",
       "doi": "10.1371/journal.pone.0102946",
       "source": "https://pubmed.ncbi.nlm.nih.gov/25058618/",
-      "decision": "Provisionally selected; full focal main text and exact cache/request SHA reviewed; fresh correction search clear; two reference licence pages and displayed images checked, original bytes not pinned.",
+      "decision": "Provisionally selected; official main text and correction check reviewed; both CC BY 4.0 photo originals pinned; not rendered or approved.",
       "reason": "Artificial tank playback and high particle motion, near-field only; visual model not actual predation; no survival measurement, no proven vigilance mechanism, no inference that noise is beneficial. Unknown sex and nonbreeding adults. No raw-data reanalysis or supplementary footage claimed; main results sufficient for these claims. Raw XLS S1 not read; do not generate measured curves or individual trajectories."
     },
     {
       "pmcid": "PMC11623786",
       "doi": "10.1371/journal.pone.0313814",
       "source": "https://pubmed.ncbi.nlm.nih.gov/39642121/",
-      "decision": "second candidate pending official full text",
+      "decision": "Official full text cached; not yet reviewed or approved",
       "reason": "Ramshorn snail predator odour, light and wall proximity; distinguish observed behaviour from fear inference. Check repeated measures and data availability."
     },
     {
       "pmcid": "PMC5847023",
       "doi": "10.1007/s10646-017-1880-6",
       "source": "https://pubmed.ncbi.nlm.nih.gov/29349647/",
-      "decision": "reserve pending official retrieval",
+      "decision": "Official full text cached; not yet reviewed or approved",
       "reason": "Pharmaceutical x fish cue, informative null effect but control mortality and supplements need assessment; do not overstate absence of effect."
     },
     {
@@ -47,7 +47,7 @@
   ],
   "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
   "approval": false,
-  "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing.",
+  "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet.",
   "working_candidate": {
     "pmcid": "PMC4109949",
     "doi": "10.1371/journal.pone.0102946",
@@ -55,5 +55,26 @@
     "paper_text_sha256": "cb192780d806ed7ef99e7f392e029e0ad6975495a5d5af15d145c1285d28502b",
     "paper_xml_sha256": "003702982f6f4e505b98178d6f3ec56d40facc0bca9727b74adacfa69c6ada81",
     "status": "provisional_editorial_selection_not_release"
+  },
+  "reference_pin": {
+    "status": "completed_success",
+    "run_id": 49253224276,
+    "job_id": 151528279880,
+    "source_commit": "85e837f72eef57ac4586c496d4225f72d1fc0c65",
+    "request_sha256": "47b404b7d4dc31d771463e0d2333005c49df2aa5a78046be1d6371a6e57c4767",
+    "observed_at": "2026-12-14T09:24:06.680Z",
+    "assets": [
+      {
+        "species": "Gasterosteus aculeatus",
+        "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
+        "bytes": 5160003
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
+        "bytes": 1459575
+      }
+    ],
+    "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
   }
 }

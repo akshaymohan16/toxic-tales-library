@@ -4650,9 +4650,7 @@
     "new_confirmed_published_keys": [],
     "history_preserved": true,
     "owner_action_blockers": [],
-    "active_production_claims": [
-      "production:2026-12-22"
-    ],
+    "active_production_claims": [],
     "active_production_owner": "publisher:2026-12-14T09:20:22.446Z",
     "production_claim_expires_at": "2026-12-14T09:50:22.446Z",
     "tt010_render_failure": {
@@ -4664,47 +4662,42 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49226890272,
-      "job_id": 151441320381,
+      "run_id": 49253110103,
+      "job_id": 151527896772,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T09:20:22.446Z"
+      "observed_at": "2026-12-14T09:24:06.680Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49226685194,
-      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-      "build_job_id": 151440667363,
+      "run_id": 49253110061,
+      "source_commit": "ae30df6e4faae09a737d6efa76bfb826dc1004e1",
       "status": "completed_success",
       "conclusion": "success",
-      "observed_at": "2026-12-14T09:20:22.446Z",
-      "recovers_failed_run_id": 49158288691,
-      "next_action": "Pages recovery completed; 83 public files verified.",
       "actual_jobs": [
         {
-          "job_id": 151440667363,
+          "job_id": 151527896532,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151441340907,
+          "job_id": 151528665221,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151441482617,
+          "job_id": 151528855496,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 151441482617,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-14T06:26:20.856196+00:00"
+      "verification_job": 151528855496,
+      "observed_at": "2026-12-14T09:24:06.680Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -6040,6 +6033,6 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs."
+    "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet."
   }
 }

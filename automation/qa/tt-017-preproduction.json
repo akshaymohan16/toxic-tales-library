@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T09:20:22.446Z",
+  "checked_at": "2026-12-14T09:24:06.680Z",
   "episode_id": "TT-017",
   "candidate": {
     "pmcid": "PMC4109949",
@@ -65,7 +65,9 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Dreistachlige_Stichling_Gasterosteus_aculeatus.jpg",
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-      "visual_note": "Single fish side view, complete body, neutral backdrop; species reference only."
+      "visual_note": "Single fish side view, complete body, neutral backdrop; species reference only.",
+      "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
+      "bytes": 5160003
     },
     {
       "species": "Phoxinus phoxinus",
@@ -74,10 +76,88 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Phoxinus_phoxinus_664929836.jpg",
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-      "visual_note": "Shoal with clear foreground fish; species reference only, not experimental footage. Commons iNaturalistReviewBot verified licence."
+      "visual_note": "Shoal with clear foreground fish; species reference only, not experimental footage. Commons iNaturalistReviewBot verified licence.",
+      "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
+      "bytes": 1459575
     }
   ],
-  "asset_status": "Licence/source pages and displayed photos inspected; exact original bytes not pinned yet.",
+  "asset_status": "Both source/rights pages and displayed reference images reviewed; exact original byte hashes pinned in completed run; no final encoded media reviewed.",
   "story_plan": "Hook: same sound, different response. Show labelled species references, conceptual two-track playback, model bird moving above tank, response latency as qualitative comparison (not simulated measured paths). Explain no clear noise effect on response occurrence, contrast latency, end with tank/fitness limitation. Original schematic motion; no simulated noise presented as study recordings.",
-  "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing."
+  "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet.",
+  "reference_pin": {
+    "status": "completed_success",
+    "run_id": 49253224276,
+    "job_id": 151528279880,
+    "source_commit": "85e837f72eef57ac4586c496d4225f72d1fc0c65",
+    "request_sha256": "47b404b7d4dc31d771463e0d2333005c49df2aa5a78046be1d6371a6e57c4767",
+    "observed_at": "2026-12-14T09:24:06.680Z",
+    "assets": [
+      {
+        "species": "Gasterosteus aculeatus",
+        "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
+        "bytes": 5160003
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
+        "bytes": 1459575
+      }
+    ],
+    "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
+  },
+  "storyboard_draft": {
+    "status": "pre-render draft, not approval",
+    "title": "Same noise, different response",
+    "scenes": [
+      [
+        "Can the same underwater noise change two fish in different ways?",
+        "Two labelled species reference images; moving divider reveals each fish."
+      ],
+      [
+        "Sticklebacks and minnows can share waters and face similar predators.",
+        "Species reference closeups; not study footage."
+      ],
+      [
+        "Researchers played harbour recordings with or without a passing ship.",
+        "Original tank diagram, switching playback tracks; schematic pulses, no simulated study audio."
+      ],
+      [
+        "Each fish experienced both sound conditions, in a counterbalanced order.",
+        "Two timelines alternate playback order, labelled schematic."
+      ],
+      [
+        "A model gull moved overhead, and cameras recorded the first startle or freeze.",
+        "Overhead model silhouette moves across tank; schematic fish response, no measured timing."
+      ],
+      [
+        "They tested thirty-five sticklebacks and twenty-seven minnows.",
+        "Fixed sample labels, no invented counts or trajectories."
+      ],
+      [
+        "Noise did not clearly change whether the fish responded at all.",
+        "Separate occurrence endpoint from response timing; no invented proportions."
+      ],
+      [
+        "But sticklebacks responded sooner during ship-noise playback.",
+        "Qualitative earlier response comparison; no numeric latency invented."
+      ],
+      [
+        "Minnows showed no statistically clear change in response time.",
+        "Neutral paired conditions with uncertainty label; not equivalence."
+      ],
+      [
+        "Faster reactions might reflect greater alertness, but the experiment did not establish why.",
+        "Separate observed result from possible mechanism."
+      ],
+      [
+        "The noise field inside a tank differs from open water, and there was no real predator.",
+        "Tank to open-water contrast and explicit model gull label."
+      ],
+      [
+        "The same noise changed response timing differently. It did not demonstrate better survival.",
+        "Return to two species; bounded payoff."
+      ]
+    ],
+    "visual_limits": "All movement conceptual, no raw trajectories, no measured response seconds, no claimed authentic ship recording. Review narration, scene timing and independent actual export."
+  }
 }

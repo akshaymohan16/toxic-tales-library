@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-14T09:20:22.446Z",
+  "updated_at": "2026-12-14T09:24:06.680Z",
   "timezone": "Europe/Vienna",
   "status": "incomplete_paper_reviewed_asset_pin_needed",
   "required_success": 4,
@@ -61,83 +61,64 @@
     "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
     "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
   },
-  "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing.",
+  "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet.",
   "latest_post_reconciliation_verification": {
-    "readiness": {
-      "run_id": 49226890272,
-      "job_id": 151441320381,
-      "conclusion": "success",
-      "tests_passed": 121,
-      "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T09:20:22.446Z"
-    },
-    "archive": {
-      "run_id": 49226685194,
-      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-      "build_job_id": 151440667363,
-      "status": "completed_success",
-      "conclusion": "success",
-      "observed_at": "2026-12-14T09:20:22.446Z",
-      "recovers_failed_run_id": 49158288691,
-      "next_action": "Pages recovery completed; 83 public files verified.",
-      "actual_jobs": [
-        {
-          "job_id": 151440667363,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151441340907,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151441482617,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 151441482617,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-14T06:26:20.856196+00:00"
-    }
+    "run_id": 49253110103,
+    "job_id": 151527896772,
+    "conclusion": "success",
+    "tests_passed": 121,
+    "policy_enforcer": "pass",
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-14T09:24:06.680Z"
   },
   "pending_archive_verification": {
-    "run_id": 49226685194,
-    "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-    "build_job_id": 151440667363,
+    "run_id": 49253110061,
+    "source_commit": "ae30df6e4faae09a737d6efa76bfb826dc1004e1",
     "status": "completed_success",
     "conclusion": "success",
-    "observed_at": "2026-12-14T09:20:22.446Z",
-    "recovers_failed_run_id": 49158288691,
-    "next_action": "Pages recovery completed; 83 public files verified.",
     "actual_jobs": [
       {
-        "job_id": 151440667363,
+        "job_id": 151527896532,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151441340907,
+        "job_id": 151528665221,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151441482617,
+        "job_id": 151528855496,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 151441482617,
-    "public_files_verified": 83,
-    "verified_at": "2026-12-14T06:26:20.856196+00:00"
+    "verification_job": 151528855496,
+    "observed_at": "2026-12-14T09:24:06.680Z"
+  },
+  "pending_reference_pin": {
+    "status": "completed_success",
+    "run_id": 49253224276,
+    "job_id": 151528279880,
+    "source_commit": "85e837f72eef57ac4586c496d4225f72d1fc0c65",
+    "request_sha256": "47b404b7d4dc31d771463e0d2333005c49df2aa5a78046be1d6371a6e57c4767",
+    "observed_at": "2026-12-14T09:24:06.680Z",
+    "assets": [
+      {
+        "species": "Gasterosteus aculeatus",
+        "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
+        "bytes": 5160003
+      },
+      {
+        "species": "Phoxinus phoxinus",
+        "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
+        "bytes": 1459575
+      }
+    ],
+    "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
   }
 }
