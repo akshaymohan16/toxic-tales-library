@@ -1,0 +1,47 @@
+name: Pin TT-018 snail reference and official paper cache
+on:
+  push:
+    branches: [main]
+    paths: ['automation/qa/tt-018-asset-request.json']
+permissions:
+  contents: read
+jobs:
+  pin:
+    if: github.repository == 'akshaymohan16/toxic-tales-library'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify exact request and official cache and public licensed photo (no posting)
+        run: |
+          python - <<'PY'
+          import hashlib, json, urllib.parse, urllib.request
+          from pathlib import Path
+          p=Path('automation/qa/tt-018-asset-request.json')
+          j=json.loads(p.read_bytes())
+          assert j['repository']=='akshaymohan16/toxic-tales-library'
+          assert j['episode_id']=='TT-018' and j['pmcid']=='PMC11623786' and j['doi']=='10.1371/journal.pone.0313814'
+          report=json.loads(Path('automation/paper-retrieval-report.json').read_bytes())
+          assert report['repository']==j['repository']
+          assert report['request_sha256']==j['paper_request_sha256']
+          assert any(x['pmcid']==j['pmcid'] and x['expected_doi']==j['doi'] and x['status']=='cached' and x['xml_sha256']==j['paper_xml_sha256'] for x in report['papers'])
+          for name,expected in [('automation/paper-retrieval-request.json',j['paper_request_sha256']),('research/fulltext/PMC11623786/article.txt',j['paper_text_sha256']),('research/fulltext/PMC11623786/article.xml',j['paper_xml_sha256'])]:
+              observed=hashlib.sha256(Path(name).read_bytes()).hexdigest()
+              assert observed==expected, name
+              print('CACHE_PIN_RESULT',json.dumps({'path':name,'sha256':observed}),flush=True)
+          assert len(j['assets'])==1
+          a=j['assets'][0]
+          expected_url='https://upload.wikimedia.org/wikipedia/commons/3/3e/Planorbarius_corneus_%28Great_Ramshorn_Snail%29%2C_Elst_%28Gld%29%2C_the_Netherlands_-_2.jpg'
+          assert a['species']=='Planorbarius corneus' and a['licence']=='CC0 1.0' and a['asset_url']==expected_url
+          req=urllib.request.Request(expected_url,headers={'User-Agent':'ToxicTalesReferenceQA/1.0 (licensed image review)'})
+          with urllib.request.urlopen(req,timeout=45) as res:
+              assert res.status==200
+              u=urllib.parse.urlsplit(res.geturl())
+              v=urllib.parse.urlsplit(expected_url)
+              assert u.scheme==v.scheme and u.hostname==v.hostname and urllib.parse.unquote(u.path)==urllib.parse.unquote(v.path)
+              data=res.read(1000001)
+          assert len(data)==a['expected_bytes']==99919
+          assert data[:3]==b'\xff\xd8\xff'
+          assert hashlib.sha1(data).hexdigest()==a['expected_sha1']=='82970819c077085652986a66e993ca241e4e7730'
+          print('ASSET_PIN_RESULT',json.dumps({'request_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'species':a['species'],'url':expected_url,'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'licence':a['licence'],'source_page':a['source_page']}),flush=True)
+          PY

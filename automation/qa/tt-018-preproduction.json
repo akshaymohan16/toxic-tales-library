@@ -1,0 +1,83 @@
+{
+  "episode_id": "TT-018",
+  "date": "2026-12-22T10:00:00+01:00",
+  "status": "provisional_alternate_no_release",
+  "study": {
+    "citation": "Talk A, Vanatheeva S (2024). PLOS ONE 19(12):e0313814.",
+    "doi": "10.1371/journal.pone.0313814",
+    "pmcid": "PMC11623786",
+    "publisher": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313814",
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11623786/",
+    "correction_check": {
+      "checked_at": "2026-12-14T20:23:33.903Z",
+      "scope": "Targeted title/DOI correction/retraction search, PubMed record, current publisher article landing page inspected; no focal notice surfaced. Refresh before release."
+    }
+  },
+  "evidence": [
+    {
+      "claim": "The individual open-field experiment used 36 snails, each experiencing both control and predator-odor water, with 15 minute lighting alternations in 90 minute trials.",
+      "basis": "Methods, diffuse light open field test; repeated-measures ANOVA F(1,35). Predator cue is 20 mg/L pureed barramundi skin in lettuce water, not live predator presence.",
+      "limit": "Same individuals and repeated light periods, not independent samples; artificial odor and chamber."
+    },
+    {
+      "claim": "Snails spent more time near a wall in the light with predator odor; odor × light interaction F(1,35)=5.99, p=.019.",
+      "basis": "Results, Thigmotaxis, Fig 3; proximity <0.8 cm from wall; no reliable main effect of odor alone p=.528.",
+      "limit": "No real predation, no proof wall contact is protective or subjective fear."
+    },
+    {
+      "claim": "Snails moved faster in light, but predator odor did not clearly change speed or the light-speed relationship.",
+      "basis": "Results, Photokinesis; light p<.001, odor p=.888, interaction p=.495.",
+      "limit": "Null not equivalence."
+    },
+    {
+      "claim": "A separate directional-light study did not show reliable movement direction toward/away from light.",
+      "basis": "Results, Phototaxis; 43 control and 52 predator odor in MANCOVA, one nonviable excluded, angle p=.21 and speed p=.76.",
+      "limit": "No universal claim about phototaxis."
+    }
+  ],
+  "limitations": [
+    "Do not use the first group light-dark experiment as definitive evidence of independent animal-level effects: tank clustering and repeated measures, Methods four tanks with 40 snails each vs reported N=80 in chi-square results. Only use bounded Experiment 2 and 3 main-text results.",
+    "Raw S1 spreadsheet not read or reanalyzed; no measured paths, derived quantities or raw values used. Main-text design, results, figures and discussion sufficient for stated qualitative findings; assess again before final review.",
+    "Predator odor does not establish actual subjective fear, learned response or survival advantage."
+  ],
+  "storyboard": [
+    [
+      "Can a snail sense danger without seeing a predator?",
+      "Recognisable great ramshorn species reference."
+    ],
+    [
+      "Researchers used water with a fish-skin odor, and comparison water without it.",
+      "Schematic equal lettuce water; fish odor vial, no live fish."
+    ],
+    [
+      "Thirty-six snails each experienced both water types.",
+      "Two conditions, same animal repeated; static 36 label, not 72."
+    ],
+    [
+      "They alternated light and darkness, and tracked each snail.",
+      "Overhead square arena, light toggle, 15-minute interval and camera; schematic not tracked path."
+    ],
+    [
+      "They measured how fast the snail moved and how long it stayed close to a wall.",
+      "Split schematic, border band labeled within 0.8 cm."
+    ],
+    [
+      "In the light, fish odor was associated with more time near the wall.",
+      "Qualitative paired light panels, no bar heights or invented durations."
+    ],
+    [
+      "But light alone made the snails move faster; odor did not clearly change speed.",
+      "Separate speed endpoint and null qualifier."
+    ],
+    [
+      "A different experiment found no clear movement toward or away from light.",
+      "Separate round arena, side light; 95 analyzed, no invented vectors."
+    ],
+    [
+      "Wall-seeking may be a defensive behavior, not proof of fear or survival.",
+      "Return to species reference; no causal overstatement."
+    ]
+  ],
+  "asset_request": "automation/qa/tt-018-asset-request.json",
+  "quality": "Source-specific nature-motion-10 animation required; exact independent encoded review and rights/notice refresh mandatory; no source or release approval yet."
+}
