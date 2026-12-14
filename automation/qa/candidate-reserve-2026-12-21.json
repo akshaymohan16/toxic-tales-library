@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-12-14T09:24:06.680Z",
   "week_start": "2026-12-21",
-  "status": "alternate_candidate_provisional_fish_noise_parked",
+  "status": "tt018_render_in_progress",
   "candidates": [
     {
       "pmcid": "PMC4109949",
@@ -14,7 +14,7 @@
       "pmcid": "PMC11623786",
       "doi": "10.1371/journal.pone.0313814",
       "source": "https://pubmed.ncbi.nlm.nih.gov/39642121/",
-      "decision": "Alternate provisional; main text examined; fresh targeted DOI/title/PubMed search surfaced no correction/retraction, publisher notices and independent cache hash checks remain. No release.",
+      "decision": "Selected TT-018: full text, source limits, correction search and CC0 visual pin checked. Exact encoded review and release pending.",
       "reason": "Ramshorn snail predator odour, light and wall proximity; distinguish observed behaviour from fear inference. Check repeated measures and data availability.",
       "review_notes": "Focus on Experiment 2: 36 individual snails tested in crossover of control and barramundi skin odor (20 mg/L), alternating diffuse light/dark every 15 min for 90 min; wall proximity <0.8 cm; blinded tracking. Repeated measures odor × light interaction F(1,35)=5.99 p=.019; no reliable odor main effect, speed interaction p=.495, light increased speed. Directional-light assay 43 control/52 odor; no clear directional bias. Experiment 1 group-level counts with repeated cohorts and tank clustering, reported N=80 inconsistent with methods 4 × 40, avoid using as definitive independent replication. No demonstrated subjective fear or survival benefit; tank walls not proof of shelter mechanism. Raw XLS not read; assess necessity before approval. Candidate species photo https://commons.wikimedia.org/wiki/File:Planorbarius_corneus_(Great_Ramshorn_Snail),_Elst_(Gld),_the_Netherlands_-_2.jpg Bj.schoenmakers CC0 1.0; licence page checked, visual and original byte pin pending."
     },
@@ -48,38 +48,62 @@
   ],
   "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
   "approval": false,
-  "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
+  "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet.",
   "working_candidate": {
     "pmcid": "PMC11623786",
     "doi": "10.1371/journal.pone.0313814",
     "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
-    "status": "provisional_alternate_main_text_examined_not_approved",
-    "paper_text_sha256_reported": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
-    "paper_xml_sha256_reported": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
+    "episode_id": "TT-018",
+    "status": "source_and_rights_reviewed_rendering_no_release",
+    "paper_text_sha256": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
+    "paper_xml_sha256": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
   },
   "reference_pin": {
     "status": "completed_success",
-    "run_id": 49253224276,
-    "job_id": 151528279880,
-    "source_commit": "85e837f72eef57ac4586c496d4225f72d1fc0c65",
-    "request_sha256": "47b404b7d4dc31d771463e0d2333005c49df2aa5a78046be1d6371a6e57c4767",
-    "observed_at": "2026-12-14T09:24:06.680Z",
+    "run_id": 49384223600,
+    "job_id": 151990799914,
+    "source_commit": "13834569aa7555c1b0d44804e33dd90a41be2edd",
+    "request_sha256": "8a20f667431f3bab29bf6cbfdd06c23d50eae6bfde549768af4a741b34a33c5f",
+    "paper_request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9",
+    "paper_text_sha256": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
+    "paper_xml_sha256": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9",
     "assets": [
       {
-        "species": "Gasterosteus aculeatus",
-        "sha256": "0c9e2c6dfe107e95adac946fca94b5887561d5229ff7e598385f0664b6cb456c",
-        "bytes": 5160003
-      },
-      {
-        "species": "Phoxinus phoxinus",
-        "sha256": "a2cad91c433e4ae78a16636b71eb751eada7ad3cd079cde3f8144d090ceaac78",
-        "bytes": 1459575
+        "species": "Planorbarius corneus",
+        "sha256": "082285288c3097bcc010e3ffa9ad7f98ebd3000aa656d09f98924e00dcc4304f",
+        "bytes": 99919,
+        "license": "CC0",
+        "creator": "Bj.schoenmakers"
       }
     ],
-    "next_action": "Use exact pinned references in source-specific renderer, verify encoded export independently."
+    "observed_at": "2026-12-14T20:29:51.442Z"
   },
-  "updated_at": "2026-12-14T20:21:27.477Z",
+  "updated_at": "2026-12-14T20:29:51.442Z",
   "pending_build": {
+    "episode_id": "TT-018",
+    "status": "in_progress",
+    "source_path": "episodes/tt-018.json",
+    "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+    "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+    "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+    "entrypoint": "scripts/build_snail.py",
+    "run_id": 49385018612,
+    "job_id": 151993607850,
+    "conclusion": null,
+    "actual_jobs": [
+      {
+        "job_id": 151993607850,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null,
+        "active_step": "Build reviewed stories and media"
+      }
+    ],
+    "observed_at": "2026-12-14T20:29:51.442Z",
+    "next_action": "Resume exact TT-018 build run 49385018612, job 151993607850; inspect actual conclusion before any new build. If successful retrieve matching compact review artifact and encoded MP4, verify SHA, all scenes/transitions, cover/opening/audio/ASR, source/rights and fresh correction evidence, then exact-byte release/deploy and reserve both December 22 destinations with live quota/claims/intent/readbacks. If failed inspect logs and repair actual cause without weakening gates. December 25 remains unreserved; prepare second distinct paper after dependency resolves. No provider writes or approvals yet."
+  },
+  "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+  "prior_failed_candidate": {
     "episode_id": "TT-017",
     "status": "completed_failure",
     "source_path": "episodes/tt-017.json",
@@ -182,6 +206,5 @@
     "failure_cause": "Segment 1 ASR: 3 -Spine Stick Labacs and Minnows can share waters. Fourth attempt failed unchanged 0.86 segment threshold. No export or review package. Build failed and deploy/verify skipped.",
     "disposition": "parked_unreleased_no_further_render",
     "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
-  },
-  "source_sha256": "e93a5b6baeb6e3dbab6c2b691da078f89bfe1f5bf771afac4e1534655d4a15ba"
+  }
 }
