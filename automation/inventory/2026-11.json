@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-14T09:19:00.701Z",
+  "observed_at": "2026-12-14T12:17:16.595Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -129,7 +129,7 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-14T09:19:00.701Z",
+    "checked_at": "2026-12-14T12:17:16.595Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -150,15 +150,15 @@
       "url": "https://www.youtube.com/shorts/Y0CF32fpJC4",
       "provider_warning": "The YouTube post was published with some warnings: Could not upload video thumbnail.",
       "public_title_channel_independently_rechecked_this_run": true,
-      "independent_public_verification_job": 151380920164,
+      "independent_public_verification_job": 151530180716,
       "independent_public_verification_basis": "Completed watchdog log verified public Short title/channel; Metricool ERROR retained.",
       "retry_allowed": false,
-      "independent_verification_run": 49208026593,
-      "independent_verification_job": 151380920164,
-      "independent_verification_at": "2026-12-14T03:50:03.2627729Z",
-      "independent_public_verification_run": 49208026593,
+      "independent_verification_run": 49253781354,
+      "independent_verification_job": 151530180716,
+      "independent_verification_at": "2026-12-14T09:24:23.6075505Z",
+      "independent_public_verification_run": 49253781354,
       "current_public_check_note": "Completed watchdog log independently verified public Short; no provider mutation.",
-      "independent_public_verification_at": "2026-12-14T03:50:03.2627729Z"
+      "independent_public_verification_at": "2026-12-14T09:24:23.6075505Z"
     },
     "weekly_slots": [
       {
@@ -219,43 +219,44 @@
       "repair_commit": "e00032f75b0a498a07cc144d96d8cbc6ff375034"
     },
     "latest_readiness_workflow": {
-      "run_id": 49208026593,
-      "job_id": 151380920164,
+      "run_id": 49253781354,
+      "job_id": 151530180716,
       "conclusion": "success",
       "tests_passed": 121,
       "policy_enforcer": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T06:23:32.256Z"
+      "observed_at": "2026-12-14T12:17:16.595Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49158288691,
-      "source_commit": "43aa6d51fa938bb9257acc2af5dba3dc0a1720bf",
-      "status": "completed_failure",
-      "conclusion": "failure",
+      "run_id": 49253781474,
+      "source_commit": "f1760cc8faa317af8c9d4ec66a7b4e92282b5586",
+      "status": "completed_success",
+      "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 151220900818,
+          "job_id": 151530181240,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 151221335050,
+          "job_id": 151531409687,
           "name": "deploy",
           "status": "completed",
-          "conclusion": "failure"
+          "conclusion": "success"
         },
         {
-          "job_id": 151223782553,
+          "job_id": 151531600360,
           "name": "verify-public-media",
           "status": "completed",
-          "conclusion": "skipped"
+          "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-14T06:23:32.256Z",
-      "reason": "Pages deployment remained queued until action timed out; completed build is not failed. Last verified archive run 49139832301. New push triggers recovery; no approved media changes.",
-      "next_action": "Inspect actual new deployment and verify-public-media jobs. If deployment fails again, retry failed jobs only."
+      "verification_job": 151531600360,
+      "public_files_verified": 83,
+      "verified_at": "2026-12-14T09:27:08.565616+00:00",
+      "observed_at": "2026-12-14T12:17:16.595Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -1484,7 +1485,7 @@
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": "pass",
-    "calendar_checked_at": "2026-12-14T06:23:32.256Z",
+    "calendar_checked_at": "2026-12-14T12:17:16.595Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -1591,7 +1592,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs."
+    "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved."
   },
   "provider_warning_ids": [
     "429844729"
@@ -1624,51 +1625,17 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-12-14T09:20:22.446Z",
-  "last_provider_reconciled_at": "2026-12-14T09:19:00.701Z",
+  "updated_at": "2026-12-14T12:17:16.595Z",
+  "last_provider_reconciled_at": "2026-12-14T12:17:16.595Z",
   "latest_post_reconciliation_verification": {
-    "readiness": {
-      "run_id": 49226890272,
-      "job_id": 151441320381,
-      "conclusion": "success",
-      "tests_passed": 121,
-      "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T09:20:22.446Z"
-    },
-    "archive": {
-      "run_id": 49226685194,
-      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-      "build_job_id": 151440667363,
-      "status": "completed_success",
-      "conclusion": "success",
-      "observed_at": "2026-12-14T09:20:22.446Z",
-      "recovers_failed_run_id": 49158288691,
-      "next_action": "Pages recovery completed; 83 public files verified.",
-      "actual_jobs": [
-        {
-          "job_id": 151440667363,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151441340907,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151441482617,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 151441482617,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-14T06:26:20.856196+00:00"
-    }
-  }
+    "run_id": 49253781354,
+    "job_id": 151530180716,
+    "conclusion": "success",
+    "tests_passed": 121,
+    "policy_enforcer": "pass",
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-14T12:17:16.595Z"
+  },
+  "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved."
 }

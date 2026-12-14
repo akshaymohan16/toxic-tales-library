@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-14T09:20:22.446Z",
+  "updated_at": "2026-12-14T12:17:16.595Z",
   "timezone": "Europe/Vienna",
   "status": "ready",
   "required_success": {
@@ -63,7 +63,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-14T09:19:00.701Z",
+    "checked_at": "2026-12-14T12:17:16.595Z",
     "status": "READY: four exact-byte verified reservations",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-14.json",
     "request_id": "dec15-dec18-ecotoxicology-flight-reserve-20261207",
@@ -125,7 +125,7 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Pagurus_bernhardus_89717636.jpg",
       "reviewed_at": "2026-12-07T09:17:24.000Z"
     },
-    "next_action": "Preserve TT-015/016 reservations; retrieve and read exact candidate papers for December 22, then December 25. Verify correction/rights and all production gates. Inspect newly triggered Pages recovery and readiness jobs.",
+    "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
     "pending_build": {
       "episode_id": "TT-016",
       "status": "in_progress",
@@ -424,7 +424,7 @@
       "pages_artifact_id": 14959793328,
       "next_action": "Completed; exact reservations remain verified."
     },
-    "calendar_checked_at": "2026-12-14T06:23:32.256Z",
+    "calendar_checked_at": "2026-12-14T12:17:16.595Z",
     "provider_receipts": [
       {
         "platform": "instagram",
@@ -2177,51 +2177,16 @@
     "observed_at": "2026-12-08T06:28:10.992Z"
   },
   "owner_action_blocker": null,
-  "next_action": "TT-017: official retrieval passed; exact request, XML and text hashes match. Voellmy et al. selected provisionally for December 22. Pin and inspect both licensed species references, finish source-specific motion design and render; no release or provider writes before independent review. December 25 remains missing.",
+  "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
   "latest_post_reconciliation_verification": {
-    "readiness": {
-      "run_id": 49226890272,
-      "job_id": 151441320381,
-      "conclusion": "success",
-      "tests_passed": 121,
-      "policy_enforcer": "pass",
-      "readiness_errors": 0,
-      "public_tt009_probe": "pass",
-      "observed_at": "2026-12-14T09:20:22.446Z"
-    },
-    "archive": {
-      "run_id": 49226685194,
-      "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-      "build_job_id": 151440667363,
-      "status": "completed_success",
-      "conclusion": "success",
-      "observed_at": "2026-12-14T09:20:22.446Z",
-      "recovers_failed_run_id": 49158288691,
-      "next_action": "Pages recovery completed; 83 public files verified.",
-      "actual_jobs": [
-        {
-          "job_id": 151440667363,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151441340907,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151441482617,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "verification_job": 151441482617,
-      "public_files_verified": 83,
-      "verified_at": "2026-12-14T06:26:20.856196+00:00"
-    }
+    "run_id": 49253781354,
+    "job_id": 151530180716,
+    "conclusion": "success",
+    "tests_passed": 121,
+    "policy_enforcer": "pass",
+    "readiness_errors": 0,
+    "public_tt009_probe": "pass",
+    "observed_at": "2026-12-14T12:17:16.595Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {

@@ -2127,18 +2127,17 @@
       "provider_byte_verification_run": 48243450711
     },
     "production:2026-12-22": {
-      "owner_run_id": "publisher:2026-12-14T09:20:22.446Z",
-      "phase": "reference_pin_completed_handoff",
-      "claimed_at": "2026-12-14T09:20:22.446Z",
-      "expires_at": "2026-12-14T09:24:06.680Z",
+      "owner_run_id": "publisher:2026-12-14T12:17:16.595Z",
+      "phase": "source_specific_production",
+      "claimed_at": "2026-12-14T12:17:16.595Z",
+      "expires_at": "2026-12-14T12:47:16.595Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
-      "status": "released_for_dependency_handoff",
+      "status": "active",
       "episode_id": "TT-017",
       "reason": "Earliest future missing pair; live calendar verified no destinations on December 22. No provider writes or approval yet.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "TT-017: full focal paper, corrections, and two species photo rights/byte pins reviewed; finish the source-specific nature-motion-10 renderer and evidence/episode, preserving all frozen inputs. Render, independently inspect exact export, then reserve both December 22 slots only if all gates pass. December 25 still missing; review cached reserve paper after TT-017 progress. No provider writes yet.",
-      "released_at": "2026-12-14T09:24:06.680Z",
+      "next_action": "TT-017: resume exact pinned two-species references and provisional source review. Develop source-specific motion scenes and evidence/episode under versioned dispatcher; no release or provider writes before actual independent encoded-export review. December 25 remains unreserved.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2192,5 +2191,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-14T09:24:06.680Z"
+  "updated_at": "2026-12-14T12:17:16.595Z"
 }
