@@ -2576,8 +2576,28 @@
       "completed_at": "2026-12-15T09:29:46.782Z",
       "provider_byte_verification_run": 49507784510,
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
+    },
+    "production:2026-12-25": {
+      "owner_run_id": "publisher:2026-12-15T09:19:54Z",
+      "phase": "paper_retrieval_requested",
+      "claimed_at": "2026-12-15T09:32:03.865Z",
+      "expires_at": "2026-12-15T13:32:03.865Z",
+      "publication_date": "2026-12-25T10:00:00+01:00",
+      "status": "active",
+      "reason": "Fresh complete calendar Dec25 pair absent, no other production claim, TT018 exact-byte paired reservations completed; new distinct eligible reserve required",
+      "candidate_request": "dec25-aquatic-predator-reserve-20261215",
+      "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
+      "provider_write_occurred": false,
+      "next_action": "Inspect exact new official-API retrieval workflow and matching request-hash report, verify stored text/XML hashes and read complete selected paper plus essential supplements, fresh corrections and separate visual rights; no release or provider writes. Reconcile TT-015 original Instagram ERROR without duplicate or backfill.",
+      "pending_paper_retrieval": {
+        "request_id": "dec25-aquatic-predator-reserve-20261215",
+        "request_path": "automation/paper-retrieval-request.json",
+        "status": "requested",
+        "requested_at": "2026-12-15T09:32:03.865Z",
+        "next_action": "Inspect exact new official-API retrieval workflow and matching request-hash report, verify stored text/XML hashes and read complete selected paper plus essential supplements, fresh corrections and separate visual rights; no release or provider writes. Reconcile TT-015 original Instagram ERROR without duplicate or backfill."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-15T09:29:46.782Z"
+  "updated_at": "2026-12-15T09:32:03.865Z"
 }

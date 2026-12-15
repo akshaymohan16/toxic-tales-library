@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-14T09:24:06.680Z",
+  "checked_at": "2026-12-15T09:32:03.865Z",
   "week_start": "2026-12-21",
-  "status": "tt018_visual_repair_rendering",
+  "status": "dec22_complete_dec25_retrieval_requested",
   "candidates": [
     {
       "pmcid": "PMC4109949",
@@ -14,7 +14,7 @@
       "pmcid": "PMC11623786",
       "doi": "10.1371/journal.pone.0313814",
       "source": "https://pubmed.ncbi.nlm.nih.gov/39642121/",
-      "decision": "TT-018 full paper and rights reviewed; first export rejected for label collisions. Repaired export rendering; no release.",
+      "decision": "TT-018 released and both Dec22 exact-byte reservations verified; no further writes.",
       "reason": "Ramshorn snail predator odour, light and wall proximity; distinguish observed behaviour from fear inference. Check repeated measures and data availability.",
       "review_notes": "Focus on Experiment 2: 36 individual snails tested in crossover of control and barramundi skin odor (20 mg/L), alternating diffuse light/dark every 15 min for 90 min; wall proximity <0.8 cm; blinded tracking. Repeated measures odor × light interaction F(1,35)=5.99 p=.019; no reliable odor main effect, speed interaction p=.495, light increased speed. Directional-light assay 43 control/52 odor; no clear directional bias. Experiment 1 group-level counts with repeated cohorts and tank clustering, reported N=80 inconsistent with methods 4 × 40, avoid using as definitive independent replication. No demonstrated subjective fear or survival benefit; tank walls not proof of shelter mechanism. Raw XLS not read; assess necessity before approval. Candidate species photo https://commons.wikimedia.org/wiki/File:Planorbarius_corneus_(Great_Ramshorn_Snail),_Elst_(Gld),_the_Netherlands_-_2.jpg Bj.schoenmakers CC0 1.0; licence page checked, visual and original byte pin pending."
     },
@@ -22,7 +22,7 @@
       "pmcid": "PMC5847023",
       "doi": "10.1007/s10646-017-1880-6",
       "source": "https://pubmed.ncbi.nlm.nih.gov/29349647/",
-      "decision": "Official full text cached; not yet reviewed or approved",
+      "decision": "Parked after preliminary main-text review; similar snail predator-cue subject to TT-018, 24±17% control mortality, nominal exposure medium unmeasured, day-by-day endpoints in supplements; not selected or approved. Remaining full-text/hash/supplement review not claimed.",
       "reason": "Pharmaceutical x fish cue, informative null effect but control mortality and supplements need assessment; do not overstate absence of effect."
     },
     {
@@ -44,20 +44,33 @@
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12092103/",
       "decision": "parked",
       "reason": "Eyespots and relative predator/prey size; detailed supplement needed; DOI and OA licence still to confirm."
+    },
+    {
+      "pmcid": "PMC5363855",
+      "doi": "10.1371/journal.pone.0174171",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/28334022/",
+      "decision": "New official retrieval requested, not reviewed",
+      "reason": "Clothianidin effects on feeding and stimulus responses of aquatic predators; distinct from TT-018. Verify full design/results and limitations."
+    },
+    {
+      "pmcid": "PMC9758520",
+      "doi": "10.1016/j.isci.2022.105672",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/36536674/",
+      "decision": "New official retrieval requested, not reviewed",
+      "reason": "Pharmaceutical mixtures and odonate predator-prey assays; inspect necessary supplementary tables."
+    },
+    {
+      "pmcid": "PMC11481666",
+      "doi": "10.1186/s43591-024-00096-4",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11481666/",
+      "decision": "New official retrieval requested, not reviewed",
+      "reason": "Distinct prey-mediated nanoplastic transfer; evaluate exposure design and separate visual rights."
     }
   ],
-  "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+  "request_id": "dec25-aquatic-predator-reserve-20261215",
   "approval": false,
-  "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
-  "working_candidate": {
-    "pmcid": "PMC11623786",
-    "doi": "10.1371/journal.pone.0313814",
-    "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
-    "episode_id": "TT-018",
-    "status": "first_export_rejected_visual_repair_rendering",
-    "paper_text_sha256": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
-    "paper_xml_sha256": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
-  },
+  "next_action": "Inspect exact new official-API retrieval workflow and matching request-hash report, verify stored text/XML hashes and read complete selected paper plus essential supplements, fresh corrections and separate visual rights; no release or provider writes. Reconcile TT-015 original Instagram ERROR without duplicate or backfill.",
+  "working_candidate": null,
   "reference_pin": {
     "status": "completed_success",
     "run_id": 49384223600,
@@ -78,7 +91,7 @@
     ],
     "observed_at": "2026-12-14T20:29:51.442Z"
   },
-  "updated_at": "2026-12-14T20:33:12.648Z",
+  "updated_at": "2026-12-15T09:32:03.865Z",
   "pending_build": {
     "episode_id": "TT-018",
     "status": "in_progress",
@@ -269,5 +282,10 @@
     "release": false,
     "observed_at": "2026-12-14T20:33:12.648Z",
     "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
+  },
+  "previous_request": {
+    "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+    "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9",
+    "report_preserved": "automation/history/paper-retrieval-report-dec22-20261214.json"
   }
 }
