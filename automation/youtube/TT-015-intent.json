@@ -6,7 +6,7 @@
   "timezone": "Europe/Vienna",
   "created_at": "2026-12-08T06:23:37.974Z",
   "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
-  "status": "scheduled_verified",
+  "status": "published",
   "source_video_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
   "source_media_urls": [
     "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
@@ -52,12 +52,12 @@
     "moving_playback_review_claimed": false,
     "metadata_sha256": "2c718279952df27f56588b4bb978d05e14d54568c3d4cc33439cd7964e585e75"
   },
-  "last_reconciled_at": "2026-12-08T06:28:10.992Z",
+  "last_reconciled_at": "2026-12-15T09:29:46.782Z",
   "schedule_readback_verified": true,
   "metricool_id": "458896799",
   "metricool_uuid": "8208963178835168797",
   "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
-  "provider_status": "PENDING",
+  "provider_status": "PUBLISHED",
   "provider_readback": {
     "id": 458896799,
     "publicationDate": {
@@ -73,8 +73,10 @@
     "providers": [
       {
         "network": "youtube",
-        "status": "PENDING",
-        "detailedStatus": "Pending"
+        "id": "SnKlLUjYVM8",
+        "status": "PUBLISHED",
+        "publicUrl": "https://www.youtube.com/shorts/SnKlLUjYVM8",
+        "detailedStatus": "Published"
       }
     ],
     "media": [
@@ -113,5 +115,21 @@
   "provider_media_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
   "provider_byte_verification_run": 48002264810,
   "provider_byte_verification_artifact_id": 16140553855,
-  "hash_verified_at": "2026-12-08T06:26:46.837131+00:00"
+  "hash_verified_at": "2026-12-08T06:26:46.837131+00:00",
+  "public_url": "https://www.youtube.com/shorts/SnKlLUjYVM8",
+  "live_verification": {
+    "decision": "pass",
+    "url": "https://www.youtube.com/shorts/SnKlLUjYVM8",
+    "video_id": "SnKlLUjYVM8",
+    "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+    "title": "Can Microplastics Change a Hermit Crab’s Shell Investigation? | Toxic Tales",
+    "checked_at": "2026-12-15T09:22:48.262276+00:00",
+    "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 49506984456. yt-dlp blocked by bot check; no playback claimed.",
+    "public_oembed_title_match": true,
+    "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+    "public_channel_page_id_match": true,
+    "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/49506984456",
+    "workflow_job": 152411538442,
+    "artifact_id": 16861864474
+  }
 }
