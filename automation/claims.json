@@ -2578,13 +2578,13 @@
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
     },
     "production:2026-12-25": {
-      "owner_run_id": "publisher:2026-12-15T12:11:08Z",
-      "phase": "cached_paper_provisional_review_handoff",
-      "claimed_at": "2026-12-15T12:11:08Z",
-      "expires_at": "2026-12-15T16:11:08Z",
+      "owner_run_id": "publisher:2026-12-15T15:19:29Z",
+      "phase": "supplement_and_alternate_candidate_review",
+      "claimed_at": "2026-12-15T15:19:29Z",
+      "expires_at": "2026-12-15T19:19:29Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "released",
-      "reason": "Fresh complete calendar Dec25 pair absent, no other production claim, TT018 exact-byte paired reservations completed; new distinct eligible reserve required",
+      "status": "active",
+      "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
       "provider_write_occurred": false,
@@ -2633,5 +2633,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-15T12:11:08Z"
+  "updated_at": "2026-12-15T15:19:29Z"
 }
