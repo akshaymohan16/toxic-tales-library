@@ -2578,17 +2578,17 @@
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
     },
     "production:2026-12-25": {
-      "owner_run_id": "publisher:2026-12-15T15:19:29Z",
-      "phase": "supplement_and_alternate_candidate_review",
-      "claimed_at": "2026-12-15T15:19:29Z",
-      "expires_at": "2026-12-15T19:19:29Z",
+      "owner_run_id": "publisher:2026-12-15T20:19:23Z",
+      "phase": "alternate_cached_paper_review",
+      "claimed_at": "2026-12-15T20:19:23Z",
+      "expires_at": "2026-12-16T00:19:23Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
       "status": "active",
       "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
       "provider_write_occurred": false,
-      "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
+      "next_action": "Evaluate cached PMC11481666 as alternative; verify article/request hashes and essential supplements, corrections and licensed assets before production.",
       "pending_paper_retrieval": {
         "request_id": "dec25-aquatic-predator-reserve-20261215",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2629,7 +2629,10 @@
         "rights_status": "Candidate Wikimedia species gallery pages found; specific file rights and image bytes not yet verified. No asset selected or approved.",
         "notices": "PubMed and exact DOI correction/retraction search surfaced original article, no specific correction found in search; publisher notice check remains outstanding.",
         "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill."
-      }
+      },
+      "recovery_from_owner": "publisher:2026-12-15T15:19:29Z",
+      "recovery_checked_at": "2026-12-15T20:19:23Z",
+      "recovery_note": "Both full calendars 30 entries match all ledger snapshots; Dec25 has no receipt; intent directories contain only TT008–018, no Dec25 intent; prior claim expired; no provider write."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
