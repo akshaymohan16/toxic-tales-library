@@ -2128,7 +2128,7 @@
     },
     "production:2026-12-22": {
       "owner_run_id": "publisher:2026-12-15T09:19:54Z",
-      "phase": "instagram_receipt_verified_youtube_intent_pending",
+      "phase": "both_destination_readbacks_verified_pending_bytes",
       "claimed_at": "2026-12-15T09:22:25.092Z",
       "expires_at": "2026-12-15T13:22:25.092Z",
       "publication_date": "2026-12-22T10:00:00+01:00",
@@ -2483,10 +2483,50 @@
           "metricool_id": "469117260",
           "metricool_uuid": "-1192184345366019955",
           "provider_status": "PENDING",
+          "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12397916480302021175.mp4",
+          "verified_readback": true,
+          "provider_bytes_verified": false
+        },
+        {
+          "platform": "youtube",
+          "metricool_id": "469117966",
+          "metricool_uuid": "5622574323872186979",
+          "provider_status": "PENDING",
+          "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-3852163303313199510.mp4",
           "verified_readback": true,
           "provider_bytes_verified": false
         }
-      ]
+      ],
+      "provider_writes": 2,
+      "pending_provider_byte_verification": {
+        "episode_id": "TT-018",
+        "status": "request_committed_pending_run",
+        "request_path": "automation/media-verification-request.json",
+        "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+        "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+        "observed_at": "2026-12-15T09:26:51.790Z",
+        "provider_receipts": [
+          {
+            "platform": "instagram",
+            "metricool_id": "469117260",
+            "metricool_uuid": "-1192184345366019955",
+            "provider_status": "PENDING",
+            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12397916480302021175.mp4",
+            "verified_readback": true,
+            "provider_bytes_verified": false
+          },
+          {
+            "platform": "youtube",
+            "metricool_id": "469117966",
+            "metricool_uuid": "5622574323872186979",
+            "provider_status": "PENDING",
+            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-3852163303313199510.mp4",
+            "verified_readback": true,
+            "provider_bytes_verified": false
+          }
+        ],
+        "next_action": "Inspect actual verify-provider-media workflow triggered by this commit; match all five URL hashes. Never resubmit."
+      }
     },
     "submission:instagram:2026-12-22T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-15T09:19:54Z",
@@ -2496,7 +2536,7 @@
       "publication_date": "2026-12-22T10:00:00+01:00",
       "doi": "10.1371/journal.pone.0313814",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "phase": "provider_readback_verified_pending_bytes",
+      "phase": "both_destination_readbacks_verified_pending_bytes",
       "expires_at": "2026-12-15T09:52:25.092Z",
       "post_id": "TT-018-REEL",
       "platform": "instagram",
@@ -2504,7 +2544,7 @@
       "quota_projection": 18,
       "metricool_id": "469117260",
       "metricool_uuid": "-1192184345366019955",
-      "readback_at": "2026-12-15T09:23:06.559Z"
+      "readback_at": "2026-12-15T09:26:51.790Z"
     },
     "submission:youtube:2026-12-22T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-15T09:19:54Z",
@@ -2514,12 +2554,15 @@
       "publication_date": "2026-12-22T10:00:00+01:00",
       "doi": "10.1371/journal.pone.0313814",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "phase": "intent_persisted_before_provider_write",
+      "phase": "both_destination_readbacks_verified_pending_bytes",
       "expires_at": "2026-12-15T09:52:25.092Z",
       "post_id": "TT-018-YOUTUBE-SHORT",
       "platform": "youtube",
       "intent": "automation/youtube/TT-018-intent.json",
-      "quota_projection": 18
+      "quota_projection": 18,
+      "metricool_id": "469117966",
+      "metricool_uuid": "5622574323872186979",
+      "readback_at": "2026-12-15T09:26:51.790Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
