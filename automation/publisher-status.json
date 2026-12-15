@@ -1,19 +1,19 @@
 {
-  "checked_on": "2026-12-14",
-  "updated_at": "2026-12-14T20:33:12.648Z",
+  "checked_on": "2026-12-15",
+  "updated_at": "2026-12-15T06:19:29.746Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Current week 4/4 verified; next week 0/4. TT-017 parked; TT-018 first export failed independent visual review, targeted repair rendering.",
+  "decision": "Current week 4/4 verified; next week 0/4. TT-018 repaired exact export reviewed and release deployment pending.",
   "quota": {
     "month": "2026-12",
     "observed_used": 8,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
-    "observed_at": "2026-12-14T20:21:27.477Z",
+    "calendar_checked_at": "2026-12-15T06:19:29.746Z",
+    "observed_at": "2026-12-15T06:19:29.746Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -96,12 +96,12 @@
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 4,
     "published_destination_receipts": 0,
-    "checked_at": "2026-12-14T20:21:27.477Z",
-    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
+    "checked_at": "2026-12-15T06:19:29.746Z",
+    "calendar_checked_at": "2026-12-15T06:19:29.746Z",
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
     "pending_public_verification_destinations": 0
   },
   "recurring_tasks": [
@@ -130,9 +130,9 @@
       "last_run_time": "2026-11-16T17:52:10.734012+00:00"
     }
   ],
-  "deployment_and_media": "Verified all 84 review-package member hashes, exact index and manifest, Pages MP4 and cover SHA-256; inspected 16 shot midpoints, 30 immediate boundary images, 32 early samples, opening 0/1s, ending and cover at phone scale. The repaired fades keep 4 OF 10, 1.69/4.27 s and 9.4/16.9 min intact and never overlap adjacent measurements. Photo is species reference, not trial; small secondary provenance line touches the border but upper species-reference label remains plainly visible and captions clear. Schematic motion explicitly identified. No continuous moving playback claimed.",
-  "review_limit": "Actual encoded export frame samples, SHA and ASR verified; repaired transition review passed. No perceptual listening or uninterrupted moving playback claimed.",
-  "automatic_next_step": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+  "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
+  "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
+  "automatic_next_step": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
   "notification_delivery": "TT-014 paired publication alert already prepared; no new publication identity; push/email delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 21,
@@ -142,25 +142,29 @@
     "460377538",
     "460377930"
   ],
-  "last_successful_deployment_run": 49385018612,
+  "last_successful_deployment_run": 49385979724,
   "validation": {
     "script_tests": 165,
     "automation_tests": 121,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 46594636056,
-    "latest_watchdog_run": 49385524813,
+    "latest_watchdog_run": 49386212516,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 49385979724,
-    "latest_build_verified_steps": [],
+    "latest_build_verified_steps": [
+      "build",
+      "deploy",
+      "verify-public-media"
+    ],
     "latest_paper_retrieval_run": 49226685052,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-14T20:21:27.477Z",
-    "latest_build_conclusion": null,
+    "fresh_live_metricool_reconciliation_at": "2026-12-15T06:19:29.746Z",
+    "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
     "claim_ownership_verified": true,
-    "latest_verified_build_run": 49385018612,
+    "latest_verified_build_run": 49385979724,
     "latest_verified_build_conclusion": "success",
     "later_same_source_deployment_run": 43848353452,
     "later_same_source_deployment_status": "completed_success",
@@ -168,8 +172,8 @@
     "public_youtube_verification_conclusion": "success",
     "latest_archive_confirmed_social_links": 10,
     "public_files_verified": 87,
-    "last_public_media_verification_checked_at": "2026-12-14T20:31:28.527480+00:00",
-    "last_successful_deployment_run": 49385018612,
+    "last_public_media_verification_checked_at": "2026-12-14T20:36:54.627361+00:00",
+    "last_successful_deployment_run": 49385979724,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
     "latest_new_workflow_result": "TT-018 first export build/deploy/public verify success but independent visual gate failed; targeted repair in progress. 121 tests and readiness passed at preceding handoff.",
@@ -192,7 +196,7 @@
     "tests_run_again_after_this_commit": "Pending push-triggered verification",
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 151762506602,
+    "latest_watchdog_job": 151997846688,
     "tests_passed": 121,
     "enforcer": "pass",
     "readiness": "pass",
@@ -410,7 +414,7 @@
       "status": "pending_push_trigger",
       "next_action": "Inspect actual watchdog for handoff commit."
     },
-    "latest_build_status": "in_progress",
+    "latest_build_status": "completed",
     "latest_archive_verification_job": 151162512608,
     "latest_archive_public_files_verified": 83,
     "tt015_release_deployment": {
@@ -675,7 +679,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-14T20:21:27.477Z",
+    "checked_at": "2026-12-15T06:19:29.746Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -1999,8 +2003,8 @@
     "metadata_snapshots_matched": 22,
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
-    "tt009_public_probe": "pass",
-    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
+    "tt009_public_probe": "Actual watchdog 49386212516 independently verified public Short, retained ERROR",
+    "calendar_checked_at": "2026-12-15T06:19:29.746Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -2107,7 +2111,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
+    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
     "tt017_failed_build": {
       "episode_id": "TT-017",
       "status": "completed_failure",
@@ -3291,8 +3295,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-14T20:33:12.648Z",
-  "last_checked_at": "2026-12-14T20:33:12.648Z",
+  "last_run_at": "2026-12-15T06:19:29.746Z",
+  "last_checked_at": "2026-12-15T06:19:29.746Z",
   "pending_release_deployment": {
     "episode_id": "TT-016",
     "status": "completed_success",
@@ -3455,7 +3459,7 @@
     "next_action": "Exact public archive verification succeeded."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-14T20:21:27.477Z",
+    "checked_at": "2026-12-15T06:19:29.746Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -4779,8 +4783,8 @@
     "metadata_snapshots_matched": 22,
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
-    "tt009_public_probe": "pass",
-    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
+    "tt009_public_probe": "Actual watchdog 49386212516 independently verified public Short, retained ERROR",
+    "calendar_checked_at": "2026-12-15T06:19:29.746Z",
     "november_entries": 16,
     "december_entries": 12,
     "matched_provider_entries": 28,
@@ -4887,7 +4891,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "TT-017 fish-noise candidate parked after fourth genuine ASR failure; do not render unchanged. Earliest missing pair December 22. Alternative Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814: cached main text examined including methods/results/discussion; verify exact cache hashes and current publisher notices, evaluate limitations and supplement necessity, inspect and pin separately licensed snail photo, then develop source-specific storyboard/renderer under an owned claim. December 25 also unreserved. No release or provider writes.",
+    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
     "tt017_failed_build": {
       "episode_id": "TT-017",
       "status": "completed_failure",
@@ -4999,9 +5003,9 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "earliest_missing_slot": "2026-12-22T10:00:00+01:00",
-    "checked_at": "2026-12-14T20:21:27.477Z",
+    "checked_at": "2026-12-15T06:19:29.746Z",
     "reason": "Both December 22 and 25 pairs remain unreserved.",
-    "status": "INCOMPLETE: 0/4; TT-018 first export rejected; visual repair rendering",
+    "status": "INCOMPLETE: 0/4; TT-018 exact release pending deployment",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "pending_paper_retrieval": {
       "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
@@ -5027,7 +5031,7 @@
       "doi": "10.1371/journal.pone.0313814",
       "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
       "episode_id": "TT-018",
-      "status": "first_export_rejected_visual_repair_rendering",
+      "status": "exact_review_pass_release_pending_deployment",
       "paper_text_sha256": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
       "paper_xml_sha256": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
     },
@@ -5052,91 +5056,109 @@
       ],
       "observed_at": "2026-12-14T20:29:51.442Z"
     },
-    "calendar_checked_at": "2026-12-14T20:21:27.477Z",
-    "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+    "calendar_checked_at": "2026-12-15T06:19:29.746Z",
+    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
     "pending_build": {
       "episode_id": "TT-018",
-      "status": "in_progress",
-      "source_path": "episodes/tt-018.json",
-      "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-      "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+      "status": "completed_success",
+      "conclusion": "success",
       "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-      "entrypoint": "scripts/build_snail.py",
       "run_id": 49385979724,
-      "job_id": 151997015452,
-      "conclusion": null,
       "actual_jobs": [
         {
           "job_id": 151997015452,
           "name": "build",
-          "status": "in_progress",
-          "conclusion": null,
-          "active_step": "Run actions/cache@v4"
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 151999738413,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 152000017606,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-14T20:33:12.648Z",
-      "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
-      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes.",
-      "prior_failed_review": {
-        "status": "failed_independent_visual_gate",
-        "episode_id": "TT-018",
-        "run_id": 49385018612,
-        "job_id": 151993607850,
-        "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
-        "artifact_id": 16806945549,
-        "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
-        "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
-        "package_hashes_verified": 59,
-        "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
-        "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
-        "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
-        "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
-        "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
-        "findings": [
-          "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
-          "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
-        ],
-        "reported_audio": {
-          "duration": 46.7,
-          "final_script_similarity": 0.9826989619377162,
-          "min_segment_similarity": 0.9333,
-          "loudness_lufs": -16.01,
-          "final_peak_db": -4.7
-        },
-        "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
-        "release": false,
-        "observed_at": "2026-12-14T20:33:12.648Z",
-        "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
-      }
+      "review_artifact_id": 16804364632,
+      "pages_artifact_id": 16806282557,
+      "live_verification_artifact_id": 16806417847,
+      "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
+      "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
+      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+      "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+      "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
+      "package_members_verified": 59,
+      "duration_seconds": 46.7,
+      "max_shot_seconds": 5.1066667,
+      "final_asr_similarity": 0.9826989619377162,
+      "review_decision": "pass",
+      "reviewed_at": "2026-12-15T06:19:29.746Z",
+      "observed_at": "2026-12-15T06:19:29.746Z",
+      "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
+      "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+      "listening_review_claimed": false,
+      "moving_playback_review_claimed": false
     },
     "current_review": {
-      "decision": "pass",
-      "checked_at": "2026-11-30T15:47:59.035Z",
-      "workflow_run": 46417585981,
-      "artifact_id": 15378011685,
-      "pages_artifact_id": 15376873008,
-      "fingerprint": "17be9f51b5a72a8bfc18ee03888a9ecd16dd3d35788e0056b7ed20f24850231b",
-      "video_sha256": "46766e5181995f3eee066c9832bf60c717cda032b8cd36157ace6138fbb298bb",
-      "cover_sha256": "210ca7140ddb4f4fdf91e83e40cb29401e8b30ae5c38ba98d76ebeb3b30133ad",
-      "encoded_review_index_sha256": "37b2d638d1fc64b253696dd8e74bc44636d3939601eeedb861067d644037152e",
-      "manifest_sha256": "872121fb321a68eb65a06c4e87f223bff74df998ed8b0e02df0d139db746a522",
-      "package_hashes_verified": 74,
-      "findings": [
-        "All 74 package member hashes verified, index and manifest SHA matched, actual Pages MP4 and cover exact SHA verified. Inspected 14 midpoint frames, 26 before/after boundary frames, 28 early samples, opening 0/1s, final frame, cover and contact sheet at phone scale. Additional exact MP4 frames at 22.30,22.65,23.00,23.35 show speaker arcs first then extended artificial leg, matching sequential combined stimulus. Whole-art fades keep comparisons separate; labels, actual logo and captions legible. Leg-arc secondary label approaches rock but remains readable. Species photo explicitly reference only, diagrams conceptual not data or experiment footage. No continuous playback claim.",
-        "Actual 52.291667s H264/AAC 1080x1920 24fps file decoded fully without ffmpeg errors; manifest 10 segment transcripts and final ASR reviewed, similarity 0.9901639344262295. Critical tokens frog, foot, flagging, call, Bornean, Indian retained, negation during trials retained. ASR joins 'a rival' as homophonous 'arrival' in the hypothesis sentence; written caption separates it correctly and visual hypothesis label preserves scope. No material evidence of wrong critical term. Kokoro af_heart speed 1.04; -15.95 LUFS, -4.49 dBTP, LRA 1.50. No perceptual listening, pronunciation certification or original-audio comparison claimed.",
-        "Official OA retrieval 46365308338 job 141669578107; matching request SHA 588c692b515bd4bf635f69e4d6570020c22103e31b503dbca156c9e0976bdb6e, cached PMC3558420 main text, methods, results, table 2 and discussion checked against earlier full-text review; cache/asset SHA verification 46389909944 job 141749471960. Field playback/model experiments, counterbalanced call/leg/call then flag; 31 Bornean males and 16 Indian males, repeated events, not independent responses. Bornean males 83 flags/21 calls/19 taps, Indian 125 calls/34 taps/0 flags during trials only. More Bornean flags to acoustic-only than visual-only (P=.0079); not established versus combined (P=.054). Fixed distance, artificial model and different settings limit species comparison; alerting hypothesis not proven. No claim water noise caused it, no invented measurements. Fresh 30 Nov DOI/title/PubMed correction/retraction search found no focal notice; no essential supplement. Photo Alexey Yakovlev CC BY 4.0, pinned SHA cb8a680ab71588418135ce4444331f700eb0347b333df994eacf4b65ae3a28d3; archive HTML full paper, DOI, credits and limitations inspected."
-      ]
+      "episode_id": "TT-018",
+      "status": "completed_success",
+      "conclusion": "success",
+      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+      "run_id": 49385979724,
+      "actual_jobs": [
+        {
+          "job_id": 151997015452,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 151999738413,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 152000017606,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 16804364632,
+      "pages_artifact_id": 16806282557,
+      "live_verification_artifact_id": 16806417847,
+      "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
+      "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
+      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+      "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+      "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
+      "package_members_verified": 59,
+      "duration_seconds": 46.7,
+      "max_shot_seconds": 5.1066667,
+      "final_asr_similarity": 0.9826989619377162,
+      "review_decision": "pass",
+      "reviewed_at": "2026-12-15T06:19:29.746Z",
+      "observed_at": "2026-12-15T06:19:29.746Z",
+      "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
+      "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+      "listening_review_claimed": false,
+      "moving_playback_review_claimed": false
     },
     "pending_release_deployment": {
-      "episode_id": "TT-015",
-      "status": "in_progress",
-      "release_commit": "e0293d15414db50b813c40734efa1b63dd622fe6",
-      "run_id": 47910088656,
-      "review_run": 47882983651,
-      "review_artifact_id": 16089336483,
-      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
-      "observed_at": "2026-12-07T20:20:35.482Z",
-      "next_action": "Inspect post-release run 47910088656 build/deploy/public verification and exact queue/media; if successful reconcile full December calendar, claim both destinations separately, persist intent and submit only missing slots, then independent readbacks."
+      "episode_id": "TT-018",
+      "status": "pending_push_trigger",
+      "review_run": 49385979724,
+      "review_artifact_id": 16804364632,
+      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+      "observed_at": "2026-12-15T06:19:29.746Z",
+      "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet."
     },
     "pending_provider_byte_verification": {
       "episode_id": "TT-014",
@@ -6982,7 +7004,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
+  "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -7197,60 +7219,51 @@
   },
   "pending_build": {
     "episode_id": "TT-018",
-    "status": "in_progress",
-    "source_path": "episodes/tt-018.json",
-    "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-    "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+    "status": "completed_success",
+    "conclusion": "success",
     "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-    "entrypoint": "scripts/build_snail.py",
     "run_id": 49385979724,
-    "job_id": 151997015452,
-    "conclusion": null,
     "actual_jobs": [
       {
         "job_id": 151997015452,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null,
-        "active_step": "Run actions/cache@v4"
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 151999738413,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 152000017606,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
-    "observed_at": "2026-12-14T20:33:12.648Z",
-    "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
-    "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes.",
-    "prior_failed_review": {
-      "status": "failed_independent_visual_gate",
-      "episode_id": "TT-018",
-      "run_id": 49385018612,
-      "job_id": 151993607850,
-      "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
-      "artifact_id": 16806945549,
-      "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
-      "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
-      "package_hashes_verified": 59,
-      "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
-      "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
-      "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
-      "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
-      "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
-      "findings": [
-        "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
-        "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
-      ],
-      "reported_audio": {
-        "duration": 46.7,
-        "final_script_similarity": 0.9826989619377162,
-        "min_segment_similarity": 0.9333,
-        "loudness_lufs": -16.01,
-        "final_peak_db": -4.7
-      },
-      "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
-      "release": false,
-      "observed_at": "2026-12-14T20:33:12.648Z",
-      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
-    }
+    "review_artifact_id": 16804364632,
+    "pages_artifact_id": 16806282557,
+    "live_verification_artifact_id": 16806417847,
+    "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
+    "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
+    "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+    "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+    "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
+    "package_members_verified": 59,
+    "duration_seconds": 46.7,
+    "max_shot_seconds": 5.1066667,
+    "final_asr_similarity": 0.9826989619377162,
+    "review_decision": "pass",
+    "reviewed_at": "2026-12-15T06:19:29.746Z",
+    "observed_at": "2026-12-15T06:19:29.746Z",
+    "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
+    "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false
   },
-  "last_provider_reconciled_at": "2026-12-14T20:21:27.477Z",
+  "last_provider_reconciled_at": "2026-12-15T06:19:29.746Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -7385,5 +7398,61 @@
     "release": false,
     "observed_at": "2026-12-14T20:33:12.648Z",
     "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
+  },
+  "tt018_exact_export_review": {
+    "episode_id": "TT-018",
+    "status": "completed_success",
+    "conclusion": "success",
+    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+    "run_id": 49385979724,
+    "actual_jobs": [
+      {
+        "job_id": 151997015452,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 151999738413,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 152000017606,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "review_artifact_id": 16804364632,
+    "pages_artifact_id": 16806282557,
+    "live_verification_artifact_id": 16806417847,
+    "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
+    "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
+    "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+    "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+    "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
+    "package_members_verified": 59,
+    "duration_seconds": 46.7,
+    "max_shot_seconds": 5.1066667,
+    "final_asr_similarity": 0.9826989619377162,
+    "review_decision": "pass",
+    "reviewed_at": "2026-12-15T06:19:29.746Z",
+    "observed_at": "2026-12-15T06:19:29.746Z",
+    "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
+    "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false
+  },
+  "tt018_pending_release_deployment": {
+    "episode_id": "TT-018",
+    "status": "pending_push_trigger",
+    "review_run": 49385979724,
+    "review_artifact_id": 16804364632,
+    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+    "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+    "observed_at": "2026-12-15T06:19:29.746Z",
+    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet."
   }
 }

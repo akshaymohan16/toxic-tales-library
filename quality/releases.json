@@ -3100,5 +3100,253 @@
       "qa/tt-016-boundary-10-after.jpg"
     ],
     "release_note": "Exact independent review of build 48116523825 artifact 16194375010, Pages 16194620015 and anonymous public report 16192038904; post-release deployment and live queue verification required before submission."
+  },
+  "TT-018": {
+    "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+    "files": {
+      "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed.mp4": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+      "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed_cover.jpg": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef"
+    },
+    "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+    "reviewer": "15 December morning publisher independent exact-export reviewer, separate run from 14 December source editor",
+    "reviewed_at": "2026-12-15T06:19:29.746Z",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+    "decision": "release",
+    "episode_id": "TT-018",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+    "media_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
+    "verification_run": 49385979724,
+    "duration_seconds": 46.7,
+    "reviewed_contact_sheet": "qa/tt-018-contact.jpg",
+    "scientific_review": "Talk and Vanatheeva (2024), PMC11623786, DOI 10.1371/journal.pone.0313814. Prior full official cached main-text review and hash verification 49226685052/49384223600, request SHA 325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9. Rechecked publisher article and PubMed 15 December, targeted DOI/title correction/retraction search no focal notice surfaced. 36 individual crossover snails, fish skin addition vs shared lettuce water, alternating 15 min diffuse light, wall proximity within 0.8 cm, light-by-odor interaction, higher speed in light but no clear odor speed effect; separate directional assay no clear bias. No survival, subjective fear, mechanism or equivalence claim. Infrared camera imaged snails, blind observer tracked coordinates manually; no raw supplement estimates used. Independent Commons check 15 December confirms Bj.schoenmakers CC0 1.0, exact asset pin 082285288c3097bcc010e3ffa9ad7f98ebd3000aa656d09f98924e00dcc4304f; reference not trial. Source and evidence Git blobs matched build source. Public source page in exact Pages artifact inspected; anonymous report confirms 200 and hashes, complete claims/limits/credits/DOI/full text.",
+    "visual_review": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
+    "audio_review": "Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
+    "narrative_review": "Recognizable freshwater snail asks where it goes in response to a predator cue; contrast two waters, crossover and light switch, distinguish wall time from speed and direction, bounded defensive interpretation, no proof of fear or survival.",
+    "final_editorial_review": {
+      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+      "files": {
+        "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed.mp4": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+        "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed_cover.jpg": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef"
+      },
+      "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+      "reviewer": "15 December morning publisher independent exact-export reviewer, separate run from 14 December source editor",
+      "reviewed_at": "2026-12-15T06:19:29.746Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+      "decision": "pass",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Recognizable ramshorn and immediate predator-odor question.",
+          "basis": "Opening 0/1s and cover"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Cue, paired trial, light manipulation, wall result, speed and directional alternatives, limitation and payoff form a coherent answer.",
+          "basis": "All 11 shot samples and ASR"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Cue particles distinguish water treatments, crossover arrows convey repeated individuals, lamp changes and highlighted wall zone communicate endpoint and alternative directional assay.",
+          "basis": "Shots 2–9 early/midpoints"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "Wall proximity in light may be a defensive response; no survival proof.",
+          "basis": "Shots 6, 10–11"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "Laboratory setting, no clear speed effect of odor or direction bias, possible function only.",
+          "basis": "Shots 7–11 and ASR"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "With fish odor in light, snails spend more time near a wall, but the result does not prove fear or survival.",
+          "basis": "Shots 6 and 10–11"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+      "files": {
+        "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed.mp4": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+        "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed_cover.jpg": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef"
+      },
+      "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+      "reviewer": "15 December morning publisher independent exact-export reviewer, separate run from 14 December source editor",
+      "reviewed_at": "2026-12-15T06:19:29.746Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+      "decision": "pass",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Actual green flask logo visible from first frame.",
+          "basis": "Opening and scene samples"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Logo and title stay separate from art and captions.",
+          "basis": "All shots and cover"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "Repaired lamp and radius labels clear of artwork; no overlapping claims.",
+          "basis": "Shots 4/8 and boundaries"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Readable primary captions; secondary labels small but legible.",
+          "basis": "Midpoints and early frames"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "No proof of fear or survival, qualified null findings.",
+          "basis": "Shots 7–11"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Conceptual cue and zone, not measured path, no duration/speed scale, directional diagram not recorded tracks.",
+          "basis": "Shots 2,4–9"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Species reference explicitly not study footage.",
+          "basis": "Opening/final/cover"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
+      "files": {
+        "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed.mp4": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
+        "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed_cover.jpg": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef"
+      },
+      "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
+      "reviewer": "15 December morning publisher independent exact-export reviewer, separate run from 14 December source editor",
+      "reviewed_at": "2026-12-15T06:19:29.746Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
+      "decision": "pass",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "2d143db7abab971a6ea3c7c3fa91ec027e56fb578d31f4440a896eb56279e506",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "Exact encoded MP4 full decode and review of early/mid/boundary/open/final frames and ASR; no uninterrupted playback.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Titles settle without caption collision.",
+          "basis": "Early samples"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "Neutral fades separate successive claims.",
+          "basis": "20 boundary frames"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Cue particles, light/dark switch and wall-zone emphasis make the experimental manipulation and qualitative response visible; directional schematic separates movement endpoints.",
+          "basis": "Shots 2/4/6/8–9 early and mid samples"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Reference photo remains recognizable with gentle reframing, not trial footage.",
+          "basis": "Opening, mid and final reference samples"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "36 snails, 15 minutes, 0.8 cm and 7 cm labels match methods; no invented duration or speed scale.",
+          "basis": "Shots 3–9"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "ASR content and sampled captions match claim sequence.",
+          "basis": "All segments and final ASR"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
+    "inspected_frame_paths": [
+      "qa/tt-018-contact.jpg",
+      "qa/tt-018-opening-0s.jpg",
+      "qa/tt-018-opening-1s.jpg",
+      "qa/tt-018-final-frame.jpg",
+      "media/tt-018-the-snail-at-the-wall-f1ce0008b9ed_cover.jpg",
+      "qa/tt-018-shot-01.jpg",
+      "qa/tt-018-shot-02.jpg",
+      "qa/tt-018-shot-03.jpg",
+      "qa/tt-018-shot-04.jpg",
+      "qa/tt-018-shot-05.jpg",
+      "qa/tt-018-shot-06.jpg",
+      "qa/tt-018-shot-07.jpg",
+      "qa/tt-018-shot-08.jpg",
+      "qa/tt-018-shot-09.jpg",
+      "qa/tt-018-shot-10.jpg",
+      "qa/tt-018-shot-11.jpg",
+      "qa/tt-018-review-shot-01-plus-018.jpg",
+      "qa/tt-018-review-shot-01-plus-070.jpg",
+      "qa/tt-018-review-shot-02-plus-018.jpg",
+      "qa/tt-018-review-shot-02-plus-070.jpg",
+      "qa/tt-018-review-shot-03-plus-018.jpg",
+      "qa/tt-018-review-shot-03-plus-070.jpg",
+      "qa/tt-018-review-shot-04-plus-018.jpg",
+      "qa/tt-018-review-shot-04-plus-070.jpg",
+      "qa/tt-018-review-shot-05-plus-018.jpg",
+      "qa/tt-018-review-shot-05-plus-070.jpg",
+      "qa/tt-018-review-shot-06-plus-018.jpg",
+      "qa/tt-018-review-shot-06-plus-070.jpg",
+      "qa/tt-018-review-shot-07-plus-018.jpg",
+      "qa/tt-018-review-shot-07-plus-070.jpg",
+      "qa/tt-018-review-shot-08-plus-018.jpg",
+      "qa/tt-018-review-shot-08-plus-070.jpg",
+      "qa/tt-018-review-shot-09-plus-018.jpg",
+      "qa/tt-018-review-shot-09-plus-070.jpg",
+      "qa/tt-018-review-shot-10-plus-018.jpg",
+      "qa/tt-018-review-shot-10-plus-070.jpg",
+      "qa/tt-018-review-shot-11-plus-018.jpg",
+      "qa/tt-018-review-shot-11-plus-070.jpg",
+      "qa/tt-018-boundary-01-before.jpg",
+      "qa/tt-018-boundary-01-after.jpg",
+      "qa/tt-018-boundary-02-before.jpg",
+      "qa/tt-018-boundary-02-after.jpg",
+      "qa/tt-018-boundary-03-before.jpg",
+      "qa/tt-018-boundary-03-after.jpg",
+      "qa/tt-018-boundary-04-before.jpg",
+      "qa/tt-018-boundary-04-after.jpg",
+      "qa/tt-018-boundary-05-before.jpg",
+      "qa/tt-018-boundary-05-after.jpg",
+      "qa/tt-018-boundary-06-before.jpg",
+      "qa/tt-018-boundary-06-after.jpg",
+      "qa/tt-018-boundary-07-before.jpg",
+      "qa/tt-018-boundary-07-after.jpg",
+      "qa/tt-018-boundary-08-before.jpg",
+      "qa/tt-018-boundary-08-after.jpg",
+      "qa/tt-018-boundary-09-before.jpg",
+      "qa/tt-018-boundary-09-after.jpg",
+      "qa/tt-018-boundary-10-before.jpg",
+      "qa/tt-018-boundary-10-after.jpg"
+    ],
+    "release_note": "Independent exact review build 49385979724, compact artifact 16804364632, Pages artifact 16806282557, anonymous public report 16806417847. Prior fingerprint 6496bfc323ae rejected and never released. Release deployment and live queue verification required before submission."
   }
 }
