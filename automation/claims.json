@@ -2579,25 +2579,35 @@
     },
     "production:2026-12-25": {
       "owner_run_id": "publisher:2026-12-15T09:19:54Z",
-      "phase": "paper_retrieval_requested",
+      "phase": "paper_retrieval_in_progress_handoff",
       "claimed_at": "2026-12-15T09:32:03.865Z",
       "expires_at": "2026-12-15T13:32:03.865Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "reason": "Fresh complete calendar Dec25 pair absent, no other production claim, TT018 exact-byte paired reservations completed; new distinct eligible reserve required",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
       "provider_write_occurred": false,
-      "next_action": "Inspect exact new official-API retrieval workflow and matching request-hash report, verify stored text/XML hashes and read complete selected paper plus essential supplements, fresh corrections and separate visual rights; no release or provider writes. Reconcile TT-015 original Instagram ERROR without duplicate or backfill.",
+      "next_action": "Resume exact Dec25 retrieval run 49508726343; inspect complete matched report and candidate full text, corrections, assets, then exact export. Preserve and reconcile TT-015 Instagram ERROR; no duplicate/backfill.",
       "pending_paper_retrieval": {
         "request_id": "dec25-aquatic-predator-reserve-20261215",
         "request_path": "automation/paper-retrieval-request.json",
-        "status": "requested",
+        "status": "in_progress",
         "requested_at": "2026-12-15T09:32:03.865Z",
-        "next_action": "Inspect exact new official-API retrieval workflow and matching request-hash report, verify stored text/XML hashes and read complete selected paper plus essential supplements, fresh corrections and separate visual rights; no release or provider writes. Reconcile TT-015 original Instagram ERROR without duplicate or backfill."
-      }
+        "next_action": "Resume exact run 49508726343; verify matching request SHA report, complete cached article and hashes; no repeat retrieval or new production before resolving.",
+        "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
+        "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
+        "run_id": 49508726343,
+        "test_job_id": 152417567461,
+        "test_conclusion": "success",
+        "retrieve_job_id": 152417673473,
+        "retrieve_status": "in_progress",
+        "observed_at": "2026-12-15T09:33:42.204Z"
+      },
+      "released_at": "2026-12-15T09:33:42.204Z",
+      "release_reason": "Official read-only retrieval in progress; handoff exact dependency for next scheduled run. No provider writes for Dec25."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-15T09:32:03.865Z"
+  "updated_at": "2026-12-15T09:33:42.204Z"
 }

@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-15T09:30:37.177Z",
+  "updated_at": "2026-12-15T09:33:42.204Z",
   "timezone": "Europe/Vienna",
   "status": "incomplete_dec25_pair_unreserved",
   "required_success": 4,
@@ -313,66 +313,68 @@
   },
   "owner_action_blocker": null,
   "production_claim": {
-    "key": "production:2026-12-22",
+    "key": "production:2026-12-25",
     "owner_run_id": "publisher:2026-12-15T09:19:54Z",
-    "status": "completed",
-    "episode_id": "TT-018"
+    "status": "released",
+    "phase": "paper_retrieval_in_progress_handoff"
   },
   "pending_paper_retrieval": {
-    "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
+    "request_id": "dec25-aquatic-predator-reserve-20261215",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "completed_success",
-    "requested_at": "2026-12-14T06:23:32.256Z",
-    "next_action": "TT-018 complete cached main text independently reviewed; request, text and XML hashes verified by 49384223600. Refresh correction check before release.",
-    "source_commit": "4289fb0ff25ff12e84cb14bfe439b88e51a2d1d6",
-    "request_git_blob_sha": "5ed85df15fcc64b97c73b2f92c3588e0b3feabd7",
-    "run_id": 49226685052,
-    "test_job_id": 151440667413,
+    "status": "in_progress",
+    "requested_at": "2026-12-15T09:32:03.865Z",
+    "next_action": "Resume exact run 49508726343; verify matching request SHA report, complete cached article and hashes; no repeat retrieval or new production before resolving.",
+    "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
+    "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
+    "run_id": 49508726343,
+    "test_job_id": 152417567461,
     "test_conclusion": "success",
-    "retrieve_job_id": 151440752184,
-    "retrieve_status": "completed",
-    "observed_at": "2026-12-14T09:20:22.446Z",
-    "conclusion": "success",
-    "retrieve_conclusion": "success",
-    "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
-    "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
+    "retrieve_job_id": 152417673473,
+    "retrieve_status": "in_progress",
+    "observed_at": "2026-12-15T09:33:42.204Z"
   },
-  "next_action": "Prepare distinct December 25 study from eligible reserve under full paper/correction/rights and exact-export gates. Reconcile TT-015 original Instagram ERROR without duplicate or backfill; verify receipt archive.",
+  "next_action": "Resume exact Dec25 retrieval run 49508726343; inspect complete matched report and candidate full text, corrections, assets, then exact export. Preserve and reconcile TT-015 Instagram ERROR; no duplicate/backfill.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49385524813,
-    "conclusion": "success",
-    "tests": 121
+    "run_id": 49508726445,
+    "job_id": 152417568248,
+    "conclusion": "failure",
+    "tests": 121,
+    "policy": "pass",
+    "reason": "TT-015 original Instagram ERROR unresolved; associated source-reel gate also fails; TT-009 public metadata probe passed. Do not waive or resubmit."
   },
   "pending_archive_verification": {
-    "run_id": 49385018612,
-    "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
+    "run_id": 49508206016,
+    "source_commit": "b9517dd9cd161dd8d26fa1e447e222caff8623dc",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 151993607850,
+        "job_id": 152415811519,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151995668199,
+        "job_id": 152416625300,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 151995978830,
+        "job_id": 152416882607,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 151995978830,
+    "verification_job": 152416882607,
+    "verified_at": "2026-12-15T09:31:54.896444+00:00",
     "public_files_verified": 87,
-    "verified_at": "2026-12-14T20:31:28.527480+00:00",
-    "observed_at": "2026-12-14T20:33:12.648Z",
-    "note": "Public bytes verified, but TT-018 candidate independently rejected; no release or scheduling."
+    "confirmed_social_links": 22,
+    "report_artifact_id": 16862278388,
+    "site_manifest_artifact_id": 16863880933,
+    "observed_at": "2026-12-15T09:33:42.204Z",
+    "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
   },
   "pending_reference_pin": {
     "status": "completed_success",
