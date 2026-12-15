@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-15T12:11:08Z",
+  "updated_at": "2026-12-15T17:16:18Z",
   "timezone": "Europe/Vienna",
   "status": "incomplete_dec25_pair_unreserved",
   "required_success": 4,
@@ -46,12 +46,12 @@
     "complete": false,
     "remaining_missing_destinations": 2,
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "checked_at": "2026-12-15T12:11:08Z",
-    "calendar_checked_at": "2026-12-15T12:11:08Z",
+    "checked_at": "2026-12-15T17:16:18Z",
+    "calendar_checked_at": "2026-12-15T17:16:18Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
     "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
-    "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
+    "next_action": "December 25 pair is unreserved. Prior production claim is unexpired; preserve ownership and skip competing production. After expiry reconcile calendar, ledger and intents before taking over. Bose supplementary evidence inaccessible in prior run; evaluate retrieved alternate with its 2018 correction or other eligible paper, verify full scientific and asset evidence before rendering. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
     "pending_build": {
       "episode_id": "TT-018",
       "status": "completed_success",
@@ -320,9 +320,10 @@
   "owner_action_blocker": null,
   "production_claim": {
     "key": "production:2026-12-25",
-    "owner_run_id": "publisher:2026-12-15T09:19:54Z",
-    "status": "released",
-    "phase": "paper_retrieval_in_progress_handoff"
+    "owner_run_id": "publisher:2026-12-15T15:19:29Z",
+    "status": "active",
+    "phase": "supplement_and_alternate_candidate_review",
+    "expires_at": "2026-12-15T19:19:29Z"
   },
   "pending_paper_retrieval": {
     "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -348,48 +349,45 @@
       "PMC11481666"
     ]
   },
-  "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
+  "next_action": "December 25 pair is unreserved. Prior production claim is unexpired; preserve ownership and skip competing production. After expiry reconcile calendar, ledger and intents before taking over. Bose supplementary evidence inaccessible in prior run; evaluate retrieved alternate with its 2018 correction or other eligible paper, verify full scientific and asset evidence before rendering. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49508726445,
-    "job_id": 152417568248,
+    "run_id": 49537569154,
+    "job_id": 152517828384,
     "conclusion": "failure",
     "tests": 121,
     "policy": "pass",
-    "reason": "TT-015 original Instagram ERROR unresolved; associated source-reel gate also fails; TT-009 public metadata probe passed. Do not waive or resubmit."
+    "reason": "TT-015 original Instagram ERROR unresolved; associated source-reel gate also fails; TT-009 public metadata probe passed. Do not waive or resubmit.",
+    "observed_at": "2026-12-15T17:16:18Z"
   },
   "pending_archive_verification": {
-    "run_id": 49508206016,
-    "source_commit": "b9517dd9cd161dd8d26fa1e447e222caff8623dc",
+    "run_id": 49537569308,
+    "source_commit": "6d4c9ed228e51cc46980be8cdd6c521c6c62913c",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 152415811519,
+        "job_id": 152517828123,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 152416625300,
+        "job_id": 152518636109,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 152416882607,
+        "job_id": 152518911197,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 152416882607,
-    "verified_at": "2026-12-15T09:31:54.896444+00:00",
+    "verification_job": 152518911197,
     "public_files_verified": 87,
-    "confirmed_social_links": 22,
-    "report_artifact_id": 16862278388,
-    "site_manifest_artifact_id": 16863880933,
-    "observed_at": "2026-12-15T09:33:42.204Z",
-    "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
+    "verified_at": "2026-12-15T12:16:57.944343+00:00",
+    "observed_at": "2026-12-15T17:16:18Z"
   },
   "pending_reference_pin": {
     "status": "completed_success",
