@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-15T17:16:18Z",
+  "observed_at": "2026-12-15T20:19:23Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -172,9 +172,9 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "updated_at": "2026-12-15T17:16:18Z",
-  "last_provider_reconciled_at": "2026-12-15T17:16:18Z",
-  "next_action": "December 25 pair is unreserved. Prior production claim is unexpired; preserve ownership and skip competing production. After expiry reconcile calendar, ledger and intents before taking over. Bose supplementary evidence inaccessible in prior run; evaluate retrieved alternate with its 2018 correction or other eligible paper, verify full scientific and asset evidence before rendering. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
+  "updated_at": "2026-12-15T20:19:23Z",
+  "last_provider_reconciled_at": "2026-12-15T20:19:23Z",
+  "next_action": "December 25 pair unreserved. Expired prior claim reconciled and acquired, then released without provider writes. Bose supplementary tables inaccessible; Ockenden PMC11481666 main text reviewed but essential supplements/Table 1 and independent hashes/rights not verified; park both. Continue with corrected Miles PMC5363855 lab-only claims after reading complete corrected paper and correction DOI 10.1371/journal.pone.0194634, or screen a new accessible candidate; no final approval. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -345,8 +345,8 @@
     "complete": false,
     "remaining_missing_destinations": 2,
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "checked_at": "2026-12-15T09:29:09.596Z",
-    "calendar_checked_at": "2026-12-15T09:29:09.596Z",
+    "checked_at": "2026-12-15T20:19:23Z",
+    "calendar_checked_at": "2026-12-15T20:19:23Z",
     "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
     "provider_receipts": [],
     "forward_buffer_pending_build": {
@@ -404,7 +404,7 @@
         "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
       }
     },
-    "next_action": "Resume exact Dec25 retrieval run 49508726343; inspect complete matched report and candidate full text, corrections, assets, then exact export. Preserve and reconcile TT-015 Instagram ERROR; no duplicate/backfill.",
+    "next_action": "December 25 pair unreserved. Expired prior claim reconciled and acquired, then released without provider writes. Bose supplementary tables inaccessible; Ockenden PMC11481666 main text reviewed but essential supplements/Table 1 and independent hashes/rights not verified; park both. Continue with corrected Miles PMC5363855 lab-only claims after reading complete corrected paper and correction DOI 10.1371/journal.pone.0194634, or screen a new accessible candidate; no final approval. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
     "prior_motion_export_review": {
       "episode_id": "TT-015",
       "status": "completed_success_export_review_failed",
@@ -454,26 +454,41 @@
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "in_progress",
+      "status": "completed_success",
       "requested_at": "2026-12-15T09:32:03.865Z",
-      "next_action": "Resume exact run 49508726343; verify matching request SHA report, complete cached article and hashes; no repeat retrieval or new production before resolving.",
+      "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
       "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
       "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
       "run_id": 49508726343,
       "test_job_id": 152417567461,
       "test_conclusion": "success",
       "retrieve_job_id": 152417673473,
-      "retrieve_status": "in_progress",
-      "observed_at": "2026-12-15T09:33:42.204Z"
+      "retrieve_status": "completed",
+      "observed_at": "2026-12-15T12:11:08Z",
+      "conclusion": "success",
+      "retrieve_conclusion": "success",
+      "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
+      "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+      "cached_pmcids": [
+        "PMC5363855",
+        "PMC9758520",
+        "PMC11481666"
+      ]
     },
     "working_candidate": {
-      "pmcid": "PMC11623786",
-      "doi": "10.1371/journal.pone.0313814",
-      "title": "Mechanisms of anti-predator behavior in the great ramshorn snail (Planorbarius corneus)",
-      "episode_id": "TT-018",
-      "status": "first_export_rejected_visual_repair_rendering",
-      "paper_text_sha256": "d76559a22a5db02a6bf9d2b42a8d848634a982ff5ee400b079f4f9076e07315c",
-      "paper_xml_sha256": "1ee824f49503bfc122284c509866fdf5e98f29571e12a44f481747beb2d5b5a9"
+      "pmcid": "PMC11481666",
+      "doi": "10.1186/s43591-024-00096-4",
+      "status": "parked_incomplete_supplement_and_rights_review",
+      "title": "Predator traits influence uptake and trophic transfer of nanoplastics in aquatic systems–a mechanistic study",
+      "reviewed_at": "2026-12-15T20:19:23Z",
+      "main_text_review": "Read cached main text, methods, results, discussion and figure captions; XML table 1 is image-only, not checked independently. Two lab exposures: 9 mg/L Pd-doped polystyrene particles ~256 nm, 48 larvae/species collected; 24 h water-only assay with 3 independent beakers/time point; separate five-day combined water/prey uptake then five-day depuration, destructive sampling of 3 animals/species/day. Daphnia prey pooled 20/beaker. Backswimmers ate more prey (~16.6/day vs ~7.5) but negligible body burden, damselfly larvae accumulated particles. Predation and respiration modes co-vary; cannot infer mechanism directly. 52/48 water/prey allocation is model-derived, not separately isolated treatment. Whole-body Pd tracer cannot distinguish internal from external particles; nominal dose above environmental levels, no toxicity tested. No final claim approval.",
+      "cache_metadata_text_sha256": "baf4c01f986308692a0e8664917f933aa3282efddd9625a9771d43d43842da18",
+      "cache_metadata_xml_sha256": "fe1a26525057d29b1e9b5f0f335145ee266d7aba5444dc694b1ba2264cbe76bd",
+      "request_sha256_reported": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+      "hashes_independently_matched": false,
+      "notices": "PubMed PMID 39416765 and current publisher version of record 9 October 2024; targeted exact-DOI correction/retraction search surfaced original article, no specific notice found.",
+      "supplement_check": "Publisher DOCX and XLSX links inaccessible via web reader; cloud curl DNS failure for static-content.springer.com. Supplementary text 1 covers tracer mass fraction and Fig S1 size characterization; Table 1 graphic and supplement data not read. No final scientific approval.",
+      "rights_status": "Species Commons search found adult damselfly references, not verified larval reference or backswimmer image. No asset license/byte approval."
     },
     "pending_reference_pin": {
       "status": "completed_success",
@@ -817,13 +832,13 @@
     "TT-015-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49537569154,
-    "job_id": 152517828384,
+    "run_id": 49600597333,
+    "job_id": 152742508097,
     "conclusion": "failure",
-    "tests": 121,
+    "tests": "passed",
     "policy": "pass",
-    "reason": "TT-015 original Instagram ERROR unresolved; associated source-reel gate also fails; TT-009 public metadata probe passed. Do not waive or resubmit.",
-    "observed_at": "2026-12-15T17:16:18Z"
+    "reason": "TT-015 Instagram pending_confirmation (Metricool ERROR) and approved source Instagram Reel readiness requirement; TT-009 public verification passed, original warning retained",
+    "observed_at": "2026-12-15T20:19:23Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -1310,7 +1325,7 @@
       "decision": "pass"
     }
   },
-  "last_calendar_readback": "2026-12-15T09:29:09.596Z",
+  "last_calendar_readback": "2026-12-15T20:19:23Z",
   "calendar_reconciled_on": "2026-12-15",
   "tt017_failed_build": {
     "episode_id": "TT-017",
