@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-15T06:19:29.746Z",
+  "updated_at": "2026-12-15T06:20:18.075Z",
   "timezone": "Europe/Vienna",
   "status": "incomplete_tt018_release_deployment_pending",
   "required_success": 4,
@@ -39,7 +39,7 @@
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
     "status": "0/4; TT-018 exact release pending deployment",
-    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
+    "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
     "pending_build": {
       "episode_id": "TT-018",
       "status": "completed_success",
@@ -272,13 +272,23 @@
     },
     "pending_release_deployment": {
       "episode_id": "TT-018",
-      "status": "pending_push_trigger",
+      "status": "in_progress",
       "review_run": 49385979724,
       "review_artifact_id": 16804364632,
       "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
       "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "observed_at": "2026-12-15T06:19:29.746Z",
-      "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet."
+      "observed_at": "2026-12-15T06:20:18.075Z",
+      "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
+      "release_commit": "9eccea87346735a831e48c53f3204ce28e101111",
+      "run_id": 49478304700,
+      "actual_jobs": [
+        {
+          "job_id": 152315237740,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     }
   },
   "owner_action_blocker": null,
@@ -289,13 +299,23 @@
     "episode_id": "TT-018",
     "pending_release_deployment": {
       "episode_id": "TT-018",
-      "status": "pending_push_trigger",
+      "status": "in_progress",
       "review_run": 49385979724,
       "review_artifact_id": 16804364632,
       "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
       "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "observed_at": "2026-12-15T06:19:29.746Z",
-      "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet."
+      "observed_at": "2026-12-15T06:20:18.075Z",
+      "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
+      "release_commit": "9eccea87346735a831e48c53f3204ce28e101111",
+      "run_id": 49478304700,
+      "actual_jobs": [
+        {
+          "job_id": 152315237740,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     }
   },
   "pending_paper_retrieval": {
@@ -317,7 +337,7 @@
     "cache_commit": "1c1db36cf85c4e30fa4db3c75cafca35935518cb",
     "request_sha256": "325ce92335da001b5230fb680f2e621792c6d6b8fd7de5eb9cc0b33bcaf875f9"
   },
-  "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
+  "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
   "latest_post_reconciliation_verification": {
     "run_id": 49385524813,
     "conclusion": "success",
@@ -603,12 +623,22 @@
   },
   "tt018_pending_release_deployment": {
     "episode_id": "TT-018",
-    "status": "pending_push_trigger",
+    "status": "in_progress",
     "review_run": 49385979724,
     "review_artifact_id": 16804364632,
     "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
     "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-    "observed_at": "2026-12-15T06:19:29.746Z",
-    "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet."
+    "observed_at": "2026-12-15T06:20:18.075Z",
+    "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
+    "release_commit": "9eccea87346735a831e48c53f3204ce28e101111",
+    "run_id": 49478304700,
+    "actual_jobs": [
+      {
+        "job_id": 152315237740,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }

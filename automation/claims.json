@@ -2137,7 +2137,7 @@
       "reason": "Fresh December calendar and both connected accounts confirmed; no Dec 22 receipt; repaired exact encoded export and compact review package retrieved. Acquire ownership before release; no provider write.",
       "candidate_request": "dec22-dec25-predator-behaviour-reserve-20261214",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
-      "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet.",
+      "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
       "pending_paper_retrieval": {
         "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2443,16 +2443,26 @@
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "pending_release_deployment": {
         "episode_id": "TT-018",
-        "status": "pending_push_trigger",
+        "status": "in_progress",
         "review_run": 49385979724,
         "review_artifact_id": 16804364632,
         "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
         "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-        "observed_at": "2026-12-15T06:19:29.746Z",
-        "next_action": "TT-018 repaired exact export reviewed and released; verify this release commit's actual build/deploy/public verification and exact live queue before either Dec 22 submission. Reconcile accounts/quota, claim separate slots, persist intent and read back both UUIDs and hosted exact bytes. Then complete distinct Dec 25 paper. No provider writes yet."
+        "observed_at": "2026-12-15T06:20:18.075Z",
+        "next_action": "Resume TT-018 exact release deployment 49478304700 (commit 9eccea87346735a831e48c53f3204ce28e101111); inspect actual build/deploy/public verification and live queue before December 22 provider writes. Do not restart finished work. Then reserve both destinations, verify receipts/bytes, and prepare December 25 distinct study.",
+        "release_commit": "9eccea87346735a831e48c53f3204ce28e101111",
+        "run_id": 49478304700,
+        "actual_jobs": [
+          {
+            "job_id": 152315237740,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-15T06:19:29.746Z"
+  "updated_at": "2026-12-15T06:20:18.075Z"
 }
