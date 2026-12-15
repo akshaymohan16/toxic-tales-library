@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15T09:32:03.865Z",
+  "checked_at": "2026-12-15T12:11:08Z",
   "week_start": "2026-12-21",
-  "status": "dec22_complete_dec25_retrieval_requested",
+  "status": "dec25_retrieval_complete_provisional_paper_review",
   "candidates": [
     {
       "pmcid": "PMC4109949",
@@ -49,28 +49,42 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "source": "https://pubmed.ncbi.nlm.nih.gov/28334022/",
-      "decision": "New official retrieval requested, not reviewed",
+      "decision": "Official cache retrieved; not read or approved.",
       "reason": "Clothianidin effects on feeding and stimulus responses of aquatic predators; distinct from TT-018. Verify full design/results and limitations."
     },
     {
       "pmcid": "PMC9758520",
       "doi": "10.1016/j.isci.2022.105672",
       "source": "https://pubmed.ncbi.nlm.nih.gov/36536674/",
-      "decision": "New official retrieval requested, not reviewed",
+      "decision": "Main text reviewed, hashes matched; provisional only, supplements and rights unresolved.",
       "reason": "Pharmaceutical mixtures and odonate predator-prey assays; inspect necessary supplementary tables."
     },
     {
       "pmcid": "PMC11481666",
       "doi": "10.1186/s43591-024-00096-4",
       "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11481666/",
-      "decision": "New official retrieval requested, not reviewed",
+      "decision": "Official cache retrieved; not read or approved.",
       "reason": "Distinct prey-mediated nanoplastic transfer; evaluate exposure design and separate visual rights."
     }
   ],
   "request_id": "dec25-aquatic-predator-reserve-20261215",
   "approval": false,
-  "next_action": "Resume exact Dec25 retrieval run 49508726343; inspect complete matched report and candidate full text, corrections, assets, then exact export. Preserve and reconcile TT-015 Instagram ERROR; no duplicate/backfill.",
-  "working_candidate": null,
+  "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
+  "working_candidate": {
+    "pmcid": "PMC9758520",
+    "doi": "10.1016/j.isci.2022.105672",
+    "status": "provisional_main_text_review_not_approved",
+    "title": "Pharmaceutical pollution disrupts the behavior and predator-prey interactions of two widespread aquatic insects",
+    "text_sha256": "3f1fc5c86b80e06ccdbefb18c7c6168eac99bc54477f64d0d84369f7c17da744",
+    "xml_sha256": "a2a0df39a66e426ed27579c42d74b3c9b114fe5c1a760de3615f8200a63fcbe0",
+    "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+    "hashes_independently_matched": true,
+    "main_text_review": "Two separate lab assays, nominal 10 µg/L cetirizine, 1 µg/L citalopram or mixture, 72 h, both predator and prey exposed. Exp1 20 dragonflies/treatment, repeated prey trials, one escape omitted, 94 min scored blind, movement first hour. All exposure groups moved farther; cetirizine group lower capture hazard (estimate -0.93, SE .35, p=.0073). Exp2 20 groups/treatment, eight prey each, 24 h; conditional on eating any prey, cetirizine and mixture groups ate more than controls; no significant differences in probability of eating any. Citalopram survivors had fewer lamellae attached, proxy for failed attacks not direct measure. Both species exposed, prey behaviour untracked; density, size, arena and timescale co-vary, cannot attribute contrast to density alone or establish mechanism, synergy, wild impacts. Table 1 measured exposure and tissues; main results and methods read. Supplement S1–S7 not independently reviewed; no final scientific approval.",
+    "story_angle": "Moving more does not always mean hunting better. Contrasting one-prey versus group assays illustrates why pharmaceutical effects depend on experimental context. Show one and eight prey as design, not actual trajectories; no fabricated numbers or causal mechanism.",
+    "rights_status": "Candidate Wikimedia species gallery pages found; specific file rights and image bytes not yet verified. No asset selected or approved.",
+    "notices": "PubMed and exact DOI correction/retraction search surfaced original article, no specific correction found in search; publisher notice check remains outstanding.",
+    "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill."
+  },
   "reference_pin": {
     "status": "completed_success",
     "run_id": 49384223600,
@@ -91,7 +105,7 @@
     ],
     "observed_at": "2026-12-14T20:29:51.442Z"
   },
-  "updated_at": "2026-12-15T09:33:42.204Z",
+  "updated_at": "2026-12-15T12:11:08Z",
   "pending_build": {
     "episode_id": "TT-018",
     "status": "in_progress",
@@ -291,16 +305,25 @@
   "pending_paper_retrieval": {
     "request_id": "dec25-aquatic-predator-reserve-20261215",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "in_progress",
+    "status": "completed_success",
     "requested_at": "2026-12-15T09:32:03.865Z",
-    "next_action": "Resume exact run 49508726343; verify matching request SHA report, complete cached article and hashes; no repeat retrieval or new production before resolving.",
+    "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
     "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
     "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
     "run_id": 49508726343,
     "test_job_id": 152417567461,
     "test_conclusion": "success",
     "retrieve_job_id": 152417673473,
-    "retrieve_status": "in_progress",
-    "observed_at": "2026-12-15T09:33:42.204Z"
+    "retrieve_status": "completed",
+    "observed_at": "2026-12-15T12:11:08Z",
+    "conclusion": "success",
+    "retrieve_conclusion": "success",
+    "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
+    "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+    "cached_pmcids": [
+      "PMC5363855",
+      "PMC9758520",
+      "PMC11481666"
+    ]
   }
 }

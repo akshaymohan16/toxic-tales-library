@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-15T09:29:09.596Z",
+  "observed_at": "2026-12-15T12:11:08Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -45,8 +45,8 @@
     "observed_used": 9,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-15T09:29:09.596Z",
-    "observed_at": "2026-12-15T09:29:09.596Z",
+    "calendar_checked_at": "2026-12-15T12:11:08Z",
+    "observed_at": "2026-12-15T12:11:08Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -72,7 +72,7 @@
     "observation_detail": "9 PUBLISHED + 1 uncertain TT-015 Instagram ERROR + 4 future verified reservations + 4 remaining regular destinations = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-15T09:29:09.596Z",
+    "checked_at": "2026-12-15T12:11:08Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -143,7 +143,7 @@
     ],
     "weekly_receipts": 3,
     "missing_destinations": 1,
-    "provider_writes": 2,
+    "provider_writes": 0,
     "new_releases": [],
     "new_confirmed_published_keys": [],
     "history_preserved": true,
@@ -1401,8 +1401,8 @@
     "november_entries": 16,
     "december_entries": 14,
     "matched_provider_entries": 30,
-    "full_metadata_snapshots_matched": 24,
-    "legacy_partial_metadata": 6,
+    "full_metadata_snapshots_matched": 30,
+    "legacy_partial_metadata": 0,
     "december_published": 9,
     "december_reserved": 4,
     "december_projected": 18,
@@ -1504,7 +1504,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "Investigate original TT-015 Instagram UUID without duplicating; prepare distinct December 25 candidate under full gates.",
+    "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
     "tt017_failed_build": {
       "episode_id": "TT-017",
       "status": "completed_failure",
@@ -1609,7 +1609,29 @@
       "disposition": "parked_unreleased_no_further_render",
       "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
     },
-    "december_unresolved": 1
+    "december_unresolved": 1,
+    "tt015_instagram": {
+      "id": "458896338",
+      "uuid": "5343518701117984295",
+      "provider_status": "ERROR",
+      "detail": "Unknown.",
+      "public_url": null,
+      "analytics_checked": true,
+      "analytics_result": "Authorized Instagram Reels analytics December 11–15 returned only December 11 TT-014; TT-015 not returned. Public web search did not confirm a Reel; analytics may lag, absence not proof. No same-slot retry supported after due time."
+    },
+    "tt015_youtube": {
+      "id": "458896799",
+      "uuid": "8208963178835168797",
+      "provider_status": "PUBLISHED",
+      "public_url": "https://www.youtube.com/shorts/SnKlLUjYVM8"
+    },
+    "tt008_exact_records": true,
+    "tt008_authorization_timestamp_discrepancy_preserved": true,
+    "tt009_probe": {
+      "run_id": 49508726445,
+      "job_id": 152417568248,
+      "public_verification": "pass; original provider ERROR retained"
+    }
   },
   "pending_build": {
     "episode_id": "TT-018",
@@ -1657,9 +1679,9 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "updated_at": "2026-12-15T09:33:42.204Z",
-  "last_provider_reconciled_at": "2026-12-15T09:29:09.596Z",
-  "next_action": "Resume exact Dec25 retrieval run 49508726343; inspect complete matched report and candidate full text, corrections, assets, then exact export. Preserve and reconcile TT-015 Instagram ERROR; no duplicate/backfill.",
+  "updated_at": "2026-12-15T12:11:08Z",
+  "last_provider_reconciled_at": "2026-12-15T12:11:08Z",
+  "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -1713,17 +1735,26 @@
   "pending_paper_retrieval": {
     "request_id": "dec25-aquatic-predator-reserve-20261215",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "in_progress",
+    "status": "completed_success",
     "requested_at": "2026-12-15T09:32:03.865Z",
-    "next_action": "Resume exact run 49508726343; verify matching request SHA report, complete cached article and hashes; no repeat retrieval or new production before resolving.",
+    "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
     "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
     "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
     "run_id": 49508726343,
     "test_job_id": 152417567461,
     "test_conclusion": "success",
     "retrieve_job_id": 152417673473,
-    "retrieve_status": "in_progress",
-    "observed_at": "2026-12-15T09:33:42.204Z"
+    "retrieve_status": "completed",
+    "observed_at": "2026-12-15T12:11:08Z",
+    "conclusion": "success",
+    "retrieve_conclusion": "success",
+    "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
+    "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+    "cached_pmcids": [
+      "PMC5363855",
+      "PMC9758520",
+      "PMC11481666"
+    ]
   },
   "reference_asset_pin": {
     "status": "completed_success",
