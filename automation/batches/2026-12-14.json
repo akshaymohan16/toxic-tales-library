@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-16T17:47:10Z",
+  "updated_at": "2026-12-16T20:15:29Z",
   "timezone": "Europe/Vienna",
   "status": "tuesday_published_friday_scheduled_verified",
   "required_success": {
@@ -68,7 +68,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-16T17:47:10Z",
+    "checked_at": "2026-12-16T20:15:29Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -96,11 +96,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-16T17:47:10Z",
+      "verified_at": "2026-12-16T20:15:29Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": false,
-      "analytics_result": "Authenticated calendar PUBLISHED and matching permalink; anonymous search did not confirm playback; prior analytics evidence retained.",
+      "analytics_result": "Authenticated live calendar PUBLISHED and matching permalink. Public search did not independently verify playback; no repeat submission.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -117,15 +117,15 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "December 25 pair unreserved. Resume exact TT-019 shot-duration repaired build 49863826505, commit c34645f106266b585be2ac3830e63e7e268a8955; actual build job 153655518949 in progress. Inspect final job conclusions; if success retrieve exact compact review and MP4, verify SHA, all scenes/transitions, audio/ASR, corrections, rights, release and deployment before both reservations. If duration gate still fails, diagnose specific source timing or park candidate. Never rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 ASR-repaired build 49895049067 (source b55a8bc2585350849860d288055b2dac82336668; build job 153765916184). Inspect actual conclusion, on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, opening/cover/audio/ASR, source rights/corrections and public deployment before release and both reservations. On failure diagnose actual log or park candidate; no unchanged rerender. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-16T17:47:10Z",
+      "checked_at": "2026-12-16T20:15:29Z",
       "scope": "own brand Metricool service alerts, seven days",
       "result": "Only historical Dec 15 notices; no newer revocation. Prior verified same-account publication remains renewal evidence."
     },
-    "metadata_variance": "All 30 provider readbacks match ledger except optional non-public creator fields; publication metadata exact."
+    "metadata_variance": "30 identities and all publication fields matched, 29 complete snapshots; TT-015 optional non-public creator fields differed."
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -279,14 +279,14 @@
   "owner_action_blocker": null,
   "next_action": "December 25 pair unreserved. Resume exact TT-019 shot-duration repaired build 49863826505, commit c34645f106266b585be2ac3830e63e7e268a8955; actual build job 153655518949 in progress. Inspect final job conclusions; if success retrieve exact compact review and MP4, verify SHA, all scenes/transitions, audio/ASR, corrections, rights, release and deployment before both reservations. If duration gate still fails, diagnose specific source timing or park candidate. Never rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49830288668,
-    "job_id": 153536129403,
+    "run_id": 49863958735,
+    "job_id": 153655982886,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-16T17:47:10Z"
+    "observed_at": "2026-12-16T20:15:29Z"
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
