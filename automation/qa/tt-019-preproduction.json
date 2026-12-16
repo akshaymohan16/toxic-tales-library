@@ -1,0 +1,167 @@
+{
+  "episode_id": "TT-019",
+  "date": "2026-12-25T10:00:00+01:00",
+  "status": "pre_render_source_review_passed_build_requested_no_release",
+  "study": {
+    "doi": "10.1371/journal.pone.0174171",
+    "pmcid": "PMC5363855",
+    "correction": "https://doi.org/10.1371/journal.pone.0194634",
+    "checked_at": "2026-12-16T09:18:49.395Z"
+  },
+  "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+  "editorial_source_sha256": "743413d44d5da32b5fe104fc53bcfb0a5610c60bb3fcc7559c679d2cc775ff6f",
+  "source_path": "episodes/tt-019.json",
+  "renderer": "scripts/production_waterbug.py",
+  "entrypoint": "scripts/build_waterbug.py",
+  "reference_pin": {
+    "episode_id": "TT-019",
+    "status": "completed_success",
+    "conclusion": "success",
+    "run_id": 49733566526,
+    "job_id": 153205162775,
+    "source_commit": "1f18a2e370246e15cba83ca499114f0ff8378f12",
+    "request_path": "automation/qa/tt-019-asset-request.json",
+    "request_sha256": "0bef927aaeb4a359ed8c13f90df67147a15048fb63410ee12edc2e3760afc83e",
+    "paper_request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+    "paper_text_sha256": "89f460441dfdce0f36fd83a8f3761e9e9ee344157f7af315a55fb04a2008d30b",
+    "paper_xml_sha256": "353c25783c577d4ac3fe85a207c7a3e32f371ba5e058a7e9e259df7246056ae2",
+    "assets": [
+      {
+        "species": "Belostoma flumineum",
+        "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a",
+        "bytes": 527193,
+        "licence": "CC0 1.0",
+        "creator": "Christian Grenier / iNaturalist",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg"
+      }
+    ],
+    "observed_at": "2026-12-16T06:17:43Z",
+    "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
+  },
+  "storyboard": [
+    {
+      "segment": 1,
+      "visual": "portrait",
+      "purpose": "Recognizable actual species reference, not a hunting scene.",
+      "source_or_concept": "Inspected pinned CC0 species photograph.",
+      "accuracy_note": "Photo on wood, not feeding footage."
+    },
+    {
+      "segment": 2,
+      "visual": "wb_prey",
+      "purpose": "Schematic single tub with one insect and exactly ten prey icons; no capture depicted.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 3,
+      "visual": "wb_tubs",
+      "purpose": "Four rows of six tub symbols with one unit per symbol; experimental units not individual snails.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 4,
+      "visual": "wb_dose",
+      "purpose": "Four clearly labeled concentration tiles, no inferred actual measured dose.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 5,
+      "visual": "wb_count",
+      "purpose": "Four day markers and tally icon; not measured daily consumption or a time series.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 6,
+      "visual": "wb_result",
+      "purpose": "Static relative change with clear comparator and dose; no absolute counts or extrapolated intermediate estimates.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 7,
+      "visual": "wb_mechanism",
+      "purpose": "Endpoint shown separately from unresolved possible mechanisms; no claim that animals survived.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 8,
+      "visual": "wb_lethal",
+      "purpose": "Side-by-side different assays with reported LC50 point estimate and nominal dose; not a feeding-tub death count.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 9,
+      "visual": "wb_formulation",
+      "purpose": "Product mixture conceptual icon; no chemical structure, no invented proportions beyond known label.",
+      "source_or_concept": "Original source-specific conceptual drawing based on reported methods or results.",
+      "accuracy_note": "Conceptual illustration; no measured paths, fabricated absolute counts or inferred survival."
+    },
+    {
+      "segment": 10,
+      "visual": "closing",
+      "purpose": "Return to whole species photograph; closing bounds inference to controlled laboratory assay.",
+      "source_or_concept": "Inspected pinned CC0 species photograph.",
+      "accuracy_note": "Photo on wood, not feeding footage."
+    }
+  ],
+  "narration": [
+    "This water bug hunts snails. Could an insecticide change how many it eats?",
+    "Researchers placed one water bug and ten snails in each experimental tub.",
+    "Twenty-four separate tubs were divided among four treatments, with six tubs in each group.",
+    "They compared untreated water with three nominal concentrations of an insecticide called clothianidin.",
+    "For four days, they counted the total number of snails eaten in each tub.",
+    "At the highest dose, zero point one parts per million, the bugs ate sixty-two percent fewer snails than controls.",
+    "That tells us how many prey were eaten, but not why the bugs ate less.",
+    "A separate forty-eight-hour toxicity test estimated a median lethal concentration below that highest feeding-test dose.",
+    "The researchers used a commercial formulation of clothianidin, so they could not separate the effects of its ingredients.",
+    "Insecticide exposure changed predator-prey interactions in these tubs. It does not show how wild populations will respond."
+  ],
+  "review": {
+    "standard": "story-first-v1",
+    "source_sha256": "743413d44d5da32b5fe104fc53bcfb0a5610c60bb3fcc7559c679d2cc775ff6f",
+    "reviewed_at": "2026-12-16T09:18:49.395Z",
+    "reviewer": "16 December TT-019 pre-render story and evidence review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "The visible dark oval insect and legs establish a recognizable subject. The first question states the predator-prey situation without implying footage of an actual hunt.",
+        "basis": "Original CC0 reference image viewed this run; segment 1 names the insect and snails."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "The four-day count makes the question measurable, the relative consumption result answers it, and the separate acute test explains why the mechanism remains unresolved.",
+        "basis": "Segments 1-10, focal Methods and Results, separate Table 2."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Single tub, 24 independent units, nominal dose tiles and a static relative comparison illustrate distinct concepts. Different assays are visually separated. The whole photo is contained and labeled as a reference.",
+        "basis": "Paired shot plan, reviewed asset, original schematic design; actual encoded appearance not yet reviewed."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "The result is an altered interaction under laboratory exposure, not a claim about appetite or wild abundance.",
+        "basis": "Segments 6-10, reported endpoint and limitations."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "The reported 62% reduction is relative to control, not mortality. Nominal 0.1 ppm is distinct from the separate 48-hour LC50; formulation and excluded corrected field data are disclosed.",
+        "basis": "Methods: predator trials and LC50 preparation; Results Fig 3 and Table 2; 2018 correction."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "In the highest exposure treatment, fewer snails were eaten by water bugs. The test does not show why or what would happen in the wild.",
+        "basis": "Segments 6-10; no raw data reanalysis or field extrapolation."
+      }
+    }
+  },
+  "final_export_approval": false,
+  "updated_at": "2026-12-16T09:18:49.395Z",
+  "next_action": "Inspect actual build, deploy and public media jobs. Retrieve exact compact QA and MP4, verify SHA, independently inspect all scenes, transitions, opening/cover/audio/ASR and correction/rights evidence. Never release before pass."
+}
