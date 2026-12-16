@@ -1554,7 +1554,7 @@
     "submission:instagram:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "manual-tt015-recovery:2026-12-16T07:43:28.889Z",
       "status": "active",
-      "phase": "owner_authorized_update_intent",
+      "phase": "recovery_update_verified_pending_publication",
       "claimed_at": "2026-12-16T07:43:28.889Z",
       "expires_at": "2026-12-16T08:08:28.889Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1565,9 +1565,9 @@
       "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
       "submission_intent_written": true,
       "intent_path": "automation/instagram/TT-015-intent.json",
-      "metricool_id": "458896338",
+      "metricool_id": "470711389",
       "metricool_uuid": "5343518701117984295",
-      "provider_writes": 0,
+      "provider_writes": 1,
       "previous_completed_claim": {
         "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
         "phase": "scheduled_verified",
@@ -1614,11 +1614,6 @@
                 "url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg",
                 "role": "provider_cover",
                 "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80"
-              },
-              {
-                "url": "https://static.metricool.com/planner/202612/7937614-file-14910488813600205719.mp4",
-                "role": "provider_video",
-                "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a"
               }
             ]
           },
@@ -1699,7 +1694,9 @@
         "completed_at": "2026-12-08T06:28:10.992Z",
         "provider_byte_verification_run": 48002264810
       },
-      "next_action": "Update the reconciled failed Instagram UUID once, verify the response and public URL. Do not create any copy or touch YouTube."
+      "next_action": "Original UUID update accepted and independently read back. Await publication and exact hosted-byte verification. Reconcile only. Never submit another copy.",
+      "provider_status": "PENDING",
+      "provider_readback_checked_at": "2026-12-16T07:44:19.070Z"
     },
     "submission:youtube:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
@@ -2693,5 +2690,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T07:43:28.889Z"
+  "updated_at": "2026-12-16T07:44:19.070Z"
 }
