@@ -2579,7 +2579,7 @@
     },
     "production:2026-12-25": {
       "owner_run_id": "publisher:2026-12-16T06:13:13Z",
-      "phase": "provisional_miles_review_pending_pin",
+      "phase": "exact_cache_and_photo_pin_passed_no_release",
       "claimed_at": "2026-12-16T06:13:13Z",
       "expires_at": "2026-12-16T07:13:13Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
@@ -2588,7 +2588,7 @@
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
       "provider_write_occurred": false,
-      "next_action": "December 25 pair remains unreserved. TT-019 provisional lab-only Miles candidate reviewed, 2018 field-data correction excluded; resume exact source/cache and licensed water bug photo pin from this commit, inspect actual run/log before source production and all unchanged independent encoded review/release gates. TT-015 Instagram ERROR remains unresolved; preserve original UUID and no duplicate/backfill.",
+      "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
       "pending_paper_retrieval": {
         "request_id": "dec25-aquatic-predator-reserve-20261215",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2620,16 +2620,16 @@
         "pmcid": "PMC5363855",
         "doi": "10.1371/journal.pone.0174171",
         "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-        "status": "provisional_lab_only_candidate_pending_exact_cache_and_photo_pin",
+        "status": "provisional_lab_only_candidate_exact_cache_and_photo_pin_passed",
         "reviewed_at": "2026-12-16T06:15:13Z",
         "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
         "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
         "supplement_check": "No supplemental binary used for the narrow laboratory feeding claim; main methods and results contain design, endpoint and statistics. Field and mesocosm claims excluded because supplemental evidence not reviewed.",
-        "rights_status": "Christian Grenier / iNaturalist CC0 1.0, Commons file page with review and full-body species photograph inspected; species reference, not experiment footage. Exact original bytes pending independent cloud pin.",
+        "rights_status": "CC0 source and visual reference reviewed; original JPEG exact size, SHA1 and SHA256 verified by actual pin job. Not experiment footage. Render and final review outstanding.",
         "cache_metadata_text_sha256": "89f460441dfdce0f36fd83a8f3761e9e9ee344157f7af315a55fb04a2008d30b",
         "cache_metadata_xml_sha256": "353c25783c577d4ac3fe85a207c7a3e32f371ba5e058a7e9e259df7246056ae2",
         "request_sha256_reported": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
-        "hashes_independently_matched": false,
+        "hashes_independently_matched": true,
         "asset": {
           "species": "Belostoma flumineum",
           "licence": "CC0 1.0",
@@ -2637,7 +2637,8 @@
           "source_page": "https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg",
           "asset_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Belostoma_flumineum.jpg",
           "expected_bytes": 527193,
-          "expected_sha1": "9c1c87bc533fb90d3f853c607396e4649eff7537"
+          "expected_sha1": "9c1c87bc533fb90d3f853c607396e4649eff7537",
+          "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
         },
         "approval": false,
         "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
@@ -2647,15 +2648,31 @@
       "recovery_note": "30 live calendar entries match ledger snapshots; December 25 pair unreserved; previous claim released.",
       "pending_reference_pin": {
         "episode_id": "TT-019",
-        "status": "request_prepared_in_this_atomic_commit",
+        "status": "completed_success",
+        "conclusion": "success",
+        "run_id": 49733566526,
+        "job_id": 153205162775,
+        "source_commit": "1f18a2e370246e15cba83ca499114f0ff8378f12",
         "request_path": "automation/qa/tt-019-asset-request.json",
-        "workflow": ".github/workflows/tt019-reference-pin.yml",
-        "run_id": null,
-        "requested_at": "2026-12-16T06:15:13Z",
-        "next_action": "Resolve push workflow by exact request commit, inspect actual pin job/log and independent cache and photo SHA results before source production."
+        "request_sha256": "0bef927aaeb4a359ed8c13f90df67147a15048fb63410ee12edc2e3760afc83e",
+        "paper_request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+        "paper_text_sha256": "89f460441dfdce0f36fd83a8f3761e9e9ee344157f7af315a55fb04a2008d30b",
+        "paper_xml_sha256": "353c25783c577d4ac3fe85a207c7a3e32f371ba5e058a7e9e259df7246056ae2",
+        "assets": [
+          {
+            "species": "Belostoma flumineum",
+            "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a",
+            "bytes": 527193,
+            "licence": "CC0 1.0",
+            "creator": "Christian Grenier / iNaturalist",
+            "source_page": "https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg"
+          }
+        ],
+        "observed_at": "2026-12-16T06:17:43Z",
+        "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
       }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T06:15:13Z"
+  "updated_at": "2026-12-16T06:17:43Z"
 }
