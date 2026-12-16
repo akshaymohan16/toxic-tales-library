@@ -1,7 +1,7 @@
 {
   "episode_id": "TT-019",
   "date": "2026-12-25T10:00:00+01:00",
-  "status": "pre_render_source_review_passed_build_requested_no_release",
+  "status": "caption_repaired_build_requested_no_release",
   "study": {
     "doi": "10.1371/journal.pone.0174171",
     "pmcid": "PMC5363855",
@@ -162,8 +162,8 @@
     }
   },
   "final_export_approval": false,
-  "updated_at": "2026-12-16T09:21:07.212Z",
-  "next_action": "Inspect actual repaired build and exact artifacts; no release before independent review.",
+  "updated_at": "2026-12-16T09:21:46.231Z",
+  "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
   "prior_failed_build": {
     "run_id": 49762481052,
     "job_id": 153300586569,
@@ -171,5 +171,36 @@
     "conclusion": "failure",
     "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
   },
-  "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified."
+  "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+  "pending_build": {
+    "episode_id": "TT-019",
+    "status": "in_progress",
+    "conclusion": null,
+    "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+    "source_path": "episodes/tt-019.json",
+    "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+    "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+    "entrypoint": "scripts/build_waterbug.py",
+    "run_id": 49762884928,
+    "job_id": 153301942493,
+    "actual_jobs": [
+      {
+        "job_id": 153301942493,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-16T09:21:46.231Z",
+    "prior_failed_build": {
+      "run_id": 49762481052,
+      "job_id": 153300586569,
+      "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+      "conclusion": "failure",
+      "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+    },
+    "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+    "error": null,
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
+  }
 }

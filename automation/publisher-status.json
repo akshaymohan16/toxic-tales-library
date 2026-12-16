@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-16",
-  "updated_at": "2026-12-16T09:13:26Z",
+  "updated_at": "2026-12-16T09:21:46.231Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-015 recovery remains confirmed by live calendar; no repeat update. Four future reservations verified; Dec 25 earliest missing pair.",
+  "decision": "TT-015 recovery remains published; no new revocation notice. Four future reservations verified; Dec25 missing pair; TT-019 repaired build requires exact independent review.",
   "quota": {
     "month": "2026-12",
     "observed_used": 10,
@@ -107,8 +107,70 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
-    "pending_public_verification_destinations": 0
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
+    "pending_public_verification_destinations": 0,
+    "pending_build": {
+      "episode_id": "TT-019",
+      "status": "in_progress",
+      "conclusion": null,
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_path": "episodes/tt-019.json",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "entrypoint": "scripts/build_waterbug.py",
+      "run_id": 49762884928,
+      "job_id": 153301942493,
+      "actual_jobs": [
+        {
+          "job_id": 153301942493,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "observed_at": "2026-12-16T09:21:46.231Z",
+      "prior_failed_build": {
+        "run_id": 49762481052,
+        "job_id": 153300586569,
+        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "conclusion": "failure",
+        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+      },
+      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+      "error": null,
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
+    },
+    "working_candidate": {
+      "episode_id": "TT-019",
+      "pmcid": "PMC5363855",
+      "doi": "10.1371/journal.pone.0174171",
+      "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
+      "status": "pre_render_source_review_passed_caption_repair_build_requested_no_release",
+      "reviewed_at": "2026-12-16T06:15:13Z",
+      "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
+      "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
+      "supplement_check": "No supplemental binary used for the narrow laboratory feeding claim; main methods and results contain design, endpoint and statistics. Field and mesocosm claims excluded because supplemental evidence not reviewed.",
+      "rights_status": "CC0 source and visual reference reviewed; original JPEG exact size, SHA1 and SHA256 verified by actual pin job. Not experiment footage. Render and final review outstanding.",
+      "cache_metadata_text_sha256": "89f460441dfdce0f36fd83a8f3761e9e9ee344157f7af315a55fb04a2008d30b",
+      "cache_metadata_xml_sha256": "353c25783c577d4ac3fe85a207c7a3e32f371ba5e058a7e9e259df7246056ae2",
+      "request_sha256_reported": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+      "hashes_independently_matched": true,
+      "asset": {
+        "species": "Belostoma flumineum",
+        "licence": "CC0 1.0",
+        "creator": "Christian Grenier / iNaturalist",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg",
+        "asset_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Belostoma_flumineum.jpg",
+        "expected_bytes": 527193,
+        "expected_sha1": "9c1c87bc533fb90d3f853c607396e4649eff7537",
+        "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
+      },
+      "approval": false,
+      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
+    }
   },
   "recurring_tasks": [
     {
@@ -138,7 +200,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+  "automatic_next_step": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 23,
@@ -155,7 +217,7 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 49747537911,
+    "latest_watchdog_run": 49762480922,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 49747005606,
     "latest_build_verified_steps": [
@@ -235,7 +297,7 @@
     "tests_run_again_after_this_commit": "Release commit watchdog passed; handoff heartbeat triggers normal watchdog",
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 153250699402,
+    "latest_watchdog_job": 153300585746,
     "tests_passed": 125,
     "enforcer": "pass",
     "readiness": "pass",
@@ -660,15 +722,15 @@
       "conclusion": "success"
     },
     "latest_post_reconciliation_verification": {
-      "run_id": 49747537911,
-      "job_id": 153250699402,
-      "source_commit": "2d3b32b75f9879e2dde4d1c1b662314e09871635",
+      "run_id": 49762480922,
+      "job_id": 153300585746,
+      "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
       "conclusion": "success",
       "tests": "passed",
       "tests_passed": 125,
       "policy": "pass",
       "readiness_errors": 0,
-      "observed_at": "2026-12-16T09:13:26Z"
+      "observed_at": "2026-12-16T09:21:46.231Z"
     },
     "tt014_public_youtube_verification_run": 48753593489,
     "tt014_public_youtube_verification_job": 149875240527,
@@ -694,7 +756,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "latest_verified_archive_build_run": 49747005606,
+    "latest_verified_archive_build_run": 49761731850,
     "latest_verified_archive_build_conclusion": "success",
     "tt015_recovery_verification": {
       "run_id": 49746483450,
@@ -771,8 +833,8 @@
     }
   },
   "claim_coordination": {
-    "checked_at": "2026-12-16T06:15:13Z",
-    "status": "released_after_review",
+    "checked_at": "2026-12-16T09:21:46.231Z",
+    "status": "released_after_build_handoff",
     "active_competing_claims": 0,
     "active_claim_keys": [],
     "active_claims": [],
@@ -807,9 +869,9 @@
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
-      "published": 8,
+      "published": 10,
       "existing_commitments": 4,
-      "remaining_regular_destinations": 6,
+      "remaining_regular_destinations": 4,
       "projected": 18,
       "cap": 20,
       "projected_month_destinations": 18
@@ -828,50 +890,35 @@
       ]
     },
     "pending_build": {
-      "episode_id": "TT-018",
-      "status": "completed_success",
-      "conclusion": "success",
-      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-      "run_id": 49385979724,
+      "episode_id": "TT-019",
+      "status": "in_progress",
+      "conclusion": null,
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_path": "episodes/tt-019.json",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "entrypoint": "scripts/build_waterbug.py",
+      "run_id": 49762884928,
+      "job_id": 153301942493,
       "actual_jobs": [
         {
-          "job_id": 151997015452,
+          "job_id": 153301942493,
           "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151999738413,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 152000017606,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "review_artifact_id": 16804364632,
-      "pages_artifact_id": 16806282557,
-      "live_verification_artifact_id": 16806417847,
-      "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
-      "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
-      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
-      "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
-      "package_members_verified": 59,
-      "duration_seconds": 46.7,
-      "max_shot_seconds": 5.1066667,
-      "final_asr_similarity": 0.9826989619377162,
-      "review_decision": "pass",
-      "reviewed_at": "2026-12-15T06:19:29.746Z",
-      "observed_at": "2026-12-15T06:19:29.746Z",
-      "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
-      "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-      "listening_review_claimed": false,
-      "moving_playback_review_claimed": false
+      "observed_at": "2026-12-16T09:21:46.231Z",
+      "prior_failed_build": {
+        "run_id": 49762481052,
+        "job_id": 153300586569,
+        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "conclusion": "failure",
+        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+      },
+      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+      "error": null,
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "current_review": {
       "decision": "pass",
@@ -1142,14 +1189,14 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
-    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "episode_id": "TT-019",
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "provisional_lab_only_candidate_exact_cache_and_photo_pin_passed",
+      "status": "pre_render_source_review_passed_caption_repair_build_requested_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -1170,7 +1217,10 @@
         "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
       },
       "approval": false,
-      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
+      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "pending_reference_pin": {
       "episode_id": "TT-019",
@@ -1361,7 +1411,7 @@
     "checked_at": "2026-12-16T09:13:26Z",
     "calendar_checked_at": "2026-12-16T09:13:26Z",
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -1382,7 +1432,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "provisional_lab_only_candidate_exact_cache_and_photo_pin_passed",
+      "status": "pre_render_source_review_passed_caption_repair_build_requested_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -1403,7 +1453,10 @@
         "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
       },
       "approval": false,
-      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
+      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "pending_reference_pin": {
       "episode_id": "TT-019",
@@ -1431,59 +1484,35 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "pending_build": {
-      "episode_id": "TT-018",
+      "episode_id": "TT-019",
       "status": "in_progress",
-      "source_path": "episodes/tt-018.json",
-      "source_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-      "evidence_sha256": "5b15234313200151bccef56e7e17bf89666f7b99529578c20d98bc1f5f3217f5",
-      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-      "entrypoint": "scripts/build_snail.py",
-      "run_id": 49385979724,
-      "job_id": 151997015452,
       "conclusion": null,
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_path": "episodes/tt-019.json",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "entrypoint": "scripts/build_waterbug.py",
+      "run_id": 49762884928,
+      "job_id": 153301942493,
       "actual_jobs": [
         {
-          "job_id": 151997015452,
+          "job_id": 153301942493,
           "name": "build",
           "status": "in_progress",
-          "conclusion": null,
-          "active_step": "Run actions/cache@v4"
+          "conclusion": null
         }
       ],
-      "observed_at": "2026-12-14T20:33:12.648Z",
-      "next_action": "Resume repaired TT-018 run 49385979724 job 151997015452 (commit 046276be1cd5f005802b36d54d5b20957d249f15). Do not restart finished work. Inspect actual conclusion, retrieve repaired compact package and exact MP4, verify SHA and independently inspect every scene/transition, cover, opening, audio/ASR and fresh rights/corrections. First export 6496bfc323ae rejected for visual label collisions, never release it. If repaired export passes, release/deploy and reserve both Dec 22 destinations using live quota/CAS/intent/readbacks; then prepare distinct Dec 25 paper. No provider writes yet.",
-      "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes.",
-      "prior_failed_review": {
-        "status": "failed_independent_visual_gate",
-        "episode_id": "TT-018",
-        "run_id": 49385018612,
-        "job_id": 151993607850,
-        "source_commit": "ca5075c86b011f6f2d1fae9ab301bd50e5aedf20",
-        "artifact_id": 16806945549,
-        "outer_zip_sha256": "f8643c1ce2a921b6c8086ebac261c388b9fc77a09a91247ec7cdd2e3cae76f7d",
-        "review_index_sha256": "0bafb339d3a9252af05433b80616a565e269da82cd32bd476b8778fd2dd3b2ac",
-        "package_hashes_verified": 59,
-        "fingerprint": "6496bfc323aed6c39c7ec6cf652481383d4c1ec963a7d0839e4e228bd6d33036",
-        "encoded_video_sha256_reported": "fae8546df9b575aa75db849452994d58a6b99ac1c9d54d99b1cde49dcfb5daf5",
-        "manifest_sha256": "e6b243c6fec110dc4c9d636ce7e65f2fdcc1bf3b7b031ff3b9bd5051ced6c9f2",
-        "source_episode_file_sha256": "b18c66d18b408a433baed0c6f1be098adfa0f50c67e45860ee24b5ffcdcd14e1",
-        "visual_frames_inspected": "All 11 shot midpoints, all 22 early shot samples, opening 0/1s, final frame, cover; boundary samples not independently inspected after fail",
-        "findings": [
-          "Shot 4 LIGHT text overlaps illustrative light rays in bright state.",
-          "Shot 8 7 CM EXIT RADIUS label intersects upper arena circle; readability fails."
-        ],
-        "reported_audio": {
-          "duration": 46.7,
-          "final_script_similarity": 0.9826989619377162,
-          "min_segment_similarity": 0.9333,
-          "loudness_lufs": -16.01,
-          "final_peak_db": -4.7
-        },
-        "audio_review_limit": "Read manifest transcripts and metrics; no actual listening or exact MP4 independent download/inspection after failed visual gate.",
-        "release": false,
-        "observed_at": "2026-12-14T20:33:12.648Z",
-        "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
-      }
+      "observed_at": "2026-12-16T09:21:46.231Z",
+      "prior_failed_build": {
+        "run_id": 49762481052,
+        "job_id": 153300586569,
+        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "conclusion": "failure",
+        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+      },
+      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+      "error": null,
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "approval": false,
     "prior_failed_candidate": {
@@ -1640,7 +1669,7 @@
     "reserved_destination_receipts": 2,
     "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -1671,7 +1700,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "provisional_lab_only_candidate_exact_cache_and_photo_pin_passed",
+      "status": "pre_render_source_review_passed_caption_repair_build_requested_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -1692,7 +1721,10 @@
         "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
       },
       "approval": false,
-      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
+      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "pending_reference_pin": {
       "episode_id": "TT-019",
@@ -1721,50 +1753,35 @@
     },
     "missing_destinations": 2,
     "pending_build": {
-      "episode_id": "TT-018",
-      "status": "completed_success",
-      "conclusion": "success",
-      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-      "run_id": 49385979724,
+      "episode_id": "TT-019",
+      "status": "in_progress",
+      "conclusion": null,
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_path": "episodes/tt-019.json",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "entrypoint": "scripts/build_waterbug.py",
+      "run_id": 49762884928,
+      "job_id": 153301942493,
       "actual_jobs": [
         {
-          "job_id": 151997015452,
+          "job_id": 153301942493,
           "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151999738413,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 152000017606,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "review_artifact_id": 16804364632,
-      "pages_artifact_id": 16806282557,
-      "live_verification_artifact_id": 16806417847,
-      "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
-      "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
-      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
-      "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
-      "package_members_verified": 59,
-      "duration_seconds": 46.7,
-      "max_shot_seconds": 5.1066667,
-      "final_asr_similarity": 0.9826989619377162,
-      "review_decision": "pass",
-      "reviewed_at": "2026-12-15T06:19:29.746Z",
-      "observed_at": "2026-12-15T06:19:29.746Z",
-      "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
-      "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-      "listening_review_claimed": false,
-      "moving_playback_review_claimed": false
+      "observed_at": "2026-12-16T09:21:46.231Z",
+      "prior_failed_build": {
+        "run_id": 49762481052,
+        "job_id": 153300586569,
+        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "conclusion": "failure",
+        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+      },
+      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+      "error": null,
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "approval": false,
     "prior_failed_candidate": {
@@ -3794,7 +3811,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "provisional_lab_only_candidate_exact_cache_and_photo_pin_passed",
+      "status": "pre_render_source_review_passed_caption_repair_build_requested_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -3815,7 +3832,10 @@
         "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
       },
       "approval": false,
-      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
+      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "candidate_note": "automation/qa/tt-017-preproduction.json",
     "pending_reference_pin": {
@@ -3844,52 +3864,37 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "calendar_checked_at": "2026-12-16T06:15:13Z",
-    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
     "pending_build": {
-      "episode_id": "TT-018",
-      "status": "completed_success",
-      "conclusion": "success",
-      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-      "run_id": 49385979724,
+      "episode_id": "TT-019",
+      "status": "in_progress",
+      "conclusion": null,
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_path": "episodes/tt-019.json",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "entrypoint": "scripts/build_waterbug.py",
+      "run_id": 49762884928,
+      "job_id": 153301942493,
       "actual_jobs": [
         {
-          "job_id": 151997015452,
+          "job_id": 153301942493,
           "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151999738413,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 152000017606,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "review_artifact_id": 16804364632,
-      "pages_artifact_id": 16806282557,
-      "live_verification_artifact_id": 16806417847,
-      "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
-      "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
-      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
-      "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
-      "package_members_verified": 59,
-      "duration_seconds": 46.7,
-      "max_shot_seconds": 5.1066667,
-      "final_asr_similarity": 0.9826989619377162,
-      "review_decision": "pass",
-      "reviewed_at": "2026-12-15T06:19:29.746Z",
-      "observed_at": "2026-12-15T06:19:29.746Z",
-      "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
-      "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-      "listening_review_claimed": false,
-      "moving_playback_review_claimed": false
+      "observed_at": "2026-12-16T09:21:46.231Z",
+      "prior_failed_build": {
+        "run_id": 49762481052,
+        "job_id": 153300586569,
+        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "conclusion": "failure",
+        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+      },
+      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+      "error": null,
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "current_review": {
       "episode_id": "TT-018",
@@ -4948,7 +4953,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "provisional_lab_only_candidate_exact_cache_and_photo_pin_passed",
+      "status": "pre_render_source_review_passed_caption_repair_build_requested_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -4969,7 +4974,10 @@
         "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
       },
       "approval": false,
-      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
+      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "approval": false,
     "pending_paper_retrieval": {
@@ -5021,52 +5029,37 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
     "pending_build": {
-      "episode_id": "TT-018",
-      "status": "completed_success",
-      "conclusion": "success",
-      "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-      "run_id": 49385979724,
+      "episode_id": "TT-019",
+      "status": "in_progress",
+      "conclusion": null,
+      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_path": "episodes/tt-019.json",
+      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "entrypoint": "scripts/build_waterbug.py",
+      "run_id": 49762884928,
+      "job_id": 153301942493,
       "actual_jobs": [
         {
-          "job_id": 151997015452,
+          "job_id": 153301942493,
           "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 151999738413,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 152000017606,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "review_artifact_id": 16804364632,
-      "pages_artifact_id": 16806282557,
-      "live_verification_artifact_id": 16806417847,
-      "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
-      "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
-      "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-      "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
-      "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
-      "package_members_verified": 59,
-      "duration_seconds": 46.7,
-      "max_shot_seconds": 5.1066667,
-      "final_asr_similarity": 0.9826989619377162,
-      "review_decision": "pass",
-      "reviewed_at": "2026-12-15T06:19:29.746Z",
-      "observed_at": "2026-12-15T06:19:29.746Z",
-      "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
-      "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-      "listening_review_claimed": false,
-      "moving_playback_review_claimed": false
+      "observed_at": "2026-12-16T09:21:46.231Z",
+      "prior_failed_build": {
+        "run_id": 49762481052,
+        "job_id": 153300586569,
+        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "conclusion": "failure",
+        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+      },
+      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+      "error": null,
+      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
     },
     "prior_failed_render": {
       "episode_id": "TT-015",
@@ -5830,7 +5823,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+  "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6013,84 +6006,66 @@
     }
   },
   "latest_archive_workflow": {
-    "run_id": 49747005606,
-    "source_commit": "0c2d4978d883068ef2c70881ce8243fa7c9e0f3c",
+    "run_id": 49761731850,
+    "source_commit": "5f945e4f22387aa7b3d8bfa476e012662bedaaaa",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 153248954240,
+        "job_id": 153298061345,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 153249746174,
+        "job_id": 153298904235,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 153249947871,
+        "job_id": 153299178542,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verification_job": 153249947871,
-    "verified_at": "2026-12-16T07:50:08.866209+00:00",
+    "verification_job": 153299178542,
     "public_files_verified": 87,
-    "confirmed_social_links": 23,
-    "observed_at": "2026-12-16T07:51:07.603Z",
-    "next_action": "Both TT-015 permalinks in the archive. No further submission.",
-    "report_artifact_id": 16975625123,
-    "site_manifest_artifact_id": 16974963428
+    "verified_at": "2026-12-16T09:17:29Z",
+    "observed_at": "2026-12-16T09:21:46.231Z",
+    "next_action": "Preserve verified archive; await exact TT-019 review."
   },
   "pending_build": {
-    "episode_id": "TT-018",
-    "status": "completed_success",
-    "conclusion": "success",
-    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-    "run_id": 49385979724,
+    "episode_id": "TT-019",
+    "status": "in_progress",
+    "conclusion": null,
+    "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+    "source_path": "episodes/tt-019.json",
+    "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+    "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+    "entrypoint": "scripts/build_waterbug.py",
+    "run_id": 49762884928,
+    "job_id": 153301942493,
     "actual_jobs": [
       {
-        "job_id": 151997015452,
+        "job_id": 153301942493,
         "name": "build",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 151999738413,
-        "name": "deploy",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 152000017606,
-        "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
+        "status": "in_progress",
+        "conclusion": null
       }
     ],
-    "review_artifact_id": 16804364632,
-    "pages_artifact_id": 16806282557,
-    "live_verification_artifact_id": 16806417847,
-    "review_index_sha256": "fad7d17abfdb3dfff04a9fe50e97c50c590b15ad7b76f47af949d5564cbdd94f",
-    "manifest_sha256": "635eade7ab525b170cb32d27b723c7ede0d976f2c3a3d46b434122d59a3c7e30",
-    "fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-    "video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
-    "cover_sha256": "840e89197a5a896ffd4839cf0729abfc07441608e74319b56b88730606ea9fef",
-    "package_members_verified": 59,
-    "duration_seconds": 46.7,
-    "max_shot_seconds": 5.1066667,
-    "final_asr_similarity": 0.9826989619377162,
-    "review_decision": "pass",
-    "reviewed_at": "2026-12-15T06:19:29.746Z",
-    "observed_at": "2026-12-15T06:19:29.746Z",
-    "findings": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements. Exact 46.7 s H264 1080x1920 24 fps AAC stereo 48 kHz, complete ffmpeg decode clean; longest shot 5.107 s. Independently measured encoded loudnorm input -16.63 LUFS, -5.38 dBTP, LRA 1.70. Manifest segment similarity minimum .9333, final .98269896, all 11 transcripts checked; fifteen/15 and thirty-six/36 normalization does not change claims, negations predator/light/wall/speed/not/survival retained. Kokoro af_heart. No perceptual listening, independent fresh ASR inference or uninterrupted playback claimed.",
-    "source_record_sha256": "79600681f74fbefb18025be7b2bf0f98b3ed2cc2c6e0a843d46704a58f9ea709",
-    "listening_review_claimed": false,
-    "moving_playback_review_claimed": false
+    "observed_at": "2026-12-16T09:21:46.231Z",
+    "prior_failed_build": {
+      "run_id": 49762481052,
+      "job_id": 153300586569,
+      "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+      "conclusion": "failure",
+      "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+    },
+    "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+    "error": null,
+    "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
   },
   "last_provider_reconciled_at": "2026-12-16T09:13:26Z",
   "tt017_failed_build": {
