@@ -2597,12 +2597,12 @@
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
     },
     "production:2026-12-25": {
-      "owner_run_id": "publisher:2026-12-16T12:14:25Z",
-      "phase": "tt019_editorial_rebound_build_handoff_no_release",
-      "claimed_at": "2026-12-16T12:14:25Z",
-      "expires_at": "2026-12-16T13:14:25Z",
+      "owner_run_id": "publisher:2026-12-16T15:13:01Z",
+      "phase": "tt019_asr_failure_repair",
+      "claimed_at": "2026-12-16T15:13:01Z",
+      "expires_at": "2026-12-16T16:13:01Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
@@ -2665,8 +2665,8 @@
         "editorial_source_sha256": "85576c264009e337d419022bc3fc1f5e4c94e30b4a67466d90d3e00a1810250b"
       },
       "recovery_from_owner": "publisher:2026-12-16T06:13:13Z",
-      "recovery_checked_at": "2026-12-16T09:13:26Z",
-      "recovery_note": "Fresh November and December live calendars match 30 ledger metadata snapshots; Dec 25 both destinations absent; no uncertain write.",
+      "recovery_checked_at": "2026-12-16T15:13:01Z",
+      "recovery_note": "Fresh November and December live calendars match 30 ledger identities; Dec25 both missing. Prior claim released. Build 49794394499 failed at ASR segment six, before encode. No provider writes.",
       "pending_reference_pin": {
         "episode_id": "TT-019",
         "status": "completed_success",
