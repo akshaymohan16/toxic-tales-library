@@ -106,8 +106,8 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 49733698099,
-      "job_id": 153205599999,
+      "run_id": 49747005596,
+      "job_id": 153248954213,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
@@ -161,7 +161,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "updated_at": "2026-12-16T07:47:10.946Z",
+  "updated_at": "2026-12-16T07:51:07.603Z",
   "last_provider_reconciled_at": "2026-12-16T07:47:10.946Z",
   "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
   "tt010_release_review": {
@@ -294,8 +294,38 @@
     "observed_at": "2026-12-15T09:22:25.092Z"
   },
   "post_receipt_archive_deployment": {
-    "status": "pending",
-    "next_action": "Verify the archive build triggered by this receipt."
+    "run_id": 49747005606,
+    "source_commit": "0c2d4978d883068ef2c70881ce8243fa7c9e0f3c",
+    "status": "completed_success",
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "job_id": 153248954240,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 153249746174,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 153249947871,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "verification_job": 153249947871,
+    "verified_at": "2026-12-16T07:50:08.866209+00:00",
+    "public_files_verified": 87,
+    "confirmed_social_links": 23,
+    "observed_at": "2026-12-16T07:51:07.603Z",
+    "next_action": "Both TT-015 permalinks in the archive. No further submission.",
+    "report_artifact_id": 16975625123,
+    "site_manifest_artifact_id": 16974963428
   },
   "forward_buffer": {
     "week_start": "2026-12-21",
@@ -810,14 +840,16 @@
     "TT-015-REEL"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49733566531,
-    "job_id": 153205163153,
-    "conclusion": "failure",
+    "run_id": 49747005596,
+    "job_id": 153248954213,
+    "source_commit": "0c2d4978d883068ef2c70881ce8243fa7c9e0f3c",
+    "conclusion": "success",
     "tests": "passed",
-    "tests_passed": 121,
+    "tests_passed": 125,
     "policy": "pass",
-    "reason": "TT-015 Instagram pending_confirmation (Metricool ERROR) and approved source Instagram Reel readiness requirement; TT-009 public verification passed, original warning retained",
-    "observed_at": "2026-12-16T06:17:43Z"
+    "readiness_errors": 0,
+    "reason": "TT-015 now published on both platforms. TT-016 paired reservations verified. Historical TT-009 public-video thumbnail warning retained.",
+    "observed_at": "2026-12-16T07:51:07.603Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
