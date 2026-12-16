@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-16T06:15:13Z",
+  "updated_at": "2026-12-16T07:37:58.871Z",
   "timezone": "Europe/Vienna",
   "status": "partial_publication_unresolved_instagram",
   "required_success": {
@@ -22,7 +22,9 @@
       "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
       "provider_byte_verification_run": 48002264810,
       "provider_status": "ERROR",
-      "detail": "Unknown."
+      "detail": "Unknown.",
+      "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
+      "recovery_intent": "automation/instagram/TT-015-intent.json"
     },
     {
       "date": "2026-12-15T10:00:00+01:00",
@@ -46,7 +48,9 @@
       "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
       "metricool_id": "460377538",
       "metricool_uuid": "-2472284229531450266",
-      "provider_byte_verification_run": 48243450711
+      "provider_byte_verification_run": 48243450711,
+      "access_check": "reconnect_required",
+      "reservation_preserved": true
     },
     {
       "date": "2026-12-18T10:00:00+01:00",
@@ -242,8 +246,8 @@
     },
     "observed_at": "2026-12-08T06:28:10.992Z"
   },
-  "owner_action_blocker": null,
-  "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
+  "owner_action_blocker": "Reconnect @toxic_tales_eco in Metricool Connections. Instagram permission was revoked. Verify renewal before attempting the authorized TT-015 Instagram-only recovery. TT-016 and TT-018 remain reserved, with Instagram at risk.",
+  "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
   "latest_post_reconciliation_verification": {
     "run_id": 49733566531,
     "job_id": 153205163153,

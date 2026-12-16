@@ -97,6 +97,18 @@ class ReadinessTests(unittest.TestCase):
         self.save("automation/published.json", {"posts": p})
         self.assertFalse(self.check()["ok"])
 
+    def test_revoked_access_blocks_even_with_all_reservations(self):
+        path = "automation/publisher-status.json"
+        status = json.loads((self.root / path).read_text())
+        self.assertTrue(self.check()["ok"])
+        status["provider_access"] = {"instagram": {"state": "reconnect_required"}}
+        self.save(path, status)
+        self.assertIn("instagram publishing access revoked", " ".join(self.check()["errors"]))
+        status["provider_access"]["instagram"]["state"] = "reconnected"
+        self.save(path, status)
+        self.assertTrue(self.check()["ok"])
+        self.assertFalse(self.check("2026-11-17T14:15:00+01:00")["ok"])
+
     def test_stale_publisher_fails(self):
         self.save("automation/publisher-status.json",
                   {"updated_at": "2026-11-12T10:00:00+01:00"})

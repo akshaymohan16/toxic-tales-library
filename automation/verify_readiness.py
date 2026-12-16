@@ -608,6 +608,18 @@ def audit(root, now, verified_public_checks=None):
     ledger = read(root, "automation/published.json", {"posts": []})
     releases = read(root, "quality/releases.json", {})
     publisher = read(root, "automation/publisher-status.json", {})
+    # A reservation and a listed handle can both survive revoked publishing access.
+    access = publisher.get("provider_access", {})
+    if not isinstance(access, dict):
+        errors.append("Invalid provider access record")
+    else:
+        for network in ("instagram", "youtube"):
+            record = access.get(network, {})
+            if not isinstance(record, dict):
+                errors.append(network + " has an invalid provider access record")
+            elif record.get("state") == "reconnect_required":
+                errors.append(network + " publishing access revoked. Reconnect in Metricool "
+                              "Connections and verify access before retrying any failed post.")
     if config.get("allowed_repository") != "akshaymohan16/toxic-tales-library":
         errors.append("Repository boundary mismatch")
     if config.get("metricool_brand_id") != "7937614":
