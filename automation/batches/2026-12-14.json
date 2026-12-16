@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-16T07:37:58.871Z",
+  "updated_at": "2026-12-16T07:47:10.946Z",
   "timezone": "Europe/Vienna",
-  "status": "partial_publication_unresolved_instagram",
+  "status": "tuesday_published_friday_scheduled_verified",
   "required_success": {
     "distinct_papers": 2,
     "instagram_reels": 2,
@@ -15,16 +15,19 @@
       "date": "2026-12-15T10:00:00+01:00",
       "platform": "instagram",
       "format": "REEL",
-      "status": "pending_confirmation",
+      "status": "published_verified",
       "episode_id": "TT-015",
-      "metricool_id": "458896338",
+      "metricool_id": "470711389",
       "metricool_uuid": "5343518701117984295",
       "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
-      "provider_byte_verification_run": 48002264810,
-      "provider_status": "ERROR",
-      "detail": "Unknown.",
+      "provider_byte_verification_run": 49746483450,
+      "provider_status": "PUBLISHED",
+      "detail": "Published",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
-      "recovery_intent": "automation/instagram/TT-015-intent.json"
+      "recovery_intent": "automation/instagram/TT-015-intent.json",
+      "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+      "provider_recovery_time": "2026-12-16T08:46:00+01:00",
+      "published_confirmed_at": "2026-12-16T07:47:02.492Z"
     },
     {
       "date": "2026-12-15T10:00:00+01:00",
@@ -49,7 +52,7 @@
       "metricool_id": "460377538",
       "metricool_uuid": "-2472284229531450266",
       "provider_byte_verification_run": 48243450711,
-      "access_check": "reconnect_required",
+      "access_check": "reconnected",
       "reservation_preserved": true
     },
     {
@@ -71,10 +74,10 @@
       "2026-12-18T10:00:00+01:00"
     ],
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 3,
+    "verified_destination_receipts": 4,
     "producer_due": "2026-12-06T10:00:00+01:00",
     "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "PARTIAL: TT-015 YouTube published; Instagram ERROR unresolved; TT-016 paired reservations verified",
+    "status": "TT-015 published on both networks. TT-016 scheduled on both.",
     "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
@@ -88,14 +91,14 @@
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 2,
-    "published_destination_receipts": 1,
-    "checked_at": "2026-12-16T06:15:13Z",
-    "calendar_checked_at": "2026-12-16T06:15:13Z",
-    "complete": false,
-    "remaining_missing_destinations": 1,
+    "published_destination_receipts": 2,
+    "checked_at": "2026-12-16T07:47:10.946Z",
+    "calendar_checked_at": "2026-12-16T07:47:10.946Z",
+    "complete": true,
+    "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
-    "pending_public_verification_destinations": 1
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "pending_public_verification_destinations": 0
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -246,8 +249,8 @@
     },
     "observed_at": "2026-12-08T06:28:10.992Z"
   },
-  "owner_action_blocker": "Reconnect @toxic_tales_eco in Metricool Connections. Instagram permission was revoked. Verify renewal before attempting the authorized TT-015 Instagram-only recovery. TT-016 and TT-018 remain reserved, with Instagram at risk.",
-  "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+  "owner_action_blocker": null,
+  "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
   "latest_post_reconciliation_verification": {
     "run_id": 49733566531,
     "job_id": 153205163153,

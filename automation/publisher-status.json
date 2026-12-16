@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-16",
-  "updated_at": "2026-12-16T07:43:28.889Z",
+  "updated_at": "2026-12-16T07:47:10.946Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Owner confirmed Instagram reconnection. The sole failed TT-015 Reel is being recovered with the same UUID. The YouTube Short is already live.",
+  "decision": "TT-015 confirmed published on both networks. Instagram recovered once on the same UUID after reconnection. TT-016 and TT-018 remain scheduled on both networks.",
   "quota": {
     "month": "2026-12",
-    "observed_used": 9,
+    "observed_used": 10,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-16T07:42:23.198Z",
-    "observed_at": "2026-12-16T07:42:23.198Z",
+    "calendar_checked_at": "2026-12-16T07:47:10.946Z",
+    "observed_at": "2026-12-16T07:47:10.946Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -23,7 +23,8 @@
       "youtube:-2307420234595024717",
       "instagram:-1315898713251099208",
       "youtube:8063498417663332158",
-      "youtube:8208963178835168797"
+      "youtube:8208963178835168797",
+      "instagram:5343518701117984295"
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -36,7 +37,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "9 PUBLISHED + 1 uncertain TT-015 Instagram ERROR + 4 future verified reservations + 4 remaining regular destinations = 18/20."
+    "observation_detail": "10 PUBLISHED, 4 pending and 4 future destinations = 18/20. TT-015 recovered on its original UUID."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -67,9 +68,13 @@
       "TT-012-REEL",
       "TT-012-YOUTUBE-SHORT",
       "TT-013-REEL",
-      "TT-013-YOUTUBE-SHORT"
+      "TT-013-YOUTUBE-SHORT",
+      "TT-014-REEL",
+      "TT-014-YOUTUBE-SHORT",
+      "TT-015-YOUTUBE-SHORT",
+      "TT-015-REEL"
     ],
-    "latest_delivery": "New TT-013 paired publication alert prepared",
+    "latest_delivery": "TT-015 Instagram recovery. YouTube already confirmed separately.",
     "delivery_status": "ChatGPT task push/email settings unknown; owner notification emitted only for positively confirmed PUBLISHED, never merely scheduled."
   },
   "next_batch": {
@@ -79,10 +84,10 @@
       "2026-12-18T10:00:00+01:00"
     ],
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 3,
+    "verified_destination_receipts": 4,
     "producer_due": "2026-12-06T10:00:00+01:00",
     "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "PARTIAL: TT-015 YouTube published; Instagram ERROR unresolved; TT-016 paired reservations verified",
+    "status": "TT-015 published on both networks. TT-016 scheduled on both.",
     "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
@@ -96,14 +101,14 @@
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 2,
-    "published_destination_receipts": 1,
-    "checked_at": "2026-12-16T06:15:13Z",
-    "calendar_checked_at": "2026-12-16T06:15:13Z",
-    "complete": false,
-    "remaining_missing_destinations": 1,
+    "published_destination_receipts": 2,
+    "checked_at": "2026-12-16T07:47:10.946Z",
+    "calendar_checked_at": "2026-12-16T07:47:10.946Z",
+    "complete": true,
+    "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
-    "pending_public_verification_destinations": 1
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "pending_public_verification_destinations": 0
   },
   "recurring_tasks": [
     {
@@ -133,10 +138,10 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+  "automatic_next_step": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 4,
-  "published_provider_receipts": 22,
+  "published_provider_receipts": 23,
   "scheduled_post_ids": [
     "460377538",
     "460377930",
@@ -160,7 +165,7 @@
     ],
     "latest_paper_retrieval_run": 49508726343,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-16T07:37:58.871Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-16T07:47:10.946Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -424,10 +429,7 @@
         "next_action": "Exact public archive verification succeeded."
       }
     },
-    "pending_post_update_watchdog": {
-      "status": "pending_push_trigger",
-      "next_action": "Inspect actual watchdog for handoff commit."
-    },
+    "pending_post_update_watchdog": true,
     "latest_build_status": "completed",
     "latest_archive_verification_job": 151162512608,
     "latest_archive_public_files_verified": 87,
@@ -580,7 +582,7 @@
       },
       "observed_at": "2026-12-08T06:28:10.992Z"
     },
-    "latest_provider_byte_verification_run": 48002264810,
+    "latest_provider_byte_verification_run": 49746483450,
     "tt015_transient_readiness_incident": {
       "run_id": 48002264861,
       "job_id": 147259985522,
@@ -684,7 +686,13 @@
       }
     },
     "latest_verified_archive_build_run": 49508206016,
-    "latest_verified_archive_build_conclusion": "success"
+    "latest_verified_archive_build_conclusion": "success",
+    "tt015_recovery_verification": {
+      "run_id": 49746483450,
+      "job_id": 153247251434,
+      "status": "success",
+      "checked_at": "2026-12-16T07:44:44.355587+00:00"
+    }
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -695,7 +703,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-16T07:42:23.198Z",
+    "checked_at": "2026-12-16T07:47:10.946Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -709,22 +717,25 @@
     "matched_provider_entries": 30,
     "full_metadata_snapshots_matched": 30,
     "legacy_partial_metadata": 0,
-    "december_published": 9,
+    "december_published": 10,
     "december_reserved": 4,
-    "december_unresolved": 1,
+    "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 2,
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "provider_writes": 0,
+    "provider_writes": 1,
     "tt015_instagram": {
-      "id": "458896338",
+      "id": "470711389",
       "uuid": "5343518701117984295",
-      "provider_status": "ERROR",
-      "detail": "Unknown.",
-      "public_url": null,
+      "provider_status": "PUBLISHED",
+      "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+      "detail": "Published",
+      "verified_at": "2026-12-16T07:47:02.492Z",
+      "provider_recovery_time": "2026-12-16T08:46:00+01:00",
+      "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Only the 11 December Reel returned for 10–16 December. Metricool confirmed non-publication of the TT-015 UUID after revoked Instagram permissions. Recheck for independent uploads after renewal.",
+      "analytics_result": "Recent analytics had not included the new Reel at the first calendar confirmation. Two authenticated PUBLISHED readbacks returned the same Instagram permalink.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -741,7 +752,7 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true
   },
@@ -1117,7 +1128,7 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
-    "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "episode_id": "TT-019",
@@ -1336,7 +1347,7 @@
     "checked_at": "2026-12-16T06:15:13Z",
     "calendar_checked_at": "2026-12-16T06:15:13Z",
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -1609,13 +1620,13 @@
     "verified_destination_receipts": 2,
     "complete": false,
     "remaining_missing_destinations": 2,
-    "checked_at": "2026-12-16T06:15:13Z",
-    "calendar_checked_at": "2026-12-16T06:15:13Z",
+    "checked_at": "2026-12-16T07:47:10.946Z",
+    "calendar_checked_at": "2026-12-16T07:47:10.946Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
     "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -1900,7 +1911,7 @@
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
   "last_run_at": "2026-12-16T06:15:13Z",
-  "last_checked_at": "2026-12-16T07:37:58.871Z",
+  "last_checked_at": "2026-12-16T07:47:10.946Z",
   "pending_release_deployment": {
     "episode_id": "TT-018",
     "status": "completed_success",
@@ -1971,41 +1982,11 @@
     "checked_at": "2026-12-15T09:27:15.118699+00:00"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 49508206016,
-    "source_commit": "b9517dd9cd161dd8d26fa1e447e222caff8623dc",
-    "status": "completed_success",
-    "conclusion": "success",
-    "actual_jobs": [
-      {
-        "job_id": 152415811519,
-        "name": "build",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 152416625300,
-        "name": "deploy",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 152416882607,
-        "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
-      }
-    ],
-    "verification_job": 152416882607,
-    "verified_at": "2026-12-15T09:31:54.896444+00:00",
-    "public_files_verified": 87,
-    "confirmed_social_links": 22,
-    "report_artifact_id": 16862278388,
-    "site_manifest_artifact_id": 16863880933,
-    "observed_at": "2026-12-15T09:33:42.204Z",
-    "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
+    "status": "pending",
+    "next_action": "Verify the archive build triggered by this receipt."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-16T06:15:13Z",
+    "checked_at": "2026-12-16T07:47:10.946Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -2014,7 +1995,7 @@
     },
     "timezone": "Europe/Vienna",
     "calendar_entries": 30,
-    "published_destinations": 9,
+    "published_destinations": 10,
     "scheduled_destinations": 4,
     "inactive_drafts": 0,
     "tt007_published_both": true,
@@ -2041,14 +2022,19 @@
         "date": "2026-12-15T10:00:00+01:00",
         "platform": "instagram",
         "format": "REEL",
-        "status": "pending_confirmation",
+        "status": "published_verified",
         "episode_id": "TT-015",
-        "metricool_id": "458896338",
+        "metricool_id": "470711389",
         "metricool_uuid": "5343518701117984295",
         "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
-        "provider_byte_verification_run": 48002264810,
-        "provider_status": "ERROR",
-        "detail": "Unknown."
+        "provider_byte_verification_run": 49746483450,
+        "provider_status": "PUBLISHED",
+        "detail": "Published",
+        "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
+        "recovery_intent": "automation/instagram/TT-015-intent.json",
+        "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+        "provider_recovery_time": "2026-12-16T08:46:00+01:00",
+        "published_confirmed_at": "2026-12-16T07:47:02.492Z"
       },
       {
         "date": "2026-12-15T10:00:00+01:00",
@@ -2072,7 +2058,9 @@
         "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20",
         "metricool_id": "460377538",
         "metricool_uuid": "-2472284229531450266",
-        "provider_byte_verification_run": 48243450711
+        "provider_byte_verification_run": 48243450711,
+        "access_check": "reconnected",
+        "reservation_preserved": true
       },
       {
         "date": "2026-12-18T10:00:00+01:00",
@@ -2086,11 +2074,13 @@
         "provider_byte_verification_run": 48243450711
       }
     ],
-    "weekly_receipts": 3,
-    "missing_destinations": 1,
-    "provider_writes": 0,
+    "weekly_receipts": 4,
+    "missing_destinations": 0,
+    "provider_writes": 1,
     "new_releases": [],
-    "new_confirmed_published_keys": [],
+    "new_confirmed_published_keys": [
+      "instagram:5343518701117984295"
+    ],
     "history_preserved": true,
     "owner_action_blockers": [],
     "active_production_claims": [],
@@ -2115,34 +2105,34 @@
       "observed_at": "2026-12-16T06:17:43Z"
     },
     "latest_archive_workflow": {
-      "run_id": 49638544953,
-      "source_commit": "c103848965481eec2771c86fb2289bce08499c8d",
+      "run_id": 49744782609,
+      "source_commit": "83d97b07d3aee98a01282456fc7e8e75ebb8f4cc",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 152878778249,
+          "job_id": 153241668218,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 152880451104,
+          "job_id": 153242689517,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 152880882511,
+          "job_id": 153243036942,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verification_job": 152880882511,
+      "verification_job": 153243036942,
       "public_files_verified": 87,
-      "verified_at": "2026-12-15T20:25:16.935424+00:00",
-      "observed_at": "2026-12-16T06:15:13Z"
+      "verified_at": "2026-12-16T07:36:32.298470+00:00",
+      "observed_at": "2026-12-16T07:37:58.871Z"
     },
     "last_pre_change_successful_archive_workflow": {
       "run_id": 49139832301,
@@ -2177,7 +2167,7 @@
     },
     "complete_month_metricool_reconciliation": true,
     "provider_uuids_count": 30,
-    "source": "Fresh complete November and December live calendar; all 30 stored provider metadata snapshots matched; original UUIDs preserved.",
+    "source": "Live November and December calendars checked. One Instagram recovery on original UUID. All other provider items unchanged.",
     "provider_ids": [
       "419869962",
       "420045577",
@@ -2186,8 +2176,8 @@
       "420178205",
       "420683055",
       "421493009",
-      "426842509",
       "421493849",
+      "426842509",
       "426850040",
       "426945585",
       "426946098",
@@ -2203,14 +2193,14 @@
       "448127529",
       "448936130",
       "448936643",
-      "458896338",
       "458896799",
       "460377538",
       "460377930",
       "469117260",
-      "469117966"
+      "469117966",
+      "470711389"
     ],
-    "calendar_repeat_attempt": "December 9 PUBLISHED, 4 PENDING, 1 ERROR; November 13 PUBLISHED, 1 ERROR, 2 inactive drafts.",
+    "calendar_repeat_attempt": "December 10 PUBLISHED and 4 PENDING. November unchanged.",
     "missed_destinations": 0,
     "future_missing_destinations": 2,
     "tt011_encoded_review": {
@@ -2255,69 +2245,58 @@
         "published_confirmed_at": "2026-11-27T09:18:39.423Z"
       }
     ],
-    "provider_byte_verification_run": 49507784510,
+    "provider_byte_verification_run": 49746483450,
     "provider_byte_verification_report": {
-      "checked_at": "2026-11-24T20:23:08.943313+00:00",
+      "checked_at": "2026-12-16T07:44:44.355587+00:00",
       "repository": "akshaymohan16/toxic-tales-library",
       "brand_id": "7937614",
-      "episode_id": "TT-011",
-      "release_fingerprint": "f156a514cc518e12f08c08bdf0a03ff39ab795f44fe841c6e890dae110b5e63d",
-      "source_commit": "3f1c9ac6096814ea6e672d68838cfb2358c5018a",
+      "episode_id": "TT-015",
+      "release_fingerprint": "89dd7dbd51486371f0e8e2b601f2af2fcae2fad004f5b7c25161c4b71dbbf8ab",
+      "source_commit": "9627a6ee0f6edd80a49a28c1870d4ddfe0c1dc68",
       "files": {
-        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51.mp4": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4": {
           "role": "source_video",
-          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
-          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
           "http_status": 200,
-          "bytes": 4253313,
+          "bytes": 4041642,
           "decision": "pass",
           "attempts": 1,
-          "checked_at": "2026-11-24T20:23:05.076808+00:00",
-          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51.mp4"
+          "checked_at": "2026-12-16T07:44:42.846171+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148.mp4"
         },
-        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51_cover.jpg": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg": {
           "role": "source_cover",
-          "expected_sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
-          "sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
           "http_status": 200,
-          "bytes": 562307,
+          "bytes": 396430,
           "decision": "pass",
           "attempts": 1,
-          "checked_at": "2026-11-24T20:23:05.215494+00:00",
-          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51_cover.jpg"
+          "checked_at": "2026-12-16T07:44:43.038374+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-015-hermit-crab-plastic-89dd7dbd5148_cover.jpg"
         },
-        "https://static.metricool.com/planner/202611/7937614-file-12873546604193653243.mp4": {
+        "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4": {
           "role": "provider_video",
-          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
-          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "expected_sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
+          "sha256": "3c11ec0912b1f48282ba8e15672990ed2f1b1aabdc605cdf1887c2ba090ec84a",
           "http_status": 200,
-          "bytes": 4253313,
+          "bytes": 4041642,
           "decision": "pass",
           "attempts": 1,
-          "checked_at": "2026-11-24T20:23:06.688146+00:00",
-          "final_url": "https://static.metricool.com/planner/202611/7937614-file-12873546604193653243.mp4"
+          "checked_at": "2026-12-16T07:44:43.448887+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-6756442565075490397.mp4"
         },
-        "https://static.metricool.com/planner/202611/7937614-file-13069895286347312778.jpeg": {
+        "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg": {
           "role": "provider_cover",
-          "expected_sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
-          "sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "expected_sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
+          "sha256": "a4908252833a3d127d16d21b584747af714d3252595d1fe3b7dd147ce4293e80",
           "http_status": 200,
-          "bytes": 562307,
+          "bytes": 396430,
           "decision": "pass",
           "attempts": 1,
-          "checked_at": "2026-11-24T20:23:07.611660+00:00",
-          "final_url": "https://static.metricool.com/planner/202611/7937614-file-13069895286347312778.jpeg"
-        },
-        "https://static.metricool.com/planner/202611/7937614-file-4755174382419663693.mp4": {
-          "role": "provider_video",
-          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
-          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
-          "http_status": 200,
-          "bytes": 4253313,
-          "decision": "pass",
-          "attempts": 1,
-          "checked_at": "2026-11-24T20:23:08.943274+00:00",
-          "final_url": "https://static.metricool.com/planner/202611/7937614-file-4755174382419663693.mp4"
+          "checked_at": "2026-12-16T07:44:44.355543+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-7604155706497382652.jpeg"
         }
       },
       "passed": true,
@@ -2342,21 +2321,26 @@
     "next_week_receipts": [
       {
         "platform": "instagram",
-        "metricool_id": "458896338",
+        "metricool_id": "470711389",
         "metricool_uuid": "5343518701117984295",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 49746483450,
+        "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+        "provider_recovery_time": "2026-12-16T08:46:00+01:00"
       },
       {
         "platform": "youtube",
         "metricool_id": "458896799",
         "metricool_uuid": "8208963178835168797",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48002264810,
+        "public_url": "https://www.youtube.com/shorts/SnKlLUjYVM8"
       },
       {
         "platform": "instagram",
@@ -2365,7 +2349,8 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-18T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48243450711
       },
       {
         "platform": "youtube",
@@ -2374,7 +2359,8 @@
         "provider_status": "PENDING",
         "publication_date": "2026-12-18T10:00:00+01:00",
         "verified_readback": true,
-        "provider_bytes_verified": true
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 48243450711
       }
     ],
     "tt012_preproduction": {
@@ -3162,23 +3148,26 @@
     "tt015_provider_receipts": [
       {
         "platform": "instagram",
-        "metricool_id": "458896338",
+        "metricool_id": "470711389",
         "metricool_uuid": "5343518701117984295",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
         "provider_bytes_verified": true,
-        "provider_byte_verification_run": 48002264810
+        "provider_byte_verification_run": 49746483450,
+        "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+        "provider_recovery_time": "2026-12-16T08:46:00+01:00"
       },
       {
         "platform": "youtube",
         "metricool_id": "458896799",
         "metricool_uuid": "8208963178835168797",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "publication_date": "2026-12-15T10:00:00+01:00",
         "verified_readback": true,
         "provider_bytes_verified": true,
-        "provider_byte_verification_run": 48002264810
+        "provider_byte_verification_run": 48002264810,
+        "public_url": "https://www.youtube.com/shorts/SnKlLUjYVM8"
       }
     ],
     "tt015_pending_provider_byte_verification": {
@@ -3367,26 +3356,26 @@
     },
     "months": {
       "2026-11": 16,
-      "2026-12": 12
+      "2026-12": 14
     },
-    "metadata_snapshots_matched": 24,
+    "metadata_snapshots_matched": 30,
     "projected_month_destinations": 18,
     "tt009_provider_status": "ERROR",
     "tt009_public_probe": "Actual watchdog 49386212516 independently verified public Short, retained ERROR",
-    "calendar_checked_at": "2026-12-15T09:29:09.596Z",
+    "calendar_checked_at": "2026-12-16T07:47:10.946Z",
     "november_entries": 16,
     "december_entries": 14,
     "matched_provider_entries": 30,
     "full_metadata_snapshots_matched": 30,
     "legacy_partial_metadata": 0,
-    "december_published": 9,
+    "december_published": 10,
     "december_reserved": 4,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 2,
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "note": "TT-015 YouTube PUBLISHED/live verified; Instagram ERROR Unknown remains unresolved. TT-018 both exact-byte reservations complete; TT-016 unchanged. No duplicate or backfill.",
-    "legacy_metadata_snapshots_missing": 6,
+    "note": "TT-015 confirmed published on both networks. Instagram recovered once on the same UUID after reconnection. TT-016 and TT-018 remain scheduled on both networks.",
+    "legacy_metadata_snapshots_missing": 0,
     "tt016_hosted_byte_verification_pending": false,
     "open_readiness_issues": [
       {
@@ -3480,7 +3469,7 @@
         "observed_at": "2026-12-11T12:16:39Z"
       }
     },
-    "next_action": "December 25 pair unreserved. Expired prior claim reconciled and acquired, then released without provider writes. Bose supplementary tables inaccessible; Ockenden PMC11481666 main text reviewed but essential supplements/Table 1 and independent hashes/rights not verified; park both. Continue with corrected Miles PMC5363855 lab-only claims after reading complete corrected paper and correction DOI 10.1371/journal.pone.0194634, or screen a new accessible candidate; no final approval. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "tt017_failed_build": {
       "episode_id": "TT-017",
       "status": "completed_failure",
@@ -3585,15 +3574,19 @@
       "disposition": "parked_unreleased_no_further_render",
       "archived_source": "automation/history/tt-017-fish-noise-unreleased-2026-12-14.json"
     },
-    "december_unresolved": 1,
+    "december_unresolved": 0,
     "tt015_instagram": {
-      "id": "458896338",
+      "id": "470711389",
       "uuid": "5343518701117984295",
-      "provider_status": "ERROR",
-      "detail": "Unknown.",
-      "public_url": null,
-      "analytics_checked": false,
-      "analytics_result": "Fresh live calendar still ERROR Unknown; fresh public search no confirming Reel. Earlier analytics absence not definitive; no new authenticated analytics query in this check."
+      "provider_status": "PUBLISHED",
+      "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+      "detail": "Published",
+      "verified_at": "2026-12-16T07:47:02.492Z",
+      "provider_recovery_time": "2026-12-16T08:46:00+01:00",
+      "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
+      "analytics_checked": true,
+      "analytics_result": "Recent analytics had not included the new Reel at the first calendar confirmation. Two authenticated PUBLISHED readbacks returned the same Instagram permalink.",
+      "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
       "id": "458896799",
@@ -3604,12 +3597,83 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 49600597333,
-      "job_id": 152742508097,
+      "run_id": 49733698099,
+      "job_id": 153205599999,
       "public_verification": "pass; original provider ERROR retained"
     },
     "active_production_claim": null,
-    "production_claim_recovered_and_released": true
+    "production_claim_recovered_and_released": true,
+    "post_receipt_archive_deployment": {
+      "status": "pending",
+      "next_action": "Verify the archive build triggered by this receipt."
+    },
+    "tt011_historical_provider_byte_report": {
+      "checked_at": "2026-11-24T20:23:08.943313+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-011",
+      "release_fingerprint": "f156a514cc518e12f08c08bdf0a03ff39ab795f44fe841c6e890dae110b5e63d",
+      "source_commit": "3f1c9ac6096814ea6e672d68838cfb2358c5018a",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51.mp4": {
+          "role": "source_video",
+          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "http_status": 200,
+          "bytes": 4253313,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:05.076808+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "http_status": 200,
+          "bytes": 562307,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:05.215494+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-011-spider-sleep-f156a514cc51_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202611/7937614-file-12873546604193653243.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "http_status": 200,
+          "bytes": 4253313,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:06.688146+00:00",
+          "final_url": "https://static.metricool.com/planner/202611/7937614-file-12873546604193653243.mp4"
+        },
+        "https://static.metricool.com/planner/202611/7937614-file-13069895286347312778.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "sha256": "78fdebf49901f4615bc322a4ac6244f3eb4d9c5933943c2808f3c2bbf2cf8d14",
+          "http_status": 200,
+          "bytes": 562307,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:07.611660+00:00",
+          "final_url": "https://static.metricool.com/planner/202611/7937614-file-13069895286347312778.jpeg"
+        },
+        "https://static.metricool.com/planner/202611/7937614-file-4755174382419663693.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "sha256": "0abc85845e98330054847e67280ad4eb5749cb5cda6a5cbe3f3bf37f8b748e1c",
+          "http_status": 200,
+          "bytes": 4253313,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-11-24T20:23:08.943274+00:00",
+          "final_url": "https://static.metricool.com/planner/202611/7937614-file-4755174382419663693.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    }
   },
   "forward_buffer": {
     "week_start": "2026-12-21",
@@ -3700,7 +3764,7 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "calendar_checked_at": "2026-12-16T06:15:13Z",
-    "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "pending_build": {
       "episode_id": "TT-018",
       "status": "completed_success",
@@ -4877,7 +4941,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill.",
+    "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "pending_build": {
       "episode_id": "TT-018",
       "status": "completed_success",
@@ -5686,7 +5750,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Update the reconciled failed Instagram UUID once, verify the response and public URL. Do not create any copy or touch YouTube.",
+  "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -5944,7 +6008,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "last_provider_reconciled_at": "2026-12-16T07:37:58.871Z",
+  "last_provider_reconciled_at": "2026-12-16T07:47:10.946Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -6195,20 +6259,7 @@
     "artifact_id": 16863136394,
     "checked_at": "2026-12-15T09:27:15.118699+00:00"
   },
-  "unresolved_submissions": [
-    {
-      "episode_id": "TT-015",
-      "platform": "instagram",
-      "metricool_id": "458896338",
-      "metricool_uuid": "5343518701117984295",
-      "provider_status": "ERROR",
-      "detail": "Unknown.",
-      "public_url": null,
-      "status": "pending_confirmation",
-      "action": "Update the reconciled failed Instagram UUID once, verify the response and public URL. Do not create any copy or touch YouTube.",
-      "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
-    }
-  ],
+  "unresolved_submissions": [],
   "pending_paper_retrieval": {
     "request_id": "dec25-aquatic-predator-reserve-20261215",
     "request_path": "automation/paper-retrieval-request.json",
@@ -6238,14 +6289,50 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-16T07:42:23.198Z",
-      "evidence": "Owner confirmed reconnection. Account, planned posts and failed UUID rechecked. Publication verification pending.",
+      "checked_at": "2026-12-16T07:47:10.946Z",
+      "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
       "owner_action": null,
       "renewal_confirmed_by": "owner",
-      "renewal_checked_at": "2026-12-16T07:42:23.198Z"
+      "renewal_checked_at": "2026-12-16T07:42:23.198Z",
+      "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
+      "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/"
     }
   },
-  "owner_action_blockers": []
+  "owner_action_blockers": [],
+  "previous_post_receipt_archive_deployment": {
+    "run_id": 49508206016,
+    "source_commit": "b9517dd9cd161dd8d26fa1e447e222caff8623dc",
+    "status": "completed_success",
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "job_id": 152415811519,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 152416625300,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 152416882607,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "verification_job": 152416882607,
+    "verified_at": "2026-12-15T09:31:54.896444+00:00",
+    "public_files_verified": 87,
+    "confirmed_social_links": 22,
+    "report_artifact_id": 16862278388,
+    "site_manifest_artifact_id": 16863880933,
+    "observed_at": "2026-12-15T09:33:42.204Z",
+    "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
+  }
 }

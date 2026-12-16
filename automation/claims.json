@@ -1553,8 +1553,8 @@
     },
     "submission:instagram:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "manual-tt015-recovery:2026-12-16T07:43:28.889Z",
-      "status": "active",
-      "phase": "recovery_update_verified_pending_publication",
+      "status": "complete",
+      "phase": "published_verified",
       "claimed_at": "2026-12-16T07:43:28.889Z",
       "expires_at": "2026-12-16T08:08:28.889Z",
       "publication_date": "2026-12-15T10:00:00+01:00",
@@ -1694,9 +1694,12 @@
         "completed_at": "2026-12-08T06:28:10.992Z",
         "provider_byte_verification_run": 48002264810
       },
-      "next_action": "Original UUID update accepted and independently read back. Await publication and exact hosted-byte verification. Reconcile only. Never submit another copy.",
-      "provider_status": "PENDING",
-      "provider_readback_checked_at": "2026-12-16T07:44:19.070Z"
+      "next_action": "Confirmed PUBLISHED on the original UUID. Recovery closed. Never update or resubmit this published item.",
+      "provider_status": "PUBLISHED",
+      "provider_readback_checked_at": "2026-12-16T07:47:10.946Z",
+      "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+      "completed_at": "2026-12-16T07:47:02.492Z",
+      "provider_byte_verification_run": 49746483450
     },
     "submission:youtube:2026-12-15T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-08T06:23:37.974Z",
@@ -2690,5 +2693,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T07:44:19.070Z"
+  "updated_at": "2026-12-16T07:47:10.946Z"
 }
