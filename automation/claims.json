@@ -2579,16 +2579,16 @@
     },
     "production:2026-12-25": {
       "owner_run_id": "publisher:2026-12-16T06:13:13Z",
-      "phase": "corrected_miles_science_review",
+      "phase": "provisional_miles_review_pending_pin",
       "claimed_at": "2026-12-16T06:13:13Z",
       "expires_at": "2026-12-16T07:13:13Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
       "provider_write_occurred": false,
-      "next_action": "December 25 pair unreserved. Expired prior claim reconciled and acquired, then released without provider writes. Bose supplementary tables inaccessible; Ockenden PMC11481666 main text reviewed but essential supplements/Table 1 and independent hashes/rights not verified; park both. Continue with corrected Miles PMC5363855 lab-only claims after reading complete corrected paper and correction DOI 10.1371/journal.pone.0194634, or screen a new accessible candidate; no final approval. TT-015 Instagram ERROR remains unresolved; preserve original UUID, no duplicate/backfill.",
+      "next_action": "December 25 pair remains unreserved. TT-019 provisional lab-only Miles candidate reviewed, 2018 field-data correction excluded; resume exact source/cache and licensed water bug photo pin from this commit, inspect actual run/log before source production and all unchanged independent encoded review/release gates. TT-015 Instagram ERROR remains unresolved; preserve original UUID and no duplicate/backfill.",
       "pending_paper_retrieval": {
         "request_id": "dec25-aquatic-predator-reserve-20261215",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2613,28 +2613,49 @@
           "PMC11481666"
         ]
       },
-      "released_at": "2026-12-15T20:19:23Z",
-      "release_reason": "No provider writes; incomplete evidence/rights; preserve candidate notes and allow subsequent recovery.",
+      "released_at": "2026-12-16T06:15:13Z",
+      "release_reason": "No provider writes; exact cache/asset pin request prepared.",
       "working_candidate": {
-        "pmcid": "PMC11481666",
-        "doi": "10.1186/s43591-024-00096-4",
-        "status": "parked_incomplete_supplement_and_rights_review",
-        "title": "Predator traits influence uptake and trophic transfer of nanoplastics in aquatic systems–a mechanistic study",
-        "reviewed_at": "2026-12-15T20:19:23Z",
-        "main_text_review": "Read cached main text, methods, results, discussion and figure captions; XML table 1 is image-only, not checked independently. Two lab exposures: 9 mg/L Pd-doped polystyrene particles ~256 nm, 48 larvae/species collected; 24 h water-only assay with 3 independent beakers/time point; separate five-day combined water/prey uptake then five-day depuration, destructive sampling of 3 animals/species/day. Daphnia prey pooled 20/beaker. Backswimmers ate more prey (~16.6/day vs ~7.5) but negligible body burden, damselfly larvae accumulated particles. Predation and respiration modes co-vary; cannot infer mechanism directly. 52/48 water/prey allocation is model-derived, not separately isolated treatment. Whole-body Pd tracer cannot distinguish internal from external particles; nominal dose above environmental levels, no toxicity tested. No final claim approval.",
-        "cache_metadata_text_sha256": "baf4c01f986308692a0e8664917f933aa3282efddd9625a9771d43d43842da18",
-        "cache_metadata_xml_sha256": "fe1a26525057d29b1e9b5f0f335145ee266d7aba5444dc694b1ba2264cbe76bd",
+        "episode_id": "TT-019",
+        "pmcid": "PMC5363855",
+        "doi": "10.1371/journal.pone.0174171",
+        "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
+        "status": "provisional_lab_only_candidate_pending_exact_cache_and_photo_pin",
+        "reviewed_at": "2026-12-16T06:15:13Z",
+        "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
+        "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
+        "supplement_check": "No supplemental binary used for the narrow laboratory feeding claim; main methods and results contain design, endpoint and statistics. Field and mesocosm claims excluded because supplemental evidence not reviewed.",
+        "rights_status": "Christian Grenier / iNaturalist CC0 1.0, Commons file page with review and full-body species photograph inspected; species reference, not experiment footage. Exact original bytes pending independent cloud pin.",
+        "cache_metadata_text_sha256": "89f460441dfdce0f36fd83a8f3761e9e9ee344157f7af315a55fb04a2008d30b",
+        "cache_metadata_xml_sha256": "353c25783c577d4ac3fe85a207c7a3e32f371ba5e058a7e9e259df7246056ae2",
         "request_sha256_reported": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
         "hashes_independently_matched": false,
-        "notices": "PubMed PMID 39416765 and current publisher version of record 9 October 2024; targeted exact-DOI correction/retraction search surfaced original article, no specific notice found.",
-        "supplement_check": "Publisher DOCX and XLSX links inaccessible via web reader; cloud curl DNS failure for static-content.springer.com. Supplementary text 1 covers tracer mass fraction and Fig S1 size characterization; Table 1 graphic and supplement data not read. No final scientific approval.",
-        "rights_status": "Species Commons search found adult damselfly references, not verified larval reference or backswimmer image. No asset license/byte approval."
+        "asset": {
+          "species": "Belostoma flumineum",
+          "licence": "CC0 1.0",
+          "creator": "Christian Grenier / iNaturalist",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg",
+          "asset_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Belostoma_flumineum.jpg",
+          "expected_bytes": 527193,
+          "expected_sha1": "9c1c87bc533fb90d3f853c607396e4649eff7537"
+        },
+        "approval": false,
+        "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
       },
       "recovery_from_owner": "publisher:2026-12-15T20:19:23Z",
       "recovery_checked_at": "2026-12-16T06:13:13Z",
-      "recovery_note": "30 live calendar entries match ledger snapshots; December 25 pair unreserved; previous claim released."
+      "recovery_note": "30 live calendar entries match ledger snapshots; December 25 pair unreserved; previous claim released.",
+      "pending_reference_pin": {
+        "episode_id": "TT-019",
+        "status": "request_prepared_in_this_atomic_commit",
+        "request_path": "automation/qa/tt-019-asset-request.json",
+        "workflow": ".github/workflows/tt019-reference-pin.yml",
+        "run_id": null,
+        "requested_at": "2026-12-16T06:15:13Z",
+        "next_action": "Resolve push workflow by exact request commit, inspect actual pin job/log and independent cache and photo SHA results before source production."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T06:13:13Z"
+  "updated_at": "2026-12-16T06:15:13Z"
 }
