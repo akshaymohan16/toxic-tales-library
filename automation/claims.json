@@ -2597,12 +2597,12 @@
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
     },
     "production:2026-12-25": {
-      "owner_run_id": "publisher:2026-12-16T06:13:13Z",
-      "phase": "exact_cache_and_photo_pin_passed_no_release",
-      "claimed_at": "2026-12-16T06:13:13Z",
-      "expires_at": "2026-12-16T07:13:13Z",
+      "owner_run_id": "publisher:2026-12-16T09:13:26Z",
+      "phase": "tt019_source_specific_storyboard",
+      "claimed_at": "2026-12-16T09:13:26Z",
+      "expires_at": "2026-12-16T10:13:26Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
@@ -2632,8 +2632,6 @@
           "PMC11481666"
         ]
       },
-      "released_at": "2026-12-16T06:15:13Z",
-      "release_reason": "No provider writes; exact cache/asset pin request prepared.",
       "working_candidate": {
         "episode_id": "TT-019",
         "pmcid": "PMC5363855",
@@ -2662,9 +2660,9 @@
         "approval": false,
         "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet."
       },
-      "recovery_from_owner": "publisher:2026-12-15T20:19:23Z",
-      "recovery_checked_at": "2026-12-16T06:13:13Z",
-      "recovery_note": "30 live calendar entries match ledger snapshots; December 25 pair unreserved; previous claim released.",
+      "recovery_from_owner": "publisher:2026-12-16T06:13:13Z",
+      "recovery_checked_at": "2026-12-16T09:13:26Z",
+      "recovery_note": "Fresh November and December live calendars match 30 ledger metadata snapshots; Dec 25 both destinations absent; no uncertain write.",
       "pending_reference_pin": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -2693,5 +2691,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T07:47:10.946Z"
+  "updated_at": "2026-12-16T09:13:26Z"
 }
