@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-16",
-  "updated_at": "2026-12-16T07:37:58.871Z",
+  "updated_at": "2026-12-16T07:43:28.889Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-015 YouTube published. Instagram failed and requires reconnection. TT-016 and TT-018 reserved on both networks. TT-019 production remains open.",
+  "decision": "Owner confirmed Instagram reconnection. The sole failed TT-015 Reel is being recovered with the same UUID. The YouTube Short is already live.",
   "quota": {
     "month": "2026-12",
     "observed_used": 9,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-16T07:37:58.871Z",
-    "observed_at": "2026-12-16T07:37:58.871Z",
+    "calendar_checked_at": "2026-12-16T07:42:23.198Z",
+    "observed_at": "2026-12-16T07:42:23.198Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -695,7 +695,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-16T07:37:58.871Z",
+    "checked_at": "2026-12-16T07:42:23.198Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -740,9 +740,7 @@
       "job_id": 153205599999,
       "public_verification": "pass; original provider ERROR retained"
     },
-    "owner_action_blockers": [
-      "Reconnect @toxic_tales_eco in Metricool Connections. Instagram permission was revoked. Verify renewal before attempting the authorized TT-015 Instagram-only recovery. TT-016 and TT-018 remain reserved, with Instagram at risk."
-    ],
+    "owner_action_blockers": [],
     "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true
@@ -5688,7 +5686,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
+  "next_action": "Update the reconciled failed Instagram UUID once, verify the response and public URL. Do not create any copy or touch YouTube.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6207,7 +6205,7 @@
       "detail": "Unknown.",
       "public_url": null,
       "status": "pending_confirmation",
-      "action": "After verified renewal, reconcile the original TT-015 Instagram UUID against live publications and any pending writes. Follow the single owner-authorized recovery in automation/instagram/TT-015-intent.json and the runbook. Preserve YouTube and all other dates.",
+      "action": "Update the reconciled failed Instagram UUID once, verify the response and public URL. Do not create any copy or touch YouTube.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     }
   ],
@@ -6237,20 +6235,17 @@
   },
   "provider_access": {
     "instagram": {
-      "state": "reconnect_required",
+      "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-16T07:37:58.871Z",
-      "evidence": "Metricool reported revoked Instagram permission, then confirmed non-publication for the original Reel. No newer renewal confirmed. Brand settings still list the handle.",
+      "checked_at": "2026-12-16T07:42:23.198Z",
+      "evidence": "Owner confirmed reconnection. Account, planned posts and failed UUID rechecked. Publication verification pending.",
       "affected_post_id": "TT-015-REEL",
-      "at_risk_post_ids": [
-        "TT-016-REEL",
-        "TT-018-REEL"
-      ],
-      "owner_action": "Reconnect @toxic_tales_eco in Metricool Connections."
+      "at_risk_post_ids": [],
+      "owner_action": null,
+      "renewal_confirmed_by": "owner",
+      "renewal_checked_at": "2026-12-16T07:42:23.198Z"
     }
   },
-  "owner_action_blockers": [
-    "Reconnect @toxic_tales_eco in Metricool Connections. Instagram permission was revoked. Verify renewal before attempting the authorized TT-015 Instagram-only recovery. TT-016 and TT-018 remain reserved, with Instagram at risk."
-  ]
+  "owner_action_blockers": []
 }
