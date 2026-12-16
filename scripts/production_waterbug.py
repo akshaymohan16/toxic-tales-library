@@ -114,7 +114,7 @@ class Visuals(PreviousVisuals):
                 for col in range(6):
                     x=425+col*88
                     self._tub(d,(x,y,x+67,y+70),GOLD if row==3 and q>.6 else ICE)
-            self._label(im,'6 TUBS PER TREATMENT',540,1300,42,GOLD)
+            self._label(im,'6 TUBS PER TREATMENT',540,1235,42,GOLD)
             self._note(im,'EACH SYMBOL IS ONE EXPERIMENTAL UNIT')
         elif kind=='wb_dose':
             for i,(label,value) in enumerate((('CONTROL','0'),('LOW','0.01'),('MID','0.05'),('HIGH','0.1'))):

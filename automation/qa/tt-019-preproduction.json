@@ -9,7 +9,7 @@
     "checked_at": "2026-12-16T09:18:49.395Z"
   },
   "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-  "editorial_source_sha256": "743413d44d5da32b5fe104fc53bcfb0a5610c60bb3fcc7559c679d2cc775ff6f",
+  "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
   "source_path": "episodes/tt-019.json",
   "renderer": "scripts/production_waterbug.py",
   "entrypoint": "scripts/build_waterbug.py",
@@ -124,8 +124,8 @@
   ],
   "review": {
     "standard": "story-first-v1",
-    "source_sha256": "743413d44d5da32b5fe104fc53bcfb0a5610c60bb3fcc7559c679d2cc775ff6f",
-    "reviewed_at": "2026-12-16T09:18:49.395Z",
+    "source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+    "reviewed_at": "2026-12-16T09:21:07.212Z",
     "reviewer": "16 December TT-019 pre-render story and evidence review",
     "decision": "pass",
     "checks": {
@@ -162,6 +162,14 @@
     }
   },
   "final_export_approval": false,
-  "updated_at": "2026-12-16T09:18:49.395Z",
-  "next_action": "Inspect actual build, deploy and public media jobs. Retrieve exact compact QA and MP4, verify SHA, independently inspect all scenes, transitions, opening/cover/audio/ASR and correction/rights evidence. Never release before pass."
+  "updated_at": "2026-12-16T09:21:07.212Z",
+  "next_action": "Inspect actual repaired build and exact artifacts; no release before independent review.",
+  "prior_failed_build": {
+    "run_id": 49762481052,
+    "job_id": 153300586569,
+    "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+    "conclusion": "failure",
+    "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+  },
+  "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified."
 }
