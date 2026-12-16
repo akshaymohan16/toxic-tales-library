@@ -2597,12 +2597,12 @@
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
     },
     "production:2026-12-25": {
-      "owner_run_id": "publisher:2026-12-16T17:47:10Z",
-      "phase": "tt019_duration_repaired_build_handoff_no_release",
-      "claimed_at": "2026-12-16T17:47:10Z",
-      "expires_at": "2026-12-16T18:47:10Z",
+      "owner_run_id": "publisher:2026-12-16T20:15:29Z",
+      "phase": "tt019_asr_source_repair",
+      "claimed_at": "2026-12-16T20:15:29Z",
+      "expires_at": "2026-12-16T21:15:29Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
@@ -2664,9 +2664,9 @@
         "source_git_blob_sha": "e2381b4a5faaf2b307a11d5f9ffaa6d8fc761de3",
         "editorial_source_sha256": "8f5f406561be48a3df97e3f54647cb6ab13ac9fdc1c0bf80864cf4bfd08ea695"
       },
-      "recovery_from_owner": "publisher:2026-12-16T06:13:13Z",
-      "recovery_checked_at": "2026-12-16T17:47:10Z",
-      "recovery_note": "Both December 25 slots missing; all 30 live calendar records match publication metadata; prior claim released. Exact build 49830073532 failed shot duration gate, no provider write.",
+      "recovery_from_owner": "publisher:2026-12-16T17:47:10Z",
+      "recovery_checked_at": "2026-12-16T20:15:29Z",
+      "recovery_note": "Live November and December calendar read, both Dec25 slots absent, prior claim released, actual build 49863826505 failed ASR before encoding. No external submission.",
       "pending_reference_pin": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -2692,8 +2692,6 @@
         "observed_at": "2026-12-16T06:17:43Z",
         "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
       },
-      "released_at": "2026-12-16T17:47:10Z",
-      "release_reason": "No provider writes; exact build dependency persisted.",
       "pending_build": {
         "episode_id": "TT-019",
         "status": "in_progress",
@@ -2877,5 +2875,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T12:14:52Z"
+  "updated_at": "2026-12-16T20:15:29Z"
 }
