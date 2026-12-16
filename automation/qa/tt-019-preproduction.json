@@ -162,8 +162,8 @@
     }
   },
   "final_export_approval": false,
-  "updated_at": "2026-12-16T12:12:10Z",
-  "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-width repair run 49793906843 (source a086fa6bbbc917bcf19ac44186e0ba8d7cd92343). Check actual job conclusions and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. If failure diagnose actual log; no repeat unchanged build. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+  "updated_at": "2026-12-16T12:14:52Z",
+  "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-only editorial-rebound build 49794394499 (source eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb). Check actual jobs, and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. Older same-source-with-stale-review run 49794120071 is superseded; inspect conclusion but do not restart. Preserve TT-015 recovered original UUID and TT-016/018 reservations.",
   "prior_failed_build": {
     "run_id": 49762481052,
     "job_id": 153300586569,
@@ -176,53 +176,114 @@
     "episode_id": "TT-019",
     "status": "in_progress",
     "conclusion": null,
-    "source_commit": "a086fa6bbbc917bcf19ac44186e0ba8d7cd92343",
+    "source_commit": "eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb",
     "source_path": "episodes/tt-019.json",
-    "source_git_blob_sha": "a7ee11b12e2c864cf4dd5c68429332e3e5159cb1",
+    "source_git_blob_sha": "30df8d46c41e0f0d33abfad18f45bd4df883469a",
+    "editorial_source_sha256": "85576c264009e337d419022bc3fc1f5e4c94e30b4a67466d90d3e00a1810250b",
     "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
     "entrypoint": "scripts/build_waterbug.py",
-    "run_id": 49793906843,
+    "run_id": 49794394499,
     "actual_jobs": [
       {
-        "job_id": 153408260598,
+        "job_id": 153410093701,
         "name": "build",
         "status": "in_progress",
         "conclusion": null
       }
     ],
-    "observed_at": "2026-12-16T12:12:10Z",
+    "observed_at": "2026-12-16T12:14:52Z",
     "prior_failed_build": {
       "episode_id": "TT-019",
       "status": "completed_failure",
       "conclusion": "failure",
-      "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+      "source_commit": "a086fa6bbbc917bcf19ac44186e0ba8d7cd92343",
       "source_path": "episodes/tt-019.json",
-      "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+      "source_git_blob_sha": "a7ee11b12e2c864cf4dd5c68429332e3e5159cb1",
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
-      "run_id": 49762884928,
-      "job_id": 153301942493,
+      "run_id": 49793906843,
       "actual_jobs": [
         {
-          "job_id": 153301942493,
+          "job_id": 153408260598,
           "name": "build",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 153408818796,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 153408819781,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
         }
       ],
-      "observed_at": "2026-12-16T09:21:46.231Z",
+      "observed_at": "2026-12-16T12:12:10Z",
       "prior_failed_build": {
-        "run_id": 49762481052,
-        "job_id": 153300586569,
-        "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+        "episode_id": "TT-019",
+        "status": "completed_failure",
         "conclusion": "failure",
-        "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+        "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
+        "source_path": "episodes/tt-019.json",
+        "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
+        "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+        "entrypoint": "scripts/build_waterbug.py",
+        "run_id": 49762884928,
+        "job_id": 153301942493,
+        "actual_jobs": [
+          {
+            "job_id": 153301942493,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "observed_at": "2026-12-16T09:21:46.231Z",
+        "prior_failed_build": {
+          "run_id": 49762481052,
+          "job_id": 153300586569,
+          "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
+          "conclusion": "failure",
+          "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
+        },
+        "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
+        "error": "Caption overflow: a median lethal concentration below that highest feeding-test dose. Pre-render validation failed; deploy and verify skipped.",
+        "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
       },
-      "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
-      "error": "Caption overflow: a median lethal concentration below that highest feeding-test dose. Pre-render validation failed; deploy and verify skipped.",
-      "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
+      "repair": "Rechunked all ten segments at natural phrase boundaries, maximum 41 characters per caption; concatenated caption strings match every spoken segment exactly. No narration, evidence, renderer, or gate changes. Exact Git source readback matched.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-width repair run 49793906843 (source a086fa6bbbc917bcf19ac44186e0ba8d7cd92343). Check actual job conclusions and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. If failure diagnose actual log; no repeat unchanged build. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "error": "Editorial review stale after caption rechunking; exact pre-render source gate rejected before encode."
     },
-    "repair": "Rechunked all ten segments at natural phrase boundaries, maximum 41 characters per caption; concatenated caption strings match every spoken segment exactly. No narration, evidence, renderer, or gate changes. Exact Git source readback matched.",
-    "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-width repair run 49793906843 (source a086fa6bbbc917bcf19ac44186e0ba8d7cd92343). Check actual job conclusions and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. If failure diagnose actual log; no repeat unchanged build. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+    "superseded_parallel_archive_build": {
+      "run_id": 49794120071,
+      "source_commit": "cc9f1db5cc7476e1766c7cc338b40ff8870e90af",
+      "actual_jobs": [
+        {
+          "job_id": 153409003351,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "job_id": 153410090792,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 153410091258,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "reason": "Automatically triggered by ledger heartbeat; old editorial binding, no approval or submission."
+    },
+    "repair": "Rechecked complete source and evidence; independently reproduced previous canonical editorial SHA and exact evidence SHA, verified only caption strings changed, all spoken words preserved, maximum 41 characters. Rebound pre-render editorial review to new exact source SHA. No frozen inputs or quality gates modified; independent encoded-export review remains outstanding.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-only editorial-rebound build 49794394499 (source eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb). Check actual jobs, and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. Older same-source-with-stale-review run 49794120071 is superseded; inspect conclusion but do not restart. Preserve TT-015 recovered original UUID and TT-016/018 reservations."
   }
 }
