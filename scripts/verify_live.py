@@ -3,7 +3,8 @@
 import hashlib, json, os, re, subprocess, time
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.request import Request, urlopen
+from urllib.request import Request
+from public_download import download
 from urllib.parse import urljoin
 from PIL import Image, ImageDraw
 
@@ -28,13 +29,10 @@ def get(path):
         raise ValueError('Unsafe relative path')
     target = OUT / path
     target.parent.mkdir(parents=True, exist_ok=True)
-    with urlopen(Request(urljoin(BASE, path) + '?verify=' + COMMIT, headers={'User-Agent': 'ToxicTales-PublicMediaQA/1.0'}), timeout=60) as r:
-        if r.status != 200 or not r.geturl().startswith(BASE):
-            raise RuntimeError('Unexpected public response')
-        data = r.read(100_000_001)
-        if len(data) > 100_000_000:
-            raise RuntimeError('Oversized public file')
-        mime = r.headers.get_content_type()
+    request = Request(urljoin(BASE, path) + '?verify=' + COMMIT,
+                      headers={'User-Agent': 'ToxicTales-PublicMediaQA/1.0'})
+    # Health already has a separate bounded deployment propagation loop.
+    data, mime = download(request, BASE, retries=() if path == 'health.json' else (2, 5, 10))
     # Compare actual public bytes to the exact build's small SHA-256 manifest.
     # The manifest itself must be an exact public copy of the workflow artifact.
     if path == 'site-hashes.json':
