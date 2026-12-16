@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-16T07:47:10.946Z",
+  "observed_at": "2026-12-16T09:13:26Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -34,8 +34,8 @@
     "observed_used": 10,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-16T07:47:10.946Z",
-    "observed_at": "2026-12-16T07:47:10.946Z",
+    "calendar_checked_at": "2026-12-16T09:13:26Z",
+    "observed_at": "2026-12-16T09:13:26Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -62,7 +62,7 @@
     "observation_detail": "10 PUBLISHED, 4 pending and 4 future destinations = 18/20. TT-015 recovered on its original UUID."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-16T07:47:10.946Z",
+    "checked_at": "2026-12-16T09:13:26Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -83,18 +83,18 @@
     "cap": 20,
     "missing_next_week_destinations": 2,
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "provider_writes": 1,
+    "provider_writes": 0,
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-16T07:47:02.492Z",
+      "verified_at": "2026-12-16T09:13:26Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Recent analytics had not included the new Reel at the first calendar confirmation. Two authenticated PUBLISHED readbacks returned the same Instagram permalink.",
+      "analytics_result": "Fresh authenticated Reels analytics returned zero rows for Dec 15–16; calendar retains PUBLISHED exact original UUID and permalink. Public search did not independently verify permalink playback.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -106,14 +106,19 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 49747005596,
-      "job_id": 153248954213,
+      "run_id": 49747537911,
+      "job_id": 153250699402,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
     "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
     "active_production_claim": null,
-    "production_claim_recovered_and_released": true
+    "production_claim_recovered_and_released": true,
+    "access_alert_check": {
+      "checked_at": "2026-12-16T09:13:26Z",
+      "scope": "own Metricool service alerts for this brand, seven days",
+      "result": "Two historical incident alerts dated Dec 15; no newer revocation or restoration alert. Previously verified renewal and published original UUID remain valid."
+    }
   },
   "pending_build": {
     "episode_id": "TT-018",
@@ -161,8 +166,8 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "updated_at": "2026-12-16T07:51:07.603Z",
-  "last_provider_reconciled_at": "2026-12-16T07:47:10.946Z",
+  "updated_at": "2026-12-16T09:13:26Z",
+  "last_provider_reconciled_at": "2026-12-16T09:13:26Z",
   "next_action": "Confirm TT-016 on 18 December and TT-018 on 22 December at their existing slots. December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations.",
   "tt010_release_review": {
     "decision": "pass",
@@ -840,16 +845,15 @@
     "TT-015-REEL"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49747005596,
-    "job_id": 153248954213,
-    "source_commit": "0c2d4978d883068ef2c70881ce8243fa7c9e0f3c",
+    "run_id": 49747537911,
+    "job_id": 153250699402,
+    "source_commit": "2d3b32b75f9879e2dde4d1c1b662314e09871635",
     "conclusion": "success",
     "tests": "passed",
     "tests_passed": 125,
     "policy": "pass",
     "readiness_errors": 0,
-    "reason": "TT-015 now published on both platforms. TT-016 paired reservations verified. Historical TT-009 public-video thumbnail warning retained.",
-    "observed_at": "2026-12-16T07:51:07.603Z"
+    "observed_at": "2026-12-16T09:13:26Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -1336,7 +1340,7 @@
       "decision": "pass"
     }
   },
-  "last_calendar_readback": "2026-12-16T07:47:10.946Z",
+  "last_calendar_readback": "2026-12-16T09:13:26Z",
   "calendar_reconciled_on": "2026-12-16",
   "tt017_failed_build": {
     "episode_id": "TT-017",
@@ -1593,7 +1597,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-16T07:47:10.946Z",
+      "checked_at": "2026-12-16T09:13:26Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -1601,7 +1605,11 @@
       "renewal_confirmed_by": "owner",
       "renewal_checked_at": "2026-12-16T07:42:23.198Z",
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
-      "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/"
+      "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
+      "latest_alert_check": {
+        "checked_at": "2026-12-16T09:13:26Z",
+        "newer_revocation_found": false
+      }
     }
   },
   "previous_post_receipt_archive_deployment": {
