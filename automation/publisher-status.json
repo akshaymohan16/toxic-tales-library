@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-17",
-  "updated_at": "2026-12-17T06:21:00Z",
+  "updated_at": "2026-12-17T06:22:30Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-015 recovered publication preserved; no newer revocation. Four reservations verified. Dec25 missing pair; completed TT-019 failed independent visual review, targeted layout repair prepared, no release.",
+  "decision": "TT-015 recovered UUID remains published, no new revocation. Four future reservations verified, Dec25 missing pair. TT-019 encoded review failed on label overlap, exact new layout repair build running.",
   "quota": {
     "month": "2026-12",
     "observed_used": 10,
@@ -107,11 +107,11 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "pending_public_verification_destinations": 0,
     "pending_build": {
       "episode_id": "TT-019",
-      "status": "source_repair_committed_run_lookup_pending",
+      "status": "in_progress",
       "conclusion": null,
       "source_path": "episodes/tt-019.json",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -119,7 +119,7 @@
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
       "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:21:00Z",
+      "observed_at": "2026-12-17T06:22:30Z",
       "prior_completed_build": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -407,14 +407,25 @@
         "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
       },
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+      "run_id": 49991218828,
+      "actual_jobs": [
+        {
+          "job_id": 154095069555,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "working_candidate": {
       "episode_id": "TT-019",
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "failed_visual_gate_repair_prepared",
+      "status": "visual_repaired_build_in_progress_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -437,7 +448,7 @@
       "approval": false,
       "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
       "source_commit": "aab1bed685df7bdf295004d79c2252fc2a5585a6",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
       "source_git_blob_sha": "cf4230a5778ff70e623d2560d339f17eafff2742",
       "editorial_source_sha256": "0b4ed799a5aacb7a84ca1e6e064c1c4fb63c579536a655dc072b7b29d2947fdb"
     }
@@ -470,7 +481,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+  "automatic_next_step": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 4,
   "published_provider_receipts": 23,
@@ -487,9 +498,9 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 49895279052,
+    "latest_watchdog_run": 49991218793,
     "latest_watchdog_conclusion": "success",
-    "latest_build_run": 49895049067,
+    "latest_build_run": 49991218828,
     "latest_build_verified_steps": [
       "build",
       "deploy",
@@ -498,7 +509,7 @@
     "latest_paper_retrieval_run": 49508726343,
     "latest_paper_retrieval_conclusion": "success",
     "fresh_live_metricool_reconciliation_at": "2026-12-17T06:21:00Z",
-    "latest_build_conclusion": "success",
+    "latest_build_conclusion": null,
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
     "claim_ownership_verified": true,
@@ -526,7 +537,7 @@
     "upcoming_week_expected": 4,
     "latest_asset_pin_run": 49733566526,
     "latest_asset_pin_conclusion": "success",
-    "last_inspected_watchdog_run": 49895279052,
+    "last_inspected_watchdog_run": 49991218793,
     "last_inspected_watchdog_conclusion": "success",
     "latest_archive_build_run": 49895279061,
     "latest_archive_verification": {
@@ -1069,14 +1080,14 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 49895279052,
-      "job_id": 153766736015,
+      "run_id": 49991218793,
+      "job_id": 154095069297,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-    "active_production_claim": "production:2026-12-25",
-    "production_claim_recovered_and_released": false,
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "active_production_claim": null,
+    "production_claim_recovered_and_released": true,
     "access_alert_check": {
       "checked_at": "2026-12-17T06:21:00Z",
       "scope": "own brand Metricool service alerts, seven days",
@@ -1085,15 +1096,11 @@
     "metadata_variance": "30 identities and all publication fields matched, 29 complete snapshots; TT-015 optional non-public creator fields differed."
   },
   "claim_coordination": {
-    "checked_at": "2026-12-17T06:21:00Z",
-    "status": "owned_visual_repair",
+    "checked_at": "2026-12-17T06:22:30Z",
+    "status": "released_after_build_handoff",
     "active_competing_claims": 0,
-    "active_claim_keys": [
-      "production:2026-12-25"
-    ],
-    "active_claims": [
-      "production:2026-12-25"
-    ],
+    "active_claim_keys": [],
+    "active_claims": [],
     "completed_claims": [
       "production:2026-12-01",
       "submission:instagram:2026-12-01T10:00:Europe/Vienna",
@@ -1147,7 +1154,7 @@
     },
     "pending_build": {
       "episode_id": "TT-019",
-      "status": "source_repair_committed_run_lookup_pending",
+      "status": "in_progress",
       "conclusion": null,
       "source_path": "episodes/tt-019.json",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -1155,7 +1162,7 @@
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
       "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:21:00Z",
+      "observed_at": "2026-12-17T06:22:30Z",
       "prior_completed_build": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -1443,7 +1450,18 @@
         "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
       },
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+      "run_id": 49991218828,
+      "actual_jobs": [
+        {
+          "job_id": 154095069555,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "current_review": {
       "decision": "pass",
@@ -1714,14 +1732,14 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "episode_id": "TT-019",
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "failed_visual_gate_repair_prepared",
+      "status": "visual_repaired_build_in_progress_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -1744,7 +1762,7 @@
       "approval": false,
       "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
       "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
       "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252"
     },
@@ -1937,7 +1955,7 @@
     "checked_at": "2026-12-17T06:21:00Z",
     "calendar_checked_at": "2026-12-17T06:21:00Z",
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -1958,7 +1976,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "failed_visual_gate_repair_prepared",
+      "status": "visual_repaired_build_in_progress_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -1981,7 +1999,7 @@
       "approval": false,
       "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
       "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
       "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252"
     },
@@ -2012,7 +2030,7 @@
     },
     "pending_build": {
       "episode_id": "TT-019",
-      "status": "source_repair_committed_run_lookup_pending",
+      "status": "in_progress",
       "conclusion": null,
       "source_path": "episodes/tt-019.json",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -2020,7 +2038,7 @@
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
       "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:21:00Z",
+      "observed_at": "2026-12-17T06:22:30Z",
       "prior_completed_build": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -2308,7 +2326,18 @@
         "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
       },
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+      "run_id": 49991218828,
+      "actual_jobs": [
+        {
+          "job_id": 154095069555,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "approval": false,
     "prior_failed_candidate": {
@@ -2465,7 +2494,7 @@
     "reserved_destination_receipts": 2,
     "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
     "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -2496,7 +2525,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "failed_visual_gate_repair_prepared",
+      "status": "visual_repaired_build_in_progress_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -2519,7 +2548,7 @@
       "approval": false,
       "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
       "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
       "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252"
     },
@@ -2551,7 +2580,7 @@
     "missing_destinations": 2,
     "pending_build": {
       "episode_id": "TT-019",
-      "status": "source_repair_committed_run_lookup_pending",
+      "status": "in_progress",
       "conclusion": null,
       "source_path": "episodes/tt-019.json",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -2559,7 +2588,7 @@
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
       "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:21:00Z",
+      "observed_at": "2026-12-17T06:22:30Z",
       "prior_completed_build": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -2847,7 +2876,18 @@
         "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
       },
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+      "run_id": 49991218828,
+      "actual_jobs": [
+        {
+          "job_id": 154095069555,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "approval": false,
     "prior_failed_candidate": {
@@ -3007,7 +3047,7 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-17T06:21:00Z",
+  "last_run_at": "2026-12-17T06:22:30Z",
   "last_checked_at": "2026-12-17T06:21:00Z",
   "pending_release_deployment": {
     "episode_id": "TT-018",
@@ -3157,14 +3197,14 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 49895279052,
-      "job_id": 153766736015,
+      "run_id": 49991218793,
+      "job_id": 154095069297,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-    "active_production_claim": "production:2026-12-25",
-    "production_claim_recovered_and_released": false,
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "active_production_claim": null,
+    "production_claim_recovered_and_released": true,
     "access_alert_check": {
       "checked_at": "2026-12-17T06:21:00Z",
       "scope": "own brand Metricool service alerts, seven days",
@@ -3211,7 +3251,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "failed_visual_gate_repair_prepared",
+      "status": "visual_repaired_build_in_progress_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -3234,7 +3274,7 @@
       "approval": false,
       "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
       "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
       "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252"
     },
@@ -3265,10 +3305,10 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "calendar_checked_at": "2026-12-17T06:21:00Z",
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "pending_build": {
       "episode_id": "TT-019",
-      "status": "source_repair_committed_run_lookup_pending",
+      "status": "in_progress",
       "conclusion": null,
       "source_path": "episodes/tt-019.json",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -3276,7 +3316,7 @@
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
       "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:21:00Z",
+      "observed_at": "2026-12-17T06:22:30Z",
       "prior_completed_build": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -3564,7 +3604,18 @@
         "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
       },
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+      "run_id": 49991218828,
+      "actual_jobs": [
+        {
+          "job_id": 154095069555,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "current_review": {
       "episode_id": "TT-018",
@@ -4623,7 +4674,7 @@
       "pmcid": "PMC5363855",
       "doi": "10.1371/journal.pone.0174171",
       "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "failed_visual_gate_repair_prepared",
+      "status": "visual_repaired_build_in_progress_no_release",
       "reviewed_at": "2026-12-16T06:15:13Z",
       "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
       "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
@@ -4646,7 +4697,7 @@
       "approval": false,
       "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
       "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
       "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252"
     },
@@ -4700,10 +4751,10 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "pending_build": {
       "episode_id": "TT-019",
-      "status": "source_repair_committed_run_lookup_pending",
+      "status": "in_progress",
       "conclusion": null,
       "source_path": "episodes/tt-019.json",
       "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -4711,7 +4762,7 @@
       "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
       "entrypoint": "scripts/build_waterbug.py",
       "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:21:00Z",
+      "observed_at": "2026-12-17T06:22:30Z",
       "prior_completed_build": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -4999,7 +5050,18 @@
         "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
       },
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+      "run_id": 49991218828,
+      "actual_jobs": [
+        {
+          "job_id": 154095069555,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     },
     "prior_failed_render": {
       "episode_id": "TT-015",
@@ -5763,7 +5825,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+  "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -5972,7 +6034,7 @@
   },
   "pending_build": {
     "episode_id": "TT-019",
-    "status": "source_repair_committed_run_lookup_pending",
+    "status": "in_progress",
     "conclusion": null,
     "source_path": "episodes/tt-019.json",
     "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
@@ -5980,7 +6042,7 @@
     "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
     "entrypoint": "scripts/build_waterbug.py",
     "renderer_path": "scripts/production_waterbug.py",
-    "observed_at": "2026-12-17T06:21:00Z",
+    "observed_at": "2026-12-17T06:22:30Z",
     "prior_completed_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -6268,7 +6330,18 @@
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
     },
     "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-    "next_action": "December 25 pair unreserved. TT-019 run 49895049067 technically succeeded but exact compact encoded frames failed independent visual review (10 SNAILS label overlaps bottom icons). Source-specific icon spacing repaired; locate new source repair push build, persist exact run ID, inspect actual jobs and retrieve exact new package and MP4, verify SHA, all scenes/transitions, audio/ASR, source/rights/correction and public deployment before release and both reservations. Never approve the rejected export or rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations."
+    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+    "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
+    "run_id": 49991218828,
+    "actual_jobs": [
+      {
+        "job_id": 154095069555,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   },
   "last_provider_reconciled_at": "2026-12-17T06:21:00Z",
   "tt017_failed_build": {
@@ -6602,14 +6675,14 @@
     "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
   },
   "latest_watchdog": {
-    "run_id": 49895279052,
-    "job_id": 153766736015,
+    "run_id": 49991218793,
+    "job_id": 154095069297,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-17T06:21:00Z"
+    "observed_at": "2026-12-17T06:22:30Z"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
