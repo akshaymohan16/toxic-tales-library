@@ -2659,6 +2659,36 @@
         "release_record": "quality/releases.json",
         "next_action": "Verify release commit archive deploy and live publish queue, then acquire per-destination claims and intents, refresh brand, calendar, quota and reserve both Dec25 destinations; no resubmission or rerender."
       }
+    },
+    "submission:instagram:2026-12-25T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-17T12:12:15Z",
+      "phase": "intent_committed_before_provider_write",
+      "claimed_at": "2026-12-17T12:12:15Z",
+      "expires_at": "2026-12-17T12:42:15Z",
+      "status": "active",
+      "episode_id": "TT-019",
+      "post_id": "TT-019-REEL",
+      "platform": "instagram",
+      "publication_date": "2026-12-25T10:00:00+01:00",
+      "doi": "10.1371/journal.pone.0174171",
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "intent": "automation/instagram/TT-019-intent.json",
+      "quota_projection": 18
+    },
+    "submission:youtube:2026-12-25T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-17T12:12:15Z",
+      "phase": "intent_committed_before_provider_write",
+      "claimed_at": "2026-12-17T12:12:15Z",
+      "expires_at": "2026-12-17T12:42:15Z",
+      "status": "active",
+      "episode_id": "TT-019",
+      "post_id": "TT-019-YOUTUBE-SHORT",
+      "platform": "youtube",
+      "publication_date": "2026-12-25T10:00:00+01:00",
+      "doi": "10.1371/journal.pone.0174171",
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "intent": "automation/youtube/TT-019-intent.json",
+      "quota_projection": 18
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
