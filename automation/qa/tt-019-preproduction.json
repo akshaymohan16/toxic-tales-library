@@ -162,8 +162,8 @@
     }
   },
   "final_export_approval": true,
-  "updated_at": "2026-12-17T09:24:45Z",
-  "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+  "updated_at": "2026-12-17T09:28:00Z",
+  "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
   "prior_failed_build": {
     "run_id": 49762481052,
     "job_id": 153300586569,
@@ -615,5 +615,37 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json",
     "next_action": "Verify release commit archive deploy and live publish queue, then acquire per-destination claims and intents, refresh brand, calendar, quota and reserve both Dec25 destinations; no resubmission or rerender."
+  },
+  "pending_release_deployment": {
+    "episode_id": "TT-019",
+    "status": "public_verification_in_progress",
+    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+    "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "review_run": 49991218828,
+    "review_artifact_id": 17087357600,
+    "observed_at": "2026-12-17T09:28:00Z",
+    "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+    "release_commit": "468587cd0967aa39202dfa9a66d1e95552881355",
+    "run_id": 50020464961,
+    "actual_jobs": [
+      {
+        "job_id": 154192331758,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154193234161,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154193441257,
+        "name": "verify-public-media",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }
