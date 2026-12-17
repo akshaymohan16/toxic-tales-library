@@ -103,7 +103,7 @@ class Visuals(PreviousVisuals):
             self._tub(d,(135,690,945,1220))
             self._bug(d,345,920,1.15,t)
             for i in range(10):
-                self._prey(d,655+(i%2)*140,780+(i//2)*90,.9)
+                self._prey(d,655+(i%2)*140,760+(i//2)*78,.9)
             self._label(im,'1 WATER BUG',330,1160,37,GOLD)
             self._label(im,'10 SNAILS',745,1160,37,ICE)
             self._note(im,'SCHEMATIC OF INITIAL TUB CONTENTS')
