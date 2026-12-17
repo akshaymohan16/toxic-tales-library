@@ -2597,12 +2597,12 @@
       "next_action": "Both original exact-byte reservations verified. Never resubmit. Earliest missing pair December 25."
     },
     "production:2026-12-25": {
-      "owner_run_id": "publisher:2026-12-16T20:15:29Z",
-      "phase": "tt019_asr_repaired_build_handoff_no_release",
-      "claimed_at": "2026-12-16T20:15:29Z",
-      "expires_at": "2026-12-16T21:15:29Z",
+      "owner_run_id": "publisher:2026-12-17T06:18:00Z",
+      "phase": "independent_encoded_review_failed_visual_repair",
+      "claimed_at": "2026-12-17T06:18:00Z",
+      "expires_at": "2026-12-17T07:18:00Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "reason": "Fresh live December calendar, Dec25 both missing; prior claim released.",
       "candidate_request": "dec25-aquatic-predator-reserve-20261215",
       "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
@@ -2664,9 +2664,9 @@
         "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
         "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252"
       },
-      "recovery_from_owner": "publisher:2026-12-16T17:47:10Z",
-      "recovery_checked_at": "2026-12-16T20:15:29Z",
-      "recovery_note": "Live November and December calendar read, both Dec25 slots absent, prior claim released, actual build 49863826505 failed ASR before encoding. No external submission.",
+      "recovery_from_owner": "publisher:2026-12-16T20:15:29Z",
+      "recovery_checked_at": "2026-12-17T06:18:00Z",
+      "recovery_note": "Fresh complete November/December calendar reconciled; both December 25 slots absent, no provider writes. Previous production claim released; build completed, independent frame review identified overlap.",
       "pending_reference_pin": {
         "episode_id": "TT-019",
         "status": "completed_success",
@@ -2913,5 +2913,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-16T20:15:29Z"
+  "updated_at": "2026-12-17T06:18:00Z"
 }
