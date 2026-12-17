@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-17T15:15:23Z",
+  "updated_at": "2026-12-17T17:18:40Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -56,7 +56,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-17T15:15:23Z",
+    "checked_at": "2026-12-17T17:18:40Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -84,11 +84,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-17T15:15:23Z",
+      "verified_at": "2026-12-17T17:18:40Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": false,
-      "analytics_result": "Authenticated live calendar still PUBLISHED on original UUID with unchanged permalink. Fresh public search did not independently verify anonymous playback; no repeat recovery.",
+      "analytics_result": "Authenticated live calendar still PUBLISHED on original UUID with unchanged permalink; fresh public search did not verify anonymous playback. No repeat recovery.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -100,8 +100,8 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50051808561,
-      "job_id": 154299874978,
+      "run_id": 50086359653,
+      "job_id": 154420401257,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
@@ -109,11 +109,11 @@
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-17T15:15:23Z",
+      "checked_at": "2026-12-17T17:18:40Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Only historic Dec 15 notices; no newer revocation."
+      "result": "Historic Dec 15 Instagram permission revocation and exact TT-015 UUID Unknown failure match; no newer revocation."
     },
-    "metadata_variance": "29 full snapshots exact; TT-015 Instagram and both TT-019 items differ only in omitted private creator fields. All 32 nonprivate metadata snapshots match."
+    "metadata_variance": "29 full snapshots exact; 3 differ only in private creator fields. All 32 nonprivate metadata snapshots match."
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -149,47 +149,45 @@
   },
   "next_action": "Current and following weeks complete; reconcile existing reservations and actual publication. December 29 is the next future unreserved slot beyond the verified two-week window. No extra production in this run.",
   "latest_post_reconciliation_verification": {
-    "run_id": 50051808561,
-    "job_id": 154299874978,
+    "run_id": 50086359653,
+    "job_id": 154420401257,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-17T15:15:23Z",
+    "observed_at": "2026-12-17T17:18:40Z",
     "tt009_public_verification": "pass; original provider ERROR retained"
   },
   "pending_archive_verification": {
-    "run_id": 50051808636,
-    "source_commit": "217f3d91d3033b02e0e7ce8390d0fd4182fa2370",
+    "run_id": 50086360003,
+    "source_commit": "877979c7bbce221f0e571cf4bcf361da6b696f38",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 154300223257,
+        "job_id": 154420402217,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154300992340,
+        "job_id": 154421600626,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154301302317,
+        "job_id": 154422290598,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "verified_at": "2026-12-17T12:25:08.620845+00:00",
-    "observed_at": "2026-12-17T15:15:23Z",
-    "prior_run_id": 50051631887,
-    "prior_run_conclusion": "cancelled; superseded by corrected successful commit",
-    "next_action": "No restart; exact public-file verification succeeded."
+    "verified_at": "2026-12-17T15:20:28.666890+00:00",
+    "observed_at": "2026-12-17T17:18:40Z",
+    "next_action": "No restart; exact public-file verification succeeded after bounded HTTP 503 retry."
   },
   "pending_reference_pin": {
     "episode_id": "TT-019",
@@ -1017,35 +1015,33 @@
     "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 50051808636,
-    "source_commit": "217f3d91d3033b02e0e7ce8390d0fd4182fa2370",
+    "run_id": 50086360003,
+    "source_commit": "877979c7bbce221f0e571cf4bcf361da6b696f38",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 154300223257,
+        "job_id": 154420402217,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154300992340,
+        "job_id": 154421600626,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154301302317,
+        "job_id": 154422290598,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "verified_at": "2026-12-17T12:25:08.620845+00:00",
-    "observed_at": "2026-12-17T15:15:23Z",
-    "prior_run_id": 50051631887,
-    "prior_run_conclusion": "cancelled; superseded by corrected successful commit",
-    "next_action": "No restart; exact public-file verification succeeded."
+    "verified_at": "2026-12-17T15:20:28.666890+00:00",
+    "observed_at": "2026-12-17T17:18:40Z",
+    "next_action": "No restart; exact public-file verification succeeded after bounded HTTP 503 retry."
   }
 }
