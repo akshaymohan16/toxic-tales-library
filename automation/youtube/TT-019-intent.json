@@ -6,7 +6,7 @@
   "timezone": "Europe/Vienna",
   "created_at": "2026-12-17T12:12:15Z",
   "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-  "status": "scheduled_pending_byte_verification",
+  "status": "scheduled_verified",
   "source_video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
   "source_media_urls": [
     "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4"
@@ -53,7 +53,7 @@
     "metadata_sha256": "2369f1a1466bbd1f3111042f5118f3a885ab48f9236cd0e693719e9167709cec"
   },
   "schedule_readback_verified": true,
-  "last_reconciled_at": "2026-12-17T12:20:00Z",
+  "last_reconciled_at": "2026-12-17T12:20:29Z",
   "metricool_id": "472735052",
   "metricool_uuid": "-1906718878924714283",
   "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4",
@@ -116,5 +116,117 @@
     "uuid": "-1906718878924714283",
     "brandTags": []
   },
-  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-1906718878924714283"
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-1906718878924714283",
+  "provider_media_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+  "provider_byte_verification_run": 50051291543,
+  "provider_byte_verification_artifact_id": 17114008192,
+  "hash_verified_at": "2026-12-17T12:19:55.392286+00:00",
+  "provider_byte_verification": {
+    "episode_id": "TT-019",
+    "status": "success",
+    "run_id": 50051291543,
+    "job_id": 154298115522,
+    "artifact_id": 17114008192,
+    "request": {
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-019",
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "files": [
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4",
+          "role": "source_video",
+          "expected_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce"
+        },
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg",
+          "role": "source_cover",
+          "expected_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4",
+          "role": "provider_video",
+          "expected_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-12620525876758304892.jpeg",
+          "role": "provider_cover",
+          "expected_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4",
+          "role": "provider_video",
+          "expected_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce"
+        }
+      ]
+    },
+    "report": {
+      "checked_at": "2026-12-17T12:19:55.392286+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-019",
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4": {
+          "role": "source_video",
+          "expected_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+          "sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+          "http_status": 200,
+          "bytes": 3990748,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-17T12:19:51.862977+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+          "sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+          "http_status": 200,
+          "bytes": 776336,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-17T12:19:52.029365+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+          "sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+          "http_status": 200,
+          "bytes": 3990748,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-17T12:19:52.938827+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-12620525876758304892.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+          "sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+          "http_status": 200,
+          "bytes": 776336,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-17T12:19:54.011313+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-12620525876758304892.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+          "sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+          "http_status": 200,
+          "bytes": 3990748,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-17T12:19:55.392247+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    }
+  }
 }

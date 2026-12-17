@@ -2598,11 +2598,11 @@
     },
     "production:2026-12-25": {
       "owner_run_id": "publisher:2026-12-17T09:18:05Z",
-      "phase": "tt019_released_awaiting_public_release_deployment",
+      "phase": "both_destination_receipts_verified",
       "claimed_at": "2026-12-17T09:22:30Z",
       "expires_at": "2026-12-17T10:22:30Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "released",
+      "status": "completed",
       "reason": "Fresh complete November/December calendar matched stored identities and no December 25 item or unresolved write; prior released claim and completed dependency inspected.",
       "episode_id": "TT-019",
       "doi": "10.1371/journal.pone.0174171",
@@ -2658,14 +2658,28 @@
         "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
         "release_record": "quality/releases.json",
         "next_action": "Verify release commit archive deploy and live publish queue, then acquire per-destination claims and intents, refresh brand, calendar, quota and reserve both Dec25 destinations; no resubmission or rerender."
-      }
+      },
+      "completed_at": "2026-12-17T12:20:29Z",
+      "provider_receipts": [
+        {
+          "platform": "instagram",
+          "metricool_id": "472734096",
+          "metricool_uuid": "2936081880227596097"
+        },
+        {
+          "platform": "youtube",
+          "metricool_id": "472735052",
+          "metricool_uuid": "-1906718878924714283"
+        }
+      ],
+      "provider_byte_verification_run": 50051291543
     },
     "submission:instagram:2026-12-25T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-      "phase": "provider_readback_verified_pending_exact_bytes",
+      "phase": "provider_exact_byte_readback_verified",
       "claimed_at": "2026-12-17T12:12:15Z",
       "expires_at": "2026-12-17T12:42:15Z",
-      "status": "released",
+      "status": "completed",
       "episode_id": "TT-019",
       "post_id": "TT-019-REEL",
       "platform": "instagram",
@@ -2676,14 +2690,16 @@
       "quota_projection": 18,
       "released_at": "2026-12-17T12:20:00Z",
       "metricool_id": "472734096",
-      "metricool_uuid": "2936081880227596097"
+      "metricool_uuid": "2936081880227596097",
+      "completed_at": "2026-12-17T12:20:29Z",
+      "provider_byte_verification_run": 50051291543
     },
     "submission:youtube:2026-12-25T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-      "phase": "provider_readback_verified_pending_exact_bytes",
+      "phase": "provider_exact_byte_readback_verified",
       "claimed_at": "2026-12-17T12:12:15Z",
       "expires_at": "2026-12-17T12:42:15Z",
-      "status": "released",
+      "status": "completed",
       "episode_id": "TT-019",
       "post_id": "TT-019-YOUTUBE-SHORT",
       "platform": "youtube",
@@ -2694,7 +2710,9 @@
       "quota_projection": 18,
       "released_at": "2026-12-17T12:20:00Z",
       "metricool_id": "472735052",
-      "metricool_uuid": "-1906718878924714283"
+      "metricool_uuid": "-1906718878924714283",
+      "completed_at": "2026-12-17T12:20:29Z",
+      "provider_byte_verification_run": 50051291543
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",

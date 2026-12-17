@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-17T12:20:00Z",
+  "updated_at": "2026-12-17T12:20:29Z",
   "timezone": "Europe/Vienna",
-  "status": "scheduled_pending_provider_byte_verification",
+  "status": "scheduled_verified",
   "required_success": 4,
   "slots": [
     {
@@ -31,26 +31,28 @@
     {
       "date": "2026-12-25T10:00:00+01:00",
       "platform": "instagram",
-      "status": "scheduled_pending_byte_verification",
+      "status": "scheduled_verified",
       "episode_id": "TT-019",
       "format": "REEL",
       "metricool_id": "472734096",
       "metricool_uuid": "2936081880227596097",
-      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189"
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "provider_byte_verification_run": 50051291543
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
       "platform": "youtube",
-      "status": "scheduled_pending_byte_verification",
+      "status": "scheduled_verified",
       "episode_id": "TT-019",
       "format": "SHORT",
       "metricool_id": "472735052",
       "metricool_uuid": "-1906718878924714283",
-      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189"
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "provider_byte_verification_run": 50051291543
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-17T12:20:00Z",
+    "checked_at": "2026-12-17T12:20:29Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -99,7 +101,7 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
+    "next_action": "Current and following weeks complete; reconcile existing reservations and actual publication. December 29 is the next future unreserved slot beyond the verified two-week window. No extra production in this run.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -107,7 +109,7 @@
       "scope": "own brand Metricool service alerts, seven days",
       "result": "Only historic Dec 15 notices; no newer revocation."
     },
-    "metadata_variance": "30 previous items reconciled; both new reservations independently read back, with provider media SHA pending; omit private creator fields in new snapshots."
+    "metadata_variance": "30 previous items reconciled; both new reservations independently read back and all five exact source/provider bytes verified. Private creator fields omitted for new snapshots."
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -141,7 +143,7 @@
       "PMC11481666"
     ]
   },
-  "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
+  "next_action": "Current and following weeks complete; reconcile existing reservations and actual publication. December 29 is the next future unreserved slot beyond the verified two-week window. No extra production in this run.",
   "latest_post_reconciliation_verification": {
     "run_id": 49991218793,
     "job_id": 154095069297,
@@ -936,22 +938,70 @@
   },
   "pending_provider_byte_verification": {
     "episode_id": "TT-019",
-    "status": "requested_pending_workflow",
+    "status": "completed_success",
+    "conclusion": "success",
     "request_path": "automation/media-verification-request.json",
-    "requested_at": "2026-12-17T12:20:00Z",
+    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
     "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "observed_at": "2026-12-17T12:20:29Z",
+    "run_id": 50051291543,
+    "job_id": 154298115522,
+    "artifact_id": 17114008192,
+    "checked_at": "2026-12-17T12:19:55.392286+00:00",
     "provider_receipts": [
       {
         "platform": "instagram",
         "metricool_id": "472734096",
-        "metricool_uuid": "2936081880227596097"
+        "metricool_uuid": "2936081880227596097",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
       },
       {
         "platform": "youtube",
         "metricool_id": "472735052",
-        "metricool_uuid": "-1906718878924714283"
+        "metricool_uuid": "-1906718878924714283",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
       }
     ],
-    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission."
+    "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
+  },
+  "tt019_pending_provider_byte_verification": {
+    "episode_id": "TT-019",
+    "status": "completed_success",
+    "conclusion": "success",
+    "request_path": "automation/media-verification-request.json",
+    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+    "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "observed_at": "2026-12-17T12:20:29Z",
+    "run_id": 50051291543,
+    "job_id": 154298115522,
+    "artifact_id": 17114008192,
+    "checked_at": "2026-12-17T12:19:55.392286+00:00",
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "472734096",
+        "metricool_uuid": "2936081880227596097",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "472735052",
+        "metricool_uuid": "-1906718878924714283",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      }
+    ],
+    "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
   }
 }
