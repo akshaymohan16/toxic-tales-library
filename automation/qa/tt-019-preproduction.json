@@ -1,7 +1,7 @@
 {
   "episode_id": "TT-019",
   "date": "2026-12-25T10:00:00+01:00",
-  "status": "visual_repaired_build_in_progress_no_release",
+  "status": "exact_export_review_pass_release_pending_deployment",
   "study": {
     "doi": "10.1371/journal.pone.0174171",
     "pmcid": "PMC5363855",
@@ -161,9 +161,9 @@
       }
     }
   },
-  "final_export_approval": false,
-  "updated_at": "2026-12-17T06:22:30Z",
-  "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+  "final_export_approval": true,
+  "updated_at": "2026-12-17T09:24:45Z",
+  "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
   "prior_failed_build": {
     "run_id": 49762481052,
     "job_id": 153300586569,
@@ -174,8 +174,8 @@
   "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
   "pending_build": {
     "episode_id": "TT-019",
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed_success",
+    "conclusion": "success",
     "source_path": "episodes/tt-019.json",
     "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
     "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
@@ -470,7 +470,7 @@
       "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
     },
     "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
     "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
     "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
     "run_id": 49991218828,
@@ -478,10 +478,40 @@
       {
         "job_id": 154095069555,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154096407032,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154096571615,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "review_artifact_id": 17087357600,
+    "pages_artifact_id": 17087680993,
+    "live_verification_artifact_id": 17086994659,
+    "site_manifest_artifact_id": 17087376488,
+    "review_index_sha256": "74b91ef93b3547f2bf3a59ab4e13de3669f97ce798ec948cccd495df24c23c9a",
+    "manifest_sha256": "e8a5aa724cefb141ffead109c760a7a8aa5248046fd31cfe0697c126d82aa3a4",
+    "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+    "cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+    "source_episode_file_sha256": "360b13617dbf71af59525d6e7f6a067f851d90300ca308556f42b109fa5e1ad9",
+    "package_members_verified": 54,
+    "duration_seconds": 51.291667,
+    "final_asr_similarity": 0.9921259842519685,
+    "public_files_verified": 91,
+    "review_decision": "release",
+    "reviewed_at": "2026-12-17T09:24:45Z",
+    "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
+    "release_record": "quality/releases.json"
   },
   "prior_export_review": {
     "episode_id": "TT-019",
@@ -539,5 +569,51 @@
     "fresh_correction_check": "17 Dec publisher and PubMed records show 15 Mar 2018 correction DOI 10.1371/journal.pone.0194634; field correction only, not the laboratory claim. Fresh Wikimedia Commons CC0 author Christian Grenier and original SHA1/size matched prior pin record.",
     "release": false,
     "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
+  },
+  "exact_export_review": {
+    "episode_id": "TT-019",
+    "status": "completed_success",
+    "conclusion": "success",
+    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+    "run_id": 49991218828,
+    "actual_jobs": [
+      {
+        "job_id": 154095069555,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154096407032,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154096571615,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "review_artifact_id": 17087357600,
+    "pages_artifact_id": 17087680993,
+    "live_verification_artifact_id": 17086994659,
+    "site_manifest_artifact_id": 17087376488,
+    "review_index_sha256": "74b91ef93b3547f2bf3a59ab4e13de3669f97ce798ec948cccd495df24c23c9a",
+    "manifest_sha256": "e8a5aa724cefb141ffead109c760a7a8aa5248046fd31cfe0697c126d82aa3a4",
+    "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+    "cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+    "source_episode_file_sha256": "360b13617dbf71af59525d6e7f6a067f851d90300ca308556f42b109fa5e1ad9",
+    "package_members_verified": 54,
+    "duration_seconds": 51.291667,
+    "final_asr_similarity": 0.9921259842519685,
+    "public_files_verified": 91,
+    "review_decision": "release",
+    "reviewed_at": "2026-12-17T09:24:45Z",
+    "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
+    "release_record": "quality/releases.json",
+    "next_action": "Verify release commit archive deploy and live publish queue, then acquire per-destination claims and intents, refresh brand, calendar, quota and reserve both Dec25 destinations; no resubmission or rerender."
   }
 }

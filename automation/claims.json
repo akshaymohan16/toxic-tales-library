@@ -2598,20 +2598,69 @@
     },
     "production:2026-12-25": {
       "owner_run_id": "publisher:2026-12-17T09:18:05Z",
-      "phase": "tt019_exact_export_release",
+      "phase": "tt019_released_awaiting_public_release_deployment",
       "claimed_at": "2026-12-17T09:22:30Z",
       "expires_at": "2026-12-17T10:22:30Z",
       "publication_date": "2026-12-25T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "reason": "Fresh complete November/December calendar matched stored identities and no December 25 item or unresolved write; prior released claim and completed dependency inspected.",
       "episode_id": "TT-019",
       "doi": "10.1371/journal.pone.0174171",
       "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_write_occurred": false,
-      "prior_claim_owner": "publisher:2026-12-17T06:18:00Z"
+      "prior_claim_owner": "publisher:2026-12-17T06:18:00Z",
+      "released_at": "2026-12-17T09:24:45Z",
+      "release_reason": "Exact independent release committed atomically; no provider writes. Reacquire submission claims after release build verification.",
+      "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+      "exact_export_review": {
+        "episode_id": "TT-019",
+        "status": "completed_success",
+        "conclusion": "success",
+        "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+        "run_id": 49991218828,
+        "actual_jobs": [
+          {
+            "job_id": 154095069555,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 154096407032,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 154096571615,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review_artifact_id": 17087357600,
+        "pages_artifact_id": 17087680993,
+        "live_verification_artifact_id": 17086994659,
+        "site_manifest_artifact_id": 17087376488,
+        "review_index_sha256": "74b91ef93b3547f2bf3a59ab4e13de3669f97ce798ec948cccd495df24c23c9a",
+        "manifest_sha256": "e8a5aa724cefb141ffead109c760a7a8aa5248046fd31cfe0697c126d82aa3a4",
+        "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+        "video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+        "cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+        "source_episode_file_sha256": "360b13617dbf71af59525d6e7f6a067f851d90300ca308556f42b109fa5e1ad9",
+        "package_members_verified": 54,
+        "duration_seconds": 51.291667,
+        "final_asr_similarity": 0.9921259842519685,
+        "public_files_verified": 91,
+        "review_decision": "release",
+        "reviewed_at": "2026-12-17T09:24:45Z",
+        "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
+        "release_record": "quality/releases.json",
+        "next_action": "Verify release commit archive deploy and live publish queue, then acquire per-destination claims and intents, refresh brand, calendar, quota and reserve both Dec25 destinations; no resubmission or rerender."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-17T09:22:30Z"
+  "updated_at": "2026-12-17T09:24:45Z"
 }

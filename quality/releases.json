@@ -3348,5 +3348,248 @@
       "qa/tt-018-boundary-10-after.jpg"
     ],
     "release_note": "Independent exact review build 49385979724, compact artifact 16804364632, Pages artifact 16806282557, anonymous public report 16806417847. Prior fingerprint 6496bfc323ae rejected and never released. Release deployment and live queue verification required before submission."
+  },
+  "TT-019": {
+    "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "files": {
+      "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+      "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+    },
+    "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+    "reviewer": "17 December publisher independent exact-export reviewer, separate run from 16 December source and 17 December layout repair editors",
+    "reviewed_at": "2026-12-17T09:24:45Z",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
+    "decision": "release",
+    "episode_id": "TT-019",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+    "media_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
+    "verification_run": 49991218828,
+    "duration_seconds": 51.291667,
+    "reviewed_contact_sheet": "qa/tt-019-contact.jpg",
+    "scientific_review": "Prior complete official cached PMC5363855 review and exact text/XML/request plus CC0 photo verification in 49733566526. This run reread cached metadata, focal results, LC50 table and formulation passages; current and build-source Git blobs match for episode a164c934fd9de55aef89f726a4eb714b728dc62f, evidence 1b1fa85b00fd78c28710f1bed916f6b7156bd862, renderer 614b38cb549b28a46c9f24e5621393c104a36e4e. Fresh 17 Dec publisher and PubMed search confirms 15 Mar 2018 correction DOI 10.1371/journal.pone.0194634; no newer focal notice found. Only laboratory feeding assay used: 24 separate tubs, 6 per dose, one water bug and 10 snails, four days, 62% lower relative consumption at 0.1 ppm nominal; separate LC50 0.079 ppm and formulation limits explicitly distinguished; no field exposure, mechanistic, survival or wild outcome claim. Commons page independently confirms Christian Grenier CC0 1.0, SHA1 9c1c87bc533fb90d3f853c607396e4649eff7537 and 527193 bytes matching pinned photo receipt. Exact archive research HTML independently extracted, read and hash matched anonymous 200 report including source claims, limitations, correction and credits.",
+    "visual_review": "Outer compact artifact SHA256 076916fb3c1f0ef7986b14cd3133c8bbfb5c2904c68f4521fb76269b7b3bd945 and nested ZIP e03502366788524583a776f1934ee924426df6d105af7a1bf4219fa2845312a8 verified. All 54 member hashes checked. Exact Pages artifact SHA d738015a6b7d27b1eafe90dc8a0164772da0705e42b3fcdeeab2a671381c43e6; extracted MP4 and cover, manifest and source HTML SHA match anonymous public report. Independently inspected contact, all ten midpoints, 20 early samples, 18 boundary frames, opening at 0/1s, final and cover at phone scale. Fixed 10 SNAILS label now clearly below ten visible icons, six tubs per treatment labels clear. Main numeric and caption text readable; secondary provenance labels smaller. Whole reference photo not study footage, separate dose and LC50 tiles, no overlapping numerical claims. No uninterrupted playback claimed.",
+    "audio_review": "Exact encoded MP4 full ffmpeg decode clean; 1080x1920 H264 24fps, AAC stereo 48 kHz, 51.291667 s, max shot 6.536 s. Independently measured encoded EBU R128 -16.5 LUFS, -5.3 dB true peak, 1.6 LU LRA. All ten manifest segment transcripts and final ASR read: min .9167 (ten/10), final .9921259843; clothianidin, lethal, not, control and consumption retained; no numerical error or missing negation. Kokoro af_heart. No perceptual listening, independent new ASR inference, uninterrupted playback or original-audio comparison claimed.",
+    "narrative_review": "Opening water bug and snail question leads from one tub to replicated treatment comparison, endpoint and relative result; distinct toxicity assay and commercial mixture explain why fewer consumed prey do not establish altered appetite or survival. Methods-heavy but question, clear numeric answer and bounded ecological payoff cohere within 51 seconds.",
+    "final_editorial_review": {
+      "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "files": {
+        "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+        "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+      },
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "reviewer": "17 December publisher independent exact-export reviewer, separate run from 16 December source and 17 December layout repair editors",
+      "reviewed_at": "2026-12-17T09:24:45Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
+      "decision": "pass",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Recognizable adult insect, explicit snail-hunting premise and insecticide question immediately establish stakes.",
+          "basis": "Opening 0/1s, first midpoint and transcript"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Replicated tubs, four nominal doses and four-day total make the question testable; 62% result then separate mechanism and formulation caveats answer it.",
+          "basis": "Shots 2–10, final transcript"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Single predator and ten distinct icons, four rows of six tub symbols, dose cards and fixed relative reduction illustrate distinct concepts; corrected snail label readable.",
+          "basis": "Midpoints and both early samples for each scene"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "The film answers how consumption changed in the lab, not whether hunger or survival changed.",
+          "basis": "Shots 6–10 and final narration"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "Nominal dose, relative control comparison, different assay/duration and unknown mechanism are clear; no extrapolated field result.",
+          "basis": "Shots 4,6–10; exact evidence and publisher check"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "At the highest tested nominal insecticide dose, water bugs consumed fewer snails in the lab; the cause and wild outcome remain unresolved.",
+          "basis": "Opening and concluding claim sequence"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "files": {
+        "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+        "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+      },
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "reviewer": "17 December publisher independent exact-export reviewer, separate run from 16 December source and 17 December layout repair editors",
+      "reviewed_at": "2026-12-17T09:24:45Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
+      "decision": "pass",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Real green flask logo appears upper left from first encoded frame.",
+          "basis": "Opening and all sample sheets; manifest logo receipt"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Logo and title remain above artwork, separated from captions.",
+          "basis": "All midpoint, early and cover samples"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "Repaired ten-snail label now below icons, no text/icon overlap in sampled setup frames; neutral transitions clear prior claims.",
+          "basis": "Shot 2 midpoint and early samples, all boundaries"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Primary captions, 62%, concentration and LC50 readable; small provenance text secondary and intact.",
+          "basis": "All phone-scale samples"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "Total consumption versus mortality/behavior and nominal dose versus separate LC50 separated.",
+          "basis": "Shots 6–9"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Tub icons and mixture are conceptual; not recorded animals or measured trajectories.",
+          "basis": "Shots 2–9 and research record"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Whole water bug photo labeled species reference, not study footage on opening, closing and cover.",
+          "basis": "Opening, ending and cover"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+      "files": {
+        "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
+        "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+      },
+      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
+      "reviewer": "17 December publisher independent exact-export reviewer, separate run from 16 December source and 17 December layout repair editors",
+      "reviewed_at": "2026-12-17T09:24:45Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
+      "decision": "pass",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "3ff5b4d6501b819055eefdbdb3c62c09bcdba2165197ee4a4435467d96525ef9",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "Exact encoded MP4 fully decoded; sampled all scenes, early and boundary frames, opening and final; inspected ASR and measured encoded loudness. No uninterrupted playback or perceptual listening.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Title entrance settles by early samples without collision.",
+          "basis": "Paired early/midpoints; opening at 0 and 1s"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "Neutral fades separate successive artwork and evidence cards, avoiding mixed claims.",
+          "basis": "All 18 boundary samples"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Replicated-tub emphasis and conceptual diagrams explain comparison and endpoint; no simulated measured movement, mortality or invented numerical trajectory.",
+          "basis": "Early and midpoint samples in shots 2–9"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Recognizable full reference insect retained through bounded still-photo drift, not claimed trial footage.",
+          "basis": "Opening and closing samples"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "Ten prey icons, six tubs per group, nominal four dose levels, 62% relative reduction and separate 0.079 ppm LC50 agree with source; static labels not reconstructed time series.",
+          "basis": "Shots 2–8, verified evidence"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "Sampled caption words align with current scene and ASR claim sequence; no critical token discrepancy.",
+          "basis": "All segments, final ASR and sampled encoded captions"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "74b91ef93b3547f2bf3a59ab4e13de3669f97ce798ec948cccd495df24c23c9a",
+    "inspected_frame_paths": [
+      "qa/tt-019-contact.jpg",
+      "qa/tt-019-opening-0s.jpg",
+      "qa/tt-019-opening-1s.jpg",
+      "qa/tt-019-final-frame.jpg",
+      "media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg",
+      "qa/tt-019-shot-01.jpg",
+      "qa/tt-019-shot-02.jpg",
+      "qa/tt-019-shot-03.jpg",
+      "qa/tt-019-shot-04.jpg",
+      "qa/tt-019-shot-05.jpg",
+      "qa/tt-019-shot-06.jpg",
+      "qa/tt-019-shot-07.jpg",
+      "qa/tt-019-shot-08.jpg",
+      "qa/tt-019-shot-09.jpg",
+      "qa/tt-019-shot-10.jpg",
+      "qa/tt-019-review-shot-01-plus-018.jpg",
+      "qa/tt-019-review-shot-01-plus-070.jpg",
+      "qa/tt-019-review-shot-02-plus-018.jpg",
+      "qa/tt-019-review-shot-02-plus-070.jpg",
+      "qa/tt-019-review-shot-03-plus-018.jpg",
+      "qa/tt-019-review-shot-03-plus-070.jpg",
+      "qa/tt-019-review-shot-04-plus-018.jpg",
+      "qa/tt-019-review-shot-04-plus-070.jpg",
+      "qa/tt-019-review-shot-05-plus-018.jpg",
+      "qa/tt-019-review-shot-05-plus-070.jpg",
+      "qa/tt-019-review-shot-06-plus-018.jpg",
+      "qa/tt-019-review-shot-06-plus-070.jpg",
+      "qa/tt-019-review-shot-07-plus-018.jpg",
+      "qa/tt-019-review-shot-07-plus-070.jpg",
+      "qa/tt-019-review-shot-08-plus-018.jpg",
+      "qa/tt-019-review-shot-08-plus-070.jpg",
+      "qa/tt-019-review-shot-09-plus-018.jpg",
+      "qa/tt-019-review-shot-09-plus-070.jpg",
+      "qa/tt-019-review-shot-10-plus-018.jpg",
+      "qa/tt-019-review-shot-10-plus-070.jpg",
+      "qa/tt-019-boundary-01-before.jpg",
+      "qa/tt-019-boundary-01-after.jpg",
+      "qa/tt-019-boundary-02-before.jpg",
+      "qa/tt-019-boundary-02-after.jpg",
+      "qa/tt-019-boundary-03-before.jpg",
+      "qa/tt-019-boundary-03-after.jpg",
+      "qa/tt-019-boundary-04-before.jpg",
+      "qa/tt-019-boundary-04-after.jpg",
+      "qa/tt-019-boundary-05-before.jpg",
+      "qa/tt-019-boundary-05-after.jpg",
+      "qa/tt-019-boundary-06-before.jpg",
+      "qa/tt-019-boundary-06-after.jpg",
+      "qa/tt-019-boundary-07-before.jpg",
+      "qa/tt-019-boundary-07-after.jpg",
+      "qa/tt-019-boundary-08-before.jpg",
+      "qa/tt-019-boundary-08-after.jpg",
+      "qa/tt-019-boundary-09-before.jpg",
+      "qa/tt-019-boundary-09-after.jpg"
+    ],
+    "release_note": "Independent exact review build 49991218828, compact artifact 17087357600, Pages artifact 17087680993, public verification artifact 17086994659. Prior 3c07f49035c5 rejected for label overlap and never released. Release deployment and live queue verification required before submission."
   }
 }
