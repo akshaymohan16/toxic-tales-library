@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-17",
-  "updated_at": "2026-12-17T09:28:00Z",
+  "updated_at": "2026-12-17T12:20:00Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-019 repaired export independently reviewed and exact-byte release recorded; Dec25 missing pair pending release deployment. TT-015 unchanged.",
+  "decision": "TT-019 public release verified and both December 25 destination reservations independently read back; hosted byte hashes pending.",
   "quota": {
     "month": "2026-12",
     "observed_used": 10,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-17T09:24:45Z",
-    "observed_at": "2026-12-17T09:24:45Z",
+    "calendar_checked_at": "2026-12-17T12:20:00Z",
+    "observed_at": "2026-12-17T12:20:00Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -28,7 +28,7 @@
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
-    "remaining_regular_destination_slots": 4,
+    "remaining_regular_destination_slots": 2,
     "cap": 20,
     "verified_in_this_run": true,
     "usage_baseline": {
@@ -37,7 +37,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "10 PUBLISHED, 4 pending and 4 future destinations = 18/20. TT-015 recovered on its original UUID."
+    "observation_detail": "10 PUBLISHED, 6 PENDING and 2 future destinations = 18/20. TT-019 reserved on both; provider byte verification pending."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -511,17 +511,19 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+  "automatic_next_step": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
-  "scheduled_posts_returned": 4,
+  "scheduled_posts_returned": 16,
   "published_provider_receipts": 23,
   "scheduled_post_ids": [
     "460377538",
     "460377930",
     "469117260",
-    "469117966"
+    "469117966",
+    "472734096",
+    "472735052"
   ],
-  "last_successful_deployment_run": "49991218828",
+  "last_successful_deployment_run": 50020464961,
   "validation": {
     "script_tests": 165,
     "automation_tests": 125,
@@ -1066,7 +1068,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-17T09:24:45Z",
+    "checked_at": "2026-12-17T12:20:00Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -1075,19 +1077,19 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 14,
-    "calendar_entries": 30,
-    "matched_provider_entries": 30,
+    "december_entries": 16,
+    "calendar_entries": 32,
+    "matched_provider_entries": 32,
     "full_metadata_snapshots_matched": 29,
     "legacy_partial_metadata": 0,
     "december_published": 10,
-    "december_reserved": 4,
+    "december_reserved": 6,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "provider_writes": 0,
+    "missing_next_week_destinations": 0,
+    "earliest_missing_slot": null,
+    "provider_writes": 2,
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -1115,15 +1117,15 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-17T09:24:45Z",
+      "checked_at": "2026-12-17T12:20:00Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Only historic Dec 15 notices; no newer revocation. Prior verified same-account publication remains renewal evidence."
+      "result": "Only historic Dec 15 notices; no newer revocation."
     },
-    "metadata_variance": "30 identities and all publication fields matched; TT-015 optional non-public creator fields only differ. No mail or account secrets recorded."
+    "metadata_variance": "30 previous items reconciled; both new reservations independently read back, with provider media SHA pending; omit private creator fields in new snapshots."
   },
   "claim_coordination": {
     "checked_at": "2026-12-17T09:24:45Z",
@@ -1158,7 +1160,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 2,
     "complete": false,
-    "calendar_checked_at": "2026-12-17T09:24:45Z",
+    "calendar_checked_at": "2026-12-17T12:20:00Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -1169,7 +1171,7 @@
       "cap": 20,
       "projected_month_destinations": 18
     },
-    "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
+    "status": "Both TT-019 reservations read back; exact provider byte verification outstanding.",
     "earliest_slot": "2026-12-25T10:00:00+01:00",
     "candidate": "TT-018 The snail at the wall",
     "prior_failed_review": {
@@ -1539,7 +1541,7 @@
         "Official retrieval run 45586075305 job 139107970419, matching request cc5918e0f3d2a8c709e794930ca4683f8f7d0474612dac0bda00094896761db0. Cached PMC12507230 full main text and prior complete reading record reviewed; Methods and Results/Discussion rechecked. Five octopuses in three-station discrimination; separate single-station 5 males analyzed, 9 tested, 4 excluded. 31 inside and 10 outside of 41 successful feeding approaches; repeated events not individuals. Proxy beads estimate plume rather than directly measuring dissolved cue. Arms/suckers plausible, sensory organs not isolated, wild generalization not tested. Fresh PLOS and PubMed correction/retraction search found no focal notice. No supplementary binary used or needed for these main text claims. Will Sides species reference photo verified Commons CC BY 4.0, pinned asset SHA 2275ff9bdf5c671211d7df892c607306d092921454a0862deb61c43039f6b275; source archive HTML DOI/full text/limits/credit inspected."
       ]
     },
-    "provider_receipts_pending_hash": 0,
+    "provider_receipts_pending_hash": 2,
     "pending_provider_byte_verification": {
       "episode_id": "TT-012",
       "status": "success",
@@ -1746,9 +1748,9 @@
       "observed_at": "2026-12-13T20:14:16.894Z",
       "next_action": "Exact public archive verification succeeded."
     },
-    "checked_at": "2026-12-17T09:24:45Z",
+    "checked_at": "2026-12-17T12:20:00Z",
     "remaining_missing_destinations": 2,
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
+    "earliest_missing_slot": null,
     "latest_readiness_workflow": {
       "run_id": 49139832293,
       "job_id": 151161932915,
@@ -1792,8 +1794,8 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-    "pending_public_verification_destinations": 0,
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
+    "pending_public_verification_destinations": 2,
     "working_candidate": {
       "episode_id": "TT-019",
       "pmcid": "PMC5363855",
@@ -1851,7 +1853,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "missing_destinations": 2,
+    "missing_destinations": 0,
     "approval": false,
     "prior_failed_candidate": {
       "episode_id": "TT-017",
@@ -1988,9 +1990,9 @@
       "observed_at": "2026-12-14T20:33:12.648Z",
       "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
     },
-    "unreserved_destinations": 2,
-    "confirmed_metricool_reservations": 2,
-    "earliest_unreserved_regular_slot": "2026-12-25T10:00:00+01:00",
+    "unreserved_destinations": 0,
+    "confirmed_metricool_reservations": 4,
+    "earliest_unreserved_regular_slot": "2026-12-29T10:00:00+01:00",
     "reason": "December 22 exact-byte pair verified; December 25 missing."
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
@@ -2002,20 +2004,20 @@
       "2026-12-25T10:00:00+01:00"
     ],
     "required_destinations": 4,
-    "confirmed_metricool_reservations": 2,
-    "missing_destinations": 2,
+    "confirmed_metricool_reservations": 4,
+    "missing_destinations": 0,
     "deadline": "Monday 21 December evening check",
-    "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
+    "status": "Both TT-019 reservations read back; exact provider byte verification outstanding.",
     "required_destination_receipts": 4,
     "verified_destination_receipts": 2,
     "complete": false,
     "remaining_missing_destinations": 2,
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
-    "checked_at": "2026-12-17T09:24:45Z",
-    "calendar_checked_at": "2026-12-17T09:24:45Z",
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "checked_at": "2026-12-17T12:20:00Z",
+    "calendar_checked_at": "2026-12-17T12:20:00Z",
+    "earliest_missing_slot": null,
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -2565,11 +2567,11 @@
       "observed_at": "2026-12-14T20:33:12.648Z",
       "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
     },
-    "unreserved_destinations": 2,
-    "earliest_unreserved_regular_slot": "2026-12-25T10:00:00+01:00",
+    "unreserved_destinations": 0,
+    "earliest_unreserved_regular_slot": "2026-12-29T10:00:00+01:00",
     "earliest_slot": "2026-12-25T10:00:00+01:00",
-    "provider_receipts_pending_hash": 0,
-    "pending_public_verification_destinations": 0,
+    "provider_receipts_pending_hash": 2,
+    "pending_public_verification_destinations": 2,
     "reason": "December 22 exact-byte pair verified; December 25 missing."
   },
   "next_week_completeness": {
@@ -2578,14 +2580,14 @@
     "verified_destination_receipts": 2,
     "complete": false,
     "remaining_missing_destinations": 2,
-    "checked_at": "2026-12-17T09:24:45Z",
-    "calendar_checked_at": "2026-12-17T09:24:45Z",
+    "checked_at": "2026-12-17T12:20:00Z",
+    "calendar_checked_at": "2026-12-17T12:20:00Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 2,
-    "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-    "pending_public_verification_destinations": 0,
+    "status": "Both TT-019 reservations read back; exact provider byte verification outstanding.",
+    "earliest_missing_slot": null,
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
+    "pending_public_verification_destinations": 2,
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -2667,7 +2669,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "missing_destinations": 2,
+    "missing_destinations": 0,
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -3145,11 +3147,11 @@
       "observed_at": "2026-12-14T20:33:12.648Z",
       "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
     },
-    "unreserved_destinations": 2,
-    "confirmed_metricool_reservations": 2,
-    "earliest_unreserved_regular_slot": "2026-12-25T10:00:00+01:00",
+    "unreserved_destinations": 0,
+    "confirmed_metricool_reservations": 4,
+    "earliest_unreserved_regular_slot": "2026-12-29T10:00:00+01:00",
     "earliest_slot": "2026-12-25T10:00:00+01:00",
-    "provider_receipts_pending_hash": 0,
+    "provider_receipts_pending_hash": 2,
     "reason": "December 22 exact-byte pair verified; December 25 missing."
   },
   "production_claim_recovery": {
@@ -3167,17 +3169,17 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-17T09:28:00Z",
-  "last_checked_at": "2026-12-17T09:24:45Z",
+  "last_run_at": "2026-12-17T12:20:00Z",
+  "last_checked_at": "2026-12-17T12:20:00Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
-    "status": "public_verification_in_progress",
+    "status": "completed_success",
     "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
     "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
     "review_run": 49991218828,
     "review_artifact_id": 17087357600,
-    "observed_at": "2026-12-17T09:28:00Z",
-    "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+    "observed_at": "2026-12-17T12:20:00Z",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "release_commit": "468587cd0967aa39202dfa9a66d1e95552881355",
     "run_id": 50020464961,
     "actual_jobs": [
@@ -3196,44 +3198,36 @@
       {
         "job_id": 154193441257,
         "name": "verify-public-media",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "conclusion": "success",
+    "public_verification_artifact_id": 17098568770,
+    "verified_pages_artifact_id": 17100385234,
+    "verified_site_manifest_artifact_id": 17098853915,
+    "public_files_verified": 91,
+    "queue_sha256": "b102b11040848baf5e8d3babdd0df1f0966a6e26ceafc7e1a7019e5e0d01766e"
   },
   "pending_provider_byte_verification": {
-    "episode_id": "TT-018",
-    "status": "completed_success",
+    "episode_id": "TT-019",
+    "status": "requested_pending_workflow",
     "request_path": "automation/media-verification-request.json",
-    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-    "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-    "observed_at": "2026-12-15T09:29:46.782Z",
+    "requested_at": "2026-12-17T12:20:00Z",
+    "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
     "provider_receipts": [
       {
         "platform": "instagram",
-        "metricool_id": "469117260",
-        "metricool_uuid": "-1192184345366019955",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12397916480302021175.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true
+        "metricool_id": "472734096",
+        "metricool_uuid": "2936081880227596097"
       },
       {
         "platform": "youtube",
-        "metricool_id": "469117966",
-        "metricool_uuid": "5622574323872186979",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-3852163303313199510.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true
+        "metricool_id": "472735052",
+        "metricool_uuid": "-1906718878924714283"
       }
     ],
-    "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission.",
-    "conclusion": "success",
-    "run_id": 49507784510,
-    "job_id": 152414335500,
-    "artifact_id": 16863136394,
-    "checked_at": "2026-12-15T09:27:15.118699+00:00"
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission."
   },
   "post_receipt_archive_deployment": {
     "run_id": 49747005606,
@@ -3270,7 +3264,7 @@
     "site_manifest_artifact_id": 16974963428
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-17T09:24:45Z",
+    "checked_at": "2026-12-17T12:20:00Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -3279,19 +3273,19 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 14,
-    "calendar_entries": 30,
-    "matched_provider_entries": 30,
+    "december_entries": 16,
+    "calendar_entries": 32,
+    "matched_provider_entries": 32,
     "full_metadata_snapshots_matched": 29,
     "legacy_partial_metadata": 0,
     "december_published": 10,
-    "december_reserved": 4,
+    "december_reserved": 6,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "provider_writes": 0,
+    "missing_next_week_destinations": 0,
+    "earliest_missing_slot": null,
+    "provider_writes": 2,
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -3319,15 +3313,15 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-17T09:24:45Z",
+      "checked_at": "2026-12-17T12:20:00Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Only historic Dec 15 notices; no newer revocation. Prior verified same-account publication remains renewal evidence."
+      "result": "Only historic Dec 15 notices; no newer revocation."
     },
-    "metadata_variance": "30 identities and all publication fields matched; TT-015 optional non-public creator fields only differ. No mail or account secrets recorded."
+    "metadata_variance": "30 previous items reconciled; both new reservations independently read back, with provider media SHA pending; omit private creator fields in new snapshots."
   },
   "forward_buffer": {
     "week_start": "2026-12-21",
@@ -4811,9 +4805,9 @@
     "verified_destination_receipts": 2,
     "complete": false,
     "remaining_missing_destinations": 2,
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "checked_at": "2026-12-17T09:24:45Z",
-    "status": "INCOMPLETE: 2/4 verified; TT-018 reserved; December 25 pair unreserved",
+    "earliest_missing_slot": null,
+    "checked_at": "2026-12-17T12:20:00Z",
+    "status": "Both TT-019 reservations read back; exact provider byte verification outstanding.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
     "working_candidate": {
@@ -4898,7 +4892,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -5498,10 +5492,10 @@
       "public_verification_artifact_id": 16208949667,
       "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
     },
-    "calendar_checked_at": "2026-12-17T09:24:45Z",
+    "calendar_checked_at": "2026-12-17T12:20:00Z",
     "provider_receipts": [],
-    "provider_receipts_pending_hash": 0,
-    "unreserved_destinations": 2,
+    "provider_receipts_pending_hash": 2,
+    "unreserved_destinations": 0,
     "earliest_unreserved_slot": null,
     "pending_provider_byte_verification": {
       "episode_id": "TT-016",
@@ -5616,7 +5610,7 @@
       "observed_at": "2026-12-08T09:14:33.1739155Z",
       "next_action": "Develop evidence/script and new isolated source-specific renderer, preserve frozen dependencies, render and review exact export. No release or provider writes without full pass."
     },
-    "missing_destinations": 2,
+    "missing_destinations": 0,
     "prior_failed_candidate": {
       "episode_id": "TT-017",
       "status": "completed_failure",
@@ -5752,10 +5746,10 @@
       "observed_at": "2026-12-14T20:33:12.648Z",
       "repair": "Moved LIGHT/DARK beside lamp and radius label into clear space above circle; increased label sizes slightly; modified only new unreleased source-specific production_snail.py. No quality, evidence, narration or frozen renderer changes."
     },
-    "confirmed_metricool_reservations": 2,
-    "earliest_unreserved_regular_slot": "2026-12-25T10:00:00+01:00",
+    "confirmed_metricool_reservations": 4,
+    "earliest_unreserved_regular_slot": "2026-12-29T10:00:00+01:00",
     "earliest_slot": "2026-12-25T10:00:00+01:00",
-    "pending_public_verification_destinations": 0,
+    "pending_public_verification_destinations": 2,
     "reason": "December 22 exact-byte pair verified; December 25 missing."
   },
   "tt015_pending_release_deployment": {
@@ -6002,7 +5996,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+  "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6552,7 +6546,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "last_provider_reconciled_at": "2026-12-17T09:24:45Z",
+  "last_provider_reconciled_at": "2026-12-17T12:20:00Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -6833,7 +6827,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-17T09:24:45Z",
+      "checked_at": "2026-12-17T12:20:00Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -6843,7 +6837,7 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-17T09:24:45Z",
+        "checked_at": "2026-12-17T12:20:00Z",
         "newer_revocation_found": false
       }
     }
@@ -6884,14 +6878,13 @@
     "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
   },
   "latest_watchdog": {
-    "run_id": 50020465020,
-    "job_id": 154192331783,
+    "run_id": 50020918509,
+    "job_id": 154193896901,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
-    "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-17T09:26:39Z"
+    "observed_at": "2026-12-17T12:20:00Z"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",

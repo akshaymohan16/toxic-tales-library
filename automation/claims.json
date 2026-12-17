@@ -2662,10 +2662,10 @@
     },
     "submission:instagram:2026-12-25T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-      "phase": "intent_committed_before_provider_write",
+      "phase": "provider_readback_verified_pending_exact_bytes",
       "claimed_at": "2026-12-17T12:12:15Z",
       "expires_at": "2026-12-17T12:42:15Z",
-      "status": "active",
+      "status": "released",
       "episode_id": "TT-019",
       "post_id": "TT-019-REEL",
       "platform": "instagram",
@@ -2673,14 +2673,17 @@
       "doi": "10.1371/journal.pone.0174171",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "intent": "automation/instagram/TT-019-intent.json",
-      "quota_projection": 18
+      "quota_projection": 18,
+      "released_at": "2026-12-17T12:20:00Z",
+      "metricool_id": "472734096",
+      "metricool_uuid": "2936081880227596097"
     },
     "submission:youtube:2026-12-25T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-      "phase": "intent_committed_before_provider_write",
+      "phase": "provider_readback_verified_pending_exact_bytes",
       "claimed_at": "2026-12-17T12:12:15Z",
       "expires_at": "2026-12-17T12:42:15Z",
-      "status": "active",
+      "status": "released",
       "episode_id": "TT-019",
       "post_id": "TT-019-YOUTUBE-SHORT",
       "platform": "youtube",
@@ -2688,7 +2691,10 @@
       "doi": "10.1371/journal.pone.0174171",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "intent": "automation/youtube/TT-019-intent.json",
-      "quota_projection": 18
+      "quota_projection": 18,
+      "released_at": "2026-12-17T12:20:00Z",
+      "metricool_id": "472735052",
+      "metricool_uuid": "-1906718878924714283"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",

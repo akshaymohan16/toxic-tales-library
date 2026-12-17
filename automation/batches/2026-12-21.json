@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-17T09:28:00Z",
+  "updated_at": "2026-12-17T12:20:00Z",
   "timezone": "Europe/Vienna",
-  "status": "incomplete_dec25_pair_unreserved",
+  "status": "scheduled_pending_provider_byte_verification",
   "required_success": 4,
   "slots": [
     {
@@ -31,16 +31,26 @@
     {
       "date": "2026-12-25T10:00:00+01:00",
       "platform": "instagram",
-      "status": "missing_unreserved"
+      "status": "scheduled_pending_byte_verification",
+      "episode_id": "TT-019",
+      "format": "REEL",
+      "metricool_id": "472734096",
+      "metricool_uuid": "2936081880227596097",
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189"
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
       "platform": "youtube",
-      "status": "missing_unreserved"
+      "status": "scheduled_pending_byte_verification",
+      "episode_id": "TT-019",
+      "format": "SHORT",
+      "metricool_id": "472735052",
+      "metricool_uuid": "-1906718878924714283",
+      "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-17T09:24:45Z",
+    "checked_at": "2026-12-17T12:20:00Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -49,19 +59,19 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 14,
-    "calendar_entries": 30,
-    "matched_provider_entries": 30,
+    "december_entries": 16,
+    "calendar_entries": 32,
+    "matched_provider_entries": 32,
     "full_metadata_snapshots_matched": 29,
     "legacy_partial_metadata": 0,
     "december_published": 10,
-    "december_reserved": 4,
+    "december_reserved": 6,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "provider_writes": 0,
+    "missing_next_week_destinations": 0,
+    "earliest_missing_slot": null,
+    "provider_writes": 2,
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -89,15 +99,15 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-17T09:24:45Z",
+      "checked_at": "2026-12-17T12:20:00Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Only historic Dec 15 notices; no newer revocation. Prior verified same-account publication remains renewal evidence."
+      "result": "Only historic Dec 15 notices; no newer revocation."
     },
-    "metadata_variance": "30 identities and all publication fields matched; TT-015 optional non-public creator fields only differ. No mail or account secrets recorded."
+    "metadata_variance": "30 previous items reconciled; both new reservations independently read back, with provider media SHA pending; omit private creator fields in new snapshots."
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -131,7 +141,7 @@
       "PMC11481666"
     ]
   },
-  "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+  "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
   "latest_post_reconciliation_verification": {
     "run_id": 49991218793,
     "job_id": 154095069297,
@@ -888,13 +898,13 @@
   },
   "pending_release_deployment": {
     "episode_id": "TT-019",
-    "status": "public_verification_in_progress",
+    "status": "completed_success",
     "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
     "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
     "review_run": 49991218828,
     "review_artifact_id": 17087357600,
-    "observed_at": "2026-12-17T09:28:00Z",
-    "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+    "observed_at": "2026-12-17T12:20:00Z",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "release_commit": "468587cd0967aa39202dfa9a66d1e95552881355",
     "run_id": 50020464961,
     "actual_jobs": [
@@ -913,9 +923,35 @@
       {
         "job_id": 154193441257,
         "name": "verify-public-media",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "conclusion": "success",
+    "public_verification_artifact_id": 17098568770,
+    "verified_pages_artifact_id": 17100385234,
+    "verified_site_manifest_artifact_id": 17098853915,
+    "public_files_verified": 91,
+    "queue_sha256": "b102b11040848baf5e8d3babdd0df1f0966a6e26ceafc7e1a7019e5e0d01766e"
+  },
+  "pending_provider_byte_verification": {
+    "episode_id": "TT-019",
+    "status": "requested_pending_workflow",
+    "request_path": "automation/media-verification-request.json",
+    "requested_at": "2026-12-17T12:20:00Z",
+    "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "472734096",
+        "metricool_uuid": "2936081880227596097"
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "472735052",
+        "metricool_uuid": "-1906718878924714283"
+      }
+    ],
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission."
   }
 }

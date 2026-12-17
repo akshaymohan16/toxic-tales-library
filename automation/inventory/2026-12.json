@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-17T09:24:45Z",
+  "observed_at": "2026-12-17T12:20:00Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -24,7 +24,9 @@
     "460377538",
     "460377930",
     "469117260",
-    "469117966"
+    "469117966",
+    "472734096",
+    "472735052"
   ],
   "draft_ids": [],
   "unresolved_submissions": [],
@@ -34,8 +36,8 @@
     "observed_used": 10,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-17T09:24:45Z",
-    "observed_at": "2026-12-17T09:24:45Z",
+    "calendar_checked_at": "2026-12-17T12:20:00Z",
+    "observed_at": "2026-12-17T12:20:00Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -50,7 +52,7 @@
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
-    "remaining_regular_destination_slots": 4,
+    "remaining_regular_destination_slots": 2,
     "cap": 20,
     "verified_in_this_run": true,
     "usage_baseline": {
@@ -59,10 +61,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "10 PUBLISHED, 4 pending and 4 future destinations = 18/20. TT-015 recovered on its original UUID."
+    "observation_detail": "10 PUBLISHED, 6 PENDING and 2 future destinations = 18/20. TT-019 reserved on both; provider byte verification pending."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-17T09:24:45Z",
+    "checked_at": "2026-12-17T12:20:00Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -71,19 +73,19 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 14,
-    "calendar_entries": 30,
-    "matched_provider_entries": 30,
+    "december_entries": 16,
+    "calendar_entries": 32,
+    "matched_provider_entries": 32,
     "full_metadata_snapshots_matched": 29,
     "legacy_partial_metadata": 0,
     "december_published": 10,
-    "december_reserved": 4,
+    "december_reserved": 6,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
-    "earliest_missing_slot": "2026-12-25T10:00:00+01:00",
-    "provider_writes": 0,
+    "missing_next_week_destinations": 0,
+    "earliest_missing_slot": null,
+    "provider_writes": 2,
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -111,15 +113,15 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-17T09:24:45Z",
+      "checked_at": "2026-12-17T12:20:00Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Only historic Dec 15 notices; no newer revocation. Prior verified same-account publication remains renewal evidence."
+      "result": "Only historic Dec 15 notices; no newer revocation."
     },
-    "metadata_variance": "30 identities and all publication fields matched; TT-015 optional non-public creator fields only differ. No mail or account secrets recorded."
+    "metadata_variance": "30 previous items reconciled; both new reservations independently read back, with provider media SHA pending; omit private creator fields in new snapshots."
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -462,9 +464,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-17T09:28:00Z",
-  "last_provider_reconciled_at": "2026-12-17T09:24:45Z",
-  "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+  "updated_at": "2026-12-17T12:20:00Z",
+  "last_provider_reconciled_at": "2026-12-17T12:20:00Z",
+  "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -482,38 +484,24 @@
     ]
   },
   "pending_provider_byte_verification": {
-    "episode_id": "TT-018",
-    "status": "completed_success",
+    "episode_id": "TT-019",
+    "status": "requested_pending_workflow",
     "request_path": "automation/media-verification-request.json",
-    "source_commit": "046276be1cd5f005802b36d54d5b20957d249f15",
-    "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
-    "observed_at": "2026-12-15T09:29:46.782Z",
+    "requested_at": "2026-12-17T12:20:00Z",
+    "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
     "provider_receipts": [
       {
         "platform": "instagram",
-        "metricool_id": "469117260",
-        "metricool_uuid": "-1192184345366019955",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12397916480302021175.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true
+        "metricool_id": "472734096",
+        "metricool_uuid": "2936081880227596097"
       },
       {
         "platform": "youtube",
-        "metricool_id": "469117966",
-        "metricool_uuid": "5622574323872186979",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-3852163303313199510.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true
+        "metricool_id": "472735052",
+        "metricool_uuid": "-1906718878924714283"
       }
     ],
-    "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission.",
-    "conclusion": "success",
-    "run_id": 49507784510,
-    "job_id": 152414335500,
-    "artifact_id": 16863136394,
-    "checked_at": "2026-12-15T09:27:15.118699+00:00"
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission."
   },
   "pending_paper_retrieval": {
     "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -561,13 +549,13 @@
   },
   "pending_release_deployment": {
     "episode_id": "TT-019",
-    "status": "public_verification_in_progress",
+    "status": "completed_success",
     "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
     "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
     "review_run": 49991218828,
     "review_artifact_id": 17087357600,
-    "observed_at": "2026-12-17T09:28:00Z",
-    "next_action": "Resume release deployment run 50020464961 at verify-public-media job 154193441257. Build and deploy succeeded; public-media verification still in progress. Inspect final job conclusion and exact public queue, MP4/cover and research-page verification before acquiring submission claims/intents and refreshing brand, calendar and quota for December 25 pair. No rerender, no duplicate. Both December 25 destinations remain unreserved.",
+    "observed_at": "2026-12-17T12:20:00Z",
+    "next_action": "Inspect actual provider-media verification workflow and exact report; if hashes match, finalize both reservations and creation notification. No new submission.",
     "release_commit": "468587cd0967aa39202dfa9a66d1e95552881355",
     "run_id": 50020464961,
     "actual_jobs": [
@@ -586,10 +574,16 @@
       {
         "job_id": 154193441257,
         "name": "verify-public-media",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "conclusion": "success",
+    "public_verification_artifact_id": 17098568770,
+    "verified_pages_artifact_id": 17100385234,
+    "verified_site_manifest_artifact_id": 17098853915,
+    "public_files_verified": 91,
+    "queue_sha256": "b102b11040848baf5e8d3babdd0df1f0966a6e26ceafc7e1a7019e5e0d01766e"
   },
   "post_receipt_archive_deployment": {
     "run_id": 49747005606,
