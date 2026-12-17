@@ -600,38 +600,28 @@
     "queue_sha256": "b102b11040848baf5e8d3babdd0df1f0966a6e26ceafc7e1a7019e5e0d01766e"
   },
   "post_receipt_archive_deployment": {
-    "run_id": 49747005606,
-    "source_commit": "0c2d4978d883068ef2c70881ce8243fa7c9e0f3c",
-    "status": "completed_success",
-    "conclusion": "success",
-    "actual_jobs": [
+    "run_id": 50051631887,
+    "status": "pending_at_check",
+    "source_commit": "4399b4bf9e1e5f11ba3443f8d706d132974c0879",
+    "prior_run_id": 50051291551,
+    "prior_run_jobs": [
       {
-        "job_id": 153248954240,
+        "job_id": 154298115676,
         "name": "build",
-        "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 153249746174,
+        "job_id": 154299066293,
         "name": "deploy",
-        "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 153249947871,
+        "job_id": 154299339870,
         "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
+        "status": "in_progress"
       }
     ],
-    "verification_job": 153249947871,
-    "verified_at": "2026-12-16T07:50:08.866209+00:00",
-    "public_files_verified": 87,
-    "confirmed_social_links": 23,
-    "observed_at": "2026-12-16T07:51:07.603Z",
-    "next_action": "Both TT-015 permalinks in the archive. No further submission.",
-    "report_artifact_id": 16975625123,
-    "site_manifest_artifact_id": 16974963428
+    "next_action": "Inspect latest actual build/deploy/public verification and post-schema-correction readiness. No duplicate provider submissions."
   },
   "forward_buffer": {
     "week_start": "2026-12-21",
@@ -2396,14 +2386,13 @@
     "TT-015-REEL"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 49991218793,
-    "job_id": 154095069297,
-    "status": "completed_success",
-    "conclusion": "success",
+    "run_id": 50051631844,
+    "job_id": 154299260654,
+    "status": "completed_failure_ledger_hash_shape",
+    "conclusion": "failure",
     "tests_passed": 125,
-    "policy_enforcement": "passed",
-    "readiness_errors": 0,
-    "observed_at": "2026-12-17T06:22:30Z"
+    "readiness_errors": 1,
+    "reason": "Verified provider hash had been serialized as scalar instead of required URL-to-SHA mapping; corrected mapping for both TT-019 ledger rows from exact successful report, no external writes."
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",

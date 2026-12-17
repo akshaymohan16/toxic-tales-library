@@ -145,14 +145,13 @@
   },
   "next_action": "Current and following weeks complete; reconcile existing reservations and actual publication. December 29 is the next future unreserved slot beyond the verified two-week window. No extra production in this run.",
   "latest_post_reconciliation_verification": {
-    "run_id": 49991218793,
-    "job_id": 154095069297,
-    "status": "completed_success",
-    "conclusion": "success",
+    "run_id": 50051631844,
+    "job_id": 154299260654,
+    "status": "completed_failure_ledger_hash_shape",
+    "conclusion": "failure",
     "tests_passed": 125,
-    "policy_enforcement": "passed",
-    "readiness_errors": 0,
-    "observed_at": "2026-12-17T06:22:30Z"
+    "readiness_errors": 1,
+    "reason": "Verified provider hash had been serialized as scalar instead of required URL-to-SHA mapping; corrected mapping for both TT-019 ledger rows from exact successful report, no external writes."
   },
   "pending_archive_verification": {
     "run_id": 49895279061,
@@ -1003,5 +1002,29 @@
       }
     ],
     "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
+  },
+  "post_receipt_archive_deployment": {
+    "run_id": 50051631887,
+    "status": "pending_at_check",
+    "source_commit": "4399b4bf9e1e5f11ba3443f8d706d132974c0879",
+    "prior_run_id": 50051291551,
+    "prior_run_jobs": [
+      {
+        "job_id": 154298115676,
+        "name": "build",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154299066293,
+        "name": "deploy",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 154299339870,
+        "name": "verify-public-media",
+        "status": "in_progress"
+      }
+    ],
+    "next_action": "Inspect latest actual build/deploy/public verification and post-schema-correction readiness. No duplicate provider submissions."
   }
 }
