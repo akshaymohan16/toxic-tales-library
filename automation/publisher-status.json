@@ -1,19 +1,19 @@
 {
   "checked_on": "2026-12-18",
-  "updated_at": "2026-12-18T06:18:11Z",
+  "updated_at": "2026-12-18T09:12:42Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Current and following weeks verified; pre-slot TT-016 pending. No production or provider writes. Latest actual watchdog and archive jobs passed.",
+  "decision": "TT-016 provider PUBLISHED on both networks; independent public verification outstanding; no provider writes.",
   "quota": {
     "month": "2026-12",
-    "observed_used": 10,
+    "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
-    "observed_at": "2026-12-18T06:18:11Z",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
+    "observed_at": "2026-12-18T09:12:42Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -24,7 +24,9 @@
       "instagram:-1315898713251099208",
       "youtube:8063498417663332158",
       "youtube:8208963178835168797",
-      "instagram:5343518701117984295"
+      "instagram:5343518701117984295",
+      "instagram:-2472284229531450266",
+      "youtube:-1216548662823860835"
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -37,7 +39,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "10 PUBLISHED, 6 PENDING and 2 future destinations = 18/20. All six reservations reconciled to their exact approved provider metadata."
+    "observation_detail": "12 PUBLISHED, 4 PENDING, 2 future destinations = 18/20. TT-016 public verification outstanding; do not double count actual provider published identities."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -87,7 +89,7 @@
     "verified_destination_receipts": 4,
     "producer_due": "2026-12-06T10:00:00+01:00",
     "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "TT-015 published on both networks. TT-016 scheduled on both.",
+    "status": "TT-015 published; TT-016 provider PUBLISHED, public verification pending",
     "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
@@ -100,15 +102,15 @@
     "current_render_run": 46505952881,
     "missed_destinations": 0,
     "future_missing_destinations": 0,
-    "reserved_destination_receipts": 2,
+    "reserved_destination_receipts": 0,
     "published_destination_receipts": 2,
-    "checked_at": "2026-12-18T06:18:11Z",
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
-    "complete": true,
+    "checked_at": "2026-12-18T09:12:42Z",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
+    "complete": false,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
-    "pending_public_verification_destinations": 0,
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "pending_public_verification_destinations": 2,
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -511,26 +513,24 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+  "automatic_next_step": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 16,
-  "published_provider_receipts": 23,
+  "published_provider_receipts": 25,
   "scheduled_post_ids": [
-    "460377538",
-    "460377930",
     "469117260",
     "469117966",
     "472734096",
     "472735052"
   ],
-  "last_successful_deployment_run": 50147158500,
+  "last_successful_deployment_run": 50239171026,
   "validation": {
     "script_tests": 165,
     "automation_tests": 125,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 50147158504,
+    "latest_watchdog_run": 50239170958,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 50086360003,
     "latest_build_verified_steps": [
@@ -540,7 +540,7 @@
     ],
     "latest_paper_retrieval_run": 49508726343,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-18T06:18:11Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-18T09:12:42Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": null,
     "latest_build_failure_cause": null,
@@ -571,42 +571,42 @@
     "latest_asset_pin_conclusion": "success",
     "last_inspected_watchdog_run": 49991218793,
     "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 50147158500,
+    "latest_archive_build_run": 50239171026,
     "latest_archive_verification": {
-      "run_id": 50147158500,
-      "source_commit": "acbf701a173e7df70d62803c3c80dff4667e479e",
+      "run_id": 50239171026,
+      "source_commit": "51f89d5acfa898786d9b357b362660b39fb3c763",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 154634773810,
+          "job_id": 154947345894,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 154635906088,
+          "job_id": 154948185157,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 154636179839,
+          "job_id": 154948400829,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 91,
-      "verified_at": "2026-12-17T20:15:01.350026+00:00",
-      "observed_at": "2026-12-18T06:18:11Z",
+      "verified_at": "2026-12-18T06:23:30.256741Z",
+      "observed_at": "2026-12-18T09:12:42Z",
       "next_action": "Completed and verified; no restart."
     },
     "last_test_count_from_workflow": 125,
     "tests_run_again_after_this_commit": "pending automatic workflow",
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 154634774059,
+    "latest_watchdog_job": 154947346024,
     "tests_passed": 125,
     "enforcer": "pass",
     "readiness": "pass",
@@ -660,33 +660,33 @@
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
     "latest_archive_workflow": {
-      "run_id": 50147158500,
-      "source_commit": "acbf701a173e7df70d62803c3c80dff4667e479e",
+      "run_id": 50239171026,
+      "source_commit": "51f89d5acfa898786d9b357b362660b39fb3c763",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 154634773810,
+          "job_id": 154947345894,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 154635906088,
+          "job_id": 154948185157,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 154636179839,
+          "job_id": 154948400829,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 91,
-      "verified_at": "2026-12-17T20:15:01.350026+00:00",
-      "observed_at": "2026-12-18T06:18:11Z",
+      "verified_at": "2026-12-18T06:23:30.256741Z",
+      "observed_at": "2026-12-18T09:12:42Z",
       "next_action": "Completed and verified; no restart."
     },
     "tt010_public_youtube_verification_run": 46615209189,
@@ -1070,14 +1070,14 @@
       "checked_at": "2026-12-16T07:44:44.355587+00:00"
     },
     "latest_watchdog": {
-      "run_id": 50147158504,
-      "job_id": 154634774059,
+      "run_id": 50239170958,
+      "job_id": 154947346024,
       "status": "completed_success",
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-18T06:18:11Z",
+      "observed_at": "2026-12-18T09:12:42Z",
       "tt009_public_verification": "pass; original provider ERROR retained"
     }
   },
@@ -1090,7 +1090,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -1102,10 +1102,10 @@
     "december_entries": 16,
     "calendar_entries": 32,
     "matched_provider_entries": 32,
-    "full_metadata_snapshots_matched": 29,
+    "full_metadata_snapshots_matched": 27,
     "legacy_partial_metadata": 0,
-    "december_published": 10,
-    "december_reserved": 6,
+    "december_published": 12,
+    "december_reserved": 4,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
@@ -1118,11 +1118,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-18T06:18:11Z",
+      "verified_at": "2026-12-18T09:12:42Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
-      "analytics_checked": false,
-      "analytics_result": "Authenticated live calendar still PUBLISHED, same original UUID/permalink; anonymous page retrieval unsuccessful, no playback claimed.",
+      "analytics_checked": true,
+      "analytics_result": "Fresh Instagram analytics returned exact TT-015 permalink and caption on account; anonymous playback unverified.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -1134,23 +1134,33 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50147158504,
-      "job_id": 154634774059,
+      "run_id": 50239170958,
+      "job_id": 154947346024,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-18T06:18:11Z",
+      "checked_at": "2026-12-18T09:12:42Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Historical Dec 15 Instagram permission revocation and exact TT-015 UUID failure matched. No newer revocation found."
+      "result": "Historical Dec 15 notices only; no newer revocation found. TT-016 same-account PUBLISHED."
     },
-    "metadata_variance": "29 full snapshots exact; 3 differ only in private creator fields. All nonprivate metadata matches."
+    "metadata_variance": "All nonprivate scheduling/content metadata matched, with expected TT-016 provider status/public URL changes. Private creator fields omitted from new readbacks.",
+    "tt016_public_verification": {
+      "instagram": {
+        "state": "pending",
+        "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
+      },
+      "youtube": {
+        "state": "pending",
+        "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+      }
+    }
   },
   "claim_coordination": {
-    "checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
     "status": "no_active_claims_reconciliation_only",
     "active_competing_claims": 0,
     "active_claim_keys": [],
@@ -1182,7 +1192,7 @@
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "complete": true,
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
     "calendar_entries": 8,
     "month_budget": {
       "month": "2026-12",
@@ -1770,7 +1780,7 @@
       "observed_at": "2026-12-13T20:14:16.894Z",
       "next_action": "Exact public archive verification succeeded."
     },
-    "checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
     "latest_readiness_workflow": {
@@ -1816,7 +1826,7 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "episode_id": "TT-019",
@@ -2036,10 +2046,10 @@
     "remaining_missing_destinations": 0,
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
-    "checked_at": "2026-12-18T06:18:11Z",
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
     "earliest_missing_slot": null,
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -2602,13 +2612,13 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "remaining_missing_destinations": 0,
-    "checked_at": "2026-12-18T06:18:11Z",
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
     "status": "All four following-week reservations independently verified, exact bytes confirmed.",
     "earliest_missing_slot": null,
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -3191,8 +3201,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-18T06:18:11Z",
-  "last_checked_at": "2026-12-18T06:18:11Z",
+  "last_run_at": "2026-12-18T09:12:42Z",
+  "last_checked_at": "2026-12-18T09:12:42Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
     "status": "completed_success",
@@ -3266,37 +3276,37 @@
     "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
   },
   "post_receipt_archive_deployment": {
-    "run_id": 50147158500,
-    "source_commit": "acbf701a173e7df70d62803c3c80dff4667e479e",
+    "run_id": 50239171026,
+    "source_commit": "51f89d5acfa898786d9b357b362660b39fb3c763",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 154634773810,
+        "job_id": 154947345894,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154635906088,
+        "job_id": 154948185157,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154636179839,
+        "job_id": 154948400829,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "verified_at": "2026-12-17T20:15:01.350026+00:00",
-    "observed_at": "2026-12-18T06:18:11Z",
+    "verified_at": "2026-12-18T06:23:30.256741Z",
+    "observed_at": "2026-12-18T09:12:42Z",
     "next_action": "Completed and verified; no restart."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -3308,10 +3318,10 @@
     "december_entries": 16,
     "calendar_entries": 32,
     "matched_provider_entries": 32,
-    "full_metadata_snapshots_matched": 29,
+    "full_metadata_snapshots_matched": 27,
     "legacy_partial_metadata": 0,
-    "december_published": 10,
-    "december_reserved": 6,
+    "december_published": 12,
+    "december_reserved": 4,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
@@ -3324,11 +3334,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-18T06:18:11Z",
+      "verified_at": "2026-12-18T09:12:42Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
-      "analytics_checked": false,
-      "analytics_result": "Authenticated live calendar still PUBLISHED, same original UUID/permalink; anonymous page retrieval unsuccessful, no playback claimed.",
+      "analytics_checked": true,
+      "analytics_result": "Fresh Instagram analytics returned exact TT-015 permalink and caption on account; anonymous playback unverified.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -3340,20 +3350,30 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50147158504,
-      "job_id": 154634774059,
+      "run_id": 50239170958,
+      "job_id": 154947346024,
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-18T06:18:11Z",
+      "checked_at": "2026-12-18T09:12:42Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Historical Dec 15 Instagram permission revocation and exact TT-015 UUID failure matched. No newer revocation found."
+      "result": "Historical Dec 15 notices only; no newer revocation found. TT-016 same-account PUBLISHED."
     },
-    "metadata_variance": "29 full snapshots exact; 3 differ only in private creator fields. All nonprivate metadata matches."
+    "metadata_variance": "All nonprivate scheduling/content metadata matched, with expected TT-016 provider status/public URL changes. Private creator fields omitted from new readbacks.",
+    "tt016_public_verification": {
+      "instagram": {
+        "state": "pending",
+        "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
+      },
+      "youtube": {
+        "state": "pending",
+        "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+      }
+    }
   },
   "forward_buffer": {
     "week_start": "2026-12-21",
@@ -3361,7 +3381,7 @@
     "verified_destination_receipts": 4,
     "complete": true,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
     "reason": "December 22 and 25 exact-byte pairs verified.",
     "status": "All four following-week reservations independently verified, exact bytes confirmed.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
@@ -3447,8 +3467,8 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -4853,7 +4873,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-18T06:18:11Z",
+    "checked_at": "2026-12-18T09:12:42Z",
     "status": "All four following-week reservations independently verified, exact bytes confirmed.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
@@ -4939,7 +4959,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -5539,7 +5559,7 @@
       "public_verification_artifact_id": 16208949667,
       "queue_sha256": "7a6dc76f47bcdb47ca6003204105bc298ed8eccff3c9ff300207a7600871d440"
     },
-    "calendar_checked_at": "2026-12-18T06:18:11Z",
+    "calendar_checked_at": "2026-12-18T09:12:42Z",
     "provider_receipts": [],
     "provider_receipts_pending_hash": 0,
     "unreserved_destinations": 0,
@@ -6043,7 +6063,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "TT-016 both destinations remain PENDING before December 18 10:00 Vienna; verify actual publication after due time. Current and following weeks complete; December 29 is next future unreserved slot beyond the verified two-week window. No extra production or provider writes.",
+  "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6226,33 +6246,33 @@
     }
   },
   "latest_archive_workflow": {
-    "run_id": 50147158500,
-    "source_commit": "acbf701a173e7df70d62803c3c80dff4667e479e",
+    "run_id": 50239171026,
+    "source_commit": "51f89d5acfa898786d9b357b362660b39fb3c763",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 154634773810,
+        "job_id": 154947345894,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154635906088,
+        "job_id": 154948185157,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 154636179839,
+        "job_id": 154948400829,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "verified_at": "2026-12-17T20:15:01.350026+00:00",
-    "observed_at": "2026-12-18T06:18:11Z",
+    "verified_at": "2026-12-18T06:23:30.256741Z",
+    "observed_at": "2026-12-18T09:12:42Z",
     "next_action": "Completed and verified; no restart."
   },
   "pending_build": {
@@ -6596,7 +6616,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "last_provider_reconciled_at": "2026-12-18T06:18:11Z",
+  "last_provider_reconciled_at": "2026-12-18T09:12:42Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -6877,7 +6897,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-18T06:18:11Z",
+      "checked_at": "2026-12-18T09:12:42Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -6887,8 +6907,14 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-18T06:18:11Z",
+        "checked_at": "2026-12-18T09:12:42Z",
         "newer_revocation_found": false
+      },
+      "latest_positive_publication": {
+        "checked_at": "2026-12-18T09:12:42Z",
+        "uuid": "-2472284229531450266",
+        "provider_status": "PUBLISHED",
+        "public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/"
       }
     }
   },
@@ -6928,14 +6954,14 @@
     "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
   },
   "latest_watchdog": {
-    "run_id": 50147158504,
-    "job_id": 154634774059,
+    "run_id": 50239170958,
+    "job_id": 154947346024,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-18T06:18:11Z",
+    "observed_at": "2026-12-18T09:12:42Z",
     "tt009_public_verification": "pass; original provider ERROR retained"
   },
   "tt019_prior_export_review": {
@@ -7074,5 +7100,29 @@
       }
     ],
     "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
+  },
+  "tt016_public_verification": {
+    "instagram": {
+      "state": "pending",
+      "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
+    },
+    "youtube": {
+      "state": "pending",
+      "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+    },
+    "request": {
+      "repository": "akshaymohan16/toxic-tales-library",
+      "episode_id": "TT-016",
+      "post_id": "TT-016-YOUTUBE-SHORT",
+      "metricool_uuid": "-1216548662823860835",
+      "video_id": "lQIxw3ETRbw",
+      "public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+      "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+      "doi": "10.1038/s41467-024-44785-3",
+      "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20"
+    },
+    "requested_at": "2026-12-18T09:12:42Z",
+    "request_path": "automation/youtube-public-verification-request.json"
   }
 }
