@@ -3322,7 +3322,7 @@
       "metricool_uuid": "-1216548662823860835",
       "publication_date": "2026-12-18T10:00:00+01:00",
       "timezone": "Europe/Vienna",
-      "status": "pending_confirmation",
+      "status": "published",
       "provider_status": "PUBLISHED",
       "auto_publish": true,
       "draft": false,
@@ -3397,7 +3397,7 @@
         "uuid": "-1216548662823860835",
         "brandTags": []
       },
-      "publication_confirmation": "Provider PUBLISHED and matching permalink; independent live verification pending; do not resubmit.",
+      "publication_confirmation": "Metricool PUBLISHED and independently verified public YouTube title/channel",
       "duplicate_guard": "Original TT-016 reservation; never duplicate or retime",
       "last_provider_reconciled_at": "2026-12-18T09:12:42Z",
       "source_post_id": "TT-016-REEL",
@@ -3427,11 +3427,22 @@
       "provider_detailed_status": "Published",
       "reported_public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
       "live_verification": {
-        "decision": "pending",
+        "decision": "pass",
         "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
-        "checked_at": "2026-12-18T09:12:42Z",
-        "verification_basis": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
-      }
+        "video_id": "lQIxw3ETRbw",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+        "checked_at": "2026-12-18T09:16:27.802914+00:00",
+        "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+        "public_oembed_title_match": true,
+        "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+        "public_channel_page_id_match": true,
+        "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+        "workflow_job": 155031183653,
+        "artifact_id": 17211639124
+      },
+      "public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+      "published_confirmed_at": "2026-12-18T09:16:27.802914+00:00"
     },
     {
       "post_id": "TT-018-REEL",
@@ -3880,7 +3891,8 @@
     "TT-014-REEL",
     "TT-014-YOUTUBE-SHORT",
     "TT-015-YOUTUBE-SHORT",
-    "TT-015-REEL"
+    "TT-015-REEL",
+    "TT-016-YOUTUBE-SHORT"
   ],
   "last_provider_reconciled_at": "2026-12-18T09:12:42Z",
   "last_provider_reconciliation": {
@@ -3933,7 +3945,7 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
@@ -3948,8 +3960,25 @@
         "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
       },
       "youtube": {
-        "state": "pending",
-        "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+        "state": "verified",
+        "run_id": 50264545869,
+        "job_id": 155031183653,
+        "artifact_id": 17211639124,
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+          "video_id": "lQIxw3ETRbw",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+          "checked_at": "2026-12-18T09:16:27.802914+00:00",
+          "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+          "public_oembed_title_match": true,
+          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+          "public_channel_page_id_match": true,
+          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+          "workflow_job": 155031183653,
+          "artifact_id": 17211639124
+        }
       }
     }
   },
@@ -4003,7 +4032,7 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
@@ -4018,8 +4047,25 @@
         "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
       },
       "youtube": {
-        "state": "pending",
-        "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+        "state": "verified",
+        "run_id": 50264545869,
+        "job_id": 155031183653,
+        "artifact_id": 17211639124,
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+          "video_id": "lQIxw3ETRbw",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+          "checked_at": "2026-12-18T09:16:27.802914+00:00",
+          "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+          "public_oembed_title_match": true,
+          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+          "public_channel_page_id_match": true,
+          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+          "workflow_job": 155031183653,
+          "artifact_id": 17211639124
+        }
       }
     }
   }

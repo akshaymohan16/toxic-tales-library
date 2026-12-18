@@ -6,7 +6,7 @@
   "timezone": "Europe/Vienna",
   "created_at": "2026-12-09T06:22:13.261Z",
   "owner_run_id": "publisher:2026-12-09T06:22:13.261Z",
-  "status": "pending_confirmation",
+  "status": "published",
   "source_video_sha256": "09bb2b47925fba00587e545823741a61a2214ef84502dce5ccd7875376f40345",
   "source_media_urls": [
     "https://akshaymohan16.github.io/toxic-tales-library/media/tt-016-insect-light-orientation-0179f63252f0.mp4"
@@ -115,9 +115,21 @@
   "hash_verified_at": "2026-12-09T06:24:16.504016+00:00",
   "reported_public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
   "live_verification": {
-    "decision": "pending",
+    "decision": "pass",
     "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
-    "checked_at": "2026-12-18T09:12:42Z",
-    "verification_basis": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
-  }
+    "video_id": "lQIxw3ETRbw",
+    "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+    "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+    "checked_at": "2026-12-18T09:16:27.802914+00:00",
+    "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+    "public_oembed_title_match": true,
+    "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+    "public_channel_page_id_match": true,
+    "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+    "workflow_job": 155031183653,
+    "artifact_id": 17211639124
+  },
+  "public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+  "published_confirmed_at": "2026-12-18T09:16:27.802914+00:00",
+  "publication_confirmation": "Metricool PUBLISHED and independently verified public YouTube title/channel"
 }

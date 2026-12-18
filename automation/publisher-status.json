@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-18",
-  "updated_at": "2026-12-18T09:12:42Z",
+  "updated_at": "2026-12-18T09:16:30Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "TT-016 provider PUBLISHED on both networks; independent public verification outstanding; no provider writes.",
+  "decision": "TT-016 YouTube verified live; Instagram provider PUBLISHED, independent public verification pending. No new provider writes.",
   "quota": {
     "month": "2026-12",
     "observed_used": 12,
@@ -74,10 +74,11 @@
       "TT-014-REEL",
       "TT-014-YOUTUBE-SHORT",
       "TT-015-YOUTUBE-SHORT",
-      "TT-015-REEL"
+      "TT-015-REEL",
+      "TT-016-YOUTUBE-SHORT"
     ],
-    "latest_delivery": "TT-015 Instagram recovery. YouTube already confirmed separately.",
-    "delivery_status": "ChatGPT task push/email settings unknown; owner notification emitted only for positively confirmed PUBLISHED, never merely scheduled."
+    "latest_delivery": "2026-12-18T09:16:30Z",
+    "delivery_status": "TT-016 YouTube task-result partial publication alert prepared; device/email delivery unverified."
   },
   "next_batch": {
     "week_start": "2026-12-14",
@@ -89,7 +90,7 @@
     "verified_destination_receipts": 4,
     "producer_due": "2026-12-06T10:00:00+01:00",
     "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "TT-015 published; TT-016 provider PUBLISHED, public verification pending",
+    "status": "TT-015 both published; TT-016 YouTube verified public, Instagram pending live verification",
     "existing_videos_count": 2,
     "expired_claims_need_reconciliation": [],
     "owned_production_claims": [],
@@ -103,14 +104,14 @@
     "missed_destinations": 0,
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 0,
-    "published_destination_receipts": 2,
+    "published_destination_receipts": 3,
     "checked_at": "2026-12-18T09:12:42Z",
     "calendar_checked_at": "2026-12-18T09:12:42Z",
     "complete": false,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
-    "pending_public_verification_destinations": 2,
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
+    "pending_public_verification_destinations": 1,
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -513,7 +514,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+  "automatic_next_step": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 16,
   "published_provider_receipts": 25,
@@ -530,8 +531,8 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 50239170958,
-    "latest_watchdog_conclusion": "success",
+    "latest_watchdog_run": 50264545546,
+    "latest_watchdog_conclusion": "failure",
     "latest_build_run": 50086360003,
     "latest_build_verified_steps": [
       "build",
@@ -606,7 +607,7 @@
     "tests_run_again_after_this_commit": "pending automatic workflow",
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 154947346024,
+    "latest_watchdog_job": 155031183478,
     "tests_passed": 125,
     "enforcer": "pass",
     "readiness": "pass",
@@ -1070,16 +1071,20 @@
       "checked_at": "2026-12-16T07:44:44.355587+00:00"
     },
     "latest_watchdog": {
-      "run_id": 50239170958,
-      "job_id": 154947346024,
-      "status": "completed_success",
-      "conclusion": "success",
+      "run_id": 50264545546,
+      "job_id": 155031183478,
+      "status": "completed_failure",
+      "conclusion": "failure",
       "tests_passed": 125,
       "policy_enforcement": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-18T09:12:42Z",
-      "tt009_public_verification": "pass; original provider ERROR retained"
-    }
+      "readiness_errors": 2,
+      "observed_at": "2026-12-18T09:16:30Z",
+      "reason": "TT-016 both provider PUBLISHED but independent public verification pending at that commit. YouTube now verified; Instagram pending."
+    },
+    "tt016_public_youtube_verification_run": 50264545869,
+    "tt016_public_youtube_verification_job": 155031183653,
+    "tt016_public_youtube_verification_conclusion": "success",
+    "tt016_public_youtube_verification_artifact": 17211639124
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -1139,7 +1144,7 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
@@ -1154,8 +1159,25 @@
         "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
       },
       "youtube": {
-        "state": "pending",
-        "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+        "state": "verified",
+        "run_id": 50264545869,
+        "job_id": 155031183653,
+        "artifact_id": 17211639124,
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+          "video_id": "lQIxw3ETRbw",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+          "checked_at": "2026-12-18T09:16:27.802914+00:00",
+          "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+          "public_oembed_title_match": true,
+          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+          "public_channel_page_id_match": true,
+          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+          "workflow_job": 155031183653,
+          "artifact_id": 17211639124
+        }
       }
     }
   },
@@ -1826,7 +1848,7 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 4,
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "episode_id": "TT-019",
@@ -2049,7 +2071,7 @@
     "checked_at": "2026-12-18T09:12:42Z",
     "calendar_checked_at": "2026-12-18T09:12:42Z",
     "earliest_missing_slot": null,
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
       "request_path": "automation/paper-retrieval-request.json",
@@ -2618,7 +2640,7 @@
     "reserved_destination_receipts": 4,
     "status": "All four following-week reservations independently verified, exact bytes confirmed.",
     "earliest_missing_slot": null,
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -3201,8 +3223,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-18T09:12:42Z",
-  "last_checked_at": "2026-12-18T09:12:42Z",
+  "last_run_at": "2026-12-18T09:16:30Z",
+  "last_checked_at": "2026-12-18T09:16:30Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
     "status": "completed_success",
@@ -3355,7 +3377,7 @@
       "public_verification": "pass; original provider ERROR retained"
     },
     "owner_action_blockers": [],
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
@@ -3370,8 +3392,25 @@
         "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
       },
       "youtube": {
-        "state": "pending",
-        "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+        "state": "verified",
+        "run_id": 50264545869,
+        "job_id": 155031183653,
+        "artifact_id": 17211639124,
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+          "video_id": "lQIxw3ETRbw",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+          "checked_at": "2026-12-18T09:16:27.802914+00:00",
+          "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+          "public_oembed_title_match": true,
+          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+          "public_channel_page_id_match": true,
+          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+          "workflow_job": 155031183653,
+          "artifact_id": 17211639124
+        }
       }
     }
   },
@@ -3468,7 +3507,7 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "calendar_checked_at": "2026-12-18T09:12:42Z",
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -4959,7 +4998,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+    "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -6063,7 +6102,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "TT-016 both provider items PUBLISHED with matching URLs and approved metadata; independent public verification pending. Instagram analytics has not yet returned TT-016; anonymous pages inaccessible. Verify exact YouTube title/channel using existing public verification workflow, and recheck Instagram analytics/permalink; no retry or resubmission. Dec 22/25 pairs remain intact; Dec 29 next unreserved beyond buffer.",
+  "next_action": "TT-016 YouTube PUBLISHED and independently verified public title/channel; Instagram PUBLISHED with matching permalink, fresh account analytics still absent and anonymous page inaccessible. Recheck exact Instagram live permalink before publication alert; preserve existing UUID, no resubmission. Dec 22/25 pairs intact; Dec 29 next future unreserved beyond buffer.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6954,15 +6993,15 @@
     "next_action": "Build log reports 22 confirmed social links and public byte verifier passed all 87 files. Direct browser probe of TT-015 research page unavailable; no direct page playback claimed."
   },
   "latest_watchdog": {
-    "run_id": 50239170958,
-    "job_id": 154947346024,
-    "status": "completed_success",
-    "conclusion": "success",
+    "run_id": 50264545546,
+    "job_id": 155031183478,
+    "status": "completed_failure",
+    "conclusion": "failure",
     "tests_passed": 125,
     "policy_enforcement": "passed",
-    "readiness_errors": 0,
-    "observed_at": "2026-12-18T09:12:42Z",
-    "tt009_public_verification": "pass; original provider ERROR retained"
+    "readiness_errors": 2,
+    "observed_at": "2026-12-18T09:16:30Z",
+    "reason": "TT-016 both provider PUBLISHED but independent public verification pending at that commit. YouTube now verified; Instagram pending."
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
@@ -7107,8 +7146,25 @@
       "reason": "PUBLISHED with expected permalink; fresh analytics has no TT-016 row; anonymous access unsuccessful."
     },
     "youtube": {
-      "state": "pending",
-      "reason": "PUBLISHED with expected Short URL; anonymous access unsuccessful; launch existing public metadata verification workflow."
+      "state": "verified",
+      "run_id": 50264545869,
+      "job_id": 155031183653,
+      "artifact_id": 17211639124,
+      "live_verification": {
+        "decision": "pass",
+        "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
+        "video_id": "lQIxw3ETRbw",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
+        "checked_at": "2026-12-18T09:16:27.802914+00:00",
+        "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
+        "public_oembed_title_match": true,
+        "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+        "public_channel_page_id_match": true,
+        "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
+        "workflow_job": 155031183653,
+        "artifact_id": 17211639124
+      }
     },
     "request": {
       "repository": "akshaymohan16/toxic-tales-library",
@@ -7123,6 +7179,8 @@
       "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20"
     },
     "requested_at": "2026-12-18T09:12:42Z",
-    "request_path": "automation/youtube-public-verification-request.json"
+    "request_path": "automation/youtube-public-verification-request.json",
+    "run_id": 50264545869,
+    "status": "youtube_verified_instagram_pending"
   }
 }
