@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-18T17:15:19Z",
+  "updated_at": "2026-12-18T20:19:41Z",
   "timezone": "Europe/Vienna",
   "status": "published_verified",
   "required_success": {
@@ -107,7 +107,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-18T17:15:19Z",
+    "checked_at": "2026-12-18T20:19:41Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -119,8 +119,8 @@
     "december_entries": 16,
     "calendar_entries": 32,
     "matched_provider_entries": 32,
-    "full_metadata_snapshots_matched": 32,
-    "legacy_partial_metadata": 0,
+    "full_metadata_snapshots_matched": 27,
+    "legacy_partial_metadata": 5,
     "december_published": 12,
     "december_reserved": 4,
     "december_unresolved": 0,
@@ -135,11 +135,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-18T17:15:19Z",
+      "verified_at": "2026-12-18T20:19:41Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Fresh own-account Reel analytics returns exact caption, permalink and media ID 17959774305036398; anonymous playback not verified.",
+      "analytics_result": "Fresh own-account Reel analytics matches exact caption, permalink and media ID 17959774305036398; anonymous playback not verified.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -151,28 +151,28 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50324028147,
-      "job_id": 155234087849,
-      "public_verification": "Readiness job log retains independently verified public Short and original provider ERROR warning; no retry."
+      "run_id": 50347699533,
+      "job_id": 155316522278,
+      "public_verification": "Actual readiness log confirms public Short; Metricool thumbnail-only ERROR remains. No retry."
     },
     "owner_action_blockers": [],
     "next_action": "Current and following weeks complete; preserve all existing publications and December 22/25 exact-byte paired reservations. December 29 is the next future unreserved slot beyond the buffer. Reconcile only; no resubmission or extra production.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-18T17:15:19Z",
+      "checked_at": "2026-12-18T20:19:41Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Historical Dec 15 Instagram permission revocation and exact TT-015 UUID failure confirmed; no newer alerts."
+      "result": "Two historical Dec 15 notices: Instagram permissions revoked and TT-015 exact UUID publishing failure; no newer notices."
     },
-    "metadata_variance": "All 32 live snapshots match stored nonprivate metadata exactly; no provider changes.",
+    "metadata_variance": "27 exact snapshots; 5 differ only in private creator-account fields, not retained in new records. All 32 nonprivate snapshots match.",
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
-        "checked_at": "2026-12-18T17:15:19Z",
+        "checked_at": "2026-12-18T20:19:41Z",
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-18T17:15:19Z",
+          "checked_at": "2026-12-18T20:19:41Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18119078396272974",
@@ -357,15 +357,15 @@
   "owner_action_blocker": null,
   "next_action": "Current and following weeks complete; preserve all existing publications and December 22/25 exact-byte paired reservations. December 29 is the next future unreserved slot beyond the buffer. Reconcile only; no resubmission or extra production.",
   "latest_post_reconciliation_verification": {
-    "run_id": 50324028147,
-    "job_id": 155234087849,
+    "run_id": 50347699533,
+    "job_id": 155316522278,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-18T17:15:19Z",
-    "reason": "TT-016 Instagram verification resolved the prior failure; actual job steps and logs confirm zero readiness errors. TT-009 thumbnail-only ERROR warning preserved."
+    "observed_at": "2026-12-18T20:19:41Z",
+    "reason": "Actual job and logs: all tests and enforcer passed; readiness errors empty; TT-009 public Short verified with thumbnail-only provider ERROR preserved."
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
   "tt016_reference_pin": {
@@ -661,63 +661,63 @@
     }
   },
   "post_receipt_archive_deployment": {
-    "run_id": 50324028077,
-    "source_commit": "377bfb48aa9eba80b0750de7fdb7ef1810401ac2",
+    "run_id": 50347699513,
+    "source_commit": "c30bc890ead6208eaf1ba1282888abf1e90a39de",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 155234063239,
+        "job_id": 155316522633,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 155234901555,
+        "job_id": 155317601596,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 155235428943,
+        "job_id": 155318032515,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "verified_at": "2026-12-18T15:16:15.325480+00:00",
-    "observed_at": "2026-12-18T17:15:19Z",
-    "next_action": "Completed; all 91 public files exact-byte verified including updated TT-016 research record."
+    "verified_at": "2026-12-18T17:20:36.831902+00:00",
+    "observed_at": "2026-12-18T20:19:41Z",
+    "next_action": "Completed; 91 public files exact-byte verified."
   },
   "pending_archive_verification": {
-    "run_id": 50324028077,
-    "source_commit": "377bfb48aa9eba80b0750de7fdb7ef1810401ac2",
+    "run_id": 50347699513,
+    "source_commit": "c30bc890ead6208eaf1ba1282888abf1e90a39de",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 155234063239,
+        "job_id": 155316522633,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 155234901555,
+        "job_id": 155317601596,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 155235428943,
+        "job_id": 155318032515,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "verified_at": "2026-12-18T15:16:15.325480+00:00",
-    "observed_at": "2026-12-18T17:15:19Z",
-    "next_action": "Completed; all 91 public files exact-byte verified including updated TT-016 research record."
+    "verified_at": "2026-12-18T17:20:36.831902+00:00",
+    "observed_at": "2026-12-18T20:19:41Z",
+    "next_action": "Completed; 91 public files exact-byte verified."
   }
 }
