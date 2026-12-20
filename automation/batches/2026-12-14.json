@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-14",
   "created_on": "2026-12-08",
-  "updated_at": "2026-12-20T15:13:43Z",
+  "updated_at": "2026-12-20T17:13:51.813Z",
   "timezone": "Europe/Vienna",
   "status": "published_verified",
   "required_success": {
@@ -28,7 +28,7 @@
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "published_confirmed_at": "2026-12-16T07:47:02.492Z",
-      "provider_readback_checked_at": "2026-12-20T12:19:53Z"
+      "provider_readback_checked_at": "2026-12-20T17:13:51.813Z"
     },
     {
       "date": "2026-12-15T10:00:00+01:00",
@@ -42,7 +42,7 @@
       "provider_byte_verification_run": 48002264810,
       "provider_status": "PUBLISHED",
       "public_url": "https://www.youtube.com/shorts/SnKlLUjYVM8",
-      "provider_readback_checked_at": "2026-12-20T12:19:53Z"
+      "provider_readback_checked_at": "2026-12-20T17:13:51.813Z"
     },
     {
       "date": "2026-12-18T10:00:00+01:00",
@@ -56,7 +56,7 @@
       "provider_byte_verification_run": 48243450711,
       "access_check": "reconnected",
       "reservation_preserved": true,
-      "provider_readback_checked_at": "2026-12-20T12:19:53Z",
+      "provider_readback_checked_at": "2026-12-20T17:13:51.813Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
       "public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
@@ -84,7 +84,7 @@
       "metricool_id": "460377930",
       "metricool_uuid": "-1216548662823860835",
       "provider_byte_verification_run": 48243450711,
-      "provider_readback_checked_at": "2026-12-20T12:19:53Z",
+      "provider_readback_checked_at": "2026-12-20T17:13:51.813Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
       "public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
@@ -107,7 +107,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-20T15:13:43Z",
+    "checked_at": "2026-12-20T17:13:51.813Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -135,7 +135,7 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-20T15:13:43Z",
+      "verified_at": "2026-12-20T17:13:51.813Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
@@ -151,8 +151,8 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50624584750,
-      "job_id": 156209570558,
+      "run_id": 50642353027,
+      "job_id": 156265166719,
       "public_verification": "Actual watchdog log confirms public YouTube Short; calendar retains thumbnail-only ERROR. No retry."
     },
     "owner_action_blockers": [],
@@ -160,7 +160,7 @@
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-20T15:13:43Z",
+      "checked_at": "2026-12-20T17:13:51.813Z",
       "scope": "own brand Metricool service alerts, seven days",
       "result": "Two historical Dec 15 notices: Instagram permissions revoked and TT-015 exact UUID publishing failure; no newer notices."
     },
@@ -168,11 +168,11 @@
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
-        "checked_at": "2026-12-20T15:13:43Z",
+        "checked_at": "2026-12-20T17:13:51.813Z",
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-20T15:13:43Z",
+          "checked_at": "2026-12-20T17:13:51.813Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18119078396272974",
@@ -221,8 +221,8 @@
       "status": "both_verified"
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
-    "public_web_verification": "Fresh public search and direct social URL retrieval unsuccessful; own-account Instagram analytics returned exact captions, media IDs and permalinks for TT-015 and TT-016. Prior verified YouTube metadata retained, TT-009 freshly verified by actual watchdog. No playback claimed.",
-    "public_retrieval_this_run": "Anonymous retrieval of TT-015 and TT-016 Instagram and TT-009 YouTube URLs failed; authenticated exact Reel analytics and current watchdog public YouTube verification succeeded. No playback claimed."
+    "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
+    "public_retrieval_this_run": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed."
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -383,7 +383,7 @@
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-20T15:13:43Z",
+    "observed_at": "2026-12-20T17:13:51.813Z",
     "reason": "Actual audit log: 125 tests passed, policy step success and readiness errors empty; TT-009 public Short independently verified with thumbnail-only provider ERROR retained."
   },
   "tt016_preproduction": "automation/qa/tt-016-preproduction.json",
@@ -736,7 +736,7 @@
     ],
     "public_files_verified": 91,
     "verified_at": "2026-12-20T12:25:20.326765+00:00",
-    "observed_at": "2026-12-20T15:13:43Z",
+    "observed_at": "2026-12-20T17:13:51.813Z",
     "next_action": "Completed; 91 public files exact-byte verified."
   }
 }
