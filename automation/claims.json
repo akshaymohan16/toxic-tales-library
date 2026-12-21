@@ -2716,12 +2716,12 @@
     },
     "production:2026-12-29": {
       "owner_run_id": "publisher:2026-12-21T12:17:11Z",
-      "phase": "reference_pin_and_source_preparation",
+      "phase": "reference_pin_requested",
       "claimed_at": "2026-12-21T12:17:11Z",
       "expires_at": "2026-12-21T13:17:11Z",
-      "status": "active",
+      "status": "released",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
+      "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval.",
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2765,7 +2765,18 @@
       "episode_id": "TT-020",
       "doi": "10.1371/journal.pone.0061617",
       "prior_claim_owner": "publisher:2026-12-21T09:13:33Z",
-      "reason": "Live calendar matched all 32 records; no Dec29 reservation or unresolved provider write. Completed official cache and matching request and article hashes verified. Provisional candidate only."
+      "reason": "Live calendar matched all 32 records; no Dec29 reservation or unresolved provider write. Completed official cache and matching request and article hashes verified. Provisional candidate only.",
+      "released_at": "2026-12-21T12:17:11Z",
+      "release_reason": "No provider writes; release ownership for next run to inspect actual pin dependency.",
+      "pending_reference_pin": {
+        "episode_id": "TT-020",
+        "status": "requested",
+        "request_path": "automation/qa/tt-020-asset-request.json",
+        "workflow": ".github/workflows/tt020-reference-pin.yml",
+        "requested_at": "2026-12-21T12:17:11Z",
+        "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval."
+      },
+      "provider_write_occurred": false
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",

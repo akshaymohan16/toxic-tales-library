@@ -1,0 +1,64 @@
+{
+  "episode_id": "TT-020",
+  "slot": "2026-12-29T10:00:00+01:00",
+  "status": "provisional_preproduction_not_approved",
+  "reviewed_at": "2026-12-21T12:17:11Z",
+  "source": {
+    "doi": "10.1371/journal.pone.0061617",
+    "pmcid": "PMC3629028",
+    "publisher": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0061617",
+    "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3629028/",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/23613883/",
+    "retrieval_run": 50768038729,
+    "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
+    "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
+    "text_sha256": "82740b6a3dc499df7b05d61ed13918c733016220e8b9a8377658ba26cbee9034",
+    "xml_sha256": "6a6f120476fe04af236acfcf337f30a5b922513ca8223420a5969df618a3b447",
+    "read_scope": "Complete focal cached main article, methods/results/discussion, captions and supplement descriptions read. S1/S2 video binaries not reviewed; do not use or imply viewing them. Main article sufficient for proposed qualitative sequence and reported summary; if further claims require footage, verify first or omit."
+  },
+  "claim_review": [
+    {
+      "claim": "The observed takeoff sequence begins with a backward swim driven by pectoral fins, then rapid body bends propel the fish forward and out of the water.",
+      "evidence": "Methods, Results and figure captions in focal study.",
+      "limit": "Qualitative reconstruction, no measured paths or timing recreated; label original explanatory animation."
+    },
+    {
+      "claim": "Reported mean jump height 6.54 cm (3.52 body lengths), SD 1.92 cm (0.96 body lengths).",
+      "evidence": "Results and summary table.",
+      "limit": "Repeated jumps not independent animals; some peaks estimated when fish exceeded camera frame. Do not equate reported mean to population norm."
+    },
+    {
+      "claim": "20 jumps from five adult males in two-view setup; separate 22 jumps from four additional males in underwater analysis.",
+      "evidence": "Methods.",
+      "limit": "Do not imply all 42 jumps had full aerial measurements. Single lab-reared high-predation lineage."
+    },
+    {
+      "claim": "Dispersal is an author hypothesis, not a measured benefit.",
+      "evidence": "Discussion.",
+      "limit": "No field dispersal or comparative predator manipulation; no inferred neural mechanism or universal motivation."
+    }
+  ],
+  "notice_check": "Fresh searches of DOI, publisher, PubMed, PMC for correction/retraction did not surface a notice on 21 Dec; recheck before release.",
+  "reference_asset": {
+    "species": "Poecilia reticulata",
+    "licence": "CC BY 4.0",
+    "creator": "Amy E. Deacon, Hideyasu Shimadzu, Maria Dornelas, Indar W. Ramnarine and Anne E. Magurran (2015); cropped by Ellicrum (5 June 2026)",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Trinidadian_guppy_(Poecilia_reticulata)_male.png",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png",
+    "expected_bytes": 992186,
+    "expected_sha1": "1e9d2aad8a818c38e8accf3ecaed4912ad71a521",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_doi": "10.1002/ece3.1800",
+    "role": "Species reference only, from separate 2015 publication; not footage of 2013 experiment."
+  },
+  "reference_rights": "Commons separately lists CC BY 4.0 authors, source DOI, cropping and checksum; university repository independently states the 2015 article is CC BY 4.0. Use reference attribution and crop disclosure, not focal-study footage. Pin exact asset SHA256 first.",
+  "draft_visual_plan": [
+    "Branded opening with real species reference, label separately sourced photo.",
+    "Original simplified fish silhouette and waterline: backwards movement with pectoral fin emphasis.",
+    "Distinct forward body-bend takeoff and surface crossing, labelled schematic not measured trajectory.",
+    "Static ruler/body-length comparison with 3.52 body lengths reported mean and clear sample scope.",
+    "Show repeated jumps from same fish versus independent fish using simple counts, not a plotted distribution.",
+    "Separate observed motion from untested dispersal hypothesis, end with bounded answer."
+  ],
+  "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval."
+}
