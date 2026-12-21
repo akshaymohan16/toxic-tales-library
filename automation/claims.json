@@ -2713,8 +2713,17 @@
       "metricool_uuid": "-1906718878924714283",
       "completed_at": "2026-12-17T12:20:29Z",
       "provider_byte_verification_run": 50051291543
+    },
+    "production:2026-12-29": {
+      "owner_run_id": "publisher:2026-12-21T09:13:33Z",
+      "phase": "paper_selection",
+      "claimed_at": "2026-12-21T09:13:33Z",
+      "expires_at": "2026-12-21T09:43:33Z",
+      "status": "active",
+      "publication_date": "2026-12-29T10:00:00+01:00",
+      "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-17T09:24:45Z"
+  "updated_at": "2026-12-21T09:13:33Z"
 }

@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-20T20:15:45Z",
+  "observed_at": "2026-12-21T09:13:33Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -36,8 +36,8 @@
     "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-20T20:15:45Z",
-    "observed_at": "2026-12-20T20:15:45Z",
+    "calendar_checked_at": "2026-12-21T09:13:33Z",
+    "observed_at": "2026-12-21T09:13:33Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -66,7 +66,7 @@
     "observation_detail": "12 provider PUBLISHED + 4 future reservations + 2 remaining regular destinations = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-20T20:15:45Z",
+    "checked_at": "2026-12-21T09:13:33Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -85,8 +85,8 @@
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 0,
-    "earliest_missing_slot": null,
+    "missing_next_week_destinations": 4,
+    "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
     "provider_writes": 0,
     "tt015_instagram": {
       "id": "470711389",
@@ -94,11 +94,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-20T20:15:45Z",
+      "verified_at": "2026-12-21T09:13:33Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Fresh own-account Reel analytics matches exact caption, permalink and media ID 17959774305036398; 265 organic views; anonymous playback not verified.",
+      "analytics_result": "Own-account Reel analytics exact reviewed caption and permalink, 265 organic views; no anonymous playback verified.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -110,28 +110,28 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50655244049,
-      "job_id": 156305604767,
-      "public_verification": "Actual watchdog confirms public YouTube Short; thumbnail-only ERROR retained. No retry."
+      "run_id": 50674882975,
+      "job_id": 156367034922,
+      "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Current and following weeks complete; preserve all existing publications and December 22/25 exact-byte paired reservations. December 29 is the next future unreserved slot beyond the buffer. Reconcile only; no resubmission or extra production.",
-    "active_production_claim": null,
+    "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+    "active_production_claim": "production:2026-12-29",
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-20T20:15:45Z",
+      "checked_at": "2026-12-21T09:13:33Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Two historical Dec 15 notices: Instagram permissions revoked and exact TT-015 UUID failure; no newer notices."
+      "result": "Historical Dec 15 Instagram revocation and exact TT-015 failure; no newer notices."
     },
     "metadata_variance": "All 32 calendar entries match stored nonprivate readback; excluded private creator fields.",
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
-        "checked_at": "2026-12-20T20:15:45Z",
+        "checked_at": "2026-12-21T09:13:33Z",
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-20T20:15:45Z",
+          "checked_at": "2026-12-21T09:13:33Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18119078396272974",
@@ -181,7 +181,7 @@
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
     "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
-    "public_retrieval_this_run": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
+    "public_retrieval_this_run": "Anonymous Instagram and YouTube page retrieval unavailable; fresh authenticated own-account Reel analytics matched reviewed caption, permalink and organic views. No playback claimed.",
     "public_retrieval_limit": "Fresh public search did not return relevant social video pages; no anonymous playback verified."
   },
   "pending_build": {
@@ -525,9 +525,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-20T20:15:45Z",
-  "last_provider_reconciled_at": "2026-12-20T20:15:45Z",
-  "next_action": "Current and following weeks complete; preserve all existing publications and December 22/25 exact-byte paired reservations. December 29 is the next future unreserved slot beyond the buffer. Reconcile only; no resubmission or extra production.",
+  "updated_at": "2026-12-21T09:13:33Z",
+  "last_provider_reconciled_at": "2026-12-21T09:13:33Z",
+  "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -2951,7 +2951,7 @@
     }
   },
   "last_calendar_readback": "2026-12-20T20:15:45Z",
-  "calendar_reconciled_on": "2026-12-20T20:15:45Z",
+  "calendar_reconciled_on": "2026-12-21",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -3207,7 +3207,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-20T20:15:45Z",
+      "checked_at": "2026-12-21T09:13:33Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -3217,11 +3217,11 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-20T20:15:45Z",
+        "checked_at": "2026-12-21T09:13:33Z",
         "newer_revocation_found": false
       },
       "latest_positive_publication": {
-        "checked_at": "2026-12-20T20:15:45Z",
+        "checked_at": "2026-12-21T09:13:33Z",
         "uuid": "-2472284229531450266",
         "provider_status": "PUBLISHED",
         "public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
