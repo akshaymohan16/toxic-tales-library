@@ -527,7 +527,7 @@
   },
   "updated_at": "2026-12-21T12:17:11Z",
   "last_provider_reconciled_at": "2026-12-21T12:17:11Z",
-  "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
+  "next_action": "Resume TT-020 exact source render 50800849550; inspect actual build/deploy/public verification job conclusions/logs and exact artifacts. Independently review full encode and all required frames, cover, ASR/audio, rights, correction and scope before any release or scheduling. Review cover wording: 'Why the takeoff begins backwards' may imply untested purpose; require wording consistent with mechanics (How) if visual/editorial gate fails. Do not restart finished render merely because this handoff is pending. Jan 1 still unreserved; evaluate cached distinct paper.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -2093,310 +2093,23 @@
     "pending_public_verification_destinations": 0
   },
   "forward_buffer_pending_build": {
-    "episode_id": "TT-019",
+    "episode_id": "TT-020",
     "status": "in_progress",
-    "conclusion": null,
-    "source_path": "episodes/tt-019.json",
-    "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
-    "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
-    "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-    "entrypoint": "scripts/build_waterbug.py",
-    "renderer_path": "scripts/production_waterbug.py",
-    "observed_at": "2026-12-17T06:22:30Z",
-    "prior_completed_build": {
-      "episode_id": "TT-019",
-      "status": "completed_success",
-      "conclusion": "success",
-      "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "source_path": "episodes/tt-019.json",
-      "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
-      "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
-      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-      "entrypoint": "scripts/build_waterbug.py",
-      "run_id": 49895049067,
-      "actual_jobs": [
-        {
-          "job_id": 153765916184,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 153768435043,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 153769017515,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-16T20:15:29Z",
-      "prior_failed_build": {
-        "episode_id": "TT-019",
-        "status": "completed_failure",
-        "conclusion": "failure",
-        "source_commit": "c34645f106266b585be2ac3830e63e7e268a8955",
-        "source_path": "episodes/tt-019.json",
-        "source_git_blob_sha": "e2381b4a5faaf2b307a11d5f9ffaa6d8fc761de3",
-        "editorial_source_sha256": "8f5f406561be48a3df97e3f54647cb6ab13ac9fdc1c0bf80864cf4bfd08ea695",
-        "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-        "entrypoint": "scripts/build_waterbug.py",
-        "run_id": 49863826505,
-        "actual_jobs": [
-          {
-            "job_id": 153655518949,
-            "name": "build",
-            "status": "completed",
-            "conclusion": "failure"
-          },
-          {
-            "job_id": 153656503791,
-            "name": "deploy",
-            "status": "completed",
-            "conclusion": "skipped"
-          },
-          {
-            "job_id": 153656506022,
-            "name": "verify-public-media",
-            "status": "completed",
-            "conclusion": "skipped"
-          }
-        ],
-        "observed_at": "2026-12-16T20:15:29Z",
-        "prior_failed_build": {
-          "episode_id": "TT-019",
-          "status": "completed_failure",
-          "conclusion": "failure",
-          "source_commit": "aab1bed685df7bdf295004d79c2252fc2a5585a6",
-          "source_path": "episodes/tt-019.json",
-          "source_git_blob_sha": "cf4230a5778ff70e623d2560d339f17eafff2742",
-          "editorial_source_sha256": "0b4ed799a5aacb7a84ca1e6e064c1c4fb63c579536a655dc072b7b29d2947fdb",
-          "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-          "entrypoint": "scripts/build_waterbug.py",
-          "run_id": 49830073532,
-          "actual_jobs": [
-            {
-              "job_id": 153535387945,
-              "name": "build",
-              "status": "completed",
-              "conclusion": "failure"
-            },
-            {
-              "job_id": 153537309964,
-              "name": "deploy",
-              "status": "completed",
-              "conclusion": "skipped"
-            },
-            {
-              "job_id": 153537310586,
-              "name": "verify-public-media",
-              "status": "completed",
-              "conclusion": "skipped"
-            }
-          ],
-          "observed_at": "2026-12-16T17:47:10Z",
-          "prior_failed_build": {
-            "episode_id": "TT-019",
-            "status": "completed_failure",
-            "conclusion": "failure",
-            "source_commit": "eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb",
-            "source_path": "episodes/tt-019.json",
-            "source_git_blob_sha": "30df8d46c41e0f0d33abfad18f45bd4df883469a",
-            "editorial_source_sha256": "85576c264009e337d419022bc3fc1f5e4c94e30b4a67466d90d3e00a1810250b",
-            "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-            "entrypoint": "scripts/build_waterbug.py",
-            "run_id": 49794394499,
-            "actual_jobs": [
-              {
-                "job_id": 153410093701,
-                "name": "build",
-                "status": "completed",
-                "conclusion": "failure"
-              },
-              {
-                "job_id": 153411171439,
-                "name": "verify-public-media",
-                "status": "completed",
-                "conclusion": "skipped"
-              }
-            ],
-            "observed_at": "2026-12-16T15:13:01Z",
-            "prior_failed_build": {
-              "episode_id": "TT-019",
-              "status": "completed_failure",
-              "conclusion": "failure",
-              "source_commit": "a086fa6bbbc917bcf19ac44186e0ba8d7cd92343",
-              "source_path": "episodes/tt-019.json",
-              "source_git_blob_sha": "a7ee11b12e2c864cf4dd5c68429332e3e5159cb1",
-              "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-              "entrypoint": "scripts/build_waterbug.py",
-              "run_id": 49793906843,
-              "actual_jobs": [
-                {
-                  "job_id": 153408260598,
-                  "name": "build",
-                  "status": "completed",
-                  "conclusion": "failure"
-                },
-                {
-                  "job_id": 153408818796,
-                  "name": "deploy",
-                  "status": "completed",
-                  "conclusion": "skipped"
-                },
-                {
-                  "job_id": 153408819781,
-                  "name": "verify-public-media",
-                  "status": "completed",
-                  "conclusion": "skipped"
-                }
-              ],
-              "observed_at": "2026-12-16T12:12:10Z",
-              "prior_failed_build": {
-                "episode_id": "TT-019",
-                "status": "completed_failure",
-                "conclusion": "failure",
-                "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
-                "source_path": "episodes/tt-019.json",
-                "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
-                "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-                "entrypoint": "scripts/build_waterbug.py",
-                "run_id": 49762884928,
-                "job_id": 153301942493,
-                "actual_jobs": [
-                  {
-                    "job_id": 153301942493,
-                    "name": "build",
-                    "status": "in_progress",
-                    "conclusion": null
-                  }
-                ],
-                "observed_at": "2026-12-16T09:21:46.231Z",
-                "prior_failed_build": {
-                  "run_id": 49762481052,
-                  "job_id": 153300586569,
-                  "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
-                  "conclusion": "failure",
-                  "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
-                },
-                "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
-                "error": "Caption overflow: a median lethal concentration below that highest feeding-test dose. Pre-render validation failed; deploy and verify skipped.",
-                "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
-              },
-              "repair": "Rechunked all ten segments at natural phrase boundaries, maximum 41 characters per caption; concatenated caption strings match every spoken segment exactly. No narration, evidence, renderer, or gate changes. Exact Git source readback matched.",
-              "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-width repair run 49793906843 (source a086fa6bbbc917bcf19ac44186e0ba8d7cd92343). Check actual job conclusions and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. If failure diagnose actual log; no repeat unchanged build. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-              "error": "Editorial review stale after caption rechunking; exact pre-render source gate rejected before encode."
-            },
-            "superseded_parallel_archive_build": {
-              "run_id": 49794120071,
-              "source_commit": "cc9f1db5cc7476e1766c7cc338b40ff8870e90af",
-              "actual_jobs": [
-                {
-                  "job_id": 153409003351,
-                  "name": "build",
-                  "status": "completed",
-                  "conclusion": "failure"
-                },
-                {
-                  "job_id": 153410090792,
-                  "name": "deploy",
-                  "status": "completed",
-                  "conclusion": "skipped"
-                },
-                {
-                  "job_id": 153410091258,
-                  "name": "verify-public-media",
-                  "status": "completed",
-                  "conclusion": "skipped"
-                }
-              ],
-              "reason": "Automatically triggered by ledger heartbeat; old editorial binding, no approval or submission."
-            },
-            "repair": "Rechecked complete source and evidence; independently reproduced previous canonical editorial SHA and exact evidence SHA, verified only caption strings changed, all spoken words preserved, maximum 41 characters. Rebound pre-render editorial review to new exact source SHA. No frozen inputs or quality gates modified; independent encoded-export review remains outstanding.",
-            "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-only editorial-rebound build 49794394499 (source eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb). Check actual jobs, and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. Older same-source-with-stale-review run 49794120071 is superseded; inspect conclusion but do not restart. Preserve TT-015 recovered original UUID and TT-016/018 reservations.",
-            "error": "Segment 6 voice transcription mismatch: expected sixty-two percent fewer snails, ASR returned 862%. No final encode or release. Gate retained."
-          },
-          "repair": "Segment six revised to accurately state more than half, retaining exact 62% at 0.1 ppm in unchanged planned graphic and research evidence. Matched captions to speech and independently reproduced old canonical editorial hash and evidence hash before rebinding new pre-render source. No frozen renderer or quality gate changes. Final encoded review outstanding.",
-          "next_action": "December 25 pair unreserved. Resume exact TT-019 narration-repaired run 49830073532 (source aab1bed685df7bdf295004d79c2252fc2a5585a6). Inspect actual build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, correction and public deployment before release and both reservations. If failed diagnose actual fault or evaluate eligible alternative; no unchanged rerender. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-          "error": "Shot exceeds 8 seconds after all 10 segments synthesize and align; actual offending shot not identified by log. No encode/release."
-        },
-        "repair": "Shortened longer narration segments 3, 4, 8, 9 and 10; exact spoken captions, unchanged visual/evidence claims and eight-second gate. Corrected CC0 photo URL typo. Reproduced prior canonical editorial and evidence SHA before rebinding and verified new source bytes. No final encode or release approval.",
-        "next_action": "December 25 pair unreserved. Resume exact TT-019 shot-duration repaired build 49863826505, commit c34645f106266b585be2ac3830e63e7e268a8955; actual build job 153655518949 in progress. Inspect final job conclusions; if success retrieve exact compact review and MP4, verify SHA, all scenes/transitions, audio/ASR, corrections, rights, release and deployment before both reservations. If duration gate still fails, diagnose specific source timing or park candidate. Never rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-        "error": "Voice transcription mismatch TT-019/2: 24 separate tubs, 4 treatments, 6 independent tubs per treatment. Spoken number words versus ASR digits; gate failed before encoding."
-      },
-      "repair": "Only segment 3 narration and captions changed to describe independent tubs without numeric ASR tokens; exact 24/4/6 numerical graphics, post caption and evidence unchanged. Reproduced old editorial/evidence SHA, verified new exact source, captions match speech. No frozen renderer or gate modification. Final export review outstanding.",
-      "next_action": "December 25 pair unreserved. Resume exact TT-019 ASR-repaired build 49895049067 (source b55a8bc2585350849860d288055b2dac82336668; build job 153765916184). Inspect actual conclusion, on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, opening/cover/audio/ASR, source rights/corrections and public deployment before release and both reservations. On failure diagnose actual log or park candidate; no unchanged rerender. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-      "review_artifact_id": 17045465298
-    },
-    "prior_export_review": {
-      "episode_id": "TT-019",
-      "status": "failed_independent_visual_gate",
-      "run_id": 49895049067,
-      "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-      "actual_jobs": [
-        {
-          "job_id": 153765916184,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 153768435043,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 153769017515,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "review_artifact_id": 17045465298,
-      "pages_artifact_id": 17045080620,
-      "live_verification_artifact_id": 17044732658,
-      "site_manifest_artifact_id": 17042799195,
-      "outer_zip_sha256": "7fc89b8d14c8002bb174929eab50ccc31b9a07405586d12f77021779d889d19d",
-      "review_zip_sha256": "d1ceb32227771df7ac66585a14038a8bfbc70d8faee02cfed56f30bf5eb29633",
-      "review_index_sha256": "e009fa1263ffcdb2cd58c0e5da620c48bf7bdaa8db492e94724a98db9bee9dca",
-      "manifest_sha256": "978703e1cc82ce0ada6762a194ef68c20184c5e313f4e0d731616af9d965a67b",
-      "fingerprint": "3c07f49035c57b1320e56772c730de6b14446d90ae863cef8762bc41ef8ea652",
-      "encoded_video_sha256_reported": "d85b3605aa1904b8f817ebb0e5591611d534ef83be9b8ec96f7dc1f978d003a0",
-      "cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
-      "source_episode_file_sha256": "360b13617dbf71af59525d6e7f6a067f851d90300ca308556f42b109fa5e1ad9",
-      "package_members_verified": 54,
-      "reviewed_at": "2026-12-17T06:21:00Z",
-      "visual_frames_inspected": "All ten shot midpoints, 20 early samples, 18 boundary samples, contact sheet, opening 0/1s, final and cover at phone size.",
-      "findings": [
-        "Shot 2: 10 SNAILS label overlaps bottom row of snail icons in midpoint and both early encoded samples. Fail readable explanatory graphic.",
-        "Other inspected samples: neutral fades between scenes, photo contained, branded opening, exact 62% relative result, nominal dose and separate LC50/formulation limits legible; no other obvious collisions identified."
-      ],
-      "reported_audio": {
-        "duration_seconds": 51.291667,
-        "max_shot_seconds": 6.536,
-        "final_asr_similarity": 0.9921259842519685,
-        "minimum_segment_similarity": 0.9167,
-        "reported_output_lufs": -15.95,
-        "reported_output_peak_dbtp": -4.72
-      },
-      "audio_review_limit": "Manifest segment/final ASR and loudness reviewed, including ten/10, clothianidin, and negations. Exact independent MP4 retrieval via public path unavailable; no independent MP4 decode/hash or listening/playback claimed after visual rejection. Cloud public-byte verifier reports success on 91 files, not a substitute for independent exact-byte review.",
-      "fresh_correction_check": "17 Dec publisher and PubMed records show 15 Mar 2018 correction DOI 10.1371/journal.pone.0194634; field correction only, not the laboratory claim. Fresh Wikimedia Commons CC0 author Christian Grenier and original SHA1/size matched prior pin record.",
-      "release": false,
-      "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
-    },
-    "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-    "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
-    "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
-    "run_id": 49991218828,
+    "source_path": "episodes/tt-020.json",
+    "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
+    "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
+    "entrypoint": "scripts/build_guppy.py",
+    "renderer_path": "scripts/production_guppy.py",
+    "requested_at": "2026-12-21T12:24:01Z",
+    "next_action": "Resume TT-020 exact source render 50800849550; inspect actual build/deploy/public verification job conclusions/logs and exact artifacts. Independently review full encode and all required frames, cover, ASR/audio, rights, correction and scope before any release or scheduling. Review cover wording: 'Why the takeoff begins backwards' may imply untested purpose; require wording consistent with mechanics (How) if visual/editorial gate fails. Do not restart finished render merely because this handoff is pending. Jan 1 still unreserved; evaluate cached distinct paper.",
+    "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
+    "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
+    "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
+    "run_id": 50800849550,
+    "job_id": 156774306292,
     "actual_jobs": [
       {
-        "job_id": 154095069555,
+        "job_id": 156774306292,
         "name": "build",
         "status": "in_progress",
         "conclusion": null
@@ -3410,5 +3123,31 @@
       }
     ],
     "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
+  },
+  "forward_buffer_pending_reference_pin": {
+    "episode_id": "TT-020",
+    "status": "completed_success_log_reviewed",
+    "request_path": "automation/qa/tt-020-asset-request.json",
+    "workflow": ".github/workflows/tt020-reference-pin.yml",
+    "requested_at": "2026-12-21T12:17:11Z",
+    "next_action": "Use exact pinned bytes in source. No repeat pin; complete source-specific pre-render, then independently review exact encoded export.",
+    "source_commit": "2fc5057585d97aa293ee525eae07952fc161e981",
+    "run_id": 50799893430,
+    "job_id": 156771055726,
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "id": 156771055726,
+        "name": "pin",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "observed_at": "2026-12-21T12:24:00.7409712Z",
+    "request_sha256": "d62fdf8356e9fcdeb2b4b571d1b763df1447841323720fcc65db8d83abe61afd",
+    "asset_sha256": "75ae9a87bb14048b2f5900bfe1ad50caddd21d7bbd354a6f8668559eeeb69430",
+    "asset_bytes": 992186,
+    "licence": "CC BY 4.0",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
   }
 }
