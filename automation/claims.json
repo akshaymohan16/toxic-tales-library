@@ -2716,12 +2716,12 @@
     },
     "production:2026-12-29": {
       "owner_run_id": "publisher:2026-12-21T12:17:11Z",
-      "phase": "source_specific_pre_render",
+      "phase": "render_requested",
       "claimed_at": "2026-12-21T12:24:01Z",
       "expires_at": "2026-12-21T13:17:11Z",
-      "status": "active",
+      "status": "released",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "TT-020 pinned licensed species image and independently verified cache. Prepare source-specific motion and evidence, then render under current production standard. No submission or release approval. January 1 pair still unreserved.",
+      "next_action": "Inspect actual TT-020 build, deploy and verify-public-media jobs for this source commit. If success retrieve exact compact review package and MP4, verify SHA and independently inspect all encoded scenes/transitions, cover, opening, ASR/audio, scope, correction and rights. No release or reservations before pass. If failed diagnose actual error. Jan 1 pair still unreserved; evaluate cached distinct paper.",
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2792,7 +2792,20 @@
         "licence": "CC BY 4.0",
         "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
       },
-      "provider_write_occurred": false
+      "provider_write_occurred": false,
+      "released_at": "2026-12-21T12:24:01Z",
+      "release_reason": "Source preparation completed; await actual build. No provider writes.",
+      "pending_build": {
+        "episode_id": "TT-020",
+        "status": "requested",
+        "source_path": "episodes/tt-020.json",
+        "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
+        "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
+        "entrypoint": "scripts/build_guppy.py",
+        "renderer_path": "scripts/production_guppy.py",
+        "requested_at": "2026-12-21T12:24:01Z",
+        "next_action": "Inspect actual TT-020 build, deploy and verify-public-media jobs for this source commit. If success retrieve exact compact review package and MP4, verify SHA and independently inspect all encoded scenes/transitions, cover, opening, ASR/audio, scope, correction and rights. No release or reservations before pass. If failed diagnose actual error. Jan 1 pair still unreserved; evaluate cached distinct paper."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
