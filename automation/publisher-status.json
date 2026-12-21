@@ -2664,7 +2664,7 @@
     "reserved_destination_receipts": 0,
     "status": "Production required; no live reservations December 29 or January 1.",
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "next_action": "Inspect new TT-020 cover-scope repair build and actual jobs, retrieve fresh exact review package and MP4, verify every review gate and public hashes before release or submission. Preserve original failed export record. Jan 1 still missing.",
+    "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec29-jan01-behaviour-reserve-20261221",
@@ -2709,8 +2709,8 @@
     "working_candidate": {
       "episode_id": "TT-020",
       "doi": "10.1371/journal.pone.0061617",
-      "status": "repair_requested_awaiting_workflow_id",
-      "next_action": "Inspect new TT-020 cover-scope repair build and actual jobs, retrieve fresh exact review package and MP4, verify every review gate and public hashes before release or submission. Preserve original failed export record. Jan 1 still missing."
+      "status": "pending",
+      "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing."
     },
     "pending_reference_pin": {
       "episode_id": "TT-019",
@@ -5840,7 +5840,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Inspect new TT-020 cover-scope repair build and actual jobs, retrieve fresh exact review package and MP4, verify every review gate and public hashes before release or submission. Preserve original failed export record. Jan 1 still missing.",
+  "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6974,7 +6974,7 @@
   },
   "tt020_pending_build": {
     "episode_id": "TT-020",
-    "status": "repair_requested_awaiting_workflow_id",
+    "status": "pending",
     "source_path": "episodes/tt-020.json",
     "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
     "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
@@ -7074,7 +7074,22 @@
       "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
     },
     "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
-    "next_action": "Inspect new TT-020 cover-scope repair build and actual jobs, retrieve fresh exact review package and MP4, verify every review gate and public hashes before release or submission. Preserve original failed export record. Jan 1 still missing."
+    "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing.",
+    "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
+    "source_git_blob_sha": "4a225987878bf59080fd7289a9899603b5905215",
+    "run_id": 50832162487,
+    "actual_jobs": [],
+    "job_id": null,
+    "watchdog_run_id": 50832162375,
+    "watchdog_actual_jobs": [
+      {
+        "job_id": 156881918476,
+        "name": "audit",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "observed_at": "2026-12-21T15:12:19Z"
   },
   "tt020_prior_export_review": {
     "episode_id": "TT-020",
