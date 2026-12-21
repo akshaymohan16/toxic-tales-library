@@ -530,9 +530,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-21T20:19:30Z",
+  "updated_at": "2026-12-21T20:20:15Z",
   "last_provider_reconciled_at": "2026-12-21T20:19:30Z",
-  "next_action": "TT-020 duration repair completed; independently reviewed exact 46.833-second export and matched 59 package members and 95-file public verification. Acquire/re-read production ownership, commit exact release, then verify release-specific deployed queue before both Dec 29 submissions. Jan 1 still unreserved.",
+  "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -3219,5 +3219,19 @@
     "public_files_verified": 95,
     "release": false,
     "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
+  },
+  "forward_buffer_pending_release_deployment": {
+    "episode_id": "TT-020",
+    "status": "pending_release_deployment",
+    "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+    "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+    "review_run": 50858136256,
+    "review_artifact_id": 17461803715,
+    "source_files_sha256": {
+      "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
+      "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
+    },
+    "requested_at": "2026-12-21T20:20:15Z",
+    "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes."
   }
 }

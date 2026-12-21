@@ -2716,12 +2716,12 @@
     },
     "production:2026-12-29": {
       "owner_run_id": "publisher:2026-12-21T20:19:30Z",
-      "phase": "exact_release_review",
+      "phase": "release_deployment_handoff",
       "claimed_at": "2026-12-21T20:19:30Z",
       "expires_at": "2026-12-21T21:19:30Z",
-      "status": "active",
+      "status": "released",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "TT-020 duration repair completed; independently reviewed exact 46.833-second export and matched 59 package members and 95-file public verification. Acquire/re-read production ownership, commit exact release, then verify release-specific deployed queue before both Dec 29 submissions. Jan 1 still unreserved.",
+      "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes.",
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2945,7 +2945,9 @@
         "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
         "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
         "release": false
-      }
+      },
+      "released_at": "2026-12-21T20:20:15Z",
+      "release_reason": "Exact independent release committed; no provider write; next run reconcile and verify release deployment."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
