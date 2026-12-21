@@ -1120,42 +1120,107 @@
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-020",
-    "status": "completed_success_review_failed",
+    "status": "repair_requested_awaiting_workflow_id",
     "source_path": "episodes/tt-020.json",
-    "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
+    "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
     "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
     "entrypoint": "scripts/build_guppy.py",
     "renderer_path": "scripts/production_guppy.py",
-    "requested_at": "2026-12-21T12:24:01Z",
-    "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
-    "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
-    "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
-    "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
-    "run_id": 50800849550,
-    "job_id": 156774306292,
-    "actual_jobs": [
-      {
-        "job_id": 156774306292,
-        "name": "build",
-        "status": "completed",
-        "conclusion": "success"
+    "requested_at": "2026-12-21T15:12:19Z",
+    "prior_completed_build": {
+      "episode_id": "TT-020",
+      "status": "completed_success_review_failed",
+      "source_path": "episodes/tt-020.json",
+      "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
+      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
+      "entrypoint": "scripts/build_guppy.py",
+      "renderer_path": "scripts/production_guppy.py",
+      "requested_at": "2026-12-21T12:24:01Z",
+      "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
+      "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
+      "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
+      "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
+      "run_id": 50800849550,
+      "job_id": 156774306292,
+      "actual_jobs": [
+        {
+          "job_id": 156774306292,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 156776412563,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 156776683951,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "conclusion": "success",
+      "observed_at": "2026-12-21T15:12:19Z",
+      "review_artifact_id": 17437683439
+    },
+    "prior_export_review": {
+      "episode_id": "TT-020",
+      "status": "failed_independent_cover_scope_gate",
+      "run_id": 50800849550,
+      "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
+      "actual_jobs": [
+        {
+          "job_id": 156774306292,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 156776412563,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 156776683951,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review_artifact_id": 17437683439,
+      "pages_artifact_id": 17437921772,
+      "live_verification_artifact_id": 17438670678,
+      "site_manifest_artifact_id": 17438540351,
+      "review_zip_sha256": "d42a93ce993d2387a95cc3bf4f47d9844dfd9af077547d9c1652bede426a7e36",
+      "review_index_sha256": "42fc6a99435a8f93e2cc5daacd2dc6db59fe3b557f60ac6444dd56c183dc4c77",
+      "manifest_sha256": "9e869ead52514dfa4edc43f775852d9374d08bbf28eca8a46c3463e328019cfc",
+      "fingerprint": "0f4ab28e5654a16bd86e3ae43262bdc4692b5c86782ba407c08cbb96b4aff965",
+      "encoded_video_sha256_reported": "16bb329c6f88f45e4e0504c67e93e859a5518cf9541eab632af7d167ce3775ec",
+      "cover_sha256": "f33586eaaf57abb81cd529d7bff1d4465ea9783a6bf15e741f86ee0588106961",
+      "source_episode_file_sha256": "63d576c1228a74e62f9bda31306d6a72b82fd913b782c378006bf2d8d271079a",
+      "package_members_verified": 59,
+      "reviewed_at": "2026-12-21T15:12:19Z",
+      "visual_frames_inspected": "All 11 shot midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final frame and cover on small-scale contact sheets.",
+      "findings": [
+        "Cover reads 'Why the takeoff begins backwards'; the film explicitly concludes how, not why. The study does not establish a causal or adaptive explanation for the backwards preparation. Change to a mechanics-only factual hook.",
+        "Midpoints and early frames show separate sample counts, explicitly conceptual movement, reported mean and hypothesis vs result; boundary samples show intended fades. No other obvious collision at inspected scale."
+      ],
+      "reported_audio": {
+        "duration_seconds": 44.583008,
+        "minimum_segment_similarity": 0.88,
+        "transcript_review": "Final and segment ASR include guppy, backwards, pectoral fins, body lengths and negation. First segment take-off token split only."
       },
-      {
-        "job_id": 156776412563,
-        "name": "deploy",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 156776683951,
-        "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
-      }
-    ],
-    "conclusion": "success",
-    "observed_at": "2026-12-21T15:12:19Z",
-    "review_artifact_id": 17437683439
+      "audio_review_limit": "Only compact package and reported ASR reviewed. No independent MP4 retrieval, decode, listening or continuous playback; no release approval.",
+      "public_files_verified": 95,
+      "release": false,
+      "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
+    },
+    "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
+    "next_action": "Inspect new TT-020 cover-scope repair build and actual jobs, retrieve fresh exact review package and MP4, verify every review gate and public hashes before release or submission. Preserve original failed export record. Jan 1 still missing."
   },
   "forward_buffer_pending_reference_pin": {
     "episode_id": "TT-020",
