@@ -2715,13 +2715,13 @@
       "provider_byte_verification_run": 50051291543
     },
     "production:2026-12-29": {
-      "owner_run_id": "publisher:2026-12-21T15:12:19Z",
-      "phase": "repair_render_requested",
-      "claimed_at": "2026-12-21T15:12:19Z",
-      "expires_at": "2026-12-21T16:12:19Z",
-      "status": "released",
+      "owner_run_id": "publisher:2026-12-21T17:17:56Z",
+      "phase": "exact_export_review",
+      "claimed_at": "2026-12-21T17:17:56Z",
+      "expires_at": "2026-12-21T18:17:56Z",
+      "status": "active",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing.",
+      "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2764,8 +2764,8 @@
       },
       "episode_id": "TT-020",
       "doi": "10.1371/journal.pone.0061617",
-      "prior_claim_owner": "publisher:2026-12-21T12:17:11Z",
-      "reason": "Original build complete; independent cover scope review failed. Live calendars match all 32 receipts; no Dec 29 reservation or unresolved submission. Prior claim released.",
+      "prior_claim_owner": "publisher:2026-12-21T15:12:19Z",
+      "reason": "Live reconciliation: no Dec 29 reservations, prior claim released, actual corrected render completed; review exact bytes.",
       "pending_reference_pin": {
         "episode_id": "TT-020",
         "status": "completed_success_log_reviewed",
@@ -2795,7 +2795,7 @@
       "provider_write_occurred": false,
       "pending_build": {
         "episode_id": "TT-020",
-        "status": "pending",
+        "status": "completed_success_review_in_progress",
         "source_path": "episodes/tt-020.json",
         "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
         "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
@@ -2895,12 +2895,31 @@
           "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
         },
         "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
-        "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing.",
+        "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
         "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
         "source_git_blob_sha": "4a225987878bf59080fd7289a9899603b5905215",
         "run_id": 50832162487,
-        "actual_jobs": [],
-        "job_id": null,
+        "actual_jobs": [
+          {
+            "job_id": 156883907913,
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 156886190204,
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 156886545736,
+            "name": "verify-public-media",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "job_id": 156883907913,
         "watchdog_run_id": 50832162375,
         "watchdog_actual_jobs": [
           {
@@ -2910,7 +2929,19 @@
             "conclusion": "success"
           }
         ],
-        "observed_at": "2026-12-21T15:12:19Z"
+        "observed_at": "2026-12-21T17:17:56Z",
+        "conclusion": "success",
+        "review_artifact_id": 17452171673,
+        "pages_artifact_id": 17452276391,
+        "live_verification_artifact_id": 17450698806,
+        "site_manifest_artifact_id": 17451867621,
+        "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
+        "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
+        "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
+        "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
+        "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
+        "package_members_verified": 59,
+        "public_files_verified": 95
       },
       "prior_export_review": {
         "episode_id": "TT-020",

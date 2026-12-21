@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-21T15:12:19Z",
+  "updated_at": "2026-12-21T17:17:56Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -16,7 +16,7 @@
       "metricool_uuid": "-1192184345366019955",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-21T15:12:19Z"
+      "provider_readback_checked_at": "2026-12-21T17:17:56Z"
     },
     {
       "date": "2026-12-22T10:00:00+01:00",
@@ -28,7 +28,7 @@
       "metricool_uuid": "5622574323872186979",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-21T15:12:19Z"
+      "provider_readback_checked_at": "2026-12-21T17:17:56Z"
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
@@ -40,7 +40,7 @@
       "metricool_uuid": "2936081880227596097",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_byte_verification_run": 50051291543,
-      "provider_readback_checked_at": "2026-12-21T15:12:19Z"
+      "provider_readback_checked_at": "2026-12-21T17:17:56Z"
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
@@ -52,11 +52,11 @@
       "metricool_uuid": "-1906718878924714283",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_byte_verification_run": 50051291543,
-      "provider_readback_checked_at": "2026-12-21T15:12:19Z"
+      "provider_readback_checked_at": "2026-12-21T17:17:56Z"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-21T15:12:19Z",
+    "checked_at": "2026-12-21T17:17:56Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -84,12 +84,13 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-21T15:12:19Z",
+      "verified_at": "2026-12-21T17:17:56Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
       "analytics_result": "Fresh own-account Reel analytics exact reviewed caption, permalink and media ID; 266 organic views. No anonymous playback verified.",
-      "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
+      "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
+      "organic_views": 266
     },
     "tt015_youtube": {
       "id": "458896799",
@@ -100,20 +101,22 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50768126138,
-      "job_id": 156663823736,
+      "run_id": 50832324666,
+      "job_id": 156882484742,
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
+    "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
     "active_production_claim": "production:2026-12-29",
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-21T15:12:19Z",
-      "scope": "own brand Metricool service alerts, seven days",
-      "result": "Only historical Dec 15 Instagram permission revocation and publication failure; no newer notices."
+      "checked_at": "2026-12-21T17:17:56Z",
+      "scope": "brand service alerts, seven days",
+      "newer_revocation_found": false,
+      "prior_failure_uuid": "5343518701117984295",
+      "prior_incident": "2026-12-15T09:03:46Z"
     },
-    "metadata_variance": "All 32 calendar entries match stored nonprivate readback; excluded private creator fields.",
+    "metadata_variance": "All 32 entries match stored nonprivate snapshots; creator fields excluded.",
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
@@ -167,12 +170,14 @@
       "requested_at": "2026-12-18T09:12:42Z",
       "request_path": "automation/youtube-public-verification-request.json",
       "run_id": 50264545869,
-      "status": "both_verified"
+      "status": "both_verified",
+      "checked_at": "2026-12-21T17:17:56Z",
+      "organic_views": 562
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
     "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
-    "public_retrieval_this_run": "Fresh public search did not return relevant social video pages. Authenticated own-account exact Reel analytics and watchdog TT-009 public metadata verification succeeded. No playback claimed.",
-    "public_retrieval_limit": "Fresh public search did not return relevant social video pages; no anonymous playback verified."
+    "public_retrieval_this_run": "Public social URLs not independently retrievable via web; TT-009 verified by actual watchdog, TT-015 and TT-016 by authenticated account analytics.",
+    "public_retrieval_limit": "No social playback claimed."
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -222,16 +227,16 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Resume TT-020 exact source render 50800849550; inspect actual build/deploy/public verification job conclusions/logs and exact artifacts. Independently review full encode and all required frames, cover, ASR/audio, rights, correction and scope before any release or scheduling. Review cover wording: 'Why the takeoff begins backwards' may imply untested purpose; require wording consistent with mechanics (How) if visual/editorial gate fails. Do not restart finished render merely because this handoff is pending. Jan 1 still unreserved; evaluate cached distinct paper.",
+  "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
   "latest_post_reconciliation_verification": {
-    "run_id": 50768126138,
-    "job_id": 156663823736,
+    "run_id": 50832324666,
+    "job_id": 156882484742,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-21T12:17:11Z"
+    "observed_at": "2026-12-21T17:17:56Z"
   },
   "pending_archive_verification": {
     "run_id": 50655243983,
@@ -1120,7 +1125,7 @@
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-020",
-    "status": "pending",
+    "status": "completed_success_review_in_progress",
     "source_path": "episodes/tt-020.json",
     "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
     "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
@@ -1220,12 +1225,31 @@
       "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
     },
     "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
-    "next_action": "Resume exact TT-020 cover-scope repair run 50832162487. Inspect final build/deploy/public verification jobs and logs, retrieve new review package and exact MP4, verify every review gate and public hashes before release or submission. Preserve rejected earlier fingerprint. January 1 pair remains missing.",
+    "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
     "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
     "source_git_blob_sha": "4a225987878bf59080fd7289a9899603b5905215",
     "run_id": 50832162487,
-    "actual_jobs": [],
-    "job_id": null,
+    "actual_jobs": [
+      {
+        "job_id": 156883907913,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156886190204,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156886545736,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "job_id": 156883907913,
     "watchdog_run_id": 50832162375,
     "watchdog_actual_jobs": [
       {
@@ -1235,7 +1259,19 @@
         "conclusion": "success"
       }
     ],
-    "observed_at": "2026-12-21T15:12:19Z"
+    "observed_at": "2026-12-21T17:17:56Z",
+    "conclusion": "success",
+    "review_artifact_id": 17452171673,
+    "pages_artifact_id": 17452276391,
+    "live_verification_artifact_id": 17450698806,
+    "site_manifest_artifact_id": 17451867621,
+    "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
+    "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
+    "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
+    "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
+    "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
+    "package_members_verified": 59,
+    "public_files_verified": 95
   },
   "forward_buffer_pending_reference_pin": {
     "episode_id": "TT-020",
