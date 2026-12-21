@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-21",
-  "updated_at": "2026-12-21T12:17:11Z",
+  "updated_at": "2026-12-21T12:24:01Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -3546,14 +3546,32 @@
     "candidate_note": "automation/qa/tt-017-preproduction.json",
     "pending_reference_pin": {
       "episode_id": "TT-020",
-      "status": "requested",
+      "status": "completed_success_log_reviewed",
       "request_path": "automation/qa/tt-020-asset-request.json",
       "workflow": ".github/workflows/tt020-reference-pin.yml",
       "requested_at": "2026-12-21T12:17:11Z",
-      "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval."
+      "next_action": "Use exact pinned bytes in source. No repeat pin; complete source-specific pre-render, then independently review exact encoded export.",
+      "source_commit": "2fc5057585d97aa293ee525eae07952fc161e981",
+      "run_id": 50799893430,
+      "job_id": 156771055726,
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "id": 156771055726,
+          "name": "pin",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "observed_at": "2026-12-21T12:24:00.7409712Z",
+      "request_sha256": "d62fdf8356e9fcdeb2b4b571d1b763df1447841323720fcc65db8d83abe61afd",
+      "asset_sha256": "75ae9a87bb14048b2f5900bfe1ad50caddd21d7bbd354a6f8668559eeeb69430",
+      "asset_bytes": 992186,
+      "licence": "CC BY 4.0",
+      "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
     },
     "calendar_checked_at": "2026-12-21T09:13:33Z",
-    "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval.",
+    "next_action": "TT-020 pinned licensed species image and independently verified cache. Prepare source-specific motion and evidence, then render under current production standard. No submission or release approval. January 1 pair still unreserved.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -6164,7 +6182,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval.",
+  "next_action": "TT-020 pinned licensed species image and independently verified cache. Prepare source-specific motion and evidence, then render under current production standard. No submission or release approval. January 1 pair still unreserved.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6347,30 +6365,34 @@
     }
   },
   "latest_archive_workflow": {
-    "run_id": 50767924825,
-    "job_id": 156663150314,
+    "run_id": 50799148951,
+    "job_id": 156768515883,
     "status": "completed_success",
     "conclusion": "success",
-    "next_action": "Inspect actual build/deploy/public verification jobs; preserve released media.",
     "actual_jobs": [
       {
-        "job_id": 156663150314,
+        "job_id": 156768515883,
         "name": "build",
+        "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 156664387509,
+        "job_id": 156769482978,
         "name": "deploy",
+        "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 156664670314,
+        "job_id": 156769776690,
         "name": "verify-public-media",
+        "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 91,
-    "observed_at": "2026-12-21T12:17:11Z"
+    "verification_artifact_id": 17436779645,
+    "observed_at": "2026-12-21T12:22:47Z",
+    "next_action": "Preserve completed archive deployment; do not rerun."
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -7064,14 +7086,14 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "latest_watchdog": {
-    "run_id": 50768126138,
-    "job_id": 156663823736,
+    "run_id": 50799149033,
+    "job_id": 156768515643,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-21T12:17:11Z"
+    "observed_at": "2026-12-21T12:19:54Z"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
@@ -7267,10 +7289,28 @@
   },
   "tt020_pending_reference_pin": {
     "episode_id": "TT-020",
-    "status": "requested",
+    "status": "completed_success_log_reviewed",
     "request_path": "automation/qa/tt-020-asset-request.json",
     "workflow": ".github/workflows/tt020-reference-pin.yml",
     "requested_at": "2026-12-21T12:17:11Z",
-    "next_action": "Inspect actual TT-020 pin workflow jobs and exact ASSET_PIN_RESULT; match request and independently verified cache hashes. If success, use pinned image bytes and draft source-specific motion scenes with frozen predecessors delegated; finish evidence/notice/licence checks, editorial SHA, pre-render gates, render and independent exact-export review. No reservation until all gates pass. Review cached ant or lionfish primary text for Jan 1; no new paper retrieval."
+    "next_action": "Use exact pinned bytes in source. No repeat pin; complete source-specific pre-render, then independently review exact encoded export.",
+    "source_commit": "2fc5057585d97aa293ee525eae07952fc161e981",
+    "run_id": 50799893430,
+    "job_id": 156771055726,
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "id": 156771055726,
+        "name": "pin",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "observed_at": "2026-12-21T12:24:00.7409712Z",
+    "request_sha256": "d62fdf8356e9fcdeb2b4b571d1b763df1447841323720fcc65db8d83abe61afd",
+    "asset_sha256": "75ae9a87bb14048b2f5900bfe1ad50caddd21d7bbd354a6f8668559eeeb69430",
+    "asset_bytes": 992186,
+    "licence": "CC BY 4.0",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
   }
 }
