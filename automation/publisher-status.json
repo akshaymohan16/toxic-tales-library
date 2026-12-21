@@ -515,7 +515,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
+  "automatic_next_step": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 16,
   "published_provider_receipts": 25,
@@ -1182,8 +1182,8 @@
     "public_retrieval_limit": "No social playback claimed."
   },
   "claim_coordination": {
-    "checked_at": "2026-12-21T09:13:33Z",
-    "status": "released_for_cloud_retrieval_handoff",
+    "checked_at": "2026-12-21T17:17:56Z",
+    "status": "released_for_exact_source_build_handoff",
     "active_competing_claims": 0,
     "active_claim_keys": [],
     "active_claims": [],
@@ -1207,7 +1207,7 @@
       "submission:instagram:2026-12-18T10:00:Europe/Vienna",
       "submission:youtube:2026-12-18T10:00:Europe/Vienna"
     ],
-    "handoff_claim_key": "production:2026-12-25"
+    "handoff_claim_key": "production:2026-12-29"
   },
   "following_week_readiness": {
     "week_start": "2026-12-28",
@@ -3168,156 +3168,93 @@
       "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
     },
     "calendar_checked_at": "2026-12-21T17:17:56Z",
-    "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
+    "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
     "pending_build": {
       "episode_id": "TT-020",
-      "status": "completed_success_review_in_progress",
+      "status": "source_repair_committed_build_lookup_pending",
       "source_path": "episodes/tt-020.json",
-      "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
+      "editorial_source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
+      "source_episode_file_sha256": "e6eacde70ac3ccb5fee0b7eb0ac5ce561df79d70ed296d664ad506b2463f511a",
       "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
       "entrypoint": "scripts/build_guppy.py",
       "renderer_path": "scripts/production_guppy.py",
-      "requested_at": "2026-12-21T15:12:19Z",
+      "requested_at": "2026-12-21T17:17:56Z",
       "prior_completed_build": {
-        "episode_id": "TT-020",
-        "status": "completed_success_review_failed",
-        "source_path": "episodes/tt-020.json",
-        "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
-        "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-        "entrypoint": "scripts/build_guppy.py",
-        "renderer_path": "scripts/production_guppy.py",
-        "requested_at": "2026-12-21T12:24:01Z",
-        "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
-        "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
-        "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
-        "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
-        "run_id": 50800849550,
-        "job_id": 156774306292,
+        "run_id": 50832162487,
+        "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
         "actual_jobs": [
           {
-            "job_id": 156774306292,
+            "job_id": 156883907913,
             "name": "build",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "job_id": 156776412563,
+            "job_id": 156886190204,
             "name": "deploy",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "job_id": 156776683951,
+            "job_id": 156886545736,
             "name": "verify-public-media",
             "status": "completed",
             "conclusion": "success"
           }
         ],
-        "conclusion": "success",
-        "observed_at": "2026-12-21T15:12:19Z",
-        "review_artifact_id": 17437683439
+        "review_artifact_id": 17452171673,
+        "pages_artifact_id": 17452276391,
+        "conclusion": "success"
       },
       "prior_export_review": {
         "episode_id": "TT-020",
-        "status": "failed_independent_cover_scope_gate",
-        "run_id": 50800849550,
-        "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
+        "status": "completed_success_export_review_held_duration",
+        "run_id": 50832162487,
+        "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
         "actual_jobs": [
           {
-            "job_id": 156774306292,
+            "job_id": 156883907913,
             "name": "build",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "job_id": 156776412563,
+            "job_id": 156886190204,
             "name": "deploy",
             "status": "completed",
             "conclusion": "success"
           },
           {
-            "job_id": 156776683951,
+            "job_id": 156886545736,
             "name": "verify-public-media",
             "status": "completed",
             "conclusion": "success"
           }
         ],
-        "review_artifact_id": 17437683439,
-        "pages_artifact_id": 17437921772,
-        "live_verification_artifact_id": 17438670678,
-        "site_manifest_artifact_id": 17438540351,
-        "review_zip_sha256": "d42a93ce993d2387a95cc3bf4f47d9844dfd9af077547d9c1652bede426a7e36",
-        "review_index_sha256": "42fc6a99435a8f93e2cc5daacd2dc6db59fe3b557f60ac6444dd56c183dc4c77",
-        "manifest_sha256": "9e869ead52514dfa4edc43f775852d9374d08bbf28eca8a46c3463e328019cfc",
-        "fingerprint": "0f4ab28e5654a16bd86e3ae43262bdc4692b5c86782ba407c08cbb96b4aff965",
-        "encoded_video_sha256_reported": "16bb329c6f88f45e4e0504c67e93e859a5518cf9541eab632af7d167ce3775ec",
-        "cover_sha256": "f33586eaaf57abb81cd529d7bff1d4465ea9783a6bf15e741f86ee0588106961",
-        "source_episode_file_sha256": "63d576c1228a74e62f9bda31306d6a72b82fd913b782c378006bf2d8d271079a",
+        "review_artifact_id": 17452171673,
+        "pages_artifact_id": 17452276391,
+        "live_verification_artifact_id": 17450698806,
+        "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
+        "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
+        "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
+        "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
+        "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
         "package_members_verified": 59,
-        "reviewed_at": "2026-12-21T15:12:19Z",
-        "visual_frames_inspected": "All 11 shot midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final frame and cover on small-scale contact sheets.",
-        "findings": [
-          "Cover reads 'Why the takeoff begins backwards'; the film explicitly concludes how, not why. The study does not establish a causal or adaptive explanation for the backwards preparation. Change to a mechanics-only factual hook.",
-          "Midpoints and early frames show separate sample counts, explicitly conceptual movement, reported mean and hypothesis vs result; boundary samples show intended fades. No other obvious collision at inspected scale."
-        ],
-        "reported_audio": {
-          "duration_seconds": 44.583008,
-          "minimum_segment_similarity": 0.88,
-          "transcript_review": "Final and segment ASR include guppy, backwards, pectoral fins, body lengths and negation. First segment take-off token split only."
-        },
-        "audio_review_limit": "Only compact package and reported ASR reviewed. No independent MP4 retrieval, decode, listening or continuous playback; no release approval.",
         "public_files_verified": 95,
-        "release": false,
-        "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
+        "duration_seconds": 44.583008,
+        "technical_decode": "pass",
+        "loudness_lufs": -16.6,
+        "true_peak_dbtp": -5.3,
+        "final_asr_similarity": 0.9880478,
+        "minimum_segment_similarity": 0.88,
+        "reviewed_at": "2026-12-21T17:17:56Z",
+        "review_decision": "hold",
+        "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
+        "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
+        "release": false
       },
-      "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
-      "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
-      "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
-      "source_git_blob_sha": "4a225987878bf59080fd7289a9899603b5905215",
-      "run_id": 50832162487,
-      "actual_jobs": [
-        {
-          "job_id": 156883907913,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 156886190204,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 156886545736,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "job_id": 156883907913,
-      "watchdog_run_id": 50832162375,
-      "watchdog_actual_jobs": [
-        {
-          "job_id": 156881918476,
-          "name": "audit",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-21T17:17:56Z",
-      "conclusion": "success",
-      "review_artifact_id": 17452171673,
-      "pages_artifact_id": 17452276391,
-      "live_verification_artifact_id": 17450698806,
-      "site_manifest_artifact_id": 17451867621,
-      "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
-      "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
-      "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
-      "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
-      "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
-      "package_members_verified": 59,
-      "public_files_verified": 95
+      "repair": "Only unreleased segment 8 speech/captions and exact pre-render review metadata changed. Adds explicit study-supported repeated-measures limitation; no padding, frozen renderer or evidence changes.",
+      "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing."
     },
     "current_review": {
       "episode_id": "TT-018",
@@ -5588,7 +5525,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
+  "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6721,110 +6658,96 @@
   },
   "tt020_pending_build": {
     "episode_id": "TT-020",
-    "status": "completed_success_review_in_progress",
+    "status": "source_repair_committed_build_lookup_pending",
     "source_path": "episodes/tt-020.json",
-    "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
+    "editorial_source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
+    "source_episode_file_sha256": "e6eacde70ac3ccb5fee0b7eb0ac5ce561df79d70ed296d664ad506b2463f511a",
     "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
     "entrypoint": "scripts/build_guppy.py",
     "renderer_path": "scripts/production_guppy.py",
-    "requested_at": "2026-12-21T15:12:19Z",
+    "requested_at": "2026-12-21T17:17:56Z",
     "prior_completed_build": {
-      "episode_id": "TT-020",
-      "status": "completed_success_review_failed",
-      "source_path": "episodes/tt-020.json",
-      "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
-      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-      "entrypoint": "scripts/build_guppy.py",
-      "renderer_path": "scripts/production_guppy.py",
-      "requested_at": "2026-12-21T12:24:01Z",
-      "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
-      "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
-      "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
-      "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
-      "run_id": 50800849550,
-      "job_id": 156774306292,
+      "run_id": 50832162487,
+      "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
       "actual_jobs": [
         {
-          "job_id": 156774306292,
+          "job_id": 156883907913,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 156776412563,
+          "job_id": 156886190204,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 156776683951,
+          "job_id": 156886545736,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "conclusion": "success",
-      "observed_at": "2026-12-21T15:12:19Z",
-      "review_artifact_id": 17437683439
+      "review_artifact_id": 17452171673,
+      "pages_artifact_id": 17452276391,
+      "conclusion": "success"
     },
     "prior_export_review": {
       "episode_id": "TT-020",
-      "status": "failed_independent_cover_scope_gate",
-      "run_id": 50800849550,
-      "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
+      "status": "completed_success_export_review_held_duration",
+      "run_id": 50832162487,
+      "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
       "actual_jobs": [
         {
-          "job_id": 156774306292,
+          "job_id": 156883907913,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 156776412563,
+          "job_id": 156886190204,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 156776683951,
+          "job_id": 156886545736,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "review_artifact_id": 17437683439,
-      "pages_artifact_id": 17437921772,
-      "live_verification_artifact_id": 17438670678,
-      "site_manifest_artifact_id": 17438540351,
-      "review_zip_sha256": "d42a93ce993d2387a95cc3bf4f47d9844dfd9af077547d9c1652bede426a7e36",
-      "review_index_sha256": "42fc6a99435a8f93e2cc5daacd2dc6db59fe3b557f60ac6444dd56c183dc4c77",
-      "manifest_sha256": "9e869ead52514dfa4edc43f775852d9374d08bbf28eca8a46c3463e328019cfc",
-      "fingerprint": "0f4ab28e5654a16bd86e3ae43262bdc4692b5c86782ba407c08cbb96b4aff965",
-      "encoded_video_sha256_reported": "16bb329c6f88f45e4e0504c67e93e859a5518cf9541eab632af7d167ce3775ec",
-      "cover_sha256": "f33586eaaf57abb81cd529d7bff1d4465ea9783a6bf15e741f86ee0588106961",
-      "source_episode_file_sha256": "63d576c1228a74e62f9bda31306d6a72b82fd913b782c378006bf2d8d271079a",
+      "review_artifact_id": 17452171673,
+      "pages_artifact_id": 17452276391,
+      "live_verification_artifact_id": 17450698806,
+      "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
+      "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
+      "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
+      "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
+      "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
       "package_members_verified": 59,
-      "reviewed_at": "2026-12-21T15:12:19Z",
-      "visual_frames_inspected": "All 11 shot midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final frame and cover on small-scale contact sheets.",
-      "findings": [
-        "Cover reads 'Why the takeoff begins backwards'; the film explicitly concludes how, not why. The study does not establish a causal or adaptive explanation for the backwards preparation. Change to a mechanics-only factual hook.",
-        "Midpoints and early frames show separate sample counts, explicitly conceptual movement, reported mean and hypothesis vs result; boundary samples show intended fades. No other obvious collision at inspected scale."
-      ],
-      "reported_audio": {
-        "duration_seconds": 44.583008,
-        "minimum_segment_similarity": 0.88,
-        "transcript_review": "Final and segment ASR include guppy, backwards, pectoral fins, body lengths and negation. First segment take-off token split only."
-      },
-      "audio_review_limit": "Only compact package and reported ASR reviewed. No independent MP4 retrieval, decode, listening or continuous playback; no release approval.",
       "public_files_verified": 95,
-      "release": false,
-      "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
+      "duration_seconds": 44.583008,
+      "technical_decode": "pass",
+      "loudness_lufs": -16.6,
+      "true_peak_dbtp": -5.3,
+      "final_asr_similarity": 0.9880478,
+      "minimum_segment_similarity": 0.88,
+      "reviewed_at": "2026-12-21T17:17:56Z",
+      "review_decision": "hold",
+      "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
+      "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
+      "release": false
     },
-    "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
-    "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
-    "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
-    "source_git_blob_sha": "4a225987878bf59080fd7289a9899603b5905215",
+    "repair": "Only unreleased segment 8 speech/captions and exact pre-render review metadata changed. Adds explicit study-supported repeated-measures limitation; no padding, frozen renderer or evidence changes.",
+    "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing."
+  },
+  "tt020_prior_export_review": {
+    "episode_id": "TT-020",
+    "status": "completed_success_export_review_held_duration",
     "run_id": 50832162487,
+    "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
     "actual_jobs": [
       {
         "job_id": 156883907913,
@@ -6845,81 +6768,26 @@
         "conclusion": "success"
       }
     ],
-    "job_id": 156883907913,
-    "watchdog_run_id": 50832162375,
-    "watchdog_actual_jobs": [
-      {
-        "job_id": 156881918476,
-        "name": "audit",
-        "status": "completed",
-        "conclusion": "success"
-      }
-    ],
-    "observed_at": "2026-12-21T17:17:56Z",
-    "conclusion": "success",
     "review_artifact_id": 17452171673,
     "pages_artifact_id": 17452276391,
     "live_verification_artifact_id": 17450698806,
-    "site_manifest_artifact_id": 17451867621,
     "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
     "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
     "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
     "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
     "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
     "package_members_verified": 59,
-    "public_files_verified": 95
-  },
-  "tt020_prior_export_review": {
-    "episode_id": "TT-020",
-    "status": "failed_independent_cover_scope_gate",
-    "run_id": 50800849550,
-    "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
-    "actual_jobs": [
-      {
-        "job_id": 156774306292,
-        "name": "build",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 156776412563,
-        "name": "deploy",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "job_id": 156776683951,
-        "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
-      }
-    ],
-    "review_artifact_id": 17437683439,
-    "pages_artifact_id": 17437921772,
-    "live_verification_artifact_id": 17438670678,
-    "site_manifest_artifact_id": 17438540351,
-    "review_zip_sha256": "d42a93ce993d2387a95cc3bf4f47d9844dfd9af077547d9c1652bede426a7e36",
-    "review_index_sha256": "42fc6a99435a8f93e2cc5daacd2dc6db59fe3b557f60ac6444dd56c183dc4c77",
-    "manifest_sha256": "9e869ead52514dfa4edc43f775852d9374d08bbf28eca8a46c3463e328019cfc",
-    "fingerprint": "0f4ab28e5654a16bd86e3ae43262bdc4692b5c86782ba407c08cbb96b4aff965",
-    "encoded_video_sha256_reported": "16bb329c6f88f45e4e0504c67e93e859a5518cf9541eab632af7d167ce3775ec",
-    "cover_sha256": "f33586eaaf57abb81cd529d7bff1d4465ea9783a6bf15e741f86ee0588106961",
-    "source_episode_file_sha256": "63d576c1228a74e62f9bda31306d6a72b82fd913b782c378006bf2d8d271079a",
-    "package_members_verified": 59,
-    "reviewed_at": "2026-12-21T15:12:19Z",
-    "visual_frames_inspected": "All 11 shot midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final frame and cover on small-scale contact sheets.",
-    "findings": [
-      "Cover reads 'Why the takeoff begins backwards'; the film explicitly concludes how, not why. The study does not establish a causal or adaptive explanation for the backwards preparation. Change to a mechanics-only factual hook.",
-      "Midpoints and early frames show separate sample counts, explicitly conceptual movement, reported mean and hypothesis vs result; boundary samples show intended fades. No other obvious collision at inspected scale."
-    ],
-    "reported_audio": {
-      "duration_seconds": 44.583008,
-      "minimum_segment_similarity": 0.88,
-      "transcript_review": "Final and segment ASR include guppy, backwards, pectoral fins, body lengths and negation. First segment take-off token split only."
-    },
-    "audio_review_limit": "Only compact package and reported ASR reviewed. No independent MP4 retrieval, decode, listening or continuous playback; no release approval.",
     "public_files_verified": 95,
-    "release": false,
-    "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
+    "duration_seconds": 44.583008,
+    "technical_decode": "pass",
+    "loudness_lufs": -16.6,
+    "true_peak_dbtp": -5.3,
+    "final_asr_similarity": 0.9880478,
+    "minimum_segment_similarity": 0.88,
+    "reviewed_at": "2026-12-21T17:17:56Z",
+    "review_decision": "hold",
+    "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
+    "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
+    "release": false
   }
 }
