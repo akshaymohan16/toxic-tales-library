@@ -3171,7 +3171,7 @@
     "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
     "pending_build": {
       "episode_id": "TT-020",
-      "status": "source_repair_committed_build_lookup_pending",
+      "status": "in_progress",
       "source_path": "episodes/tt-020.json",
       "editorial_source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
       "source_episode_file_sha256": "e6eacde70ac3ccb5fee0b7eb0ac5ce561df79d70ed296d664ad506b2463f511a",
@@ -3254,7 +3254,26 @@
         "release": false
       },
       "repair": "Only unreleased segment 8 speech/captions and exact pre-render review metadata changed. Adds explicit study-supported repeated-measures limitation; no padding, frozen renderer or evidence changes.",
-      "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing."
+      "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
+      "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+      "run_id": 50858136256,
+      "actual_jobs": [
+        {
+          "job_id": 156972482107,
+          "name": "build",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "watchdog_run_id": 50858136259,
+      "watchdog_actual_jobs": [
+        {
+          "job_id": 156972482157,
+          "name": "audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     },
     "current_review": {
       "episode_id": "TT-018",
@@ -6429,14 +6448,16 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "latest_watchdog": {
-    "run_id": 50832324666,
-    "job_id": 156882484742,
-    "status": "completed_success",
+    "run_id": 50857213391,
+    "job_id": 156969224800,
+    "status": "completed",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
-    "readiness_errors": 0,
-    "observed_at": "2026-12-21T17:17:56Z"
+    "readiness_errors": [],
+    "observed_at": "2026-12-21T17:17:56Z",
+    "automation_tests": 125,
+    "source_commit": "7a0c93f64f0777d712b07dfb40fe96cc0fa9c4e3"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
@@ -6658,7 +6679,7 @@
   },
   "tt020_pending_build": {
     "episode_id": "TT-020",
-    "status": "source_repair_committed_build_lookup_pending",
+    "status": "in_progress",
     "source_path": "episodes/tt-020.json",
     "editorial_source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
     "source_episode_file_sha256": "e6eacde70ac3ccb5fee0b7eb0ac5ce561df79d70ed296d664ad506b2463f511a",
@@ -6741,7 +6762,26 @@
       "release": false
     },
     "repair": "Only unreleased segment 8 speech/captions and exact pre-render review metadata changed. Adds explicit study-supported repeated-measures limitation; no padding, frozen renderer or evidence changes.",
-    "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing."
+    "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
+    "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+    "run_id": 50858136256,
+    "actual_jobs": [
+      {
+        "job_id": 156972482107,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "watchdog_run_id": 50858136259,
+    "watchdog_actual_jobs": [
+      {
+        "job_id": 156972482157,
+        "name": "audit",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
   },
   "tt020_prior_export_review": {
     "episode_id": "TT-020",
