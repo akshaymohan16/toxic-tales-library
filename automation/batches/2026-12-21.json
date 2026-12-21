@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-21T17:17:56Z",
+  "updated_at": "2026-12-21T20:19:30Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -56,7 +56,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-21T17:17:56Z",
+    "checked_at": "2026-12-21T20:19:30Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -84,7 +84,7 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-21T17:17:56Z",
+      "verified_at": "2026-12-21T20:19:30Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
@@ -101,16 +101,16 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50832324666,
-      "job_id": 156882484742,
+      "run_id": 50866028461,
+      "job_id": 157000209029,
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
+    "next_action": "TT-020 duration repair completed; independently reviewed exact 46.833-second export and matched 59 package members and 95-file public verification. Acquire/re-read production ownership, commit exact release, then verify release-specific deployed queue before both Dec 29 submissions. Jan 1 still unreserved.",
     "active_production_claim": "production:2026-12-29",
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-21T17:17:56Z",
+      "checked_at": "2026-12-21T20:19:30Z",
       "scope": "brand service alerts, seven days",
       "newer_revocation_found": false,
       "prior_failure_uuid": "5343518701117984295",
@@ -171,12 +171,12 @@
       "request_path": "automation/youtube-public-verification-request.json",
       "run_id": 50264545869,
       "status": "both_verified",
-      "checked_at": "2026-12-21T17:17:56Z",
+      "checked_at": "2026-12-21T20:19:30Z",
       "organic_views": 562
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
     "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
-    "public_retrieval_this_run": "Public social URLs not independently retrievable via web; TT-009 verified by actual watchdog, TT-015 and TT-016 by authenticated account analytics.",
+    "public_retrieval_this_run": "Public social retrieval unavailable; TT-009 verified by actual watchdog, TT-015 and TT-016 by authenticated exact analytics.",
     "public_retrieval_limit": "No social playback claimed."
   },
   "owner_action_blocker": null,
@@ -227,7 +227,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
+  "next_action": "TT-020 duration repair completed; independently reviewed exact 46.833-second export and matched 59 package members and 95-file public verification. Acquire/re-read production ownership, commit exact release, then verify release-specific deployed queue before both Dec 29 submissions. Jan 1 still unreserved.",
   "latest_post_reconciliation_verification": {
     "run_id": 50832324666,
     "job_id": 156882484742,
@@ -1125,153 +1125,39 @@
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-020",
-    "status": "completed_success_review_in_progress",
-    "source_path": "episodes/tt-020.json",
-    "editorial_source_sha256": "21a6022ba86d70b796732003b3fb3391f6cb2b3868eadfe5c34b84ed997d96d5",
-    "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-    "entrypoint": "scripts/build_guppy.py",
-    "renderer_path": "scripts/production_guppy.py",
-    "requested_at": "2026-12-21T15:12:19Z",
-    "prior_completed_build": {
-      "episode_id": "TT-020",
-      "status": "completed_success_review_failed",
-      "source_path": "episodes/tt-020.json",
-      "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
-      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-      "entrypoint": "scripts/build_guppy.py",
-      "renderer_path": "scripts/production_guppy.py",
-      "requested_at": "2026-12-21T12:24:01Z",
-      "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
-      "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
-      "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
-      "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
-      "run_id": 50800849550,
-      "job_id": 156774306292,
-      "actual_jobs": [
-        {
-          "job_id": 156774306292,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 156776412563,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 156776683951,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "conclusion": "success",
-      "observed_at": "2026-12-21T15:12:19Z",
-      "review_artifact_id": 17437683439
-    },
-    "prior_export_review": {
-      "episode_id": "TT-020",
-      "status": "failed_independent_cover_scope_gate",
-      "run_id": 50800849550,
-      "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
-      "actual_jobs": [
-        {
-          "job_id": 156774306292,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 156776412563,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 156776683951,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "review_artifact_id": 17437683439,
-      "pages_artifact_id": 17437921772,
-      "live_verification_artifact_id": 17438670678,
-      "site_manifest_artifact_id": 17438540351,
-      "review_zip_sha256": "d42a93ce993d2387a95cc3bf4f47d9844dfd9af077547d9c1652bede426a7e36",
-      "review_index_sha256": "42fc6a99435a8f93e2cc5daacd2dc6db59fe3b557f60ac6444dd56c183dc4c77",
-      "manifest_sha256": "9e869ead52514dfa4edc43f775852d9374d08bbf28eca8a46c3463e328019cfc",
-      "fingerprint": "0f4ab28e5654a16bd86e3ae43262bdc4692b5c86782ba407c08cbb96b4aff965",
-      "encoded_video_sha256_reported": "16bb329c6f88f45e4e0504c67e93e859a5518cf9541eab632af7d167ce3775ec",
-      "cover_sha256": "f33586eaaf57abb81cd529d7bff1d4465ea9783a6bf15e741f86ee0588106961",
-      "source_episode_file_sha256": "63d576c1228a74e62f9bda31306d6a72b82fd913b782c378006bf2d8d271079a",
-      "package_members_verified": 59,
-      "reviewed_at": "2026-12-21T15:12:19Z",
-      "visual_frames_inspected": "All 11 shot midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final frame and cover on small-scale contact sheets.",
-      "findings": [
-        "Cover reads 'Why the takeoff begins backwards'; the film explicitly concludes how, not why. The study does not establish a causal or adaptive explanation for the backwards preparation. Change to a mechanics-only factual hook.",
-        "Midpoints and early frames show separate sample counts, explicitly conceptual movement, reported mean and hypothesis vs result; boundary samples show intended fades. No other obvious collision at inspected scale."
-      ],
-      "reported_audio": {
-        "duration_seconds": 44.583008,
-        "minimum_segment_similarity": 0.88,
-        "transcript_review": "Final and segment ASR include guppy, backwards, pectoral fins, body lengths and negation. First segment take-off token split only."
-      },
-      "audio_review_limit": "Only compact package and reported ASR reviewed. No independent MP4 retrieval, decode, listening or continuous playback; no release approval.",
-      "public_files_verified": 95,
-      "release": false,
-      "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
-    },
-    "repair": "Changed only cover subtitle Why to How and aligned editorial opening context; exact canonical original binding independently matched; fresh pre-render review identity bound. Narration, captions, factual evidence, assets, renderer and quality gates unchanged.",
-    "next_action": "TT-020 corrected exact build completed successfully; 59 review member hashes and exact Pages MP4/cover, source HTML and public report match; independent sampled frames and full decode complete, cover scope fixed. Finish scientific/release record with verified claim, deploy release and verify queue before either Dec 29 submission. No restart. Jan 1 still unreserved.",
-    "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
-    "source_git_blob_sha": "4a225987878bf59080fd7289a9899603b5905215",
-    "run_id": 50832162487,
+    "status": "completed_success_independent_review_passed_release_pending",
+    "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+    "run_id": 50858136256,
     "actual_jobs": [
       {
-        "job_id": 156883907913,
+        "job_id": 156972482107,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 156886190204,
+        "job_id": 156974152338,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 156886545736,
+        "job_id": 156974610643,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "job_id": 156883907913,
-    "watchdog_run_id": 50832162375,
-    "watchdog_actual_jobs": [
-      {
-        "job_id": 156881918476,
-        "name": "audit",
-        "status": "completed",
-        "conclusion": "success"
-      }
-    ],
-    "observed_at": "2026-12-21T17:17:56Z",
-    "conclusion": "success",
-    "review_artifact_id": 17452171673,
-    "pages_artifact_id": 17452276391,
-    "live_verification_artifact_id": 17450698806,
-    "site_manifest_artifact_id": 17451867621,
-    "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
-    "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
-    "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
-    "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
-    "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
+    "review_artifact_id": 17461803715,
+    "pages_artifact_id": 17461588452,
+    "live_verification_artifact_id": 17461992949,
+    "review_index_sha256": "3553d19c1194bbf5bce1552dc5e594359be008d005f77417228da16ece248cb3",
+    "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+    "duration_seconds": 46.833008,
     "package_members_verified": 59,
-    "public_files_verified": 95
+    "public_files_verified": 95,
+    "observed_at": "2026-12-21T20:19:30Z",
+    "next_action": "TT-020 duration repair completed; independently reviewed exact 46.833-second export and matched 59 package members and 95-file public verification. Acquire/re-read production ownership, commit exact release, then verify release-specific deployed queue before both Dec 29 submissions. Jan 1 still unreserved."
   },
   "forward_buffer_pending_reference_pin": {
     "episode_id": "TT-020",

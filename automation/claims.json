@@ -2715,13 +2715,13 @@
       "provider_byte_verification_run": 50051291543
     },
     "production:2026-12-29": {
-      "owner_run_id": "publisher:2026-12-21T17:17:56Z",
-      "phase": "duration_scope_repair_handoff",
-      "claimed_at": "2026-12-21T17:17:56Z",
-      "expires_at": "2026-12-21T18:17:56Z",
-      "status": "released",
+      "owner_run_id": "publisher:2026-12-21T20:19:30Z",
+      "phase": "exact_release_review",
+      "claimed_at": "2026-12-21T20:19:30Z",
+      "expires_at": "2026-12-21T21:19:30Z",
+      "status": "active",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
+      "next_action": "TT-020 duration repair completed; independently reviewed exact 46.833-second export and matched 59 package members and 95-file public verification. Acquire/re-read production ownership, commit exact release, then verify release-specific deployed queue before both Dec 29 submissions. Jan 1 still unreserved.",
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2764,8 +2764,8 @@
       },
       "episode_id": "TT-020",
       "doi": "10.1371/journal.pone.0061617",
-      "prior_claim_owner": "publisher:2026-12-21T15:12:19Z",
-      "reason": "Live reconciliation: no Dec 29 reservations, prior claim released, actual corrected render completed; review exact bytes.",
+      "prior_claim_owner": "publisher:2026-12-21T17:17:56Z",
+      "reason": "No Dec 29 reservations; prior claim released; actual corrected export review passed.",
       "pending_reference_pin": {
         "episode_id": "TT-020",
         "status": "completed_success_log_reviewed",
@@ -2945,9 +2945,7 @@
         "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
         "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
         "release": false
-      },
-      "released_at": "2026-12-21T17:17:56Z",
-      "release_reason": "Independent corrected export below written 45-second minimum; source-only repair committed. No provider writes."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
