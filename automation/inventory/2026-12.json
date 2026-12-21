@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-21T12:17:11Z",
+  "observed_at": "2026-12-21T15:12:19Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -36,8 +36,8 @@
     "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-21T12:17:11Z",
-    "observed_at": "2026-12-21T12:17:11Z",
+    "calendar_checked_at": "2026-12-21T15:12:19Z",
+    "observed_at": "2026-12-21T15:12:19Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -66,7 +66,7 @@
     "observation_detail": "12 provider PUBLISHED + 4 future reservations + 2 remaining regular destinations = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-21T12:17:11Z",
+    "checked_at": "2026-12-21T15:12:19Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -94,7 +94,7 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-21T12:17:11Z",
+      "verified_at": "2026-12-21T15:12:19Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
@@ -115,28 +115,28 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
-    "active_production_claim": null,
+    "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
+    "active_production_claim": "production:2026-12-29",
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-21T09:13:33Z",
+      "checked_at": "2026-12-21T15:12:19Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Historical Dec 15 Instagram revocation and exact TT-015 failure; no newer notices."
+      "result": "Only historical Dec 15 Instagram permission revocation and publication failure; no newer notices."
     },
     "metadata_variance": "All 32 calendar entries match stored nonprivate readback; excluded private creator fields.",
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
-        "checked_at": "2026-12-21T09:13:33Z",
+        "checked_at": "2026-12-21T15:12:19Z",
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-21T09:13:33Z",
+          "checked_at": "2026-12-21T15:12:19Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18119078396272974",
           "analytics_timestamp_raw": "20261218090536",
-          "analytics_organic_views": 559,
+          "analytics_organic_views": 562,
           "analytics_exact_caption_match": true,
           "anonymous_playback_verified": false
         }
@@ -181,7 +181,7 @@
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
     "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
-    "public_retrieval_this_run": "Anonymous Instagram and YouTube page retrieval unavailable; fresh authenticated own-account Reel analytics matched reviewed caption, permalink and organic views. No playback claimed.",
+    "public_retrieval_this_run": "Fresh public search did not return relevant social video pages. Authenticated own-account exact Reel analytics and watchdog TT-009 public metadata verification succeeded. No playback claimed.",
     "public_retrieval_limit": "Fresh public search did not return relevant social video pages; no anonymous playback verified."
   },
   "pending_build": {
@@ -525,8 +525,8 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-21T12:17:11Z",
-  "last_provider_reconciled_at": "2026-12-21T12:17:11Z",
+  "updated_at": "2026-12-21T15:12:19Z",
+  "last_provider_reconciled_at": "2026-12-21T15:12:19Z",
   "next_action": "Resume TT-020 exact source render 50800849550; inspect actual build/deploy/public verification job conclusions/logs and exact artifacts. Independently review full encode and all required frames, cover, ASR/audio, rights, correction and scope before any release or scheduling. Review cover wording: 'Why the takeoff begins backwards' may imply untested purpose; require wording consistent with mechanics (How) if visual/editorial gate fails. Do not restart finished render merely because this handoff is pending. Jan 1 still unreserved; evaluate cached distinct paper.",
   "tt010_release_review": {
     "decision": "pass",
@@ -2094,14 +2094,14 @@
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-020",
-    "status": "in_progress",
+    "status": "completed_success_review_failed",
     "source_path": "episodes/tt-020.json",
     "editorial_source_sha256": "c481018445a4186f5f6194abf32391c64c87d849666129b3a67276ae8a78214b",
     "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
     "entrypoint": "scripts/build_guppy.py",
     "renderer_path": "scripts/production_guppy.py",
     "requested_at": "2026-12-21T12:24:01Z",
-    "next_action": "Resume TT-020 exact source render 50800849550; inspect actual build/deploy/public verification job conclusions/logs and exact artifacts. Independently review full encode and all required frames, cover, ASR/audio, rights, correction and scope before any release or scheduling. Review cover wording: 'Why the takeoff begins backwards' may imply untested purpose; require wording consistent with mechanics (How) if visual/editorial gate fails. Do not restart finished render merely because this handoff is pending. Jan 1 still unreserved; evaluate cached distinct paper.",
+    "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing.",
     "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
     "source_git_blob_sha": "2d5674e7ba377a8cbba0080b58c2a17715ce61d0",
     "renderer_git_blob_sha": "d79acddffb08f3a2ac57c22cdfe67cd446dabd5b",
@@ -2111,10 +2111,25 @@
       {
         "job_id": 156774306292,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156776412563,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156776683951,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "conclusion": "success",
+    "observed_at": "2026-12-21T15:12:19Z",
+    "review_artifact_id": 17437683439
   },
   "tt014_pending_build": {
     "episode_id": "TT-014",
@@ -2935,7 +2950,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-21T12:17:11Z",
+      "checked_at": "2026-12-21T15:12:19Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -2945,11 +2960,11 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-21T12:17:11Z",
+        "checked_at": "2026-12-21T15:12:19Z",
         "newer_revocation_found": false
       },
       "latest_positive_publication": {
-        "checked_at": "2026-12-21T12:17:11Z",
+        "checked_at": "2026-12-21T15:12:19Z",
         "uuid": "-2472284229531450266",
         "provider_status": "PUBLISHED",
         "public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
@@ -3149,5 +3164,58 @@
     "asset_bytes": 992186,
     "licence": "CC BY 4.0",
     "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
+  },
+  "tt020_prior_export_review": {
+    "episode_id": "TT-020",
+    "status": "failed_independent_cover_scope_gate",
+    "run_id": 50800849550,
+    "source_commit": "e07cda0516f928892a527c088c6e4ecb78d14aee",
+    "actual_jobs": [
+      {
+        "job_id": 156774306292,
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156776412563,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156776683951,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "review_artifact_id": 17437683439,
+    "pages_artifact_id": 17437921772,
+    "live_verification_artifact_id": 17438670678,
+    "site_manifest_artifact_id": 17438540351,
+    "review_zip_sha256": "d42a93ce993d2387a95cc3bf4f47d9844dfd9af077547d9c1652bede426a7e36",
+    "review_index_sha256": "42fc6a99435a8f93e2cc5daacd2dc6db59fe3b557f60ac6444dd56c183dc4c77",
+    "manifest_sha256": "9e869ead52514dfa4edc43f775852d9374d08bbf28eca8a46c3463e328019cfc",
+    "fingerprint": "0f4ab28e5654a16bd86e3ae43262bdc4692b5c86782ba407c08cbb96b4aff965",
+    "encoded_video_sha256_reported": "16bb329c6f88f45e4e0504c67e93e859a5518cf9541eab632af7d167ce3775ec",
+    "cover_sha256": "f33586eaaf57abb81cd529d7bff1d4465ea9783a6bf15e741f86ee0588106961",
+    "source_episode_file_sha256": "63d576c1228a74e62f9bda31306d6a72b82fd913b782c378006bf2d8d271079a",
+    "package_members_verified": 59,
+    "reviewed_at": "2026-12-21T15:12:19Z",
+    "visual_frames_inspected": "All 11 shot midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final frame and cover on small-scale contact sheets.",
+    "findings": [
+      "Cover reads 'Why the takeoff begins backwards'; the film explicitly concludes how, not why. The study does not establish a causal or adaptive explanation for the backwards preparation. Change to a mechanics-only factual hook.",
+      "Midpoints and early frames show separate sample counts, explicitly conceptual movement, reported mean and hypothesis vs result; boundary samples show intended fades. No other obvious collision at inspected scale."
+    ],
+    "reported_audio": {
+      "duration_seconds": 44.583008,
+      "minimum_segment_similarity": 0.88,
+      "transcript_review": "Final and segment ASR include guppy, backwards, pectoral fins, body lengths and negation. First segment take-off token split only."
+    },
+    "audio_review_limit": "Only compact package and reported ASR reviewed. No independent MP4 retrieval, decode, listening or continuous playback; no release approval.",
+    "public_files_verified": 95,
+    "release": false,
+    "next_action": "Targeted cover and source-opening wording repair, rebind exact pre-render source hash without altering frozen renderer inputs; then review new exact encoded export and verify public release. January 1 pair remains missing."
   }
 }
