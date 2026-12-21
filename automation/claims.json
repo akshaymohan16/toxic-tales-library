@@ -2725,7 +2725,7 @@
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
-        "status": "request_committed_pending_workflow",
+        "status": "queued",
         "requested_at": "2026-12-21T09:13:33Z",
         "slot": "2026-12-29T10:00:00+01:00",
         "papers": [
@@ -2742,7 +2742,12 @@
             "expected_doi": "10.1093/conphys/cow064"
           }
         ],
-        "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
+        "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+        "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
+        "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
+        "run_id": 50768038729,
+        "test_job_id": 156663534276,
+        "test_status": "queued"
       },
       "released_at": "2026-12-21T09:13:33Z",
       "release_reason": "Safe handoff for actual matching cloud retrieval; next run must reconcile and reacquire claim before further writes."
