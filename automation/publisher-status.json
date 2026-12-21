@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-21",
-  "updated_at": "2026-12-21T09:13:33Z",
+  "updated_at": "2026-12-21T12:17:11Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -12,8 +12,8 @@
     "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-21T09:13:33Z",
-    "observed_at": "2026-12-21T09:13:33Z",
+    "calendar_checked_at": "2026-12-21T12:17:11Z",
+    "observed_at": "2026-12-21T12:17:11Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -106,8 +106,8 @@
     "future_missing_destinations": 0,
     "reserved_destination_receipts": 4,
     "published_destination_receipts": 0,
-    "checked_at": "2026-12-21T09:13:33Z",
-    "calendar_checked_at": "2026-12-21T09:13:33Z",
+    "checked_at": "2026-12-21T12:17:11Z",
+    "calendar_checked_at": "2026-12-21T12:17:11Z",
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
@@ -1059,7 +1059,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-21T09:13:33Z",
+    "checked_at": "2026-12-21T12:17:11Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -1087,11 +1087,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-21T09:13:33Z",
+      "verified_at": "2026-12-21T12:17:11Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Own-account Reel analytics exact reviewed caption and permalink, 265 organic views; no anonymous playback verified.",
+      "analytics_result": "Fresh own-account Reel analytics exact reviewed caption, permalink and media ID; 266 organic views. No anonymous playback verified.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -1103,12 +1103,12 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50674882975,
-      "job_id": 156367034922,
+      "run_id": 50768126138,
+      "job_id": 156663823736,
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
@@ -2053,8 +2053,8 @@
     "week_start": "2026-12-28",
     "producer_window": "2026-12-20T10:00:00+01:00",
     "slot_dates": [
-      "2026-12-22T10:00:00+01:00",
-      "2026-12-25T10:00:00+01:00"
+      "2026-12-29T10:00:00+01:00",
+      "2027-01-01T10:00:00+01:00"
     ],
     "required_destinations": 4,
     "confirmed_metricool_reservations": 0,
@@ -2067,14 +2067,14 @@
     "remaining_missing_destinations": 4,
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "checked_at": "2026-12-21T09:13:33Z",
+    "checked_at": "2026-12-21T12:17:11Z",
     "calendar_checked_at": "2026-12-21T09:13:33Z",
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "pending_paper_retrieval": {
       "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "queued",
+      "status": "completed_success",
       "requested_at": "2026-12-21T09:13:33Z",
       "slot": "2026-12-29T10:00:00+01:00",
       "papers": [
@@ -2091,12 +2091,25 @@
           "expected_doi": "10.1093/conphys/cow064"
         }
       ],
-      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+      "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
       "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
       "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
       "run_id": 50768038729,
       "test_job_id": 156663534276,
-      "test_status": "queued"
+      "test_status": "completed",
+      "conclusion": "success",
+      "test_conclusion": "success",
+      "retrieve_job_id": 156663823758,
+      "retrieve_status": "completed",
+      "retrieve_conclusion": "success",
+      "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
+      "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
+      "cached_pmcids": [
+        "PMC3629028",
+        "PMC10354471",
+        "PMC5156895"
+      ],
+      "observed_at": "2026-12-21T12:17:11Z"
     },
     "working_candidate": {
       "episode_id": "TT-019",
@@ -2645,18 +2658,18 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "remaining_missing_destinations": 4,
-    "checked_at": "2026-12-21T09:13:33Z",
+    "checked_at": "2026-12-21T12:17:11Z",
     "calendar_checked_at": "2026-12-21T09:13:33Z",
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
     "status": "Production required; no live reservations December 29 or January 1.",
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
       "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "queued",
+      "status": "completed_success",
       "requested_at": "2026-12-21T09:13:33Z",
       "slot": "2026-12-29T10:00:00+01:00",
       "papers": [
@@ -2673,12 +2686,25 @@
           "expected_doi": "10.1093/conphys/cow064"
         }
       ],
-      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+      "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
       "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
       "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
       "run_id": 50768038729,
       "test_job_id": 156663534276,
-      "test_status": "queued"
+      "test_status": "completed",
+      "conclusion": "success",
+      "test_conclusion": "success",
+      "retrieve_job_id": 156663823758,
+      "retrieve_status": "completed",
+      "retrieve_conclusion": "success",
+      "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
+      "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
+      "cached_pmcids": [
+        "PMC3629028",
+        "PMC10354471",
+        "PMC5156895"
+      ],
+      "observed_at": "2026-12-21T12:17:11Z"
     },
     "working_candidate": {
       "episode_id": "TT-019",
@@ -3237,8 +3263,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-21T09:13:33Z",
-  "last_checked_at": "2026-12-21T09:13:33Z",
+  "last_run_at": "2026-12-21T12:17:11Z",
+  "last_checked_at": "2026-12-21T12:17:11Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
     "status": "completed_success",
@@ -3342,7 +3368,7 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-20T20:15:45Z",
+    "checked_at": "2026-12-21T12:17:11Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -3361,8 +3387,8 @@
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 0,
-    "earliest_missing_slot": null,
+    "missing_next_week_destinations": 4,
+    "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
     "provider_writes": 0,
     "tt015_instagram": {
       "id": "470711389",
@@ -3370,11 +3396,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-20T20:15:45Z",
+      "verified_at": "2026-12-21T12:17:11Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Fresh own-account Reel analytics matches exact caption, permalink and media ID 17959774305036398; 265 organic views; anonymous playback not verified.",
+      "analytics_result": "Fresh own-account Reel analytics exact reviewed caption, permalink and media ID; 266 organic views. No anonymous playback verified.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z"
     },
     "tt015_youtube": {
@@ -3386,28 +3412,28 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50655244049,
-      "job_id": 156305604767,
-      "public_verification": "Actual watchdog confirms public YouTube Short; thumbnail-only ERROR retained. No retry."
+      "run_id": 50768126138,
+      "job_id": 156663823736,
+      "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Current and following weeks complete; preserve all existing publications and December 22/25 exact-byte paired reservations. December 29 is the next future unreserved slot beyond the buffer. Reconcile only; no resubmission or extra production.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
-      "checked_at": "2026-12-20T20:15:45Z",
+      "checked_at": "2026-12-21T09:13:33Z",
       "scope": "own brand Metricool service alerts, seven days",
-      "result": "Two historical Dec 15 notices: Instagram permissions revoked and exact TT-015 UUID failure; no newer notices."
+      "result": "Historical Dec 15 Instagram revocation and exact TT-015 failure; no newer notices."
     },
     "metadata_variance": "All 32 calendar entries match stored nonprivate readback; excluded private creator fields.",
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
-        "checked_at": "2026-12-20T20:15:45Z",
+        "checked_at": "2026-12-21T09:13:33Z",
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-20T20:15:45Z",
+          "checked_at": "2026-12-21T09:13:33Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18119078396272974",
@@ -3457,7 +3483,7 @@
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
     "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
-    "public_retrieval_this_run": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
+    "public_retrieval_this_run": "Anonymous Instagram and YouTube page retrieval unavailable; fresh authenticated own-account Reel analytics matched reviewed caption, permalink and organic views. No playback claimed.",
     "public_retrieval_limit": "Fresh public search did not return relevant social video pages; no anonymous playback verified."
   },
   "forward_buffer": {
@@ -3466,14 +3492,14 @@
     "verified_destination_receipts": 0,
     "complete": false,
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "checked_at": "2026-12-21T09:13:33Z",
+    "checked_at": "2026-12-21T12:17:11Z",
     "reason": "December 22 and 25 exact-byte pairs verified.",
     "status": "Production required; no live reservations December 29 or January 1.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "pending_paper_retrieval": {
       "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "queued",
+      "status": "completed_success",
       "requested_at": "2026-12-21T09:13:33Z",
       "slot": "2026-12-29T10:00:00+01:00",
       "papers": [
@@ -3490,12 +3516,25 @@
           "expected_doi": "10.1093/conphys/cow064"
         }
       ],
-      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+      "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
       "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
       "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
       "run_id": 50768038729,
       "test_job_id": 156663534276,
-      "test_status": "queued"
+      "test_status": "completed",
+      "conclusion": "success",
+      "test_conclusion": "success",
+      "retrieve_job_id": 156663823758,
+      "retrieve_status": "completed",
+      "retrieve_conclusion": "success",
+      "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
+      "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
+      "cached_pmcids": [
+        "PMC3629028",
+        "PMC10354471",
+        "PMC5156895"
+      ],
+      "observed_at": "2026-12-21T12:17:11Z"
     },
     "working_candidate": {
       "episode_id": "TT-019",
@@ -3556,7 +3595,7 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "calendar_checked_at": "2026-12-21T09:13:33Z",
-    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -4961,7 +5000,7 @@
     "complete": true,
     "remaining_missing_destinations": 0,
     "earliest_missing_slot": null,
-    "checked_at": "2026-12-21T09:13:33Z",
+    "checked_at": "2026-12-21T12:17:11Z",
     "status": "All four current-week reservations match stored exact-byte verified receipts.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "request_id": "dec22-dec25-predator-behaviour-reserve-20261214",
@@ -4999,28 +5038,44 @@
     },
     "approval": true,
     "pending_paper_retrieval": {
-      "request_id": "dec25-aquatic-predator-reserve-20261215",
+      "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
       "status": "completed_success",
-      "requested_at": "2026-12-15T09:32:03.865Z",
-      "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
-      "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
-      "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
-      "run_id": 49508726343,
-      "test_job_id": 152417567461,
-      "test_conclusion": "success",
-      "retrieve_job_id": 152417673473,
-      "retrieve_status": "completed",
-      "observed_at": "2026-12-15T12:11:08Z",
+      "requested_at": "2026-12-21T09:13:33Z",
+      "slot": "2026-12-29T10:00:00+01:00",
+      "papers": [
+        {
+          "pmcid": "PMC3629028",
+          "expected_doi": "10.1371/journal.pone.0061617"
+        },
+        {
+          "pmcid": "PMC10354471",
+          "expected_doi": "10.1098/rsos.230530"
+        },
+        {
+          "pmcid": "PMC5156895",
+          "expected_doi": "10.1093/conphys/cow064"
+        }
+      ],
+      "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
+      "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
+      "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
+      "run_id": 50768038729,
+      "test_job_id": 156663534276,
+      "test_status": "completed",
       "conclusion": "success",
+      "test_conclusion": "success",
+      "retrieve_job_id": 156663823758,
+      "retrieve_status": "completed",
       "retrieve_conclusion": "success",
-      "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
-      "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
+      "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
+      "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
       "cached_pmcids": [
-        "PMC5363855",
-        "PMC9758520",
-        "PMC11481666"
-      ]
+        "PMC3629028",
+        "PMC10354471",
+        "PMC5156895"
+      ],
+      "observed_at": "2026-12-21T12:17:11Z"
     },
     "pending_reference_pin": {
       "episode_id": "TT-019",
@@ -5047,7 +5102,7 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "next_action": "Preserve all four December 22/25 reservations.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -6151,7 +6206,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+  "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6336,9 +6391,28 @@
   "latest_archive_workflow": {
     "run_id": 50767924825,
     "job_id": 156663150314,
-    "status": "in_progress",
-    "conclusion": null,
-    "next_action": "Inspect actual build/deploy/public verification jobs; preserve released media."
+    "status": "completed_success",
+    "conclusion": "success",
+    "next_action": "Inspect actual build/deploy/public verification jobs; preserve released media.",
+    "actual_jobs": [
+      {
+        "job_id": 156663150314,
+        "name": "build",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156664387509,
+        "name": "deploy",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 156664670314,
+        "name": "verify-public-media",
+        "conclusion": "success"
+      }
+    ],
+    "public_files_verified": 91,
+    "observed_at": "2026-12-21T12:17:11Z"
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -6681,7 +6755,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "last_provider_reconciled_at": "2026-12-21T09:13:33Z",
+  "last_provider_reconciled_at": "2026-12-21T12:17:11Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -6936,7 +7010,7 @@
   "pending_paper_retrieval": {
     "request_id": "dec29-jan01-behaviour-reserve-20261221",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "queued",
+    "status": "completed_success",
     "requested_at": "2026-12-21T09:13:33Z",
     "slot": "2026-12-29T10:00:00+01:00",
     "papers": [
@@ -6953,19 +7027,32 @@
         "expected_doi": "10.1093/conphys/cow064"
       }
     ],
-    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
     "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
     "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
     "run_id": 50768038729,
     "test_job_id": 156663534276,
-    "test_status": "queued"
+    "test_status": "completed",
+    "conclusion": "success",
+    "test_conclusion": "success",
+    "retrieve_job_id": 156663823758,
+    "retrieve_status": "completed",
+    "retrieve_conclusion": "success",
+    "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
+    "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
+    "cached_pmcids": [
+      "PMC3629028",
+      "PMC10354471",
+      "PMC5156895"
+    ],
+    "observed_at": "2026-12-21T12:17:11Z"
   },
   "provider_access": {
     "instagram": {
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-21T09:13:33Z",
+      "checked_at": "2026-12-21T12:17:11Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -6975,11 +7062,11 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-21T09:13:33Z",
+        "checked_at": "2026-12-21T12:17:11Z",
         "newer_revocation_found": false
       },
       "latest_positive_publication": {
-        "checked_at": "2026-12-21T09:13:33Z",
+        "checked_at": "2026-12-21T12:17:11Z",
         "uuid": "-2472284229531450266",
         "provider_status": "PUBLISHED",
         "public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
@@ -7019,11 +7106,14 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "latest_watchdog": {
-    "run_id": 50767924831,
-    "job_id": 156663149719,
+    "run_id": 50768126138,
+    "job_id": 156663823736,
     "status": "completed_success",
     "conclusion": "success",
-    "observed_at": "2026-12-21T09:13:33Z"
+    "tests_passed": 125,
+    "policy_enforcement": "passed",
+    "readiness_errors": 0,
+    "observed_at": "2026-12-21T12:17:11Z"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
