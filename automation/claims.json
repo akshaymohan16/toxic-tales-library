@@ -2716,12 +2716,36 @@
     },
     "production:2026-12-29": {
       "owner_run_id": "publisher:2026-12-21T09:13:33Z",
-      "phase": "paper_selection",
+      "phase": "paper_retrieval_handoff",
       "claimed_at": "2026-12-21T09:13:33Z",
       "expires_at": "2026-12-21T09:43:33Z",
-      "status": "active",
+      "status": "released",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill."
+      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+      "pending_paper_retrieval": {
+        "request_id": "dec29-jan01-behaviour-reserve-20261221",
+        "request_path": "automation/paper-retrieval-request.json",
+        "status": "request_committed_pending_workflow",
+        "requested_at": "2026-12-21T09:13:33Z",
+        "slot": "2026-12-29T10:00:00+01:00",
+        "papers": [
+          {
+            "pmcid": "PMC3629028",
+            "expected_doi": "10.1371/journal.pone.0061617"
+          },
+          {
+            "pmcid": "PMC10354471",
+            "expected_doi": "10.1098/rsos.230530"
+          },
+          {
+            "pmcid": "PMC5156895",
+            "expected_doi": "10.1093/conphys/cow064"
+          }
+        ],
+        "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
+      },
+      "released_at": "2026-12-21T09:13:33Z",
+      "release_reason": "Safe handoff for actual matching cloud retrieval; next run must reconcile and reacquire claim before further writes."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",

@@ -515,7 +515,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+  "automatic_next_step": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 16,
   "published_provider_receipts": 25,
@@ -1108,8 +1108,8 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
-    "active_production_claim": "production:2026-12-29",
+    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
+    "active_production_claim": null,
     "production_claim_recovered_and_released": false,
     "access_alert_check": {
       "checked_at": "2026-12-21T09:13:33Z",
@@ -1179,11 +1179,9 @@
   },
   "claim_coordination": {
     "checked_at": "2026-12-21T09:13:33Z",
-    "status": "production_claim_acquisition",
+    "status": "released_for_cloud_retrieval_handoff",
     "active_competing_claims": 0,
-    "active_claim_keys": [
-      "production:2026-12-29"
-    ],
+    "active_claim_keys": [],
     "active_claims": [],
     "completed_claims": [
       "production:2026-12-01",
@@ -1725,28 +1723,26 @@
       }
     ],
     "pending_paper_retrieval": {
-      "request_id": "dec25-aquatic-predator-reserve-20261215",
+      "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "completed_success",
-      "requested_at": "2026-12-15T09:32:03.865Z",
-      "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
-      "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
-      "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
-      "run_id": 49508726343,
-      "test_job_id": 152417567461,
-      "test_conclusion": "success",
-      "retrieve_job_id": 152417673473,
-      "retrieve_status": "completed",
-      "observed_at": "2026-12-15T12:11:08Z",
-      "conclusion": "success",
-      "retrieve_conclusion": "success",
-      "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
-      "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
-      "cached_pmcids": [
-        "PMC5363855",
-        "PMC9758520",
-        "PMC11481666"
-      ]
+      "status": "request_committed_pending_workflow",
+      "requested_at": "2026-12-21T09:13:33Z",
+      "slot": "2026-12-29T10:00:00+01:00",
+      "papers": [
+        {
+          "pmcid": "PMC3629028",
+          "expected_doi": "10.1371/journal.pone.0061617"
+        },
+        {
+          "pmcid": "PMC10354471",
+          "expected_doi": "10.1098/rsos.230530"
+        },
+        {
+          "pmcid": "PMC5156895",
+          "expected_doi": "10.1093/conphys/cow064"
+        }
+      ],
+      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
     },
     "reference_asset_pin": {
       "run": 45612112717,
@@ -1846,7 +1842,7 @@
     },
     "published_destination_receipts": 0,
     "reserved_destination_receipts": 0,
-    "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
     "pending_public_verification_destinations": 0,
     "working_candidate": {
       "episode_id": "TT-019",
@@ -2069,21 +2065,28 @@
     "checked_at": "2026-12-21T09:13:33Z",
     "calendar_checked_at": "2026-12-21T09:13:33Z",
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
     "pending_paper_retrieval": {
-      "request_id": "dec25-aquatic-predator-reserve-20261215",
+      "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "in_progress",
-      "requested_at": "2026-12-15T09:32:03.865Z",
-      "next_action": "Resume exact run 49508726343; verify matching request SHA report, complete cached article and hashes; no repeat retrieval or new production before resolving.",
-      "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
-      "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
-      "run_id": 49508726343,
-      "test_job_id": 152417567461,
-      "test_conclusion": "success",
-      "retrieve_job_id": 152417673473,
-      "retrieve_status": "in_progress",
-      "observed_at": "2026-12-15T09:33:42.204Z"
+      "status": "request_committed_pending_workflow",
+      "requested_at": "2026-12-21T09:13:33Z",
+      "slot": "2026-12-29T10:00:00+01:00",
+      "papers": [
+        {
+          "pmcid": "PMC3629028",
+          "expected_doi": "10.1371/journal.pone.0061617"
+        },
+        {
+          "pmcid": "PMC10354471",
+          "expected_doi": "10.1098/rsos.230530"
+        },
+        {
+          "pmcid": "PMC5156895",
+          "expected_doi": "10.1093/conphys/cow064"
+        }
+      ],
+      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
     },
     "working_candidate": {
       "episode_id": "TT-019",
@@ -2638,31 +2641,29 @@
     "reserved_destination_receipts": 0,
     "status": "Production required; no live reservations December 29 or January 1.",
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
     "pending_public_verification_destinations": 0,
     "pending_paper_retrieval": {
-      "request_id": "dec25-aquatic-predator-reserve-20261215",
+      "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "completed_success",
-      "requested_at": "2026-12-15T09:32:03.865Z",
-      "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
-      "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
-      "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
-      "run_id": 49508726343,
-      "test_job_id": 152417567461,
-      "test_conclusion": "success",
-      "retrieve_job_id": 152417673473,
-      "retrieve_status": "completed",
-      "observed_at": "2026-12-15T12:11:08Z",
-      "conclusion": "success",
-      "retrieve_conclusion": "success",
-      "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
-      "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
-      "cached_pmcids": [
-        "PMC5363855",
-        "PMC9758520",
-        "PMC11481666"
-      ]
+      "status": "request_committed_pending_workflow",
+      "requested_at": "2026-12-21T09:13:33Z",
+      "slot": "2026-12-29T10:00:00+01:00",
+      "papers": [
+        {
+          "pmcid": "PMC3629028",
+          "expected_doi": "10.1371/journal.pone.0061617"
+        },
+        {
+          "pmcid": "PMC10354471",
+          "expected_doi": "10.1098/rsos.230530"
+        },
+        {
+          "pmcid": "PMC5156895",
+          "expected_doi": "10.1093/conphys/cow064"
+        }
+      ],
+      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
     },
     "working_candidate": {
       "episode_id": "TT-019",
@@ -3455,28 +3456,26 @@
     "status": "Production required; no live reservations December 29 or January 1.",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "pending_paper_retrieval": {
-      "request_id": "dec25-aquatic-predator-reserve-20261215",
+      "request_id": "dec29-jan01-behaviour-reserve-20261221",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "completed_success",
-      "requested_at": "2026-12-15T09:32:03.865Z",
-      "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
-      "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
-      "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
-      "run_id": 49508726343,
-      "test_job_id": 152417567461,
-      "test_conclusion": "success",
-      "retrieve_job_id": 152417673473,
-      "retrieve_status": "completed",
-      "observed_at": "2026-12-15T12:11:08Z",
-      "conclusion": "success",
-      "retrieve_conclusion": "success",
-      "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
-      "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
-      "cached_pmcids": [
-        "PMC5363855",
-        "PMC9758520",
-        "PMC11481666"
-      ]
+      "status": "request_committed_pending_workflow",
+      "requested_at": "2026-12-21T09:13:33Z",
+      "slot": "2026-12-29T10:00:00+01:00",
+      "papers": [
+        {
+          "pmcid": "PMC3629028",
+          "expected_doi": "10.1371/journal.pone.0061617"
+        },
+        {
+          "pmcid": "PMC10354471",
+          "expected_doi": "10.1098/rsos.230530"
+        },
+        {
+          "pmcid": "PMC5156895",
+          "expected_doi": "10.1093/conphys/cow064"
+        }
+      ],
+      "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
     },
     "working_candidate": {
       "episode_id": "TT-019",
@@ -3537,7 +3536,7 @@
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
     "calendar_checked_at": "2026-12-21T09:13:33Z",
-    "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "completed_success",
@@ -6132,7 +6131,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "December 22/25 have four verified reservations. Prioritize December 29 and January 1 (both pairs missing). Acquire and verify production ownership, use official cached full text or request new eligible papers, then full scientific and exact-export review; no duplicate or backfill.",
+  "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -6915,28 +6914,26 @@
   },
   "unresolved_submissions": [],
   "pending_paper_retrieval": {
-    "request_id": "dec25-aquatic-predator-reserve-20261215",
+    "request_id": "dec29-jan01-behaviour-reserve-20261221",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "completed_success",
-    "requested_at": "2026-12-15T09:32:03.865Z",
-    "next_action": "December 25 pair is unreserved. Resume Bose et al. PMC9758520 candidate: verified complete cached main text and request/XML/text hashes, provisional claim-level review only; check supplementary tables S1–S7 (especially exposure water quality and analysis), publisher notices and separately licensed species reference bytes; then source-specific storyboard, renderer, independent exact-export review, release and reservation. If essential evidence/rights inaccessible, use other retrieved candidates. No repeated retrieval. Reconcile original TT-015 Instagram ERROR; no duplicate/backfill.",
-    "source_commit": "8db203d70d36ee8da1cfe23165325770f74a5c5c",
-    "request_git_blob_sha": "d57f74bcebf0845f4bffb90a8dd80fcc3e9840e5",
-    "run_id": 49508726343,
-    "test_job_id": 152417567461,
-    "test_conclusion": "success",
-    "retrieve_job_id": 152417673473,
-    "retrieve_status": "completed",
-    "observed_at": "2026-12-15T12:11:08Z",
-    "conclusion": "success",
-    "retrieve_conclusion": "success",
-    "cache_commit": "ea36dd6b114042b9dd5f2001995b32e371def2f4",
-    "request_sha256": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
-    "cached_pmcids": [
-      "PMC5363855",
-      "PMC9758520",
-      "PMC11481666"
-    ]
+    "status": "request_committed_pending_workflow",
+    "requested_at": "2026-12-21T09:13:33Z",
+    "slot": "2026-12-29T10:00:00+01:00",
+    "papers": [
+      {
+        "pmcid": "PMC3629028",
+        "expected_doi": "10.1371/journal.pone.0061617"
+      },
+      {
+        "pmcid": "PMC10354471",
+        "expected_doi": "10.1098/rsos.230530"
+      },
+      {
+        "pmcid": "PMC5156895",
+        "expected_doi": "10.1093/conphys/cow064"
+      }
+    ],
+    "next_action": "Inspect actual fetch-open-papers workflow and matching request-SHA report; read complete cached methods, results, discussion, captions and essential supplements, recheck corrections and separate visual licences. Prioritize December 29 then January 1. No approval or rendering claimed."
   },
   "provider_access": {
     "instagram": {
