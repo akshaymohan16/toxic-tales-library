@@ -530,7 +530,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-21T20:20:15Z",
+  "updated_at": "2026-12-21T20:22:23Z",
   "last_provider_reconciled_at": "2026-12-21T20:19:30Z",
   "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes.",
   "tt010_release_review": {
@@ -2201,14 +2201,15 @@
     "TT-016-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 50768126138,
-    "job_id": 156663823736,
+    "run_id": 50890621026,
+    "job_id": 157085643187,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-21T12:17:11Z"
+    "observed_at": "2026-12-21T20:22:23Z",
+    "commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -3232,6 +3233,22 @@
       "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
     },
     "requested_at": "2026-12-21T20:20:15Z",
-    "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes."
+    "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
+    "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
+    "run_id": 50890621089,
+    "actual_jobs": [],
+    "observed_at": "2026-12-21T20:22:23Z"
+  },
+  "january_1_candidate_screen": {
+    "slot": "2027-01-01T10:00:00+01:00",
+    "pmcid": "PMC10354471",
+    "doi": "10.1098/rsos.230530",
+    "status": "screened_field_only_candidate_not_approved",
+    "screened_at": "2026-12-21T20:22:23Z",
+    "source_read": "Complete cached methods, results and discussion read. Field paired cages: 34 independent pairs/unique toads, 10 guava seeds per cage, 2h, 25% versus 32% removed. No witnessed predation, but actual predation not excluded. Field mechanism unresolved. Seed removal not dispersal distance, germination or plant fitness. Avoid exact ant visit sample size due text/figure discrepancy and exclude lab learning or sensory-cue claims until supplementary tables are read.",
+    "notices": "Fresh DOI/title publisher, PubMed and PMC searches no focal correction or retraction surfaced.",
+    "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
+    "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
+    "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
   }
 }

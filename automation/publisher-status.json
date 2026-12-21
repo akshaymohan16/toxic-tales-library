@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-21",
-  "updated_at": "2026-12-21T20:20:15Z",
+  "updated_at": "2026-12-21T20:22:23Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -532,7 +532,7 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 50866028461,
+    "latest_watchdog_run": 50890621026,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 50858136256,
     "latest_build_verified_steps": [
@@ -608,7 +608,7 @@
     "tests_run_again_after_this_commit": false,
     "latest_archive_build_conclusion": "success",
     "latest_provider_byte_verification_conclusion": "success",
-    "latest_watchdog_job": 157000209029,
+    "latest_watchdog_job": 157085643187,
     "tests_passed": 125,
     "enforcer": "pass",
     "readiness": "pass",
@@ -992,15 +992,15 @@
       "conclusion": "success"
     },
     "latest_post_reconciliation_verification": {
-      "run_id": 50624584750,
-      "job_id": 156209570558,
+      "run_id": 50890621026,
+      "job_id": 157085643187,
       "status": "completed_success",
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-20T17:13:51.813Z",
-      "reason": "Actual audit log: 125 tests passed, policy step success and readiness errors empty; TT-009 public Short independently verified with thumbnail-only provider ERROR retained."
+      "observed_at": "2026-12-21T20:22:23Z",
+      "commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003"
     },
     "tt014_public_youtube_verification_run": 48753593489,
     "tt014_public_youtube_verification_job": 149875240527,
@@ -1047,7 +1047,8 @@
     "tt016_public_youtube_verification_run": 50264545869,
     "tt016_public_youtube_verification_job": 155031183653,
     "tt016_public_youtube_verification_conclusion": "success",
-    "tt016_public_youtube_verification_artifact": 17211639124
+    "tt016_public_youtube_verification_artifact": 17211639124,
+    "readiness_errors": 0
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -1470,7 +1471,11 @@
         "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
       },
       "requested_at": "2026-12-21T20:20:15Z",
-      "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes."
+      "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
+      "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
+      "run_id": 50890621089,
+      "actual_jobs": [],
+      "observed_at": "2026-12-21T20:22:23Z"
     },
     "provider_receipts": [],
     "post_receipt_archive_deployment": {
@@ -1723,7 +1728,19 @@
     "unreserved_destinations": 4,
     "confirmed_metricool_reservations": 0,
     "earliest_unreserved_regular_slot": "2026-12-29T10:00:00+01:00",
-    "reason": "TT-018 December 22 and TT-019 December 25 exact-byte pairs verified."
+    "reason": "TT-018 December 22 and TT-019 December 25 exact-byte pairs verified.",
+    "january_1_candidate_screen": {
+      "slot": "2027-01-01T10:00:00+01:00",
+      "pmcid": "PMC10354471",
+      "doi": "10.1098/rsos.230530",
+      "status": "screened_field_only_candidate_not_approved",
+      "screened_at": "2026-12-21T20:22:23Z",
+      "source_read": "Complete cached methods, results and discussion read. Field paired cages: 34 independent pairs/unique toads, 10 guava seeds per cage, 2h, 25% versus 32% removed. No witnessed predation, but actual predation not excluded. Field mechanism unresolved. Seed removal not dispersal distance, germination or plant fitness. Avoid exact ant visit sample size due text/figure discrepancy and exclude lab learning or sensory-cue claims until supplementary tables are read.",
+      "notices": "Fresh DOI/title publisher, PubMed and PMC searches no focal correction or retraction surfaced.",
+      "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
+      "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
+      "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
+    }
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
@@ -2414,7 +2431,23 @@
         "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
       },
       "requested_at": "2026-12-21T20:20:15Z",
-      "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes."
+      "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
+      "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
+      "run_id": 50890621089,
+      "actual_jobs": [],
+      "observed_at": "2026-12-21T20:22:23Z"
+    },
+    "january_1_candidate_screen": {
+      "slot": "2027-01-01T10:00:00+01:00",
+      "pmcid": "PMC10354471",
+      "doi": "10.1098/rsos.230530",
+      "status": "screened_field_only_candidate_not_approved",
+      "screened_at": "2026-12-21T20:22:23Z",
+      "source_read": "Complete cached methods, results and discussion read. Field paired cages: 34 independent pairs/unique toads, 10 guava seeds per cage, 2h, 25% versus 32% removed. No witnessed predation, but actual predation not excluded. Field mechanism unresolved. Seed removal not dispersal distance, germination or plant fitness. Avoid exact ant visit sample size due text/figure discrepancy and exclude lab learning or sensory-cue claims until supplementary tables are read.",
+      "notices": "Fresh DOI/title publisher, PubMed and PMC searches no focal correction or retraction surfaced.",
+      "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
+      "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
+      "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
     }
   },
   "production_claim_recovery": {
@@ -2839,7 +2872,11 @@
         "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
       },
       "requested_at": "2026-12-21T20:20:15Z",
-      "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes."
+      "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
+      "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
+      "run_id": 50890621089,
+      "actual_jobs": [],
+      "observed_at": "2026-12-21T20:22:23Z"
     },
     "pending_provider_byte_verification": {
       "episode_id": "TT-014",
@@ -3754,7 +3791,19 @@
     "unreserved_destinations": 0,
     "confirmed_metricool_reservations": 4,
     "earliest_slot": null,
-    "pending_public_verification_destinations": 0
+    "pending_public_verification_destinations": 0,
+    "january_1_candidate_screen": {
+      "slot": "2027-01-01T10:00:00+01:00",
+      "pmcid": "PMC10354471",
+      "doi": "10.1098/rsos.230530",
+      "status": "screened_field_only_candidate_not_approved",
+      "screened_at": "2026-12-21T20:22:23Z",
+      "source_read": "Complete cached methods, results and discussion read. Field paired cages: 34 independent pairs/unique toads, 10 guava seeds per cage, 2h, 25% versus 32% removed. No witnessed predation, but actual predation not excluded. Field mechanism unresolved. Seed removal not dispersal distance, germination or plant fitness. Avoid exact ant visit sample size due text/figure discrepancy and exclude lab learning or sensory-cue claims until supplementary tables are read.",
+      "notices": "Fresh DOI/title publisher, PubMed and PMC searches no focal correction or retraction surfaced.",
+      "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
+      "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
+      "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
+    }
   },
   "previous_month_quota": {
     "month": "2026-11",
@@ -5934,14 +5983,15 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "latest_watchdog": {
-    "run_id": 50866028461,
-    "job_id": 157000209029,
+    "run_id": 50890621026,
+    "job_id": 157085643187,
     "status": "completed_success",
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-21T20:19:30Z"
+    "observed_at": "2026-12-21T20:22:23Z",
+    "commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
@@ -6256,6 +6306,22 @@
       "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
     },
     "requested_at": "2026-12-21T20:20:15Z",
-    "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes."
+    "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
+    "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
+    "run_id": 50890621089,
+    "actual_jobs": [],
+    "observed_at": "2026-12-21T20:22:23Z"
+  },
+  "tt021_candidate_screen": {
+    "slot": "2027-01-01T10:00:00+01:00",
+    "pmcid": "PMC10354471",
+    "doi": "10.1098/rsos.230530",
+    "status": "screened_field_only_candidate_not_approved",
+    "screened_at": "2026-12-21T20:22:23Z",
+    "source_read": "Complete cached methods, results and discussion read. Field paired cages: 34 independent pairs/unique toads, 10 guava seeds per cage, 2h, 25% versus 32% removed. No witnessed predation, but actual predation not excluded. Field mechanism unresolved. Seed removal not dispersal distance, germination or plant fitness. Avoid exact ant visit sample size due text/figure discrepancy and exclude lab learning or sensory-cue claims until supplementary tables are read.",
+    "notices": "Fresh DOI/title publisher, PubMed and PMC searches no focal correction or retraction surfaced.",
+    "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
+    "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
+    "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
   }
 }

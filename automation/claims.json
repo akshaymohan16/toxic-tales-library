@@ -2721,7 +2721,7 @@
       "expires_at": "2026-12-21T21:19:30Z",
       "status": "released",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "TT-020 exact export independently passed and release recorded; verify release-specific deployed queue, current provider calendar/quota and destination claims before either Dec 29 submission. Jan 1 distinct candidate remains unreserved. No provider writes.",
+      "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
       "pending_paper_retrieval": {
         "request_id": "dec29-jan01-behaviour-reserve-20261221",
         "request_path": "automation/paper-retrieval-request.json",
@@ -2947,7 +2947,25 @@
         "release": false
       },
       "released_at": "2026-12-21T20:20:15Z",
-      "release_reason": "Exact independent release committed; no provider write; next run reconcile and verify release deployment."
+      "release_reason": "Exact independent release committed; no provider write; next run reconcile and verify release deployment.",
+      "pending_release_deployment": {
+        "episode_id": "TT-020",
+        "status": "pending_release_deployment",
+        "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+        "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+        "review_run": 50858136256,
+        "review_artifact_id": 17461803715,
+        "source_files_sha256": {
+          "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
+          "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
+        },
+        "requested_at": "2026-12-21T20:20:15Z",
+        "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
+        "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
+        "run_id": 50890621089,
+        "actual_jobs": [],
+        "observed_at": "2026-12-21T20:22:23Z"
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
