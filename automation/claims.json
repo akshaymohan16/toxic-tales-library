@@ -3019,11 +3019,11 @@
       "provider_byte_verification_run": 50990379275
     },
     "production:2027-01-01": {
-      "owner_run_id": "publisher:2026-12-22T12:17:45.737Z",
-      "phase": "render_handoff",
-      "claimed_at": "2026-12-22T12:17:45.737Z",
-      "expires_at": "2026-12-22T12:47:45.737Z",
-      "status": "released",
+      "owner_run_id": "publisher:2026-12-22T15:17:42Z",
+      "phase": "repair_review_packaging",
+      "claimed_at": "2026-12-22T15:17:42Z",
+      "expires_at": "2026-12-22T15:47:42Z",
+      "status": "active",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "publication_date": "2027-01-01T10:00:00+01:00",
@@ -3032,13 +3032,13 @@
         "youtube"
       ],
       "reconciliation": {
-        "calendar_checked": "2026-12-22T12:17:45.737Z",
+        "calendar_checked": "2026-12-22T15:17:42Z",
         "january_calendar_entries": 0,
         "ledger_slot_absent": true,
         "other_claim_absent": true,
         "provider_writes": false
       },
-      "note": "Field-only story candidate; no final approval. No laboratory claims without necessary supplementary tables.",
+      "note": "Prior claim released. Actual build job 157640673662 encoded the episode but failed in package_review_guppy.py selecting old scene dispatch. No uploaded review artifact; repair only nonfrozen packaging dispatch, retain every release and gate.",
       "pending_dependency": {
         "episode_id": "TT-021",
         "status": "in_progress",
@@ -3064,5 +3064,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T12:23:57.265Z"
+  "updated_at": "2026-12-22T15:17:42Z"
 }
