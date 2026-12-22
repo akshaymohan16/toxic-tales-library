@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-22T06:27:00Z",
+  "updated_at": "2026-12-22T06:30:13Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -241,7 +241,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing.",
+  "next_action": "Preserve both exact December 29 reservations; no further submit. January 1 pair remains unreserved: acquire production claim and finish scientific/asset approval, render and independent review. Confirm actual PUBLISHED and live URL after each due slot.",
   "latest_post_reconciliation_verification": {
     "run_id": 50890621026,
     "job_id": 157085643187,
@@ -1312,29 +1312,36 @@
   },
   "forward_buffer_pending_provider_byte_verification": {
     "episode_id": "TT-020",
-    "status": "pending_provider_byte_verification",
+    "status": "completed_success",
     "request_path": "automation/media-verification-request.json",
     "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
     "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
-    "observed_at": "2026-12-22T06:27:00Z",
+    "observed_at": "2026-12-22T06:30:13Z",
     "provider_receipts": [
       {
         "platform": "instagram",
-        "id": "479877028",
-        "uuid": "-6461459604921564508",
-        "status": "PENDING",
-        "media": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-6461459604921564508"
+        "metricool_id": "479877028",
+        "metricool_uuid": "-6461459604921564508",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
       },
       {
         "platform": "youtube",
-        "id": "479878007",
-        "uuid": "8515818468290150853",
-        "status": "PENDING",
-        "media": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
-        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=8515818468290150853"
+        "metricool_id": "479878007",
+        "metricool_uuid": "8515818468290150853",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
       }
     ],
-    "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing."
+    "next_action": "Preserve both exact December 29 reservations; no further submit. January 1 pair remains unreserved: acquire production claim and finish scientific/asset approval, render and independent review. Confirm actual PUBLISHED and live URL after each due slot.",
+    "conclusion": "success",
+    "run_id": 50990379275,
+    "job_id": 157419283759,
+    "artifact_id": 17517818607,
+    "checked_at": "2026-12-22T06:27:37.426616+00:00"
   }
 }

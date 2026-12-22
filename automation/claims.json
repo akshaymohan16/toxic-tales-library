@@ -2969,7 +2969,7 @@
     },
     "submission:instagram:2026-12-29T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-22T06:23:15Z",
-      "phase": "receipt_readback_pending_hash",
+      "phase": "receipt_and_bytes_verified",
       "claimed_at": "2026-12-22T06:23:15Z",
       "expires_at": "2026-12-22T06:53:15Z",
       "status": "complete",
@@ -2981,11 +2981,13 @@
       "provider_write_occurred": true,
       "metricool_uuid": "-6461459604921564508",
       "metricool_id": "479877028",
-      "completed_at": "2026-12-22T06:25:22Z"
+      "completed_at": "2026-12-22T06:25:22Z",
+      "hash_verified_at": "2026-12-22T06:27:37.426616+00:00",
+      "provider_byte_verification_run": 50990379275
     },
     "submission:youtube:2026-12-29T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-22T06:23:15Z",
-      "phase": "receipt_readback_pending_hash",
+      "phase": "receipt_and_bytes_verified",
       "claimed_at": "2026-12-22T06:25:22Z",
       "expires_at": "2026-12-22T06:55:22Z",
       "status": "complete",
@@ -2997,9 +2999,11 @@
       "provider_write_occurred": true,
       "metricool_uuid": "8515818468290150853",
       "metricool_id": "479878007",
-      "completed_at": "2026-12-22T06:27:00Z"
+      "completed_at": "2026-12-22T06:27:00Z",
+      "hash_verified_at": "2026-12-22T06:27:37.426616+00:00",
+      "provider_byte_verification_run": 50990379275
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T06:27:00Z"
+  "updated_at": "2026-12-22T06:30:13Z"
 }
