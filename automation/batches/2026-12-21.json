@@ -289,7 +289,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes.",
+  "next_action": "Check corrected TT-021 packaging/build run 51094443569 first. If it succeeds, retrieve exact compact review artifact and exact MP4, verify manifest, all scenes and transitions, narration/ASR/audio, public bytes, paper/correction and asset rights before release and both Jan 1 reservations. No restart of completed dependency.",
   "latest_post_reconciliation_verification": {
     "run_id": 51056237211,
     "job_id": 157640673838,
@@ -1401,7 +1401,7 @@
   },
   "tt021_pending_build": {
     "episode_id": "TT-021",
-    "status": "corrected_packaging_workflow_pending",
+    "status": "in_progress",
     "source_path": "episodes/tt-021.json",
     "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
     "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
@@ -1445,6 +1445,17 @@
     },
     "repair": "Add scripts/package_review_ant_seed.py with build_ant_seed dispatcher; invoke from publish-library.yml; leave earlier scripts, frozen releases and gates untouched.",
     "observed_at": "2026-12-22T15:17:42Z",
-    "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes."
+    "next_action": "Check corrected TT-021 packaging/build run 51094443569 first. If it succeeds, retrieve exact compact review artifact and exact MP4, verify manifest, all scenes and transitions, narration/ASR/audio, public bytes, paper/correction and asset rights before release and both Jan 1 reservations. No restart of completed dependency.",
+    "repair_commit": "67f04e2ac92607dd13f16ece8bcf3d77bf6dc6f2",
+    "run_id": 51094443569,
+    "job_id": 157772736411,
+    "actual_jobs": [
+      {
+        "id": 157772736411,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
   }
 }
