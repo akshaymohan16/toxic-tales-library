@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-22",
-  "updated_at": "2026-12-22T09:14:17Z",
+  "updated_at": "2026-12-22T09:17:18Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -1202,7 +1202,13 @@
   },
   "claim_coordination": {
     "checked_at": "2026-12-22T06:30:13Z",
-    "status": "both_receipts_and_bytes_verified"
+    "status": "both_receipts_and_bytes_verified",
+    "latest_production_claim": {
+      "key": "production:2027-01-01",
+      "owner_run_id": "publisher:2026-12-22T09:14:17Z",
+      "status": "active",
+      "claimed_at": "2026-12-22T09:17:18Z"
+    }
   },
   "following_week_readiness": {
     "week_start": "2026-12-28",
@@ -6342,7 +6348,16 @@
       "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/"
     },
     "youtube": {
-      "status": "request_prepared"
+      "status": "completed",
+      "run_id": 51020058168,
+      "job_id": 157517515517,
+      "conclusion": "success"
     }
+  },
+  "latest_watchdog_after_reconciliation": {
+    "run_id": 51020058158,
+    "job_id": 157517515838,
+    "status": "completed",
+    "conclusion": "failure"
   }
 }

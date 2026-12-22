@@ -3002,6 +3002,28 @@
       "completed_at": "2026-12-22T06:27:00Z",
       "hash_verified_at": "2026-12-22T06:27:37.426616+00:00",
       "provider_byte_verification_run": 50990379275
+    },
+    "production:2027-01-01": {
+      "owner_run_id": "publisher:2026-12-22T09:14:17Z",
+      "phase": "scientific_field_claim_review_and_asset_pin",
+      "claimed_at": "2026-12-22T09:17:18Z",
+      "expires_at": "2026-12-22T13:17:18Z",
+      "status": "active",
+      "episode_id": "TT-021",
+      "doi": "10.1098/rsos.230530",
+      "publication_date": "2027-01-01T10:00:00+01:00",
+      "required_destinations": [
+        "instagram",
+        "youtube"
+      ],
+      "reconciliation": {
+        "calendar_checked": "2026-12-22T09:17:18Z",
+        "january_calendar_entries": 0,
+        "ledger_slot_absent": true,
+        "other_claim_absent": true,
+        "provider_writes": false
+      },
+      "note": "Field-only story candidate; no final approval. No laboratory claims without necessary supplementary tables."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
