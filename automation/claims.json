@@ -3019,11 +3019,11 @@
       "provider_byte_verification_run": 50990379275
     },
     "production:2027-01-01": {
-      "owner_run_id": "publisher:2026-12-22T15:17:42Z",
-      "phase": "corrected_packaging_handoff",
-      "claimed_at": "2026-12-22T15:17:42Z",
-      "expires_at": "2026-12-22T15:47:42Z",
-      "status": "released",
+      "owner_run_id": "publisher:2026-12-22T17:21:32Z",
+      "phase": "exact_export_review_release",
+      "claimed_at": "2026-12-22T17:26:10Z",
+      "expires_at": "2026-12-22T18:26:10Z",
+      "status": "active",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "publication_date": "2027-01-01T10:00:00+01:00",
@@ -3032,7 +3032,7 @@
         "youtube"
       ],
       "reconciliation": {
-        "calendar_checked": "2026-12-22T15:17:42Z",
+        "calendar_checked": "2026-12-22T17:26:10Z",
         "january_calendar_entries": 0,
         "ledger_slot_absent": true,
         "other_claim_absent": true,
@@ -3097,10 +3097,9 @@
             "conclusion": null
           }
         ]
-      },
-      "released_at": "2026-12-22T15:17:42Z"
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T15:17:42Z"
+  "updated_at": "2026-12-22T17:26:10Z"
 }
