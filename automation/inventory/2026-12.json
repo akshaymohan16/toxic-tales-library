@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-22T06:23:15Z",
+  "observed_at": "2026-12-22T06:25:22Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -26,7 +26,8 @@
     "469117260",
     "469117966",
     "472734096",
-    "472735052"
+    "472735052",
+    "479877028"
   ],
   "draft_ids": [],
   "unresolved_submissions": [],
@@ -36,8 +37,8 @@
     "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T06:23:15Z",
-    "observed_at": "2026-12-22T06:23:15Z",
+    "calendar_checked_at": "2026-12-22T06:25:22Z",
+    "observed_at": "2026-12-22T06:25:22Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -54,7 +55,7 @@
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
-    "remaining_regular_destination_slots": 2,
+    "remaining_regular_destination_slots": 1,
     "cap": 20,
     "verified_in_this_run": true,
     "usage_baseline": {
@@ -63,10 +64,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "12 provider PUBLISHED + 4 future reservations + 2 remaining regular destinations = 18/20."
+    "observation_detail": "12 published + 5 pending + 1 regular missing = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-22T06:23:15Z",
+    "checked_at": "2026-12-22T06:25:22Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -75,19 +76,27 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 16,
-    "calendar_entries": 32,
-    "matched_provider_entries": 32,
+    "december_entries": 17,
+    "calendar_entries": 33,
+    "matched_provider_entries": 33,
     "full_metadata_snapshots_matched": 32,
     "legacy_partial_metadata": 0,
     "december_published": 12,
-    "december_reserved": 4,
+    "december_reserved": 5,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 4,
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "provider_writes": [],
+    "provider_writes": [
+      {
+        "network": "instagram",
+        "episode_id": "TT-020",
+        "uuid": "-6461459604921564508",
+        "id": "479877028",
+        "status": "PENDING"
+      }
+    ],
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -116,7 +125,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+    "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -529,9 +538,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T06:23:15Z",
-  "last_provider_reconciled_at": "2026-12-22T06:23:15Z",
-  "next_action": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+  "updated_at": "2026-12-22T06:25:22Z",
+  "last_provider_reconciled_at": "2026-12-22T06:25:22Z",
+  "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",

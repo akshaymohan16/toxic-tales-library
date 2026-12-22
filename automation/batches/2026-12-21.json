@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-22T06:23:15Z",
+  "updated_at": "2026-12-22T06:25:22Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -56,7 +56,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-22T06:23:15Z",
+    "checked_at": "2026-12-22T06:25:22Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -65,19 +65,27 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 16,
-    "calendar_entries": 32,
-    "matched_provider_entries": 32,
+    "december_entries": 17,
+    "calendar_entries": 33,
+    "matched_provider_entries": 33,
     "full_metadata_snapshots_matched": 32,
     "legacy_partial_metadata": 0,
     "december_published": 12,
-    "december_reserved": 4,
+    "december_reserved": 5,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 4,
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "provider_writes": [],
+    "provider_writes": [
+      {
+        "network": "instagram",
+        "episode_id": "TT-020",
+        "uuid": "-6461459604921564508",
+        "id": "479877028",
+        "status": "PENDING"
+      }
+    ],
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -106,7 +114,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+    "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -226,7 +234,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+  "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
   "latest_post_reconciliation_verification": {
     "run_id": 50890621026,
     "job_id": 157085643187,

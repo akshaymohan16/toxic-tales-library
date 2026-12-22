@@ -2969,18 +2969,34 @@
     },
     "submission:instagram:2026-12-29T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-22T06:23:15Z",
-      "phase": "submission_intent_saved",
+      "phase": "receipt_readback_pending_hash",
       "claimed_at": "2026-12-22T06:23:15Z",
       "expires_at": "2026-12-22T06:53:15Z",
-      "status": "active",
+      "status": "complete",
       "episode_id": "TT-020",
       "doi": "10.1371/journal.pone.0061617",
       "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
       "publication_date": "2026-12-29T10:00:00+01:00",
       "intent_path": "automation/instagram/TT-020-intent.json",
+      "provider_write_occurred": true,
+      "metricool_uuid": "-6461459604921564508",
+      "metricool_id": "479877028",
+      "completed_at": "2026-12-22T06:25:22Z"
+    },
+    "submission:youtube:2026-12-29T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-22T06:23:15Z",
+      "phase": "submission_intent_saved",
+      "claimed_at": "2026-12-22T06:25:22Z",
+      "expires_at": "2026-12-22T06:55:22Z",
+      "status": "active",
+      "episode_id": "TT-020",
+      "doi": "10.1371/journal.pone.0061617",
+      "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "publication_date": "2026-12-29T10:00:00+01:00",
+      "intent_path": "automation/youtube/TT-020-intent.json",
       "provider_write_occurred": false
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T06:23:15Z"
+  "updated_at": "2026-12-22T06:25:22Z"
 }

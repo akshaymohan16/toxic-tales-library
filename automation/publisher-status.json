@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-22",
-  "updated_at": "2026-12-22T06:23:15Z",
+  "updated_at": "2026-12-22T06:25:22Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -12,8 +12,8 @@
     "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T06:23:15Z",
-    "observed_at": "2026-12-22T06:23:15Z",
+    "calendar_checked_at": "2026-12-22T06:25:22Z",
+    "observed_at": "2026-12-22T06:25:22Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -30,7 +30,7 @@
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
-    "remaining_regular_destination_slots": 2,
+    "remaining_regular_destination_slots": 1,
     "cap": 20,
     "verified_in_this_run": true,
     "usage_baseline": {
@@ -39,7 +39,7 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "12 provider PUBLISHED + 4 future reservations + 2 remaining regular destinations = 18/20."
+    "observation_detail": "12 published + 5 pending + 1 regular missing = 18/20."
   },
   "routine_user_approval_required": false,
   "publication_notifications": {
@@ -515,7 +515,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+  "automatic_next_step": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 16,
   "published_provider_receipts": 25,
@@ -1059,7 +1059,7 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-22T06:23:15Z",
+    "checked_at": "2026-12-22T06:25:22Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -1068,19 +1068,27 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 16,
-    "calendar_entries": 32,
-    "matched_provider_entries": 32,
+    "december_entries": 17,
+    "calendar_entries": 33,
+    "matched_provider_entries": 33,
     "full_metadata_snapshots_matched": 32,
     "legacy_partial_metadata": 0,
     "december_published": 12,
-    "december_reserved": 4,
+    "december_reserved": 5,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 4,
     "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
-    "provider_writes": [],
+    "provider_writes": [
+      {
+        "network": "instagram",
+        "episode_id": "TT-020",
+        "uuid": "-6461459604921564508",
+        "id": "479877028",
+        "status": "PENDING"
+      }
+    ],
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -1109,7 +1117,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+    "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -1182,10 +1190,10 @@
     "public_retrieval_limit": "No social playback claimed."
   },
   "claim_coordination": {
-    "checked_at": "2026-12-22T06:23:15Z",
+    "checked_at": "2026-12-22T06:25:22Z",
     "status": "submission_intent_saved",
     "active_claim_keys": [
-      "submission:instagram:2026-12-29T10:00:Europe/Vienna"
+      "submission:youtube:2026-12-29T10:00:Europe/Vienna"
     ],
     "active_competing_claims": []
   },
@@ -2444,8 +2452,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-22T06:23:15Z",
-  "last_checked_at": "2026-12-22T06:23:15Z",
+  "last_run_at": "2026-12-22T06:25:22Z",
+  "last_checked_at": "2026-12-22T06:25:22Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
     "status": "completed_success",
@@ -5057,7 +5065,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Exact release-specific Pages queue, public report, media and source hashes matched. Acquire and persist each destination intent before write; verify hosted bytes after receipts.",
+  "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -5610,7 +5618,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "last_provider_reconciled_at": "2026-12-22T06:23:15Z",
+  "last_provider_reconciled_at": "2026-12-22T06:25:22Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
