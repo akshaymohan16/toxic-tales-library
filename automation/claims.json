@@ -3020,10 +3020,10 @@
     },
     "production:2027-01-01": {
       "owner_run_id": "publisher:2026-12-22T17:21:32Z",
-      "phase": "exact_export_review_release",
+      "phase": "release_deployment_handoff",
       "claimed_at": "2026-12-22T17:26:10Z",
       "expires_at": "2026-12-22T18:26:10Z",
-      "status": "active",
+      "status": "released",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "publication_date": "2027-01-01T10:00:00+01:00",
@@ -3038,68 +3038,24 @@
         "other_claim_absent": true,
         "provider_writes": false
       },
-      "note": "Prior claim released. Actual build job 157640673662 encoded the episode but failed in package_review_guppy.py selecting old scene dispatch. No uploaded review artifact; repair only nonfrozen packaging dispatch, retain every release and gate.",
+      "note": "Exact export passed independent review. Release added atomically; deployment and provider reservation pending.",
       "pending_dependency": {
         "episode_id": "TT-021",
-        "status": "in_progress",
-        "source_path": "episodes/tt-021.json",
+        "status": "release_commit_pending_deployment",
         "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-        "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
-        "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
-        "entrypoint": "scripts/build_ant_seed.py",
-        "prior_failed_build": {
-          "episode_id": "TT-021",
-          "status": "completed_failure",
-          "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-          "source_path": "episodes/tt-021.json",
-          "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
-          "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
-          "entrypoint": "scripts/build_ant_seed.py",
-          "run_id": 51056237108,
-          "job_id": 157640673662,
-          "actual_jobs": [
-            {
-              "id": 157640673662,
-              "name": "build",
-              "status": "completed",
-              "conclusion": "failure"
-            },
-            {
-              "id": 157642895943,
-              "name": "deploy",
-              "status": "completed",
-              "conclusion": "skipped"
-            },
-            {
-              "id": 157642896578,
-              "name": "verify-public-media",
-              "status": "completed",
-              "conclusion": "skipped"
-            }
-          ],
-          "observed_at": "2026-12-22T15:17:42Z",
-          "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes.",
-          "conclusion": "failure",
-          "error": "ValueError: Unknown/unbound motion scene: at_carry; package_review_guppy.py selected legacy dispatcher after encoding.",
-          "review_artifacts": []
+        "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+        "review_run": 51094443569,
+        "review_artifact_id": 17562416829,
+        "source_files_sha256": {
+          "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
         },
-        "repair": "Add scripts/package_review_ant_seed.py with build_ant_seed dispatcher; invoke from publish-library.yml; leave earlier scripts, frozen releases and gates untouched.",
-        "observed_at": "2026-12-22T15:17:42Z",
-        "next_action": "Check corrected TT-021 packaging/build run 51094443569 first. If it succeeds, retrieve exact compact review artifact and exact MP4, verify manifest, all scenes and transitions, narration/ASR/audio, public bytes, paper/correction and asset rights before release and both Jan 1 reservations. No restart of completed dependency.",
-        "repair_commit": "67f04e2ac92607dd13f16ece8bcf3d77bf6dc6f2",
-        "run_id": 51094443569,
-        "job_id": 157772736411,
-        "actual_jobs": [
-          {
-            "id": 157772736411,
-            "name": "build",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ]
-      }
+        "requested_at": "2026-12-22T17:29:47Z",
+        "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart."
+      },
+      "released_at": "2026-12-22T17:29:47Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T17:26:10Z"
+  "updated_at": "2026-12-22T17:29:47Z"
 }

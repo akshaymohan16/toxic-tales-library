@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-22T15:17:42Z",
+  "observed_at": "2026-12-22T17:29:47Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -38,8 +38,8 @@
     "observed_used": 14,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T15:17:42Z",
-    "observed_at": "2026-12-22T15:17:42Z",
+    "calendar_checked_at": "2026-12-22T17:29:47Z",
+    "observed_at": "2026-12-22T17:29:47Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -70,7 +70,7 @@
     "observation_detail": "14 published + 4 pending = 18/20. Complete December calendar reconciled; January 1 pair missing."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-22T15:17:42Z",
+    "checked_at": "2026-12-22T17:29:47Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -98,7 +98,7 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-22T15:17:42Z",
+      "verified_at": "2026-12-22T17:29:47Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
@@ -115,16 +115,16 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 50866028461,
-      "job_id": 157000209029,
+      "run_id": 51094443705,
+      "job_id": 157772737273,
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes.",
-    "active_production_claim": "production:2027-01-01",
+    "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart.",
+    "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-22T15:17:42Z",
+      "checked_at": "2026-12-22T17:29:47Z",
       "newer_revocation_found": false,
       "matching_messages": 0
     },
@@ -132,11 +132,11 @@
     "tt016_public_verification": {
       "instagram": {
         "state": "verified",
-        "checked_at": "2026-12-21T15:12:19Z",
+        "checked_at": "2026-12-22T17:29:47Z",
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-21T15:12:19Z",
+          "checked_at": "2026-12-22T17:29:47Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18119078396272974",
@@ -188,7 +188,7 @@
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
     "public_web_verification": "Anonymous Instagram page and search did not return this Reel; fresh exact own-account analytics verified.",
-    "public_retrieval_this_run": "Public web retrieval unavailable; actual release-specific anonymous GitHub verification artifacts independently checked. TT-009 title/channel reconfirmed by actual watchdog log 50899345647.",
+    "public_retrieval_this_run": "Fresh public web lookup could not establish social playback; authenticated own-account Reel analytics exact caption/permalink/ID; actual public archive verification succeeded for 99 files.",
     "public_retrieval_limit": "No social playback claimed.",
     "tt018_publication": [
       {
@@ -201,7 +201,7 @@
         "live_verification": {
           "decision": "pass",
           "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
-          "checked_at": "2026-12-22T12:16:34.984Z",
+          "checked_at": "2026-12-22T17:29:47Z",
           "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns exact reviewed TT-018 caption, DOI, permalink and media ID; Metricool calendar reports PUBLISHED for original UUID. Anonymous playback not verified.",
           "instagram_handle": "toxic_tales_eco",
           "instagram_media_id": "18153856642566879",
@@ -220,7 +220,8 @@
         "independent_live_verification": "passed"
       }
     ],
-    "anonymous_public_lookup": "Fresh public web search and direct URL access did not independently verify social playback; prior authenticated evidence retained."
+    "anonymous_public_lookup": "Fresh public web search and direct URL access did not independently verify social playback; prior authenticated evidence retained.",
+    "january_entries": 0
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -563,9 +564,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T15:17:42Z",
-  "last_provider_reconciled_at": "2026-12-22T15:17:42Z",
-  "next_action": "Check corrected TT-021 packaging/build run 51094443569 first. If it succeeds, retrieve exact compact review artifact and exact MP4, verify manifest, all scenes and transitions, narration/ASR/audio, public bytes, paper/correction and asset rights before release and both Jan 1 reservations. No restart of completed dependency.",
+  "updated_at": "2026-12-22T17:29:47Z",
+  "last_provider_reconciled_at": "2026-12-22T17:29:47Z",
+  "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -2929,7 +2930,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-22T12:16:34.984Z",
+      "checked_at": "2026-12-22T17:29:47Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -2939,17 +2940,18 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-22T12:16:34.984Z",
-        "newer_revocation_found": false
+        "checked_at": "2026-12-22T17:29:47Z",
+        "newer_revocation_found": false,
+        "matching_messages": 0
       },
       "latest_positive_publication": {
-        "checked_at": "2026-12-22T12:16:34.984Z",
+        "checked_at": "2026-12-22T15:17:42Z",
         "uuid": "-1192184345366019955",
         "provider_status": "PUBLISHED",
         "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
         "independent_account_analytics_verified": true
       },
-      "latest_alert_check_at": "2026-12-22T12:16:34.984Z"
+      "latest_alert_check_at": "2026-12-22T15:17:42Z"
     }
   },
   "previous_post_receipt_archive_deployment": {
@@ -3299,7 +3301,7 @@
   },
   "tt021_pending_build": {
     "episode_id": "TT-021",
-    "status": "in_progress",
+    "status": "completed_success_exact_release_review_passed",
     "source_path": "episodes/tt-021.json",
     "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
     "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
@@ -3342,8 +3344,8 @@
       "review_artifacts": []
     },
     "repair": "Add scripts/package_review_ant_seed.py with build_ant_seed dispatcher; invoke from publish-library.yml; leave earlier scripts, frozen releases and gates untouched.",
-    "observed_at": "2026-12-22T15:17:42Z",
-    "next_action": "Check corrected TT-021 packaging/build run 51094443569 first. If it succeeds, retrieve exact compact review artifact and exact MP4, verify manifest, all scenes and transitions, narration/ASR/audio, public bytes, paper/correction and asset rights before release and both Jan 1 reservations. No restart of completed dependency.",
+    "observed_at": "2026-12-22T17:29:47Z",
+    "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart.",
     "repair_commit": "67f04e2ac92607dd13f16ece8bcf3d77bf6dc6f2",
     "run_id": 51094443569,
     "job_id": 157772736411,
@@ -3351,9 +3353,44 @@
       {
         "id": 157772736411,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 157775495532,
+        "name": "deploy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 157776023038,
+        "name": "verify-public-media",
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    ],
+    "conclusion": "success",
+    "review_artifact_id": 17562416829,
+    "pages_artifact_id": 17562632492,
+    "live_verification_artifact_id": 17563370395,
+    "review_index_sha256": "b7e38d0e0e178ed41a907f8fe3ae2d8ff1c65af114ef86e8b11aa89cfed5887c",
+    "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+    "duration_seconds": 62.291667,
+    "package_members_verified": 59,
+    "public_files_verified": 99
+  },
+  "tt021_pending_release_deployment": {
+    "episode_id": "TT-021",
+    "status": "release_commit_pending_deployment",
+    "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+    "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+    "review_run": 51094443569,
+    "review_artifact_id": 17562416829,
+    "source_files_sha256": {
+      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+    },
+    "requested_at": "2026-12-22T17:29:47Z",
+    "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart."
   }
 }

@@ -3839,5 +3839,253 @@
       "qa/tt-020-review-shot-11-plus-070.jpg"
     ],
     "release_note": "Independent corrected exact export review, build/deploy/public verification run 50858136256; compact artifact 17461803715; Pages 17461588452; verification artifact 17461992949. Prior cover-scope and duration-failed fingerprints remain unreleased. Release-specific deployment and queue verification mandatory before scheduling."
+  },
+  "TT-021": {
+    "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+    "files": {
+      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+    },
+    "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
+    "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
+    "reviewed_at": "2026-12-22T17:29:47Z",
+    "independent_from_script_author": true,
+    "reviewed_encoded_frames": true,
+    "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+    "decision": "release",
+    "episode_id": "TT-021",
+    "publication_enabled": true,
+    "publication_eligible": true,
+    "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+    "media_commit": "67f04e2ac92607dd13f16ece8bcf3d77bf6dc6f2",
+    "verification_run": 51094443569,
+    "duration_seconds": 62.291667,
+    "reviewed_contact_sheet": "qa/tt-021-contact.jpg",
+    "scientific_review": "Read full official cached PMC10354471, Gálvez 2023 DOI 10.1098/rsos.230530, including methods, results, discussion and data accessibility. Matching retrieval request hash 4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14; XML and text cache hashes match recorded metadata and successful pin workflow. Thirty-four paired field replicates, unique toads, ten guava seeds per cage with remnants of pulp, approximately equal distance to nearby nest per pair, every five minutes for two hours. Seed removal 25% with toad vs 32% control; paired Cox analysis; fewer ant visits. No witnessed predation does not establish absence; field mechanism uncertain and seed fate not followed. Visit n discrepancy between text and figure is not used. Laboratory treatments and learning are not claimed. Supplementary data were not reanalysed or used, field design/results/limits complete in main article. Fresh correction/retraction search surfaced no focal notice. Separately checked Biodiego88 Rhinella alata reference photo CC BY 4.0, exact asset pin 51020521450; source credited; diagrams original conceptual illustrations, not footage. Exact research page SHA matched public verification.",
+    "visual_review": "Actual encoded package: all 59 indexed file hashes match. Inspected contact sheet, all 11 shot midpoints, 22 early samples, 20 boundary frames, opening at 0 and 1 seconds, ending and cover. Recognizable toad reference, distinct matched cages and same food, clear pair unit, clock and ant seed-carrying schematic, fixed same-scale reported proportions and caution about seed fate. Phone-scale main captions legible, smaller secondary provenance labels; no material collisions seen. Real logo present. Not continuous playback.",
+    "audio_review": "Actual exact MP4 decoded completely without FFmpeg errors; H264 1080x1920 24 fps, AAC, duration 62.291667 seconds, 1495 frames; longest shot 7.219 seconds. Independent EBU R128 measurement -16.5 LUFS and -5.4 dBTP. Manifest final and all 11 segment ASR similarities 1.0; critical terms and negations retained. Kokoro af_heart 0.98. No perceptual listening, fresh independent ASR inference, uninterrupted playback or original-audio comparison claimed.",
+    "narrative_review": "Toad and seed hook introduces a three-species relationship, shows paired field design and removal contrast, then separates observed visits from uncertain mechanism and unmeasured seed fate.",
+    "final_editorial_review": {
+      "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "files": {
+        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+      },
+      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
+      "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
+      "reviewed_at": "2026-12-22T17:29:47Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "decision": "pass",
+      "standard": "story-first-v1",
+      "checks": {
+        "cold_viewer": {
+          "decision": "pass",
+          "finding": "Toad and seeds immediately establish unexpected relationship.",
+          "basis": "Opening frames and first transcript"
+        },
+        "story": {
+          "decision": "pass",
+          "finding": "Relationship, matched cages, food, replication, observation, contrast and limits form a coherent answer.",
+          "basis": "All 11 shot midpoints and final transcript"
+        },
+        "visuals": {
+          "decision": "pass",
+          "finding": "Cage pairing, ten seeds, pair unit, clock and same-scale bars support narration.",
+          "basis": "Early samples, midpoints, captions"
+        },
+        "payoff": {
+          "decision": "pass",
+          "finding": "Shows lower removal in presence of predator without claiming plant outcomes.",
+          "basis": "Results and final shots"
+        },
+        "scope": {
+          "decision": "pass",
+          "finding": "Field association under paired manipulation; mechanism unresolved and seed fate unmeasured.",
+          "basis": "Methods, results, discussion and closing"
+        },
+        "retelling": {
+          "decision": "pass",
+          "finding": "Ant visits and seed removal were lower beside a forest toad; how that changes plants remains an open question.",
+          "basis": "Opening through ending"
+        }
+      }
+    },
+    "branding_review": {
+      "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "files": {
+        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+      },
+      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
+      "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
+      "reviewed_at": "2026-12-22T17:29:47Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "decision": "pass",
+      "standard": "toxic-tales-branding-v1",
+      "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "reviewed_opening_frames": true,
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_final_frame": true,
+      "reviewed_cover": true,
+      "reviewed_phone_scale": true,
+      "checks": {
+        "actual_logo": {
+          "decision": "pass",
+          "finding": "Real Toxic Tales logo upper left.",
+          "basis": "Opening and pinned logo"
+        },
+        "placement": {
+          "decision": "pass",
+          "finding": "Logo/header separated from diagrams and captions.",
+          "basis": "All sampled frames"
+        },
+        "clean_frames": {
+          "decision": "pass",
+          "finding": "Neutral backgrounds and fades; no material overlaps.",
+          "basis": "Early, midpoint and boundary samples"
+        },
+        "captions_and_labels": {
+          "decision": "pass",
+          "finding": "Main labels and reported percentages readable; secondary provenance smaller.",
+          "basis": "Phone-size contact sheet and samples"
+        },
+        "scientific_limits": {
+          "decision": "pass",
+          "finding": "No witnessed predation not ruled out; seed fate not followed.",
+          "basis": "Shots 9–11"
+        },
+        "provenance": {
+          "decision": "pass",
+          "finding": "Conceptual relationships, simplified cages and reported proportions labeled.",
+          "basis": "Sampled diagrams and research record"
+        },
+        "reference_imagery": {
+          "decision": "pass",
+          "finding": "Toad reference only, separately licensed and credited.",
+          "basis": "Opening, ending and cover"
+        }
+      }
+    },
+    "motion_review": {
+      "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "files": {
+        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+      },
+      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
+      "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
+      "reviewed_at": "2026-12-22T17:29:47Z",
+      "independent_from_script_author": true,
+      "reviewed_encoded_frames": true,
+      "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "decision": "pass",
+      "standard": "toxic-tales-motion-v1",
+      "motion_spec_sha256": "95891227cb9e264dc0319c97f60a025b37b099a5e1bd93c0e82009a88cb36ce4",
+      "reviewed_every_shot_and_transition": true,
+      "reviewed_phone_scale": true,
+      "moving_playback_review_claimed": false,
+      "review_method": "Actual MP4 full decode, decoded sample comparisons, every shot and boundary sample, final/per-segment manifest ASR and independent loudness. No perceptual listening or continuous playback.",
+      "checks": {
+        "kinetic_text": {
+          "decision": "pass",
+          "finding": "Opening text, titles and captions remain separated and readable.",
+          "basis": "Early/midpoint samples"
+        },
+        "transitions": {
+          "decision": "pass",
+          "finding": "Neutral fades preserve distinctions between adjacent claims.",
+          "basis": "All 20 boundary frames"
+        },
+        "ecological_motion": {
+          "decision": "pass",
+          "finding": "Conceptual ant carrying, cage access and observation clock movements are meaningful; fixed comparison diagrams preserve counts.",
+          "basis": "Actual decoded pixels at multiple times"
+        },
+        "camera_motion": {
+          "decision": "pass",
+          "finding": "Bounded reference-photo drift retains recognizable toad.",
+          "basis": "Opening and ending decoded samples"
+        },
+        "evidence_bound_data": {
+          "decision": "pass",
+          "finding": "34 cage pairs, 10 seeds each, two hours, 25 versus 32 percent; no invented visit counts or seed fate.",
+          "basis": "Paper and labeled encoded diagrams"
+        },
+        "caption_sync": {
+          "decision": "pass",
+          "finding": "Sampled captions follow scene narration; critical terms and negations retained.",
+          "basis": "Encoded samples and manifest segment/final ASR"
+        }
+      }
+    },
+    "listening_review_claimed": false,
+    "moving_playback_review_claimed": false,
+    "original_audio_comparison_claimed": false,
+    "encoded_review_index_sha256": "b7e38d0e0e178ed41a907f8fe3ae2d8ff1c65af114ef86e8b11aa89cfed5887c",
+    "inspected_frame_paths": [
+      "qa/tt-021-contact.jpg",
+      "qa/tt-021-opening-0s.jpg",
+      "qa/tt-021-opening-1s.jpg",
+      "qa/tt-021-final-frame.jpg",
+      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg",
+      "qa/tt-021-shot-01.jpg",
+      "qa/tt-021-review-shot-01-plus-018.jpg",
+      "qa/tt-021-review-shot-01-plus-070.jpg",
+      "qa/tt-021-boundary-01-before.jpg",
+      "qa/tt-021-boundary-01-after.jpg",
+      "qa/tt-021-shot-02.jpg",
+      "qa/tt-021-review-shot-02-plus-018.jpg",
+      "qa/tt-021-review-shot-02-plus-070.jpg",
+      "qa/tt-021-boundary-02-before.jpg",
+      "qa/tt-021-boundary-02-after.jpg",
+      "qa/tt-021-shot-03.jpg",
+      "qa/tt-021-review-shot-03-plus-018.jpg",
+      "qa/tt-021-review-shot-03-plus-070.jpg",
+      "qa/tt-021-boundary-03-before.jpg",
+      "qa/tt-021-boundary-03-after.jpg",
+      "qa/tt-021-shot-04.jpg",
+      "qa/tt-021-review-shot-04-plus-018.jpg",
+      "qa/tt-021-review-shot-04-plus-070.jpg",
+      "qa/tt-021-boundary-04-before.jpg",
+      "qa/tt-021-boundary-04-after.jpg",
+      "qa/tt-021-shot-05.jpg",
+      "qa/tt-021-review-shot-05-plus-018.jpg",
+      "qa/tt-021-review-shot-05-plus-070.jpg",
+      "qa/tt-021-boundary-05-before.jpg",
+      "qa/tt-021-boundary-05-after.jpg",
+      "qa/tt-021-shot-06.jpg",
+      "qa/tt-021-review-shot-06-plus-018.jpg",
+      "qa/tt-021-review-shot-06-plus-070.jpg",
+      "qa/tt-021-boundary-06-before.jpg",
+      "qa/tt-021-boundary-06-after.jpg",
+      "qa/tt-021-shot-07.jpg",
+      "qa/tt-021-review-shot-07-plus-018.jpg",
+      "qa/tt-021-review-shot-07-plus-070.jpg",
+      "qa/tt-021-boundary-07-before.jpg",
+      "qa/tt-021-boundary-07-after.jpg",
+      "qa/tt-021-shot-08.jpg",
+      "qa/tt-021-review-shot-08-plus-018.jpg",
+      "qa/tt-021-review-shot-08-plus-070.jpg",
+      "qa/tt-021-boundary-08-before.jpg",
+      "qa/tt-021-boundary-08-after.jpg",
+      "qa/tt-021-shot-09.jpg",
+      "qa/tt-021-review-shot-09-plus-018.jpg",
+      "qa/tt-021-review-shot-09-plus-070.jpg",
+      "qa/tt-021-boundary-09-before.jpg",
+      "qa/tt-021-boundary-09-after.jpg",
+      "qa/tt-021-shot-10.jpg",
+      "qa/tt-021-review-shot-10-plus-018.jpg",
+      "qa/tt-021-review-shot-10-plus-070.jpg",
+      "qa/tt-021-boundary-10-before.jpg",
+      "qa/tt-021-boundary-10-after.jpg",
+      "qa/tt-021-shot-11.jpg",
+      "qa/tt-021-review-shot-11-plus-018.jpg",
+      "qa/tt-021-review-shot-11-plus-070.jpg"
+    ],
+    "release_note": "Independent corrected exact export review; build/deploy/public verification run 51094443569, review artifact 17562416829, Pages artifact 17562632492, verification artifact 17563370395. Previous failed packaging preserved. Release-specific deployment and queue verification mandatory before scheduling."
   }
 }
