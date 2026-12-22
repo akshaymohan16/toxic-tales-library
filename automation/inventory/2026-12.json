@@ -564,9 +564,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T17:29:47Z",
+  "updated_at": "2026-12-22T17:31:47Z",
   "last_provider_reconciled_at": "2026-12-22T17:29:47Z",
-  "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart.",
+  "next_action": "Inspect release-specific build/deploy/verify-public-media run 51123852107. Verify exact release queue and public-byte report; then recheck brand and full January calendar/quota and acquire destination claims/intents before original Jan 1 submissions. No repeat render or post.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -3381,7 +3381,7 @@
   },
   "tt021_pending_release_deployment": {
     "episode_id": "TT-021",
-    "status": "release_commit_pending_deployment",
+    "status": "in_progress",
     "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
     "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
     "review_run": 51094443569,
@@ -3391,6 +3391,17 @@
       "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
     },
     "requested_at": "2026-12-22T17:29:47Z",
-    "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart."
+    "next_action": "Inspect release-specific build/deploy/verify-public-media run 51123852107. Verify exact release queue and public-byte report; then recheck brand and full January calendar/quota and acquire destination claims/intents before original Jan 1 submissions. No repeat render or post.",
+    "release_commit": "f4f1b113c037f9c5be1499a28901d6d9e8d3f69f",
+    "run_id": 51123852107,
+    "actual_jobs": [
+      {
+        "id": 157876288421,
+        "name": "build",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-22T17:31:47Z"
   }
 }
