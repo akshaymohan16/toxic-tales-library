@@ -45,7 +45,7 @@ jobs:
       - name: Build reviewed stories and media
         env:
           OMP_NUM_THREADS: '2'
-        run: python scripts/build_guppy.py
+        run: python scripts/build_ant_seed.py
       - name: Package exact encoded frames for current film reviews
         run: python scripts/package_review_guppy.py --current
       - name: Save compact encoded review packages

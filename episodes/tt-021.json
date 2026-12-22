@@ -1,0 +1,495 @@
+{
+  "id": "TT-021",
+  "slug": "tt-021-a-toad-an-ant-and-a-seed",
+  "title": "A toad, an ant and a seed",
+  "hook": "A forest toad can change what ants carry away. Even when the food stays the same.",
+  "doi": "10.1098/rsos.230530",
+  "paper_title": "Ecology of fear: predator avoidance reduces seed dispersal in an ant",
+  "citation": "Gálvez D (2023), Royal Society Open Science 10(7):230530",
+  "tags": [
+    "ecology",
+    "animal behaviour",
+    "ants",
+    "predators",
+    "seed dispersal"
+  ],
+  "summary": "In a paired field test in Panama, the presence of a forest toad reduced reported guava-seed removal by ants from 32% to 25%; visits were also lower. The field mechanism and downstream seed fate remain unresolved.",
+  "evidence_note": "Thirty-four pairs of cages, ten seeds per cage, repeated observations over two hours. No predation witnessed, not ruled out. No seed fate or plant fitness measured.",
+  "source_url": "https://doi.org/10.1098/rsos.230530",
+  "review_status": "full_primary_main_text_checked",
+  "publication_enabled": true,
+  "is_ai_generated": true,
+  "batch_id": "2026-12-28",
+  "slides": [],
+  "evidence_file": "evidence/tt-021.md",
+  "checks": {
+    "full_text": true,
+    "design": true,
+    "findings": true,
+    "limitations": true,
+    "rights": true
+  },
+  "evidence": {
+    "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354471/",
+    "checked_at": "2026-12-22",
+    "design": "Field experiment, Soberania National Park, Panama: 34 matched pairs, unique adult forest toad in one cage and no toad in the paired cage; ten guava seeds per cage; observations every five minutes over two hours.",
+    "claims": [
+      {
+        "claim": "Ectatomma ruidum removes seeds and is prey of Rhinella alata in Panama.",
+        "location": "Introduction; Methods 2.1."
+      },
+      {
+        "claim": "34 paired cages, ten guava seeds per cage, unique toads, separate nest access and two-hour observation.",
+        "location": "Methods 2.1; Fig 1."
+      },
+      {
+        "claim": "Reported removal 25% with a toad vs 32% in control.",
+        "location": "Results 3.1; Fig 3a."
+      },
+      {
+        "claim": "Ant visit counts were lower with the toad.",
+        "location": "Methods 2.1; Results 3.1; Fig 3b."
+      },
+      {
+        "claim": "No predation was witnessed; predation was not excluded and field mechanism remains uncertain.",
+        "location": "Discussion."
+      },
+      {
+        "claim": "Seed removal did not measure seed fate, germination or plant fitness.",
+        "location": "Methods 2.1; Discussion."
+      }
+    ],
+    "limitations": [
+      "Independent unit is the cage pair, not each seed or visit.",
+      "Visit sample size discrepant between Results and Fig 3 caption; not stated in story.",
+      "No witnessed predation does not establish a purely non-consumptive effect. No field mechanism or subjective fear proved.",
+      "Seed removal is not seed fate or plant recruitment; field-only scope, no laboratory learning claim."
+    ],
+    "correction_check": "22 December 2026 DOI/title correction and retraction searches, PMC and PubMed checked; no focal notice surfaced. Refresh before release.",
+    "access_note": "Official PMC main-text cache verified by retrieval and pin run 51020521450. Laboratory supplements not used; no raw-data reanalysis."
+  },
+  "production": {
+    "renderer": "nature-motion-10",
+    "scene_family": "toad-ant-seeds-2023",
+    "editorial_style": "science-journalism",
+    "editorial_standard": "story-first-v1",
+    "visual_standard": "nature-visuals-v1",
+    "branding_standard": "toxic-tales-branding-v1",
+    "script_author": "22 December publisher TT-021 source and motion editor",
+    "voice_speed": 0.98,
+    "cover_asset": "toad_reference",
+    "cover_focus": [
+      0.5,
+      0.5
+    ],
+    "cover_kicker": "FOREST TOAD",
+    "cover_title": "A toad and a seed",
+    "cover_subtitle": "How predator presence changed seed removal",
+    "takeaway": "In this paired field experiment a forest toad reduced seed removal by ants. The mechanism and seed fate remain open.",
+    "critical_terms": [
+      "toad",
+      "ants",
+      "seeds",
+      "not"
+    ],
+    "assets": [
+      {
+        "id": "toad_reference",
+        "filename": "rhinella-alata-biodiego88-ccby4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Rhinella_alata.jpg",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Rhinella_alata.jpg",
+        "creator": "Biodiego88",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Aspect-ratio-contained slight editorial drift; species reference only, not experiment footage.",
+        "sha256": "c9c5df18e1c47ef5dcd5684545ee792cc89af662aff28cb490bbce54622cddd4",
+        "focus": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "speech": "A forest toad can change what ants carry away. Even when the food stays the same.",
+        "captions": [
+          "A forest toad can change",
+          "what ants carry away.",
+          "Even when the food stays the same."
+        ],
+        "shots": [
+          {
+            "kind": "portrait",
+            "title": "A toad and a seed",
+            "title_size": 60,
+            "kicker": "FOREST TOAD",
+            "start": 0,
+            "end": 1,
+            "asset": "toad_reference"
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "In Panama, these ants carry seeds away from fruit. But the forest toad also eats ants.",
+        "captions": [
+          "In Panama, these ants carry seeds",
+          "away from fruit.",
+          "But the forest toad also eats ants."
+        ],
+        "shots": [
+          {
+            "kind": "at_carry",
+            "title": "Food for ants",
+            "title_size": 60,
+            "kicker": "A THREE-SPECIES CONNECTION",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "To test that connection, a researcher paired cages. One held a toad. The other did not.",
+        "captions": [
+          "To test that connection,",
+          "a researcher paired cages.",
+          "One held a toad. The other did not."
+        ],
+        "shots": [
+          {
+            "kind": "at_pair",
+            "title": "A paired field test",
+            "title_size": 60,
+            "kicker": "PANAMA",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "Both cages had guava seeds with fruit pulp. Ants could enter through the mesh.",
+        "captions": [
+          "Both cages had guava seeds",
+          "with fruit pulp.",
+          "Ants could enter through the mesh."
+        ],
+        "shots": [
+          {
+            "kind": "at_seeds",
+            "title": "The same food",
+            "title_size": 60,
+            "kicker": "TEN SEEDS PER CAGE",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "Each pair used a different toad and had its own nearby ant nest. This was repeated across the field site.",
+        "captions": [
+          "Each pair used a different toad",
+          "and had its own nearby ant nest.",
+          "This was repeated across the field site."
+        ],
+        "shots": [
+          {
+            "kind": "at_reps",
+            "title": "Repeat the comparison",
+            "title_size": 60,
+            "kicker": "34 PAIRED CAGES",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "For two hours, observers checked which seeds had been removed from the dishes.",
+        "captions": [
+          "For two hours, observers checked",
+          "which seeds had been removed",
+          "from the dishes."
+        ],
+        "shots": [
+          {
+            "kind": "at_watch",
+            "title": "Watch the seeds",
+            "title_size": 60,
+            "kicker": "TWO HOURS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "With the toad, about a quarter were removed. Without it, nearly a third.",
+        "captions": [
+          "With the toad, about a quarter",
+          "were removed.",
+          "Without it, nearly a third."
+        ],
+        "shots": [
+          {
+            "kind": "at_result",
+            "title": "Fewer seeds removed",
+            "title_size": 60,
+            "kicker": "REPORTED PROPORTIONS",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "Ants also visited the cages with the toad less often. But the reason remains uncertain.",
+        "captions": [
+          "Ants also visited the cages",
+          "with the toad less often.",
+          "But the reason remains uncertain."
+        ],
+        "shots": [
+          {
+            "kind": "at_visits",
+            "title": "Fewer ant visits",
+            "title_size": 60,
+            "kicker": "FIELD OBSERVATION",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "Observers did not see predation. That does not rule it out, or prove that ants were avoiding danger.",
+        "captions": [
+          "Observers did not see predation.",
+          "That does not rule it out,",
+          "or prove that ants were avoiding danger."
+        ],
+        "shots": [
+          {
+            "kind": "at_limit",
+            "title": "What caused the change?",
+            "title_size": 60,
+            "kicker": "MECHANISM UNRESOLVED",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "Taking a seed away is just one step. The experiment did not follow where those seeds ended up, or whether plants grew.",
+        "captions": [
+          "Taking a seed away is just one step.",
+          "The experiment did not follow",
+          "where those seeds ended up,",
+          "or whether plants grew."
+        ],
+        "shots": [
+          {
+            "kind": "at_fate",
+            "title": "Removal is not fate",
+            "title_size": 60,
+            "kicker": "UNMEASURED OUTCOMES",
+            "start": 0,
+            "end": 1
+          }
+        ],
+        "pause_after": 0.2
+      },
+      {
+        "speech": "A predator can change seed removal in this field test. What that means for plants is still an open question.",
+        "captions": [
+          "A predator can change seed removal",
+          "in this field test.",
+          "What that means for plants",
+          "is still an open question."
+        ],
+        "shots": [
+          {
+            "kind": "closing",
+            "title": "A link worth testing",
+            "title_size": 60,
+            "kicker": "GÁLVEZ, 2023",
+            "start": 0,
+            "end": 1,
+            "asset": "toad_reference"
+          }
+        ],
+        "pause_after": 0.2
+      }
+    ],
+    "logo": {
+      "asset": "assets/branding/toxic-tales-logo.json",
+      "sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
+      "placement": "Actual owner-verified Toxic Tales flask/plant/Asellus logo upper-left from first frame, phone safe, no collisions",
+      "forbid": [
+        "footer",
+        "progress bar",
+        "field notes"
+      ],
+      "credits_in_caption": true
+    },
+    "motion": {
+      "schema_version": 1,
+      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2"
+    }
+  },
+  "editorial_story": {
+    "audience": "General audience interested in how predators alter ecosystem relationships.",
+    "subject": "Forest toad Rhinella alata, seed-removing ant Ectatomma ruidum and guava seeds.",
+    "setting": "Matched field cages near ant nests in Soberania National Park, Panama.",
+    "opening_context": "Recognizable toad reference followed immediately by ant carrying a seed; establish predator, ant and plant link.",
+    "normal_expectation": "A predator eats prey, but the focal question is whether predator presence also changes what the prey removes.",
+    "story_selection": "Show the three actors, matched experimental comparison, seed removal and visits, then distinguish mechanism and downstream consequences from the evidence.",
+    "decisive_limit": "A live predator could consume ants; no witnessed predation is not evidence that consumption was impossible. Seed removal is not seed fate or plant fitness.",
+    "question": "Does the presence of a forest toad alter seed removal by ants?",
+    "why_it_matters": "Predators may affect interactions between prey and plants, beyond directly consuming prey.",
+    "narrative_arc": "Toad and seed puzzle; ant seed removal; paired cages with equal food; reported proportions; visit result; unresolved mechanism and unmeasured seed fate.",
+    "closing_payoff": "The field comparison establishes lower seed removal in the presence of a toad, not the mechanism or plant outcomes.",
+    "context_sources": [
+      {
+        "citation": "Gálvez (2023), Royal Society Open Science",
+        "url": "https://doi.org/10.1098/rsos.230530",
+        "scope": "All focal results and ecological context."
+      },
+      {
+        "citation": "Biodiego88, CC BY 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Rhinella_alata.jpg",
+        "scope": "Species reference only."
+      }
+    ],
+    "reporting_method": "Official full-text cache and report read and pin independently verified. Field claims only; no laboratory supplement claims or raw-data reanalysis.",
+    "visual_plan": [
+      {
+        "segment": 1,
+        "visual": "portrait",
+        "purpose": "Identify the focal predator immediately using the licensed toad reference.",
+        "source_or_concept": "Licensed pinned reference photograph.",
+        "accuracy_note": "Reference only, not experimental footage."
+      },
+      {
+        "segment": 2,
+        "visual": "at_carry",
+        "purpose": "Show a simplified ant moving a seed, with a separate predator silhouette.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 3,
+        "visual": "at_pair",
+        "purpose": "Two same-size conceptual cages, one with a toad, both with leaves and seed dishes.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 4,
+        "visual": "at_seeds",
+        "purpose": "Two dishes of exactly ten schematic seeds, ant entering a cage opening.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 5,
+        "visual": "at_reps",
+        "purpose": "Single pair icon and fixed 34-pair label, no simulated count or spatial map.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 6,
+        "visual": "at_watch",
+        "purpose": "A simple clock icon and single seed being carried away; motion not a time series.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 7,
+        "visual": "at_result",
+        "purpose": "Fixed common-scale bars for reported 25 and 32 percent; no animated observations.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 8,
+        "visual": "at_visits",
+        "purpose": "Two cage icons and qualitative lower-visits label, no count or implied avoidance path.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 9,
+        "visual": "at_limit",
+        "purpose": "Question mark between predator and ant, no depicted attack or claimed fear.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 10,
+        "visual": "at_fate",
+        "purpose": "Seed, dotted connection and question mark beside seedling silhouette; outcome explicitly unknown.",
+        "source_or_concept": "Original source-specific conceptual artwork, methods/results/discussion.",
+        "accuracy_note": "Illustrative motion, no measured paths, rates or invented trajectories; fixed quantitative labels only as reported."
+      },
+      {
+        "segment": 11,
+        "visual": "closing",
+        "purpose": "Return to the reference toad and bounded ecological implication.",
+        "source_or_concept": "Licensed pinned reference photograph.",
+        "accuracy_note": "Reference only, not experimental footage."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "TT-021-REEL",
+      "format": "REEL",
+      "publication_date": "2027-01-01T10:00:00+01:00",
+      "caption": "Can a toad change how many seeds ants remove? In a paired field experiment in Panama, 34 cage pairs each had ten guava seeds per cage, with an adult forest toad in one cage and no toad in the other. After two hours, reported removal was 25% with the toad and 32% without it. Ant visit counts were also lower with the toad. No predation was witnessed, but actual predation was not excluded and the field mechanism is unresolved. Seed removal is not proof of seed fate, germination or plant fitness.\n\nGálvez (2023), Royal Society Open Science. DOI: 10.1098/rsos.230530\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10354471/\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-021.html\nForest toad photo: Biodiego88, CC BY 4.0, species reference only: https://commons.wikimedia.org/wiki/File:Rhinella_alata.jpg\nLicence: https://creativecommons.org/licenses/by/4.0/\nOriginal conceptual animation, not measured paths or study footage; synthetic neural narration.\n#ToxicTales #Ants #Ecology #SeedDispersal #AnimalBehaviour"
+    }
+  ],
+  "editorial_review": {
+    "standard": "story-first-v1",
+    "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+    "reviewed_at": "2026-12-22T12:21:58.136Z",
+    "reviewer": "22 December publisher pre-render editorial review",
+    "decision": "pass",
+    "checks": {
+      "cold_viewer": {
+        "decision": "pass",
+        "finding": "The named forest toad and seed puzzle precede the ant relationship; the species reference and next conceptual carry scene establish the three actors without implying observed footage.",
+        "basis": "Opening and second narration/visual beats."
+      },
+      "story": {
+        "decision": "pass",
+        "finding": "The same-food paired comparison leads directly to the lower reported removal and visit observations. The script ends at the ecological link actually investigated.",
+        "basis": "Beats 3–8 and Methods 2.1 / Results 3.1."
+      },
+      "visuals": {
+        "decision": "pass",
+        "finding": "Matched cage artwork and exact ten-seed dishes explain the treatment. Fixed bars show 25 and 32 percent on the same scale; ant transport movement is explicitly conceptual.",
+        "basis": "Beats 3, 4, 6 and 7; source-specific diagrams planned."
+      },
+      "payoff": {
+        "decision": "pass",
+        "finding": "The opening asks how a predator can change seed removal; the closing answers the field comparison and leaves plant effects open, without promising an established cue mechanism.",
+        "basis": "Hook, result and closing."
+      },
+      "scope": {
+        "decision": "pass",
+        "finding": "Repeated seeds and observations are nested within pairs; the field-only claim excludes learning experiments, and no observed predation is explicitly not proof that predation was absent.",
+        "basis": "Methods 2.1, Results 3.1, Discussion, evidence record; discrepancy in visit sample not repeated."
+      },
+      "retelling": {
+        "decision": "pass",
+        "finding": "Ants removed fewer seeds when a toad was present. The study did not establish the field mechanism or what happened to plants.",
+        "basis": "Reported 25% versus 32% and Discussion."
+      }
+    }
+  }
+}
