@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-22T09:14:17Z",
+  "updated_at": "2026-12-22T09:18:00Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -23,7 +23,7 @@
     {
       "date": "2026-12-22T10:00:00+01:00",
       "platform": "youtube",
-      "status": "provider_published_pending_live_verification",
+      "status": "published",
       "episode_id": "TT-018",
       "format": "SHORT",
       "metricool_id": "469117966",
@@ -32,7 +32,23 @@
       "provider_byte_verification_run": 49507784510,
       "provider_readback_checked_at": "2026-12-22T09:14:17Z",
       "provider_status": "PUBLISHED",
-      "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng"
+      "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+      "public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+      "live_verification": {
+        "decision": "pass",
+        "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+        "video_id": "0ReBuCN28ng",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "title": "Does Predator Odor Change Where Snails Go? | Toxic Tales",
+        "checked_at": "2026-12-22T09:16:59.762540+00:00",
+        "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 51020058168. yt-dlp blocked by bot check; no playback claimed.",
+        "public_oembed_title_match": true,
+        "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+        "public_channel_page_id_match": true,
+        "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/51020058168",
+        "workflow_job": 157517515517,
+        "artifact_id": 17529832494
+      }
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
@@ -110,7 +126,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
+    "next_action": "TT-018 YouTube verified and notification recorded; Instagram PUBLISHED with expected permalink, pending exact own-account analytics or independent public confirmation. No retry. January 1 TT-021 field-only candidate asset/cache pin requested; verify actual pin job, then evidence, source-specific production and independent exact-export review.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -195,7 +211,7 @@
         "network": "youtube",
         "status": "PUBLISHED",
         "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
-        "independent_live_verification": "pending"
+        "independent_live_verification": "passed"
       }
     ]
   },
@@ -247,7 +263,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
+  "next_action": "TT-018 YouTube verified and notification recorded; Instagram PUBLISHED with expected permalink, pending exact own-account analytics or independent public confirmation. No retry. January 1 TT-021 field-only candidate asset/cache pin requested; verify actual pin job, then evidence, source-specific production and independent exact-export review.",
   "latest_post_reconciliation_verification": {
     "run_id": 50890621026,
     "job_id": 157085643187,
@@ -1308,13 +1324,13 @@
     "slot": "2027-01-01T10:00:00+01:00",
     "pmcid": "PMC10354471",
     "doi": "10.1098/rsos.230530",
-    "status": "screened_field_only_candidate_not_approved",
-    "screened_at": "2026-12-21T20:22:23Z",
-    "source_read": "Complete cached methods, results and discussion read. Field paired cages: 34 independent pairs/unique toads, 10 guava seeds per cage, 2h, 25% versus 32% removed. No witnessed predation, but actual predation not excluded. Field mechanism unresolved. Seed removal not dispersal distance, germination or plant fitness. Avoid exact ant visit sample size due text/figure discrepancy and exclude lab learning or sensory-cue claims until supplementary tables are read.",
-    "notices": "Fresh DOI/title publisher, PubMed and PMC searches no focal correction or retraction surfaced.",
-    "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
-    "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
-    "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
+    "status": "field_claim_scope_selected_asset_pin_pending",
+    "screened_at": "2026-12-22T09:18:00Z",
+    "source_read": "Complete cached article including methods/results/discussion, tables/figure captions and limitations read. 34 paired cages, 10 guava seeds each, 2h, reported 25% vs 32% removed. Visit counts lower, no witnessed predation, actual predation not excluded. No mechanism, learning, seed fate, germination or plant fitness claim. Field-only results and paired design fully described in main article; supplementary tables S1/S2 pertain to excluded lab models. Raw data not independently reanalysed.",
+    "notices": "Fresh PubMed/PMC/title checks did not surface a focal notice.",
+    "supplement": "Figshare resolver unavailable. No claim relying on lab supplementary tables; no raw-data reanalysis.",
+    "asset": "Wikimedia Commons own-work CC BY 4.0 toad photograph independently viewed and licence verified; byte pin pending. Conflicting ant photo excluded; original schematic only.",
+    "next_action": "Check actual pin job and matching cache/asset SHA256 output; source and visual production not yet approved."
   },
   "forward_buffer_pending_provider_byte_verification": {
     "episode_id": "TT-020",
@@ -1349,5 +1365,13 @@
     "job_id": 157419283759,
     "artifact_id": 17517818607,
     "checked_at": "2026-12-22T06:27:37.426616+00:00"
+  },
+  "tt021_pending_reference_pin": {
+    "episode_id": "TT-021",
+    "status": "request_prepared",
+    "request_path": "automation/qa/tt-021-asset-request.json",
+    "workflow": ".github/workflows/tt021-reference-pin.yml",
+    "requested_at": "2026-12-22T09:18:00Z",
+    "next_action": "Check actual pin job and matching cache/asset SHA256 output; source and visual production not yet approved."
   }
 }

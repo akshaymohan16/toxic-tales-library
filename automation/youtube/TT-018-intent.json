@@ -6,7 +6,7 @@
   "timezone": "Europe/Vienna",
   "created_at": "2026-12-15T09:22:25.092Z",
   "owner_run_id": "publisher:2026-12-15T09:19:54Z",
-  "status": "provider_published_pending_live_verification",
+  "status": "published",
   "source_video_sha256": "9dedc881c4a2e43dab04e83e4e89a44353baf9955dfac0abf1ccc90073a9450a",
   "source_media_urls": [
     "https://akshaymohan16.github.io/toxic-tales-library/media/tt-018-the-snail-at-the-wall-f1ce0008b9ed.mp4"
@@ -116,5 +116,22 @@
   "provider_byte_verification_artifact_id": 16863136394,
   "hash_verified_at": "2026-12-15T09:27:15.118699+00:00",
   "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
-  "publication_confirmation": "Provider PUBLISHED, independent live verification pending; do not retry."
+  "publication_confirmation": "Metricool PUBLISHED and independently verified public YouTube title/channel",
+  "public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+  "provider_detailed_status": "Published",
+  "live_verification": {
+    "decision": "pass",
+    "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+    "video_id": "0ReBuCN28ng",
+    "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+    "title": "Does Predator Odor Change Where Snails Go? | Toxic Tales",
+    "checked_at": "2026-12-22T09:16:59.762540+00:00",
+    "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 51020058168. yt-dlp blocked by bot check; no playback claimed.",
+    "public_oembed_title_match": true,
+    "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+    "public_channel_page_id_match": true,
+    "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/51020058168",
+    "workflow_job": 157517515517,
+    "artifact_id": 17529832494
+  }
 }

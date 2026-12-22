@@ -3557,7 +3557,7 @@
       "metricool_uuid": "5622574323872186979",
       "publication_date": "2026-12-22T10:00:00+01:00",
       "timezone": "Europe/Vienna",
-      "status": "provider_published_pending_live_verification",
+      "status": "published",
       "provider_status": "PUBLISHED",
       "auto_publish": true,
       "draft": false,
@@ -3634,7 +3634,7 @@
         "creatorUserId": 6223629,
         "brandTags": []
       },
-      "publication_confirmation": "Provider PUBLISHED, independent live verification pending; do not retry.",
+      "publication_confirmation": "Metricool PUBLISHED and independently verified public YouTube title/channel",
       "duplicate_guard": "Original TT-018 reservation; never duplicate or retime",
       "last_provider_reconciled_at": "2026-12-22T09:14:17Z",
       "metricool_media_sha256": {
@@ -3661,7 +3661,25 @@
         "moving_playback_review_claimed": false,
         "metadata_sha256": "f94f7333736e4d4e82cf6905fa668ed996efeb45d4a6fea301acb39acf7c2f4e"
       },
-      "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng"
+      "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+      "public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+      "published_confirmed_at": "2026-12-22T09:16:59.762540+00:00",
+      "provider_detailed_status": "Published",
+      "live_verification": {
+        "decision": "pass",
+        "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+        "video_id": "0ReBuCN28ng",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "title": "Does Predator Odor Change Where Snails Go? | Toxic Tales",
+        "checked_at": "2026-12-22T09:16:59.762540+00:00",
+        "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 51020058168. yt-dlp blocked by bot check; no playback claimed.",
+        "public_oembed_title_match": true,
+        "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
+        "public_channel_page_id_match": true,
+        "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/51020058168",
+        "workflow_job": 157517515517,
+        "artifact_id": 17529832494
+      }
     },
     {
       "post_id": "TT-019-REEL",
@@ -4118,7 +4136,8 @@
     "TT-015-YOUTUBE-SHORT",
     "TT-015-REEL",
     "TT-016-YOUTUBE-SHORT",
-    "TT-016-REEL"
+    "TT-016-REEL",
+    "TT-018-YOUTUBE-SHORT"
   ],
   "last_provider_reconciled_at": "2026-12-22T09:14:17Z",
   "last_provider_reconciliation": {
@@ -4172,7 +4191,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
+    "next_action": "TT-018 YouTube verified and notification recorded; Instagram PUBLISHED with expected permalink, pending exact own-account analytics or independent public confirmation. No retry. January 1 TT-021 field-only candidate asset/cache pin requested; verify actual pin job, then evidence, source-specific production and independent exact-export review.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -4257,7 +4276,7 @@
         "network": "youtube",
         "status": "PUBLISHED",
         "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
-        "independent_live_verification": "pending"
+        "independent_live_verification": "passed"
       }
     ]
   },
@@ -4312,7 +4331,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
+    "next_action": "TT-018 YouTube verified and notification recorded; Instagram PUBLISHED with expected permalink, pending exact own-account analytics or independent public confirmation. No retry. January 1 TT-021 field-only candidate asset/cache pin requested; verify actual pin job, then evidence, source-specific production and independent exact-export review.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -4397,7 +4416,7 @@
         "network": "youtube",
         "status": "PUBLISHED",
         "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
-        "independent_live_verification": "pending"
+        "independent_live_verification": "passed"
       }
     ]
   }

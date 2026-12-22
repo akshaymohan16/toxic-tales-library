@@ -3005,10 +3005,10 @@
     },
     "production:2027-01-01": {
       "owner_run_id": "publisher:2026-12-22T09:14:17Z",
-      "phase": "scientific_field_claim_review_and_asset_pin",
+      "phase": "reference_pin_handoff",
       "claimed_at": "2026-12-22T09:17:18Z",
       "expires_at": "2026-12-22T13:17:18Z",
-      "status": "active",
+      "status": "released",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "publication_date": "2027-01-01T10:00:00+01:00",
@@ -3023,7 +3023,16 @@
         "other_claim_absent": true,
         "provider_writes": false
       },
-      "note": "Field-only story candidate; no final approval. No laboratory claims without necessary supplementary tables."
+      "note": "Field-only story candidate; no final approval. No laboratory claims without necessary supplementary tables.",
+      "released_at": "2026-12-22T09:18:00Z",
+      "pending_dependency": {
+        "episode_id": "TT-021",
+        "status": "request_prepared",
+        "request_path": "automation/qa/tt-021-asset-request.json",
+        "workflow": ".github/workflows/tt021-reference-pin.yml",
+        "requested_at": "2026-12-22T09:18:00Z",
+        "next_action": "Check actual pin job and matching cache/asset SHA256 output; source and visual production not yet approved."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
