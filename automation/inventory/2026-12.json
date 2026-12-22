@@ -1,13 +1,13 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-22T06:30:13Z",
+  "observed_at": "2026-12-22T09:14:17Z",
   "connected_networks": [
     "instagram",
     "youtube"
   ],
   "monthly_cap": 20,
-  "provider_confirmed_publications": 12,
+  "provider_confirmed_publications": 14,
   "published_ids": [
     "441454695",
     "441455191",
@@ -20,11 +20,11 @@
     "458896799",
     "460377538",
     "460377930",
+    "469117260",
+    "469117966",
     "470711389"
   ],
   "scheduled_ids": [
-    "469117260",
-    "469117966",
     "472734096",
     "472735052",
     "479877028",
@@ -35,11 +35,11 @@
   "planned_usage_with_current_candidates": 18,
   "quota": {
     "month": "2026-12",
-    "observed_used": 12,
+    "observed_used": 14,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T06:30:13Z",
-    "observed_at": "2026-12-22T06:30:13Z",
+    "calendar_checked_at": "2026-12-22T09:14:17Z",
+    "observed_at": "2026-12-22T09:14:17Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -52,7 +52,9 @@
       "youtube:8208963178835168797",
       "instagram:5343518701117984295",
       "instagram:-2472284229531450266",
-      "youtube:-1216548662823860835"
+      "youtube:-1216548662823860835",
+      "instagram:-1192184345366019955",
+      "youtube:5622574323872186979"
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
@@ -65,10 +67,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "12 published + 6 pending + 0 remaining regular = 18/20."
+    "observation_detail": "14 published + 4 pending + 0 remaining regular = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-22T06:30:13Z",
+    "checked_at": "2026-12-22T09:14:17Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -82,29 +84,14 @@
     "matched_provider_entries": 34,
     "full_metadata_snapshots_matched": 34,
     "legacy_partial_metadata": 0,
-    "december_published": 12,
-    "december_reserved": 6,
+    "december_published": 14,
+    "december_reserved": 4,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 2,
     "earliest_missing_slot": "2027-01-01T10:00:00+01:00",
-    "provider_writes": [
-      {
-        "network": "instagram",
-        "episode_id": "TT-020",
-        "uuid": "-6461459604921564508",
-        "id": "479877028",
-        "status": "PENDING"
-      },
-      {
-        "network": "youtube",
-        "episode_id": "TT-020",
-        "uuid": "8515818468290150853",
-        "id": "479878007",
-        "status": "PENDING"
-      }
-    ],
+    "provider_writes": [],
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -133,14 +120,13 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Preserve both exact December 29 reservations; no further submit. January 1 pair remains unreserved: acquire production claim and finish scientific/asset approval, render and independent review. Confirm actual PUBLISHED and live URL after each due slot.",
+    "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-22T06:23:15Z",
+      "checked_at": "2026-12-22T09:14:17Z",
       "newer_revocation_found": false,
-      "prior_incident_confirmed": true,
-      "exact_failed_uuid_matched": true
+      "matching_messages": 0
     },
     "metadata_variance": [],
     "tt016_public_verification": {
@@ -201,9 +187,27 @@
       "organic_views": 562
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
-    "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
+    "public_web_verification": "Both TT-018 public URLs inaccessible via web; own-account analytics did not yet include TT-018. Request independent YouTube public metadata workflow; no playback claimed.",
     "public_retrieval_this_run": "Public web retrieval unavailable; actual release-specific anonymous GitHub verification artifacts independently checked. TT-009 title/channel reconfirmed by actual watchdog log 50899345647.",
-    "public_retrieval_limit": "No social playback claimed."
+    "public_retrieval_limit": "No social playback claimed.",
+    "tt018_publication": [
+      {
+        "id": "469117260",
+        "uuid": "-1192184345366019955",
+        "network": "instagram",
+        "status": "PUBLISHED",
+        "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
+        "independent_live_verification": "pending"
+      },
+      {
+        "id": "469117966",
+        "uuid": "5622574323872186979",
+        "network": "youtube",
+        "status": "PUBLISHED",
+        "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+        "independent_live_verification": "pending"
+      }
+    ]
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -546,9 +550,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T06:30:13Z",
-  "last_provider_reconciled_at": "2026-12-22T06:30:13Z",
-  "next_action": "Preserve both exact December 29 reservations; no further submit. January 1 pair remains unreserved: acquire production claim and finish scientific/asset approval, render and independent review. Confirm actual PUBLISHED and live URL after each due slot.",
+  "updated_at": "2026-12-22T09:14:17Z",
+  "last_provider_reconciled_at": "2026-12-22T09:14:17Z",
+  "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -2912,7 +2916,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-21T17:17:56Z",
+      "checked_at": "2026-12-22T09:14:17Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -2922,7 +2926,7 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-21T17:17:56Z",
+        "checked_at": "2026-12-22T09:14:17Z",
         "newer_revocation_found": false
       },
       "latest_positive_publication": {
@@ -2931,7 +2935,8 @@
         "provider_status": "PUBLISHED",
         "public_url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
         "independent_account_analytics_verified": true
-      }
+      },
+      "latest_alert_check_at": "2026-12-22T09:14:17Z"
     }
   },
   "previous_post_receipt_archive_deployment": {

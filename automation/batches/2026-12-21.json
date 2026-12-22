@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-22T06:30:13Z",
+  "updated_at": "2026-12-22T09:14:17Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -9,26 +9,30 @@
     {
       "date": "2026-12-22T10:00:00+01:00",
       "platform": "instagram",
-      "status": "scheduled_verified",
+      "status": "provider_published_pending_live_verification",
       "episode_id": "TT-018",
       "format": "REEL",
       "metricool_id": "469117260",
       "metricool_uuid": "-1192184345366019955",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-22T06:23:15Z"
+      "provider_readback_checked_at": "2026-12-22T09:14:17Z",
+      "provider_status": "PUBLISHED",
+      "reported_public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/"
     },
     {
       "date": "2026-12-22T10:00:00+01:00",
       "platform": "youtube",
-      "status": "scheduled_verified",
+      "status": "provider_published_pending_live_verification",
       "episode_id": "TT-018",
       "format": "SHORT",
       "metricool_id": "469117966",
       "metricool_uuid": "5622574323872186979",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-22T06:23:15Z"
+      "provider_readback_checked_at": "2026-12-22T09:14:17Z",
+      "provider_status": "PUBLISHED",
+      "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng"
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
@@ -56,7 +60,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-22T06:27:00Z",
+    "checked_at": "2026-12-22T09:14:17Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -68,31 +72,16 @@
     "december_entries": 18,
     "calendar_entries": 34,
     "matched_provider_entries": 34,
-    "full_metadata_snapshots_matched": 32,
+    "full_metadata_snapshots_matched": 34,
     "legacy_partial_metadata": 0,
-    "december_published": 12,
-    "december_reserved": 6,
+    "december_published": 14,
+    "december_reserved": 4,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
     "missing_next_week_destinations": 2,
     "earliest_missing_slot": "2027-01-01T10:00:00+01:00",
-    "provider_writes": [
-      {
-        "network": "instagram",
-        "episode_id": "TT-020",
-        "uuid": "-6461459604921564508",
-        "id": "479877028",
-        "status": "PENDING"
-      },
-      {
-        "network": "youtube",
-        "episode_id": "TT-020",
-        "uuid": "8515818468290150853",
-        "id": "479878007",
-        "status": "PENDING"
-      }
-    ],
+    "provider_writes": [],
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -121,14 +110,13 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing.",
+    "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-22T06:23:15Z",
+      "checked_at": "2026-12-22T09:14:17Z",
       "newer_revocation_found": false,
-      "prior_incident_confirmed": true,
-      "exact_failed_uuid_matched": true
+      "matching_messages": 0
     },
     "metadata_variance": [],
     "tt016_public_verification": {
@@ -189,9 +177,27 @@
       "organic_views": 562
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
-    "public_web_verification": "Anonymous retrieval of TT-015 Instagram and YouTube URLs unsuccessful; fresh authenticated exact Reel analytics and current watchdog TT-009 public YouTube verification succeeded. No playback claimed.",
+    "public_web_verification": "Both TT-018 public URLs inaccessible via web; own-account analytics did not yet include TT-018. Request independent YouTube public metadata workflow; no playback claimed.",
     "public_retrieval_this_run": "Public web retrieval unavailable; actual release-specific anonymous GitHub verification artifacts independently checked. TT-009 title/channel reconfirmed by actual watchdog log 50899345647.",
-    "public_retrieval_limit": "No social playback claimed."
+    "public_retrieval_limit": "No social playback claimed.",
+    "tt018_publication": [
+      {
+        "id": "469117260",
+        "uuid": "-1192184345366019955",
+        "network": "instagram",
+        "status": "PUBLISHED",
+        "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
+        "independent_live_verification": "pending"
+      },
+      {
+        "id": "469117966",
+        "uuid": "5622574323872186979",
+        "network": "youtube",
+        "status": "PUBLISHED",
+        "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
+        "independent_live_verification": "pending"
+      }
+    ]
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -241,7 +247,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Preserve both exact December 29 reservations; no further submit. January 1 pair remains unreserved: acquire production claim and finish scientific/asset approval, render and independent review. Confirm actual PUBLISHED and live URL after each due slot.",
+  "next_action": "TT-018 both original provider UUIDs PUBLISHED; independently verify exact Instagram analytics/permalink and YouTube public metadata before alerts. January 1 pair unreserved: complete candidate science and rights checks under production claim. Preserve all reservations; no retry.",
   "latest_post_reconciliation_verification": {
     "run_id": 50890621026,
     "job_id": 157085643187,
