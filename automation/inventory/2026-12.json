@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-22T12:16:34.984Z",
+  "observed_at": "2026-12-22T15:17:42Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -38,8 +38,8 @@
     "observed_used": 14,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T12:16:34.984Z",
-    "observed_at": "2026-12-22T12:16:34.984Z",
+    "calendar_checked_at": "2026-12-22T15:17:42Z",
+    "observed_at": "2026-12-22T15:17:42Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -67,10 +67,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "14 published + 4 pending + 0 remaining regular = 18/20."
+    "observation_detail": "14 published + 4 pending = 18/20. Complete December calendar reconciled; January 1 pair missing."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-22T12:16:34.984Z",
+    "checked_at": "2026-12-22T15:17:42Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -98,7 +98,7 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-22T12:16:34.984Z",
+      "verified_at": "2026-12-22T15:17:42Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
@@ -120,11 +120,11 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-018 both destinations independently verified; preserve original UUIDs. January 1 TT-021 asset and paper cache pin successful (51020521450); finish source-specific evidence, production and independent exact-export review under a fresh production claim. No provider writes.",
-    "active_production_claim": null,
+    "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes.",
+    "active_production_claim": "production:2027-01-01",
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-22T12:16:34.984Z",
+      "checked_at": "2026-12-22T15:17:42Z",
       "newer_revocation_found": false,
       "matching_messages": 0
     },
@@ -219,7 +219,8 @@
         "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
         "independent_live_verification": "passed"
       }
-    ]
+    ],
+    "anonymous_public_lookup": "Fresh public web search and direct URL access did not independently verify social playback; prior authenticated evidence retained."
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -562,9 +563,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T12:23:57.265Z",
-  "last_provider_reconciled_at": "2026-12-22T12:16:34.984Z",
-  "next_action": "Resume TT-021 exact source build 51056237108; inspect actual conclusions, retrieve compact review package and exact encoded MP4, perform independent review before any release, deployment or provider submission. Do not restart completed render. Jan 1 pair unreserved.",
+  "updated_at": "2026-12-22T15:17:42Z",
+  "last_provider_reconciled_at": "2026-12-22T15:17:42Z",
+  "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -3298,23 +3299,50 @@
   },
   "tt021_pending_build": {
     "episode_id": "TT-021",
-    "status": "in_progress",
-    "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+    "status": "corrected_packaging_workflow_pending",
     "source_path": "episodes/tt-021.json",
+    "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
     "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
     "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
     "entrypoint": "scripts/build_ant_seed.py",
-    "run_id": 51056237108,
-    "job_id": 157640673662,
-    "actual_jobs": [
-      {
-        "id": 157640673662,
-        "name": "build",
-        "status": "in_progress",
-        "conclusion": null
-      }
-    ],
-    "observed_at": "2026-12-22T12:23:57.265Z",
-    "next_action": "Resume TT-021 exact source build 51056237108; inspect actual conclusions, retrieve compact review package and exact encoded MP4, perform independent review before any release, deployment or provider submission. Do not restart completed render. Jan 1 pair unreserved."
+    "prior_failed_build": {
+      "episode_id": "TT-021",
+      "status": "completed_failure",
+      "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+      "source_path": "episodes/tt-021.json",
+      "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
+      "entrypoint": "scripts/build_ant_seed.py",
+      "run_id": 51056237108,
+      "job_id": 157640673662,
+      "actual_jobs": [
+        {
+          "id": 157640673662,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 157642895943,
+          "name": "deploy",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 157642896578,
+          "name": "verify-public-media",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-22T15:17:42Z",
+      "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes.",
+      "conclusion": "failure",
+      "error": "ValueError: Unknown/unbound motion scene: at_carry; package_review_guppy.py selected legacy dispatcher after encoding.",
+      "review_artifacts": []
+    },
+    "repair": "Add scripts/package_review_ant_seed.py with build_ant_seed dispatcher; invoke from publish-library.yml; leave earlier scripts, frozen releases and gates untouched.",
+    "observed_at": "2026-12-22T15:17:42Z",
+    "next_action": "TT-021 render job 51056237108 encoded but failed at review packaging: obsolete guppy dispatcher did not bind at_carry. Repair only the package dispatcher and workflow invocation; no frozen renderer changes. Failed pipeline uploaded no review artifact; corrected run required. After successful build, deploy and exact-media verification, retrieve exact package and independently review before release. January 1 pair unreserved; no provider writes."
   }
 }
