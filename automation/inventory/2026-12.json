@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-22T20:17:30Z",
+  "observed_at": "2026-12-22T20:20:18Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -38,8 +38,8 @@
     "observed_used": 14,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T20:17:30Z",
-    "observed_at": "2026-12-22T20:17:30Z",
+    "calendar_checked_at": "2026-12-22T20:20:18Z",
+    "observed_at": "2026-12-22T20:20:18Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -67,10 +67,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "14 published + 4 pending = 18/20. Complete December calendar reconciled; January 1 pair missing."
+    "observation_detail": "14 published + 4 December pending = 18/20. January reconciled separately: 2 pending + 16 remaining regular = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-22T20:17:30Z",
+    "checked_at": "2026-12-22T20:20:18Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -80,18 +80,37 @@
     "timezone": "Europe/Vienna",
     "november_entries": 16,
     "december_entries": 18,
-    "calendar_entries": 34,
-    "matched_provider_entries": 34,
-    "full_metadata_snapshots_matched": 34,
+    "calendar_entries": 36,
+    "matched_provider_entries": 36,
+    "full_metadata_snapshots_matched": 36,
     "legacy_partial_metadata": 0,
     "december_published": 14,
     "december_reserved": 4,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 2,
-    "earliest_missing_slot": "2027-01-01T10:00:00+01:00",
-    "provider_writes": [],
+    "missing_next_week_destinations": 0,
+    "earliest_missing_slot": null,
+    "provider_writes": [
+      {
+        "platform": "instagram",
+        "metricool_id": "481187020",
+        "metricool_uuid": "3686828789759626488",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "481187866",
+        "metricool_uuid": "-4718834084926962199",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      }
+    ],
     "tt015_instagram": {
       "id": "470711389",
       "uuid": "5343518701117984295",
@@ -221,12 +240,15 @@
       }
     ],
     "anonymous_public_lookup": "Fresh public web search and direct URL access did not independently verify social playback; prior authenticated evidence retained.",
-    "january_entries": 0,
+    "january_entries": 2,
     "alert_check": {
       "matching_messages": 0,
       "newer_revocation_found": false
     },
-    "public_lookup_limit": "Anonymous social pages unavailable; existing independently verified URLs preserved. Release-specific anonymous public artifact passed."
+    "public_lookup_limit": "Anonymous social pages unavailable; independent own-account analytics and public metadata retained. Release-specific public report and provider-copy verification passed.",
+    "january_published": 0,
+    "january_reserved": 2,
+    "january_projected": 18
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -569,9 +591,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T20:17:30Z",
-  "last_provider_reconciled_at": "2026-12-22T20:17:30Z",
-  "next_action": "Original Jan 1 pair submission intents saved; re-read ownership and refresh calendar before each provider write.",
+  "updated_at": "2026-12-22T20:20:18Z",
+  "last_provider_reconciled_at": "2026-12-22T20:20:18Z",
+  "next_action": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -3426,5 +3448,140 @@
       "queue_sha256": "978438d9809d1a85c4e7c75c70797347becb616c3b5c704a5c75ac541cd44775",
       "artifact_id": 17575438632
     }
+  },
+  "tt021_pending_provider_byte_verification": {
+    "episode_id": "TT-021",
+    "status": "completed_success",
+    "conclusion": "success",
+    "request_path": "automation/media-verification-request.json",
+    "request": {
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-021",
+      "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+      "files": [
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4",
+          "role": "source_video",
+          "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
+        },
+        {
+          "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg",
+          "role": "source_cover",
+          "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
+          "role": "provider_video",
+          "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg",
+          "role": "provider_cover",
+          "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+        },
+        {
+          "url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
+          "role": "provider_video",
+          "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
+        }
+      ]
+    },
+    "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+    "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+    "run_id": 51160044296,
+    "job_id": 158002630030,
+    "artifact_id": 17588593745,
+    "checked_at": "2026-12-22T20:19:39.808565+00:00",
+    "observed_at": "2026-12-22T20:20:18Z",
+    "report": {
+      "checked_at": "2026-12-22T20:19:39.808565+00:00",
+      "repository": "akshaymohan16/toxic-tales-library",
+      "brand_id": "7937614",
+      "episode_id": "TT-021",
+      "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+      "files": {
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": {
+          "role": "source_video",
+          "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "http_status": 200,
+          "bytes": 4081047,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-22T20:19:37.719867+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4"
+        },
+        "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": {
+          "role": "source_cover",
+          "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+          "sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+          "http_status": 200,
+          "bytes": 407667,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-22T20:19:38.086482+00:00",
+          "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "http_status": 200,
+          "bytes": 4081047,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-22T20:19:39.003449+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg": {
+          "role": "provider_cover",
+          "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+          "sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+          "http_status": 200,
+          "bytes": 407667,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-22T20:19:39.241648+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg"
+        },
+        "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4": {
+          "role": "provider_video",
+          "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+          "http_status": 200,
+          "bytes": 4081047,
+          "decision": "pass",
+          "attempts": 1,
+          "checked_at": "2026-12-22T20:19:39.808531+00:00",
+          "final_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4"
+        }
+      },
+      "passed": true,
+      "decision": "pass"
+    },
+    "next_action": "Both original January 1 receipts and exact hosted media verified. Preserve reservations; verify actual publication after due slot.",
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "metricool_id": "481187020",
+        "metricool_uuid": "3686828789759626488",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      },
+      {
+        "platform": "youtube",
+        "metricool_id": "481187866",
+        "metricool_uuid": "-4718834084926962199",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true
+      }
+    ]
   }
 }

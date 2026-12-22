@@ -3020,10 +3020,10 @@
     },
     "production:2027-01-01": {
       "owner_run_id": "publisher:2026-12-22T17:21:32Z",
-      "phase": "release_deployment_handoff",
+      "phase": "both_destinations_verified",
       "claimed_at": "2026-12-22T17:26:10Z",
       "expires_at": "2026-12-22T18:26:10Z",
-      "status": "released",
+      "status": "complete",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "publication_date": "2027-01-01T10:00:00+01:00",
@@ -3042,54 +3042,167 @@
       "pending_dependency": {
         "episode_id": "TT-021",
         "status": "completed_success",
-        "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-        "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
-        "review_run": 51094443569,
-        "review_artifact_id": 17562416829,
-        "source_files_sha256": {
-          "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-          "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
-        },
-        "requested_at": "2026-12-22T17:29:47Z",
-        "next_action": "Original Jan 1 pair submission intents saved; re-read ownership and refresh calendar before each provider write.",
-        "release_commit": "f4f1b113c037f9c5be1499a28901d6d9e8d3f69f",
-        "run_id": 51123852107,
-        "actual_jobs": [
-          {
-            "id": 157876288421,
-            "name": "build",
-            "conclusion": "success"
-          },
-          {
-            "id": 157877792439,
-            "name": "deploy",
-            "conclusion": "success"
-          },
-          {
-            "id": 157878361102,
-            "name": "verify-public-media",
-            "conclusion": "success"
-          }
-        ],
-        "observed_at": "2026-12-22T20:17:30Z",
         "conclusion": "success",
-        "public_verification": {
-          "job_id": 157878361102,
-          "checked_at": "2026-12-22T17:35:06.042640+00:00",
-          "public_files_verified": 99,
+        "request_path": "automation/media-verification-request.json",
+        "request": {
+          "repository": "akshaymohan16/toxic-tales-library",
+          "brand_id": "7937614",
+          "episode_id": "TT-021",
+          "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+          "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+          "files": [
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4",
+              "role": "source_video",
+              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
+            },
+            {
+              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg",
+              "role": "source_cover",
+              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
+              "role": "provider_video",
+              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg",
+              "role": "provider_cover",
+              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+            },
+            {
+              "url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
+              "role": "provider_video",
+              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
+            }
+          ]
+        },
+        "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+        "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+        "run_id": 51160044296,
+        "job_id": 158002630030,
+        "artifact_id": 17588593745,
+        "checked_at": "2026-12-22T20:19:39.808565+00:00",
+        "observed_at": "2026-12-22T20:20:18Z",
+        "report": {
+          "checked_at": "2026-12-22T20:19:39.808565+00:00",
+          "repository": "akshaymohan16/toxic-tales-library",
+          "brand_id": "7937614",
+          "episode_id": "TT-021",
+          "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+          "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+          "files": {
+            "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": {
+              "role": "source_video",
+              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+              "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+              "http_status": 200,
+              "bytes": 4081047,
+              "decision": "pass",
+              "attempts": 1,
+              "checked_at": "2026-12-22T20:19:37.719867+00:00",
+              "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4"
+            },
+            "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": {
+              "role": "source_cover",
+              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+              "sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+              "http_status": 200,
+              "bytes": 407667,
+              "decision": "pass",
+              "attempts": 1,
+              "checked_at": "2026-12-22T20:19:38.086482+00:00",
+              "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg"
+            },
+            "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4": {
+              "role": "provider_video",
+              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+              "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+              "http_status": 200,
+              "bytes": 4081047,
+              "decision": "pass",
+              "attempts": 1,
+              "checked_at": "2026-12-22T20:19:39.003449+00:00",
+              "final_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4"
+            },
+            "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg": {
+              "role": "provider_cover",
+              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+              "sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
+              "http_status": 200,
+              "bytes": 407667,
+              "decision": "pass",
+              "attempts": 1,
+              "checked_at": "2026-12-22T20:19:39.241648+00:00",
+              "final_url": "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg"
+            },
+            "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4": {
+              "role": "provider_video",
+              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+              "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
+              "http_status": 200,
+              "bytes": 4081047,
+              "decision": "pass",
+              "attempts": 1,
+              "checked_at": "2026-12-22T20:19:39.808531+00:00",
+              "final_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4"
+            }
+          },
           "passed": true,
-          "queue_sha256": "978438d9809d1a85c4e7c75c70797347becb616c3b5c704a5c75ac541cd44775",
-          "artifact_id": 17575438632
-        }
+          "decision": "pass"
+        },
+        "next_action": "Both original January 1 receipts and exact hosted media verified. Preserve reservations; verify actual publication after due slot.",
+        "provider_receipts": [
+          {
+            "platform": "instagram",
+            "metricool_id": "481187020",
+            "metricool_uuid": "3686828789759626488",
+            "provider_status": "PENDING",
+            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
+            "verified_readback": true,
+            "provider_bytes_verified": true
+          },
+          {
+            "platform": "youtube",
+            "metricool_id": "481187866",
+            "metricool_uuid": "-4718834084926962199",
+            "provider_status": "PENDING",
+            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
+            "verified_readback": true,
+            "provider_bytes_verified": true
+          }
+        ]
       },
-      "released_at": "2026-12-22T17:29:47Z"
+      "released_at": "2026-12-22T17:29:47Z",
+      "completed_at": "2026-12-22T20:20:18Z",
+      "provider_receipts": [
+        {
+          "platform": "instagram",
+          "metricool_id": "481187020",
+          "metricool_uuid": "3686828789759626488",
+          "provider_status": "PENDING",
+          "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
+          "verified_readback": true,
+          "provider_bytes_verified": true
+        },
+        {
+          "platform": "youtube",
+          "metricool_id": "481187866",
+          "metricool_uuid": "-4718834084926962199",
+          "provider_status": "PENDING",
+          "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
+          "verified_readback": true,
+          "provider_bytes_verified": true
+        }
+      ]
     },
     "submission:instagram:2027-01-01T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-22T20:17:30Z",
-      "phase": "receipt_readback_pending_bytes",
+      "phase": "receipt_and_bytes_verified",
       "claimed_at": "2026-12-22T20:17:30Z",
       "expires_at": "2026-12-22T20:47:30Z",
-      "status": "active",
+      "status": "complete",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
@@ -3097,14 +3210,17 @@
       "intent_path": "automation/instagram/TT-021-intent.json",
       "provider_write_occurred": true,
       "metricool_id": "481187020",
-      "metricool_uuid": "3686828789759626488"
+      "metricool_uuid": "3686828789759626488",
+      "completed_at": "2026-12-22T20:20:18Z",
+      "hash_verified_at": "2026-12-22T20:19:39.808565+00:00",
+      "provider_byte_verification_run": 51160044296
     },
     "submission:youtube:2027-01-01T10:00:Europe/Vienna": {
       "owner_run_id": "publisher:2026-12-22T20:17:30Z",
-      "phase": "receipt_readback_pending_bytes",
+      "phase": "receipt_and_bytes_verified",
       "claimed_at": "2026-12-22T20:17:30Z",
       "expires_at": "2026-12-22T20:47:30Z",
-      "status": "active",
+      "status": "complete",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
@@ -3112,9 +3228,12 @@
       "intent_path": "automation/youtube/TT-021-intent.json",
       "provider_write_occurred": true,
       "metricool_id": "481187866",
-      "metricool_uuid": "-4718834084926962199"
+      "metricool_uuid": "-4718834084926962199",
+      "completed_at": "2026-12-22T20:20:18Z",
+      "hash_verified_at": "2026-12-22T20:19:39.808565+00:00",
+      "provider_byte_verification_run": 51160044296
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T20:20:00Z"
+  "updated_at": "2026-12-22T20:20:18Z"
 }
