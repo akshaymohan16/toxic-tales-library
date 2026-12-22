@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-22T17:31:47Z",
+  "updated_at": "2026-12-22T20:17:30Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -89,7 +89,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-22T17:29:47Z",
+    "checked_at": "2026-12-22T20:17:30Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -139,7 +139,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-021 exact export independently reviewed and SHA-bound release recorded; verify release-specific deployed queue and public files, recheck brand and full January calendar/quota, then acquire destination claims and persist intents before original Jan 1 reservations. No restart.",
+    "next_action": "Inspect release-specific build/deploy/verify-public-media run 51123852107. Verify exact release queue and public-byte report; then recheck brand and full January calendar/quota and acquire destination claims/intents before original Jan 1 submissions. No repeat render or post.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -240,7 +240,12 @@
       }
     ],
     "anonymous_public_lookup": "Fresh public web search and direct URL access did not independently verify social playback; prior authenticated evidence retained.",
-    "january_entries": 0
+    "january_entries": 0,
+    "alert_check": {
+      "matching_messages": 0,
+      "newer_revocation_found": false
+    },
+    "public_lookup_limit": "Anonymous social pages unavailable; existing independently verified URLs preserved. Release-specific anonymous public artifact passed."
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -290,7 +295,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Inspect release-specific build/deploy/verify-public-media run 51123852107. Verify exact release queue and public-byte report; then recheck brand and full January calendar/quota and acquire destination claims/intents before original Jan 1 submissions. No repeat render or post.",
+  "next_action": "Original Jan 1 pair submission intents saved; re-read ownership and refresh calendar before each provider write.",
   "latest_post_reconciliation_verification": {
     "run_id": 51123852119,
     "job_id": 157876289555,
@@ -1485,7 +1490,7 @@
   },
   "tt021_pending_release_deployment": {
     "episode_id": "TT-021",
-    "status": "in_progress",
+    "status": "completed_success",
     "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
     "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
     "review_run": 51094443569,
@@ -1495,17 +1500,35 @@
       "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
     },
     "requested_at": "2026-12-22T17:29:47Z",
-    "next_action": "Inspect release-specific build/deploy/verify-public-media run 51123852107. Verify exact release queue and public-byte report; then recheck brand and full January calendar/quota and acquire destination claims/intents before original Jan 1 submissions. No repeat render or post.",
+    "next_action": "Original Jan 1 pair submission intents saved; re-read ownership and refresh calendar before each provider write.",
     "release_commit": "f4f1b113c037f9c5be1499a28901d6d9e8d3f69f",
     "run_id": 51123852107,
     "actual_jobs": [
       {
         "id": 157876288421,
         "name": "build",
-        "status": "in_progress",
-        "conclusion": null
+        "conclusion": "success"
+      },
+      {
+        "id": 157877792439,
+        "name": "deploy",
+        "conclusion": "success"
+      },
+      {
+        "id": 157878361102,
+        "name": "verify-public-media",
+        "conclusion": "success"
       }
     ],
-    "observed_at": "2026-12-22T17:31:47Z"
+    "observed_at": "2026-12-22T20:17:30Z",
+    "conclusion": "success",
+    "public_verification": {
+      "job_id": 157878361102,
+      "checked_at": "2026-12-22T17:35:06.042640+00:00",
+      "public_files_verified": 99,
+      "passed": true,
+      "queue_sha256": "978438d9809d1a85c4e7c75c70797347becb616c3b5c704a5c75ac541cd44775",
+      "artifact_id": 17575438632
+    }
   }
 }

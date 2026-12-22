@@ -3041,7 +3041,7 @@
       "note": "Exact export passed independent review. Release added atomically; deployment and provider reservation pending.",
       "pending_dependency": {
         "episode_id": "TT-021",
-        "status": "in_progress",
+        "status": "completed_success",
         "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
         "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
         "review_run": 51094443569,
@@ -3051,22 +3051,66 @@
           "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
         },
         "requested_at": "2026-12-22T17:29:47Z",
-        "next_action": "Inspect release-specific build/deploy/verify-public-media run 51123852107. Verify exact release queue and public-byte report; then recheck brand and full January calendar/quota and acquire destination claims/intents before original Jan 1 submissions. No repeat render or post.",
+        "next_action": "Original Jan 1 pair submission intents saved; re-read ownership and refresh calendar before each provider write.",
         "release_commit": "f4f1b113c037f9c5be1499a28901d6d9e8d3f69f",
         "run_id": 51123852107,
         "actual_jobs": [
           {
             "id": 157876288421,
             "name": "build",
-            "status": "in_progress",
-            "conclusion": null
+            "conclusion": "success"
+          },
+          {
+            "id": 157877792439,
+            "name": "deploy",
+            "conclusion": "success"
+          },
+          {
+            "id": 157878361102,
+            "name": "verify-public-media",
+            "conclusion": "success"
           }
         ],
-        "observed_at": "2026-12-22T17:31:47Z"
+        "observed_at": "2026-12-22T20:17:30Z",
+        "conclusion": "success",
+        "public_verification": {
+          "job_id": 157878361102,
+          "checked_at": "2026-12-22T17:35:06.042640+00:00",
+          "public_files_verified": 99,
+          "passed": true,
+          "queue_sha256": "978438d9809d1a85c4e7c75c70797347becb616c3b5c704a5c75ac541cd44775",
+          "artifact_id": 17575438632
+        }
       },
       "released_at": "2026-12-22T17:29:47Z"
+    },
+    "submission:instagram:2027-01-01T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-22T20:17:30Z",
+      "phase": "intent_persisted_before_write",
+      "claimed_at": "2026-12-22T20:17:30Z",
+      "expires_at": "2026-12-22T20:47:30Z",
+      "status": "active",
+      "episode_id": "TT-021",
+      "doi": "10.1098/rsos.230530",
+      "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "publication_date": "2027-01-01T10:00:00+01:00",
+      "intent_path": "automation/instagram/TT-021-intent.json",
+      "provider_write_occurred": false
+    },
+    "submission:youtube:2027-01-01T10:00:Europe/Vienna": {
+      "owner_run_id": "publisher:2026-12-22T20:17:30Z",
+      "phase": "intent_persisted_before_write",
+      "claimed_at": "2026-12-22T20:17:30Z",
+      "expires_at": "2026-12-22T20:47:30Z",
+      "status": "active",
+      "episode_id": "TT-021",
+      "doi": "10.1098/rsos.230530",
+      "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "publication_date": "2027-01-01T10:00:00+01:00",
+      "intent_path": "automation/youtube/TT-021-intent.json",
+      "provider_write_occurred": false
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T17:31:47Z"
+  "updated_at": "2026-12-22T20:17:30Z"
 }
