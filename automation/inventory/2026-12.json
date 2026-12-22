@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-22T06:25:22Z",
+  "observed_at": "2026-12-22T06:27:00Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -27,7 +27,8 @@
     "469117966",
     "472734096",
     "472735052",
-    "479877028"
+    "479877028",
+    "479878007"
   ],
   "draft_ids": [],
   "unresolved_submissions": [],
@@ -37,8 +38,8 @@
     "observed_used": 12,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-22T06:25:22Z",
-    "observed_at": "2026-12-22T06:25:22Z",
+    "calendar_checked_at": "2026-12-22T06:27:00Z",
+    "observed_at": "2026-12-22T06:27:00Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -55,7 +56,7 @@
     ],
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
-    "remaining_regular_destination_slots": 1,
+    "remaining_regular_destination_slots": 0,
     "cap": 20,
     "verified_in_this_run": true,
     "usage_baseline": {
@@ -64,10 +65,10 @@
       "published_destination_keys": [],
       "basis": "Future December month zero baseline; complete calendar checked"
     },
-    "observation_detail": "12 published + 5 pending + 1 regular missing = 18/20."
+    "observation_detail": "12 published + 6 pending + 0 remaining regular = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-22T06:25:22Z",
+    "checked_at": "2026-12-22T06:27:00Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -76,24 +77,31 @@
     },
     "timezone": "Europe/Vienna",
     "november_entries": 16,
-    "december_entries": 17,
-    "calendar_entries": 33,
-    "matched_provider_entries": 33,
+    "december_entries": 18,
+    "calendar_entries": 34,
+    "matched_provider_entries": 34,
     "full_metadata_snapshots_matched": 32,
     "legacy_partial_metadata": 0,
     "december_published": 12,
-    "december_reserved": 5,
+    "december_reserved": 6,
     "december_unresolved": 0,
     "december_projected": 18,
     "cap": 20,
-    "missing_next_week_destinations": 4,
-    "earliest_missing_slot": "2026-12-29T10:00:00+01:00",
+    "missing_next_week_destinations": 2,
+    "earliest_missing_slot": "2027-01-01T10:00:00+01:00",
     "provider_writes": [
       {
         "network": "instagram",
         "episode_id": "TT-020",
         "uuid": "-6461459604921564508",
         "id": "479877028",
+        "status": "PENDING"
+      },
+      {
+        "network": "youtube",
+        "episode_id": "TT-020",
+        "uuid": "8515818468290150853",
+        "id": "479878007",
         "status": "PENDING"
       }
     ],
@@ -125,7 +133,7 @@
       "public_verification": "Actual watchdog confirms public Short; thumbnail-only ERROR retained."
     },
     "owner_action_blockers": [],
-    "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
+    "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing.",
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
@@ -538,9 +546,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-22T06:25:22Z",
-  "last_provider_reconciled_at": "2026-12-22T06:25:22Z",
-  "next_action": "TT-020 Instagram receipt read back; submit missing YouTube only after fresh guards, then verify both hosted media copies.",
+  "updated_at": "2026-12-22T06:27:00Z",
+  "last_provider_reconciled_at": "2026-12-22T06:27:00Z",
+  "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -558,38 +566,31 @@
     ]
   },
   "pending_provider_byte_verification": {
-    "episode_id": "TT-019",
-    "status": "completed_success",
-    "conclusion": "success",
+    "episode_id": "TT-020",
+    "status": "pending_provider_byte_verification",
     "request_path": "automation/media-verification-request.json",
-    "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
-    "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
-    "observed_at": "2026-12-17T12:20:29Z",
-    "run_id": 50051291543,
-    "job_id": 154298115522,
-    "artifact_id": 17114008192,
-    "checked_at": "2026-12-17T12:19:55.392286+00:00",
+    "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+    "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+    "observed_at": "2026-12-22T06:27:00Z",
     "provider_receipts": [
       {
         "platform": "instagram",
-        "metricool_id": "472734096",
-        "metricool_uuid": "2936081880227596097",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true
+        "id": "479877028",
+        "uuid": "-6461459604921564508",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-6461459604921564508"
       },
       {
         "platform": "youtube",
-        "metricool_id": "472735052",
-        "metricool_uuid": "-1906718878924714283",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true
+        "id": "479878007",
+        "uuid": "8515818468290150853",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=8515818468290150853"
       }
     ],
-    "next_action": "All five source/provider URL hashes passed HTTP 200; no resubmission."
+    "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing."
   },
   "pending_paper_retrieval": {
     "request_id": "dec29-jan01-behaviour-reserve-20261221",
@@ -720,14 +721,14 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "forward_buffer": {
-    "week_start": "2026-12-21",
+    "week_start": "2026-12-28",
     "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "complete": true,
-    "earliest_missing_slot": null,
-    "checked_at": "2026-12-20T20:15:45Z",
+    "verified_destination_receipts": 0,
+    "complete": false,
+    "earliest_missing_slot": "2027-01-01T10:00:00+01:00",
+    "checked_at": "2026-12-22T06:27:00Z",
     "reason": "December 22 and 25 exact-byte paired reservations verified.",
-    "status": "All four following-week reservations verified.",
+    "status": "partial_pending_hash",
     "candidate_screen": "automation/qa/candidate-reserve-2026-12-21.json",
     "pending_paper_retrieval": {
       "request_id": "dec25-aquatic-predator-reserve-20261215",
@@ -811,8 +812,8 @@
       "observed_at": "2026-12-16T06:17:43Z",
       "next_action": "December 25 pair unreserved. TT-019 Miles laboratory-only candidate: official cache and exact licensed water bug photo hashes independently verified in run 49733566526. Next acquire reconciled production claim; prepare source-specific storyboard, narration, rights/claim evidence and new non-frozen renderer, then independent exact encoded review, public release and both reservations. Current archive build 49733566558 was in progress; inspect actual jobs before further production. TT-015 Instagram ERROR remains unresolved; preserve UUID, no duplicate/backfill."
     },
-    "calendar_checked_at": "2026-12-20T12:19:53Z",
-    "next_action": "TT-016 Instagram and YouTube both verified; current and following weeks complete. Preserve December 22 and 25 exact-byte paired reservations. December 29 is next future unreserved slot beyond buffer. Verify new archive and watchdog conclusions; no resubmission or extra production.",
+    "calendar_checked_at": "2026-12-22T06:27:00Z",
+    "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing.",
     "pending_build": {
       "episode_id": "TT-019",
       "status": "in_progress",
@@ -1191,117 +1192,68 @@
       ]
     },
     "pending_provider_byte_verification": {
-      "episode_id": "TT-014",
-      "status": "success",
-      "request": {
-        "repository": "akshaymohan16/toxic-tales-library",
-        "brand_id": "7937614",
-        "episode_id": "TT-014",
-        "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
-        "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
-        "files": [
-          {
-            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4",
-            "role": "source_video",
-            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
-          },
-          {
-            "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg",
-            "role": "source_cover",
-            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
-          },
-          {
-            "url": "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4",
-            "role": "provider_video",
-            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
-          },
-          {
-            "url": "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg",
-            "role": "provider_cover",
-            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea"
-          },
-          {
-            "url": "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4",
-            "role": "provider_video",
-            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153"
-          }
-        ]
-      },
-      "requested_at": "2026-12-01T06:58:27.697Z",
-      "run_id": 46594636056,
-      "job_id": 142460605546,
-      "artifact_id": 15460298249,
-      "report": {
-        "checked_at": "2026-12-01T06:58:50.754187+00:00",
-        "repository": "akshaymohan16/toxic-tales-library",
-        "brand_id": "7937614",
-        "episode_id": "TT-014",
-        "release_fingerprint": "29cdbf6331ea84f742bf3741e830f23086caf193daa23610bef934ea99d56f84",
-        "source_commit": "817acf34efc1d3c92bca6408d15b57fdb9d04682",
-        "files": {
-          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4": {
-            "role": "source_video",
-            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
-            "sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
-            "http_status": 200,
-            "bytes": 3349906,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-12-01T06:58:46.490183+00:00",
-            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea.mp4"
-          },
-          "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg": {
-            "role": "source_cover",
-            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
-            "sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
-            "http_status": 200,
-            "bytes": 350681,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-12-01T06:58:46.695992+00:00",
-            "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-014-flashlight-fish-29cdbf6331ea_cover.jpg"
-          },
-          "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4": {
-            "role": "provider_video",
-            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
-            "sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
-            "http_status": 200,
-            "bytes": 3349906,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-12-01T06:58:48.210503+00:00",
-            "final_url": "https://static.metricool.com/planner/202612/7937614-file-15958913925545420216.mp4"
-          },
-          "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg": {
-            "role": "provider_cover",
-            "expected_sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
-            "sha256": "340801b9650b17ed0c888a13d3b3e2746086a3aa9db266009a53fa94aa7b3cea",
-            "http_status": 200,
-            "bytes": 350681,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-12-01T06:58:49.288306+00:00",
-            "final_url": "https://static.metricool.com/planner/202612/7937614-file-7547409956892449730.jpeg"
-          },
-          "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4": {
-            "role": "provider_video",
-            "expected_sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
-            "sha256": "791b706368dfe98a4a66da93497e67d7a1360c6786645b041df255f79b168153",
-            "http_status": 200,
-            "bytes": 3349906,
-            "decision": "pass",
-            "attempts": 1,
-            "checked_at": "2026-12-01T06:58:50.754128+00:00",
-            "final_url": "https://static.metricool.com/planner/202612/7937614-file-4605623219792986549.mp4"
-          }
+      "episode_id": "TT-020",
+      "status": "pending_provider_byte_verification",
+      "request_path": "automation/media-verification-request.json",
+      "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+      "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "observed_at": "2026-12-22T06:27:00Z",
+      "provider_receipts": [
+        {
+          "platform": "instagram",
+          "id": "479877028",
+          "uuid": "-6461459604921564508",
+          "status": "PENDING",
+          "media": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-6461459604921564508"
         },
-        "passed": true,
-        "decision": "pass"
-      },
-      "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
+        {
+          "platform": "youtube",
+          "id": "479878007",
+          "uuid": "8515818468290150853",
+          "status": "PENDING",
+          "media": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
+          "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=8515818468290150853"
+        }
+      ],
+      "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing."
     },
-    "provider_receipts_pending_hash": 0,
-    "provider_receipts": [],
+    "provider_receipts_pending_hash": [
+      {
+        "platform": "instagram",
+        "id": "479877028",
+        "uuid": "-6461459604921564508",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-6461459604921564508"
+      },
+      {
+        "platform": "youtube",
+        "id": "479878007",
+        "uuid": "8515818468290150853",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=8515818468290150853"
+      }
+    ],
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "id": "479877028",
+        "uuid": "-6461459604921564508",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-6461459604921564508"
+      },
+      {
+        "platform": "youtube",
+        "id": "479878007",
+        "uuid": "8515818468290150853",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=8515818468290150853"
+      }
+    ],
     "tt014_pending_reference_pin": {
       "status": "completed_success_text_reviewed",
       "request_path": "automation/qa/tt-014-asset-supplement-request.json",
@@ -1532,8 +1484,8 @@
       },
       "next_action": "Both reservations and exact provider copies verified; preserve receipts and confirm actual PUBLISHED/live after due time."
     },
-    "remaining_missing_destinations": 0,
-    "earliest_unreserved_regular_slot": "2026-12-25T10:00:00+01:00",
+    "remaining_missing_destinations": 2,
+    "earliest_unreserved_regular_slot": "2027-01-01T10:00:00+01:00",
     "forward_buffer_pending_build": {
       "episode_id": "TT-018",
       "status": "in_progress",
@@ -2103,7 +2055,7 @@
     "unreserved_destinations": 2,
     "confirmed_metricool_reservations": 2,
     "earliest_slot": "2026-12-25T10:00:00+01:00",
-    "pending_public_verification_destinations": 0
+    "pending_public_verification_destinations": 2
   },
   "forward_buffer_pending_build": {
     "episode_id": "TT-020",
@@ -3285,5 +3237,32 @@
     "supplement": "Article links Figshare collection 10.6084/m9.figshare.c.6729977; DOI resolver not accessible via web lookup. No claim requiring supplementary lab data approved. Before final selection independently determine if field-only claims need supplement; if essential and inaccessible, choose reserve.",
     "asset": "Rhinella alata photo Biodiego88, Commons File:Rhinella alata.jpg, CC BY 4.0, 6571284 bytes, SHA1 a112fff1bf7c546849c28904586b42d004b01d0f; candidate only, exact asset pin pending. Ant specimen photo has conflicting EXIF CC BY-SA 3.0 and structured CC BY 4.0; do not use until rights resolved. Use separately licensed toad reference and original conceptual ant if approved, or another eligible candidate.",
     "next_action": "Acquire Jan 1 production ownership; complete exact cache and essential supplement check, asset rights and pinning, then source-specific script, render and independent review. No approval or reservation yet."
+  },
+  "tt020_pending_provider_byte_verification": {
+    "episode_id": "TT-020",
+    "status": "pending_provider_byte_verification",
+    "request_path": "automation/media-verification-request.json",
+    "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
+    "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+    "observed_at": "2026-12-22T06:27:00Z",
+    "provider_receipts": [
+      {
+        "platform": "instagram",
+        "id": "479877028",
+        "uuid": "-6461459604921564508",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-7732752455112000834.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-6461459604921564508"
+      },
+      {
+        "platform": "youtube",
+        "id": "479878007",
+        "uuid": "8515818468290150853",
+        "status": "PENDING",
+        "media": "https://static.metricool.com/planner/202612/7937614-file-2041947175889496416.mp4",
+        "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=8515818468290150853"
+      }
+    ],
+    "next_action": "Inspect actual verify-provider-media job and complete report for both video copies and IG cover; mark verified and notify creation once only if exact hashes pass. Do not resubmit. January 1 pair remains missing."
   }
 }
