@@ -3020,10 +3020,10 @@
     },
     "production:2027-01-01": {
       "owner_run_id": "publisher:2026-12-22T12:17:45.737Z",
-      "phase": "source_specific_preproduction",
+      "phase": "render_handoff",
       "claimed_at": "2026-12-22T12:17:45.737Z",
       "expires_at": "2026-12-22T12:47:45.737Z",
-      "status": "active",
+      "status": "released",
       "episode_id": "TT-021",
       "doi": "10.1098/rsos.230530",
       "publication_date": "2027-01-01T10:00:00+01:00",
@@ -3041,14 +3041,28 @@
       "note": "Field-only story candidate; no final approval. No laboratory claims without necessary supplementary tables.",
       "pending_dependency": {
         "episode_id": "TT-021",
-        "status": "completed_success",
-        "run_id": 51020521450,
-        "job_id": 157519092977,
-        "request_path": "automation/qa/tt-021-asset-request.json",
-        "next_action": "Prepare exact evidence, storyboard and source-specific renderer; pre-render review; new build, then separate independent exact-export review."
-      }
+        "status": "in_progress",
+        "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
+        "source_path": "episodes/tt-021.json",
+        "editorial_source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+        "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
+        "entrypoint": "scripts/build_ant_seed.py",
+        "run_id": 51056237108,
+        "job_id": 157640673662,
+        "actual_jobs": [
+          {
+            "id": 157640673662,
+            "name": "build",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "observed_at": "2026-12-22T12:23:57.265Z",
+        "next_action": "Resume TT-021 exact source build 51056237108; inspect actual conclusions, retrieve compact review package and exact encoded MP4, perform independent review before any release, deployment or provider submission. Do not restart completed render. Jan 1 pair unreserved."
+      },
+      "released_at": "2026-12-22T12:23:57.265Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-22T06:30:13Z"
+  "updated_at": "2026-12-22T12:23:57.265Z"
 }
