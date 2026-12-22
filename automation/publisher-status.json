@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-22",
-  "updated_at": "2026-12-22T09:18:00Z",
+  "updated_at": "2026-12-22T09:20:24.132Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -5231,10 +5231,10 @@
     }
   },
   "latest_archive_workflow": {
-    "run_id": 50991082169,
-    "status": "completed_success",
-    "conclusion": "success",
-    "observed_at": "2026-12-22T09:14:17Z"
+    "run_id": 51020521347,
+    "status": "pending",
+    "conclusion": null,
+    "source_commit": "383db1ff3787b430020b67c9e41963539ba570f7"
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -6289,13 +6289,13 @@
     "slot": "2027-01-01T10:00:00+01:00",
     "pmcid": "PMC10354471",
     "doi": "10.1098/rsos.230530",
-    "status": "field_claim_scope_selected_asset_pin_pending",
+    "status": "field_claim_scope_selected_asset_pin_verified",
     "screened_at": "2026-12-22T09:18:00Z",
     "source_read": "Complete cached article including methods/results/discussion, tables/figure captions and limitations read. 34 paired cages, 10 guava seeds each, 2h, reported 25% vs 32% removed. Visit counts lower, no witnessed predation, actual predation not excluded. No mechanism, learning, seed fate, germination or plant fitness claim. Field-only results and paired design fully described in main article; supplementary tables S1/S2 pertain to excluded lab models. Raw data not independently reanalysed.",
     "notices": "Fresh PubMed/PMC/title checks did not surface a focal notice.",
     "supplement": "Figshare resolver unavailable. No claim relying on lab supplementary tables; no raw-data reanalysis.",
     "asset": "Wikimedia Commons own-work CC BY 4.0 toad photograph independently viewed and licence verified; byte pin pending. Conflicting ant photo excluded; original schematic only.",
-    "next_action": "Check actual pin job and matching cache/asset SHA256 output; source and visual production not yet approved."
+    "next_action": "Reuse successful exact paper/cache and asset pin; acquire production claim and finish source-specific evidence, render and independent review for January 1. Do not repeat pin."
   },
   "tt020_pending_provider_byte_verification": {
     "episode_id": "TT-020",
@@ -6373,17 +6373,36 @@
     }
   },
   "latest_watchdog_after_reconciliation": {
-    "run_id": 51020058158,
-    "job_id": 157517515838,
+    "run_id": 51020521464,
+    "job_id": 157519093085,
     "status": "completed",
-    "conclusion": "failure"
+    "conclusion": "failure",
+    "error": "TT-018-YOUTUBE-SHORT: one approved source Instagram Reel is required; Instagram receipt is independently unverified although calendar PUBLISHED. Preserve both UUIDs and resolve via fresh own-account exact reel evidence; no retry or gate weakening."
   },
   "tt021_pending_reference_pin": {
     "episode_id": "TT-021",
-    "status": "request_prepared",
+    "status": "completed_success_log_reviewed",
     "request_path": "automation/qa/tt-021-asset-request.json",
     "workflow": ".github/workflows/tt021-reference-pin.yml",
     "requested_at": "2026-12-22T09:18:00Z",
-    "next_action": "Check actual pin job and matching cache/asset SHA256 output; source and visual production not yet approved."
+    "next_action": "Reuse successful exact paper/cache and asset pin; acquire production claim and finish source-specific evidence, render and independent review for January 1. Do not repeat pin.",
+    "source_commit": "383db1ff3787b430020b67c9e41963539ba570f7",
+    "run_id": 51020521450,
+    "job_id": 157519092977,
+    "conclusion": "success",
+    "actual_jobs": [
+      {
+        "id": 157519092977,
+        "name": "pin",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "observed_at": "2026-12-22T09:20:24.132Z",
+    "request_sha256": "e090abf41e4b430ffe62af40a958f52f89c3ba1df37a08870af56206945001e4",
+    "asset_sha256": "c9c5df18e1c47ef5dcd5684545ee792cc89af662aff28cb490bbce54622cddd4",
+    "asset_bytes": 6571284,
+    "licence": "CC BY 4.0",
+    "asset_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Rhinella_alata.jpg"
   }
 }
