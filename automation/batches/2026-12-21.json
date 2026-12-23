@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-23T09:10:43Z",
+  "updated_at": "2026-12-23T12:19:14Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -16,7 +16,7 @@
       "metricool_uuid": "-1192184345366019955",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-23T09:10:43Z",
+      "provider_readback_checked_at": "2026-12-23T12:19:14Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
       "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
@@ -43,7 +43,7 @@
       "metricool_uuid": "5622574323872186979",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-23T09:10:43Z",
+      "provider_readback_checked_at": "2026-12-23T12:19:14Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
       "public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
@@ -73,7 +73,8 @@
       "metricool_uuid": "2936081880227596097",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_byte_verification_run": 50051291543,
-      "provider_readback_checked_at": "2026-12-23T09:10:43Z"
+      "provider_readback_checked_at": "2026-12-23T12:19:14Z",
+      "provider_status": "PENDING"
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
@@ -85,11 +86,12 @@
       "metricool_uuid": "-1906718878924714283",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_byte_verification_run": 50051291543,
-      "provider_readback_checked_at": "2026-12-23T09:10:43Z"
+      "provider_readback_checked_at": "2026-12-23T12:19:14Z",
+      "provider_status": "PENDING"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-23T09:10:43Z",
+    "checked_at": "2026-12-23T12:19:14Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -117,11 +119,11 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-23T09:10:43Z",
+      "verified_at": "2026-12-23T12:19:14Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
-      "analytics_result": "Fresh authenticated own-account analytics returns matching permalink and media ID; 269 organic views. No anonymous playback.",
+      "analytics_result": "Fresh authenticated own-account analytics exact caption/permalink/media ID match; 269 organic views. No anonymous playback.",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "organic_views": 269
     },
@@ -134,8 +136,8 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 51265088224,
-      "job_id": 158356160205,
+      "run_id": 51295126251,
+      "job_id": 158455830686,
       "public_verification": "Actual completed watchdog log confirms independent public Short verification; thumbnail-only provider ERROR retained."
     },
     "owner_action_blockers": [],
@@ -143,7 +145,7 @@
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-23T09:10:43Z",
+      "checked_at": "2026-12-23T12:19:14Z",
       "newer_revocation_found": false,
       "matching_messages": 0
     },
@@ -206,8 +208,8 @@
       "organic_views": 562
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
-    "public_web_verification": "Public search did not surface matching project; no anonymous playback independently verified in this run. Existing verified publication evidence retained.",
-    "public_retrieval_this_run": "Fresh authenticated own-account Reel analytics returns TT-015, TT-016, TT-018 matching permalink and media ID; all 36 nonprivate stored calendar snapshots matched exactly. Actual public archive verification passed for 99 files.",
+    "public_web_verification": "Fresh public search did not surface project; direct archive and YouTube URLs inaccessible via web tool. Retain prior successful archive and publication verification; no playback claimed.",
+    "public_retrieval_this_run": "Fresh authenticated analytics for TT-015, TT-016, TT-018 exactly match caption and permalink (269, 563, 1087 organic views respectively). All 36 nonprivate calendar snapshots matched. Current watchdog independently verified TT-009 public Short; prior 99-file archive verification passed.",
     "public_retrieval_limit": "No social playback claimed.",
     "tt018_publication": [
       {
@@ -239,17 +241,55 @@
         "independent_live_verification": "passed"
       }
     ],
-    "anonymous_public_lookup": "Direct public web access to TT-009 and TT-018 social URLs and TT-021 source page unavailable; actual GitHub anonymous archive byte verification and watchdog public YouTube probe passed.",
+    "anonymous_public_lookup": "Direct TT-021 source page and TT-009/TT-018 public YouTube URL retrieval unavailable in web tool; authenticated provider and GitHub verification evidence retained.",
     "january_entries": 2,
     "alert_check": {
-      "checked_at": "2026-12-23T09:10:43Z",
+      "checked_at": "2026-12-23T12:19:14Z",
       "newer_revocation_found": false,
       "matching_messages": 0
     },
     "public_lookup_limit": "No social playback or perceptual listening claimed.",
     "january_published": 0,
     "january_reserved": 2,
-    "january_projected": 18
+    "january_projected": 18,
+    "latest_archive_attempt": {
+      "run_id": 51295126039,
+      "source_commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
+      "status": "completed_cancelled",
+      "conclusion": "cancelled",
+      "actual_jobs": [
+        {
+          "job_id": 158455824038,
+          "name": "build",
+          "conclusion": "cancelled"
+        },
+        {
+          "job_id": 158485154344,
+          "name": "deploy",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 158485155334,
+          "name": "verify-public-media",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-23T12:19:14Z",
+      "detail": "Job cancelled during Install free offline tools; log reports operation canceled, root cause not established. Prior successful 99-file deployment retained; intervening commit changes only reconciliation state, not reviewed assets or publication receipts. New heartbeat triggers regular workflow; do not restart completed render."
+    },
+    "latest_watchdog": {
+      "run_id": 51295126251,
+      "job_id": 158455830686,
+      "status": "completed",
+      "conclusion": "success",
+      "observed_at": "2026-12-23T12:19:14Z",
+      "commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
+      "automation_tests": 125,
+      "policy_enforcer": "pass",
+      "readiness": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass"
+    }
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -301,17 +341,70 @@
   },
   "next_action": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
   "latest_post_reconciliation_verification": {
-    "run_id": 51265088224,
-    "job_id": 158356160205,
-    "status": "completed",
-    "conclusion": "success",
-    "observed_at": "2026-12-23T09:10:43Z",
-    "commit": "d48c5b47542c7a641af91068c1c27f02fb9737bd",
-    "automation_tests": 125,
-    "policy_enforcer": "pass",
-    "readiness": "pass",
-    "readiness_errors": 0,
-    "public_tt009_probe": "pass"
+    "readiness": {
+      "run_id": 51295126251,
+      "job_id": 158455830686,
+      "status": "completed",
+      "conclusion": "success",
+      "observed_at": "2026-12-23T12:19:14Z",
+      "commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
+      "automation_tests": 125,
+      "policy_enforcer": "pass",
+      "readiness": "pass",
+      "readiness_errors": 0,
+      "public_tt009_probe": "pass"
+    },
+    "archive": {
+      "run_id": 51265088284,
+      "source_commit": "d48c5b47542c7a641af91068c1c27f02fb9737bd",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 158356160033,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 158356970759,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 158357433025,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-23T06:25:04.158117Z",
+      "observed_at": "2026-12-23T09:10:43Z"
+    },
+    "latest_archive_attempt": {
+      "run_id": 51295126039,
+      "source_commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
+      "status": "completed_cancelled",
+      "conclusion": "cancelled",
+      "actual_jobs": [
+        {
+          "job_id": 158455824038,
+          "name": "build",
+          "conclusion": "cancelled"
+        },
+        {
+          "job_id": 158485154344,
+          "name": "deploy",
+          "conclusion": "skipped"
+        },
+        {
+          "job_id": 158485155334,
+          "name": "verify-public-media",
+          "conclusion": "skipped"
+        }
+      ],
+      "observed_at": "2026-12-23T12:19:14Z",
+      "detail": "Job cancelled during Install free offline tools; log reports operation canceled, root cause not established. Prior successful 99-file deployment retained; intervening commit changes only reconciliation state, not reviewed assets or publication receipts. New heartbeat triggers regular workflow; do not restart completed render."
+    }
   },
   "pending_archive_verification": {
     "run_id": 50655243983,
