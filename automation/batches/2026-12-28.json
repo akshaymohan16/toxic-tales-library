@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2026-12-23T17:15:07Z",
+  "updated_at": "2026-12-23T20:16:29Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -60,7 +60,7 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-23T17:15:07Z",
+    "checked_at": "2026-12-23T20:16:29Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -259,7 +259,8 @@
       "readiness": "pass",
       "readiness_errors": 0,
       "public_tt009_probe": "pass"
-    }
+    },
+    "calendar_checked_at": "2026-12-23T20:16:29Z"
   },
   "owner_action_blocker": null,
   "tt021_pending_provider_byte_verification": {
@@ -399,12 +400,12 @@
   },
   "next_action": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
   "latest_post_reconciliation_verification": {
-    "run_id": 51367307337,
-    "job_id": 158702765563,
+    "run_id": 51392424932,
+    "job_id": 158790242280,
     "status": "completed",
     "conclusion": "success",
-    "observed_at": "2026-12-23T17:15:07Z",
-    "commit": "3ea5ace2de9876b70616af82948c54020c9d79a6",
+    "observed_at": "2026-12-23T20:16:29Z",
+    "commit": "15b4124ebe90670da78ef22ac1de37c6be0b2381",
     "automation_tests": 125,
     "policy_enforcer": "pass",
     "readiness": "pass",
