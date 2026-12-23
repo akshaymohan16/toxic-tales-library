@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-23T12:19:14Z",
+  "observed_at": "2026-12-23T15:18:08Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -38,8 +38,8 @@
     "observed_used": 14,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-23T12:19:14Z",
-    "observed_at": "2026-12-23T12:19:14Z",
+    "calendar_checked_at": "2026-12-23T15:18:08Z",
+    "observed_at": "2026-12-23T15:18:08Z",
     "published_destination_keys": [
       "instagram:5350388857459918883",
       "youtube:-1947402672798085253",
@@ -70,7 +70,7 @@
     "observation_detail": "14 published + 4 December pending = 18/20. January reconciled separately: 2 pending + 16 remaining regular = 18/20."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-23T12:19:14Z",
+    "checked_at": "2026-12-23T15:18:08Z",
     "month": "2026-12",
     "brand_id": 7937614,
     "accounts": {
@@ -98,7 +98,7 @@
       "provider_status": "PUBLISHED",
       "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "detail": "Published",
-      "verified_at": "2026-12-23T12:19:14Z",
+      "verified_at": "2026-12-23T15:18:08Z",
       "provider_recovery_time": "2026-12-16T08:46:00+01:00",
       "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
       "analytics_checked": true,
@@ -115,8 +115,8 @@
     "tt008_exact_records": true,
     "tt008_authorization_timestamp_discrepancy_preserved": true,
     "tt009_probe": {
-      "run_id": 51295126251,
-      "job_id": 158455830686,
+      "run_id": 51331025311,
+      "job_id": 158577977754,
       "public_verification": "Actual completed watchdog log confirms independent public Short verification; thumbnail-only provider ERROR retained."
     },
     "owner_action_blockers": [],
@@ -124,7 +124,7 @@
     "active_production_claim": null,
     "production_claim_recovered_and_released": true,
     "access_alert_check": {
-      "checked_at": "2026-12-23T12:19:14Z",
+      "checked_at": "2026-12-23T15:18:08Z",
       "newer_revocation_found": false,
       "matching_messages": 0
     },
@@ -187,9 +187,9 @@
       "organic_views": 562
     },
     "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
-    "public_web_verification": "Fresh public search did not surface project; direct archive and YouTube URLs inaccessible via web tool. Retain prior successful archive and publication verification; no playback claimed.",
-    "public_retrieval_this_run": "Fresh authenticated analytics for TT-015, TT-016, TT-018 exactly match caption and permalink (269, 563, 1087 organic views respectively). All 36 nonprivate calendar snapshots matched. Current watchdog independently verified TT-009 public Short; prior 99-file archive verification passed.",
-    "public_retrieval_limit": "No social playback claimed.",
+    "public_web_verification": "Third-party status monitors reported operational service Dec 23, with some isolated reports; official status URL, archive source page and YouTube URL inaccessible via web tool. Authenticated provider reads and latest actual public archive workflow succeeded.",
+    "public_retrieval_this_run": "Fresh authenticated own-account Reel analytics exact caption/permalink match: TT-015 269, TT-016 563, TT-018 1087 organic views. All 36 nonprivate calendar snapshots matched. Actual watchdog public TT-009 probe and 99-file archive verification passed.",
+    "public_retrieval_limit": "Anonymous social playback and perceptual listening not verified.",
     "tt018_publication": [
       {
         "id": "469117260",
@@ -223,7 +223,7 @@
     "anonymous_public_lookup": "Direct TT-021 source page and TT-009/TT-018 public YouTube URL retrieval unavailable in web tool; authenticated provider and GitHub verification evidence retained.",
     "january_entries": 2,
     "alert_check": {
-      "checked_at": "2026-12-23T12:19:14Z",
+      "checked_at": "2026-12-23T15:18:08Z",
       "newer_revocation_found": false,
       "matching_messages": 0
     },
@@ -232,37 +232,38 @@
     "january_reserved": 2,
     "january_projected": 18,
     "latest_archive_attempt": {
-      "run_id": 51295126039,
-      "source_commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
-      "status": "completed_cancelled",
-      "conclusion": "cancelled",
+      "run_id": 51331025332,
+      "source_commit": "ed0048ceb108b8ac3f1b797a547e19c1c040e4fa",
+      "status": "completed_success",
+      "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 158455824038,
+          "job_id": 158577978491,
           "name": "build",
-          "conclusion": "cancelled"
+          "conclusion": "success"
         },
         {
-          "job_id": 158485154344,
+          "job_id": 158578886972,
           "name": "deploy",
-          "conclusion": "skipped"
+          "conclusion": "success"
         },
         {
-          "job_id": 158485155334,
+          "job_id": 158579290880,
           "name": "verify-public-media",
-          "conclusion": "skipped"
+          "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-23T12:19:14Z",
-      "detail": "Job cancelled during Install free offline tools; log reports operation canceled, root cause not established. Prior successful 99-file deployment retained; intervening commit changes only reconciliation state, not reviewed assets or publication receipts. New heartbeat triggers regular workflow; do not restart completed render."
+      "public_files_verified": 99,
+      "verified_at": "2026-12-23T12:24:35.598833Z",
+      "observed_at": "2026-12-23T15:18:08Z"
     },
     "latest_watchdog": {
-      "run_id": 51295126251,
-      "job_id": 158455830686,
+      "run_id": 51331025311,
+      "job_id": 158577977754,
       "status": "completed",
       "conclusion": "success",
-      "observed_at": "2026-12-23T12:19:14Z",
-      "commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
+      "observed_at": "2026-12-23T15:18:08Z",
+      "commit": "ed0048ceb108b8ac3f1b797a547e19c1c040e4fa",
       "automation_tests": 125,
       "policy_enforcer": "pass",
       "readiness": "pass",
@@ -611,8 +612,8 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-23T12:19:14Z",
-  "last_provider_reconciled_at": "2026-12-23T12:19:14Z",
+  "updated_at": "2026-12-23T15:18:08Z",
+  "last_provider_reconciled_at": "2026-12-23T15:18:08Z",
   "next_action": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
   "tt010_release_review": {
     "decision": "pass",
@@ -2228,12 +2229,12 @@
   ],
   "latest_post_reconciliation_verification": {
     "readiness": {
-      "run_id": 51295126251,
-      "job_id": 158455830686,
+      "run_id": 51331025311,
+      "job_id": 158577977754,
       "status": "completed",
       "conclusion": "success",
-      "observed_at": "2026-12-23T12:19:14Z",
-      "commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
+      "observed_at": "2026-12-23T15:18:08Z",
+      "commit": "ed0048ceb108b8ac3f1b797a547e19c1c040e4fa",
       "automation_tests": 125,
       "policy_enforcer": "pass",
       "readiness": "pass",
@@ -2241,55 +2242,30 @@
       "public_tt009_probe": "pass"
     },
     "archive": {
-      "run_id": 51265088284,
-      "source_commit": "d48c5b47542c7a641af91068c1c27f02fb9737bd",
+      "run_id": 51331025332,
+      "source_commit": "ed0048ceb108b8ac3f1b797a547e19c1c040e4fa",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 158356160033,
+          "job_id": 158577978491,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 158356970759,
+          "job_id": 158578886972,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 158357433025,
+          "job_id": 158579290880,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-23T06:25:04.158117Z",
-      "observed_at": "2026-12-23T09:10:43Z"
-    },
-    "latest_archive_attempt": {
-      "run_id": 51295126039,
-      "source_commit": "aece1ff193442f6684e250bae429ea1b2aaf82d7",
-      "status": "completed_cancelled",
-      "conclusion": "cancelled",
-      "actual_jobs": [
-        {
-          "job_id": 158455824038,
-          "name": "build",
-          "conclusion": "cancelled"
-        },
-        {
-          "job_id": 158485154344,
-          "name": "deploy",
-          "conclusion": "skipped"
-        },
-        {
-          "job_id": 158485155334,
-          "name": "verify-public-media",
-          "conclusion": "skipped"
-        }
-      ],
-      "observed_at": "2026-12-23T12:19:14Z",
-      "detail": "Job cancelled during Install free offline tools; log reports operation canceled, root cause not established. Prior successful 99-file deployment retained; intervening commit changes only reconciliation state, not reviewed assets or publication receipts. New heartbeat triggers regular workflow; do not restart completed render."
+      "verified_at": "2026-12-23T12:24:35.598833Z",
+      "observed_at": "2026-12-23T15:18:08Z"
     }
   },
   "tt015_prior_motion_export_review": {
@@ -2777,7 +2753,7 @@
       "decision": "pass"
     }
   },
-  "last_calendar_readback": "2026-12-23T12:19:14Z",
+  "last_calendar_readback": "2026-12-23T15:18:08Z",
   "calendar_reconciled_on": "2026-12-23",
   "tt017_failed_build": {
     "episode_id": "TT-017",
@@ -3034,7 +3010,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-23T12:19:14Z",
+      "checked_at": "2026-12-23T15:18:08Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -3044,18 +3020,18 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-23T12:19:14Z",
+        "checked_at": "2026-12-23T15:18:08Z",
         "newer_revocation_found": false,
         "matching_messages": 0
       },
       "latest_positive_publication": {
-        "checked_at": "2026-12-22T17:29:47Z",
+        "checked_at": "2026-12-23T15:18:08Z",
         "uuid": "-1192184345366019955",
         "provider_status": "PUBLISHED",
         "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
         "independent_account_analytics_verified": true
       },
-      "latest_alert_check_at": "2026-12-23T12:19:14Z"
+      "latest_alert_check_at": "2026-12-23T15:18:08Z"
     }
   },
   "previous_post_receipt_archive_deployment": {
