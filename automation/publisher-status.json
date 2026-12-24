@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-24",
-  "updated_at": "2026-12-24T17:13:40Z",
+  "updated_at": "2026-12-24T20:15:03Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
+  "decision": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
   "quota": {
     "month": "2026-12",
     "observed_used": 14,
@@ -3307,7 +3307,7 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-24T17:13:40Z",
+  "last_run_at": "2026-12-24T20:15:03Z",
   "last_checked_at": "2026-12-24T06:21:06Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
@@ -6332,7 +6332,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
+  "next_action": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -7189,7 +7189,7 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-24T17:13:40Z",
+        "checked_at": "2026-12-24T20:15:03Z",
         "matching_messages": 0,
         "newer_revocation_found": false
       },
@@ -7200,7 +7200,7 @@
         "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
         "independent_account_analytics_verified": true
       },
-      "latest_alert_check_at": "2026-12-24T17:13:40Z"
+      "latest_alert_check_at": "2026-12-24T20:15:03Z"
     }
   },
   "owner_action_blockers": [
@@ -7704,15 +7704,15 @@
     "checked_at": "2026-12-22T12:16:34.984Z"
   },
   "latest_watchdog_after_reconciliation": {
-    "run_id": 51612308495,
-    "job_id": 159527348067,
+    "run_id": 51632468179,
+    "job_id": 159594899229,
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness": "passed",
     "basis": "Actual job logs; previously committed provider evidence, not current live provider access",
     "status": "completed",
-    "observed_at": "2026-12-24T17:13:40Z",
+    "observed_at": "2026-12-24T20:15:03Z",
     "readiness_errors": 0
   },
   "tt021_pending_reference_pin": {
@@ -8023,34 +8023,34 @@
     ]
   },
   "latest_archive_attempt": {
-    "run_id": 51612308502,
-    "source_commit": "c42714317b842599cb79f13f721d118978a08841",
+    "run_id": 51632468235,
+    "source_commit": "dec3b8f5b5e5a17f6e1521dbfa5c7e0e1b2c4464",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 159527347492,
+        "job_id": 159594899488,
         "name": "build",
         "conclusion": "success"
       },
       {
-        "job_id": 159528153917,
+        "job_id": 159595754808,
         "name": "deploy",
         "conclusion": "success"
       },
       {
-        "job_id": 159528515843,
+        "job_id": 159596112213,
         "name": "verify-public-media",
         "conclusion": "success"
       }
     ],
-    "observed_at": "2026-12-24T17:13:40Z",
+    "observed_at": "2026-12-24T20:15:03Z",
     "public_files_verified": 99,
-    "verified_at": "2026-12-24T15:16:26.269239+00:00",
+    "verified_at": "2026-12-24T17:18:03.531874+00:00",
     "next_action": "No retry needed."
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-24T17:13:40Z",
+    "attempted_at": "2026-12-24T20:15:03Z",
     "status": "blocked_live_provider_read",
     "brand_id": "7937614",
     "brand_read": "user_input_required",
@@ -8063,33 +8063,38 @@
     "provider_writes": 0,
     "confirmed_network_revocation": false,
     "alert_check": {
-      "checked_at": "2026-12-24T17:13:40Z",
+      "checked_at": "2026-12-24T20:15:03Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
     "archive": {
-      "run_id": 51612308502,
+      "run_id": 51632468235,
       "build": "success",
       "deploy": "success",
       "verification": "success",
-      "verification_job": 159528515843,
+      "verification_job": 159596112213,
       "public_files_verified": 99
     },
     "watchdog": {
-      "run_id": 51612308495,
-      "job_id": 159527348067,
+      "run_id": 51632468179,
+      "job_id": 159594899229,
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness": "passed",
       "basis": "Actual job logs; previously committed provider evidence, not current live provider access",
       "status": "completed",
-      "observed_at": "2026-12-24T17:13:40Z",
+      "observed_at": "2026-12-24T20:15:03Z",
       "readiness_errors": 0
     },
-    "next_action": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
+    "next_action": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
     "anonymous_social_profile_verification": "unavailable",
-    "public_service_check": "Third-party public monitor reported Metricool public login and homepage reachable on December 24 at 13:53 UTC; account-level connector still requires interactive user input. Public archive URL not accessible through web lookup; exact-byte verification job passed.",
-    "historical_one_off_config_note": "Both TT-008 exact post/platform/format/date records present; frozen source time 18:00. Config authorized_at 2026-11-13T13:06:04+00:00 differs from owner-stated 2026-11-13T13:20:50+01:00. Preserve historical published receipts; no action or change to authorization."
+    "public_service_check": "Public third-party monitoring reports Metricool reachable on Dec 24; no account-level authorization evidence. https://uptimerankings.com/vendors/metricool",
+    "historical_one_off_config_note": "Both TT-008 exact post/platform/format/date records present; frozen source time 18:00. Config authorized_at 2026-11-13T13:06:04+00:00 differs from owner-stated 2026-11-13T13:20:50+01:00. Preserve historical published receipts; no action or change to authorization.",
+    "at_risk_dates": [
+      "2026-12-25",
+      "2026-12-29",
+      "2027-01-01"
+    ]
   }
 }

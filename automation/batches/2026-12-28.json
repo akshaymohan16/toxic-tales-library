@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2026-12-24T17:13:40Z",
+  "updated_at": "2026-12-24T20:15:03Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -424,21 +424,21 @@
       }
     ]
   },
-  "next_action": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
+  "next_action": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
   "latest_post_reconciliation_verification": {
-    "run_id": 51612308495,
-    "job_id": 159527348067,
+    "run_id": 51632468179,
+    "job_id": 159594899229,
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness": "passed",
     "basis": "Actual job logs; previously committed provider evidence, not current live provider access",
     "status": "completed",
-    "observed_at": "2026-12-24T17:13:40Z",
+    "observed_at": "2026-12-24T20:15:03Z",
     "readiness_errors": 0
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-24T17:13:40Z",
+    "attempted_at": "2026-12-24T20:15:03Z",
     "status": "blocked_live_provider_read",
     "brand_id": "7937614",
     "brand_read": "user_input_required",
@@ -451,33 +451,38 @@
     "provider_writes": 0,
     "confirmed_network_revocation": false,
     "alert_check": {
-      "checked_at": "2026-12-24T17:13:40Z",
+      "checked_at": "2026-12-24T20:15:03Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
     "archive": {
-      "run_id": 51612308502,
+      "run_id": 51632468235,
       "build": "success",
       "deploy": "success",
       "verification": "success",
-      "verification_job": 159528515843,
+      "verification_job": 159596112213,
       "public_files_verified": 99
     },
     "watchdog": {
-      "run_id": 51612308495,
-      "job_id": 159527348067,
+      "run_id": 51632468179,
+      "job_id": 159594899229,
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness": "passed",
       "basis": "Actual job logs; previously committed provider evidence, not current live provider access",
       "status": "completed",
-      "observed_at": "2026-12-24T17:13:40Z",
+      "observed_at": "2026-12-24T20:15:03Z",
       "readiness_errors": 0
     },
-    "next_action": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
+    "next_action": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
     "anonymous_social_profile_verification": "unavailable",
-    "public_service_check": "Third-party public monitor reported Metricool public login and homepage reachable on December 24 at 13:53 UTC; account-level connector still requires interactive user input. Public archive URL not accessible through web lookup; exact-byte verification job passed.",
-    "historical_one_off_config_note": "Both TT-008 exact post/platform/format/date records present; frozen source time 18:00. Config authorized_at 2026-11-13T13:06:04+00:00 differs from owner-stated 2026-11-13T13:20:50+01:00. Preserve historical published receipts; no action or change to authorization."
+    "public_service_check": "Public third-party monitoring reports Metricool reachable on Dec 24; no account-level authorization evidence. https://uptimerankings.com/vendors/metricool",
+    "historical_one_off_config_note": "Both TT-008 exact post/platform/format/date records present; frozen source time 18:00. Config authorized_at 2026-11-13T13:06:04+00:00 differs from owner-stated 2026-11-13T13:20:50+01:00. Preserve historical published receipts; no action or change to authorization.",
+    "at_risk_dates": [
+      "2026-12-25",
+      "2026-12-29",
+      "2027-01-01"
+    ]
   }
 }
