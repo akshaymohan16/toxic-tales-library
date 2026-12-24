@@ -639,9 +639,9 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-24T09:15:05Z",
+  "updated_at": "2026-12-24T12:16:47Z",
   "last_provider_reconciled_at": "2026-12-24T06:21:06Z",
-  "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender.",
+  "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Archive retry succeeded; do not restart completed dependencies.",
   "tt010_release_review": {
     "decision": "pass",
     "reviewed_at": "2026-11-25T09:23:51.957Z",
@@ -2255,17 +2255,15 @@
     "TT-018-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "run_id": 51429092209,
-    "job_id": 158916990300,
-    "status": "completed",
+    "run_id": 51553959917,
+    "job_id": 159332491325,
     "conclusion": "success",
-    "observed_at": "2026-12-24T06:21:06Z",
-    "commit": "6e2b60b0af5790b7ebf4f29ee008b4c7ffbe62f7",
-    "automation_tests": 125,
-    "policy_enforcer": "pass",
-    "readiness": "pass",
-    "readiness_errors": 0,
-    "public_tt009_probe": "pass"
+    "tests_passed": 125,
+    "policy_enforcement": "passed",
+    "readiness": "passed",
+    "basis": "previous committed evidence, not current live provider access",
+    "status": "completed",
+    "observed_at": "2026-12-24T12:16:47Z"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -3019,9 +3017,9 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-24T06:21:06Z",
-        "newer_revocation_found": false,
-        "matching_messages": 0
+        "checked_at": "2026-12-24T12:16:47Z",
+        "matching_messages": 0,
+        "newer_revocation_found": false
       },
       "latest_positive_publication": {
         "checked_at": "2026-12-24T06:21:06Z",
@@ -3030,7 +3028,7 @@
         "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
         "independent_account_analytics_verified": true
       },
-      "latest_alert_check_at": "2026-12-24T06:21:06Z"
+      "latest_alert_check_at": "2026-12-24T12:16:47Z"
     }
   },
   "previous_post_receipt_archive_deployment": {
@@ -3637,7 +3635,7 @@
     ]
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-24T09:15:05Z",
+    "attempted_at": "2026-12-24T12:16:47Z",
     "status": "blocked_live_provider_read",
     "brand_id": "7937614",
     "brand_read": "user_input_required",
@@ -3650,27 +3648,30 @@
     "provider_writes": 0,
     "confirmed_network_revocation": false,
     "alert_check": {
-      "checked_at": "2026-12-24T09:15:05Z",
+      "checked_at": "2026-12-24T12:16:47Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
     "archive": {
-      "run_id": 51525911749,
+      "run_id": 51553959970,
       "build": "success",
       "deploy": "success",
-      "verification": "cancelled",
-      "verification_job": 159241440484,
-      "targeted_job_retry_requested": true
+      "verification": "success",
+      "verification_job": 159334327446,
+      "public_files_verified": 99,
+      "recovered_prior_run": 51525911749,
+      "recovered_prior_verification_job": 159331728547
     },
     "watchdog": {
-      "run_id": 51525911420,
-      "job_id": 159240488100,
+      "run_id": 51553959917,
+      "job_id": 159332491325,
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness": "passed",
       "basis": "previous committed evidence, not current live provider access"
     },
-    "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender."
+    "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Archive retry succeeded; do not restart completed dependencies.",
+    "anonymous_social_profile_verification": "unavailable"
   }
 }
