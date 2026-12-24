@@ -2,7 +2,7 @@
   "month": "2027-01",
   "timezone": "Europe/Vienna",
   "observed_at": "2026-12-24T06:21:06Z",
-  "updated_at": "2026-12-24T06:21:06Z",
+  "updated_at": "2026-12-24T09:15:05Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -34,7 +34,7 @@
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
     "cap": 20,
-    "verified_in_this_run": true,
+    "verified_in_this_run": false,
     "scheduled_destination_keys": [
       "instagram:3686828789759626488",
       "youtube:-4718834084926962199"
@@ -404,7 +404,7 @@
       }
     ]
   },
-  "next_action": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
+  "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender.",
   "last_provider_reconciled_at": "2026-12-24T06:21:06Z",
   "latest_post_reconciliation_verification": {
     "run_id": 51429092209,
@@ -418,5 +418,42 @@
     "readiness": "pass",
     "readiness_errors": 0,
     "public_tt009_probe": "pass"
+  },
+  "latest_reconciliation_attempt": {
+    "attempted_at": "2026-12-24T09:15:05Z",
+    "status": "blocked_live_provider_read",
+    "brand_id": "7937614",
+    "brand_read": "user_input_required",
+    "december_calendar": "user_input_required",
+    "january_calendar": "user_input_required",
+    "last_successful_provider_reconciliation_at": "2026-12-24T06:21:06Z",
+    "fresh_quota_verified": false,
+    "previous_december_projected": 18,
+    "previous_january_projected": 18,
+    "provider_writes": 0,
+    "confirmed_network_revocation": false,
+    "alert_check": {
+      "checked_at": "2026-12-24T09:15:05Z",
+      "matching_messages": 0,
+      "newer_revocation_found": false
+    },
+    "archive": {
+      "run_id": 51525911749,
+      "build": "success",
+      "deploy": "success",
+      "verification": "cancelled",
+      "verification_job": 159241440484,
+      "targeted_job_retry_requested": true
+    },
+    "watchdog": {
+      "run_id": 51525911420,
+      "job_id": 159240488100,
+      "conclusion": "success",
+      "tests_passed": 125,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "basis": "previous committed evidence, not current live provider access"
+    },
+    "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender."
   }
 }

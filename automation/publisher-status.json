@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-24",
-  "updated_at": "2026-12-24T06:21:06Z",
+  "updated_at": "2026-12-24T09:15:05Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
+  "decision": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender.",
   "quota": {
     "month": "2026-12",
     "observed_used": 14,
@@ -34,7 +34,7 @@
     "projected_month_destinations": 18,
     "remaining_regular_destination_slots": 0,
     "cap": 20,
-    "verified_in_this_run": true,
+    "verified_in_this_run": false,
     "usage_baseline": {
       "month": "2026-12",
       "used": 0,
@@ -3302,7 +3302,7 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-24T06:21:06Z",
+  "last_run_at": "2026-12-24T09:15:05Z",
   "last_checked_at": "2026-12-24T06:21:06Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
@@ -6327,7 +6327,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Current and following week complete; preserve all reservations and reconcile only. Verify each due publication with provider PUBLISHED and matching independent URL. No new post or render.",
+  "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -7186,9 +7186,9 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-24T06:21:06Z",
-        "newer_revocation_found": false,
-        "matching_messages": 0
+        "checked_at": "2026-12-24T09:15:05Z",
+        "matching_messages": 0,
+        "newer_revocation_found": false
       },
       "latest_positive_publication": {
         "checked_at": "2026-12-24T06:21:06Z",
@@ -7197,10 +7197,21 @@
         "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
         "independent_account_analytics_verified": true
       },
-      "latest_alert_check_at": "2026-12-24T06:21:06Z"
+      "latest_alert_check_at": "2026-12-24T09:15:05Z"
     }
   },
-  "owner_action_blockers": [],
+  "owner_action_blockers": [
+    {
+      "key": "metricool:connector_interaction_required:2026-12-24",
+      "reason": "Metricool connector requires user input during non-interactive read",
+      "at_risk_dates": [
+        "2026-12-25",
+        "2026-12-29",
+        "2027-01-01"
+      ],
+      "action": "Review Metricool connection and permission to use connector in ChatGPT; no confirmed social-network revocation."
+    }
+  ],
   "previous_post_receipt_archive_deployment": {
     "run_id": 50590012340,
     "source_commit": "3474c81137b74518f21ebcee0f2c16af06c23dfb",
@@ -7691,17 +7702,17 @@
     "checked_at": "2026-12-22T12:16:34.984Z"
   },
   "latest_watchdog_after_reconciliation": {
-    "run_id": 51429092209,
-    "job_id": 158916990300,
+    "run_id": 51525911420,
+    "job_id": 159240488100,
     "status": "completed",
     "conclusion": "success",
-    "observed_at": "2026-12-24T06:21:06Z",
-    "commit": "6e2b60b0af5790b7ebf4f29ee008b4c7ffbe62f7",
+    "observed_at": "2026-12-24T09:15:05Z",
+    "commit": "6d555f656b55b2b3920c654ab93a50a6becfeda2",
     "automation_tests": 125,
     "policy_enforcer": "pass",
     "readiness": "pass",
     "readiness_errors": 0,
-    "public_tt009_probe": "pass"
+    "basis": "prior evidence"
   },
   "tt021_pending_reference_pin": {
     "episode_id": "TT-021",
@@ -7869,7 +7880,7 @@
     "conservative_committed_destination_count": 18,
     "projected_month_destinations": 18,
     "cap": 20,
-    "verified_in_this_run": true,
+    "verified_in_this_run": false,
     "scheduled_destination_keys": [
       "instagram:3686828789759626488",
       "youtube:-4718834084926962199"
@@ -8011,32 +8022,65 @@
     ]
   },
   "latest_archive_attempt": {
-    "run_id": 51429092101,
-    "source_commit": "6e2b60b0af5790b7ebf4f29ee008b4c7ffbe62f7",
-    "status": "completed_success",
-    "conclusion": "success",
+    "run_id": 51525911749,
+    "source_commit": "6d555f656b55b2b3920c654ab93a50a6becfeda2",
+    "status": "verification_cancelled_targeted_retry_requested",
+    "conclusion": "cancelled",
     "actual_jobs": [
       {
-        "job_id": 158916989905,
+        "job_id": 159240487918,
         "name": "build",
-        "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 158917920490,
+        "job_id": 159241152006,
         "name": "deploy",
-        "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 158918583942,
+        "job_id": 159241440484,
         "name": "verify-public-media",
-        "status": "completed",
-        "conclusion": "success"
+        "conclusion": "cancelled"
       }
     ],
-    "public_files_verified": 99,
-    "verified_at": "2026-12-23T20:21:52.390940Z",
-    "observed_at": "2026-12-24T06:21:06Z"
+    "observed_at": "2026-12-24T09:15:05Z",
+    "next_action": "Inspect targeted verification-job retry; no new render."
+  },
+  "latest_reconciliation_attempt": {
+    "attempted_at": "2026-12-24T09:15:05Z",
+    "status": "blocked_live_provider_read",
+    "brand_id": "7937614",
+    "brand_read": "user_input_required",
+    "december_calendar": "user_input_required",
+    "january_calendar": "user_input_required",
+    "last_successful_provider_reconciliation_at": "2026-12-24T06:21:06Z",
+    "fresh_quota_verified": false,
+    "previous_december_projected": 18,
+    "previous_january_projected": 18,
+    "provider_writes": 0,
+    "confirmed_network_revocation": false,
+    "alert_check": {
+      "checked_at": "2026-12-24T09:15:05Z",
+      "matching_messages": 0,
+      "newer_revocation_found": false
+    },
+    "archive": {
+      "run_id": 51525911749,
+      "build": "success",
+      "deploy": "success",
+      "verification": "cancelled",
+      "verification_job": 159241440484,
+      "targeted_job_retry_requested": true
+    },
+    "watchdog": {
+      "run_id": 51525911420,
+      "job_id": 159240488100,
+      "conclusion": "success",
+      "tests_passed": 125,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "basis": "previous committed evidence, not current live provider access"
+    },
+    "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Resume only cancelled archive verification job; do not rerender."
   }
 }
