@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-24T12:16:47Z",
+  "updated_at": "2026-12-24T15:12:31Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -367,7 +367,7 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Archive retry succeeded; do not restart completed dependencies.",
+  "next_action": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
   "latest_post_reconciliation_verification": {
     "run_id": 51553959917,
     "job_id": 159332491325,
@@ -1737,7 +1737,7 @@
     ]
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-24T12:16:47Z",
+    "attempted_at": "2026-12-24T15:12:31Z",
     "status": "blocked_live_provider_read",
     "brand_id": "7937614",
     "brand_read": "user_input_required",
@@ -1750,30 +1750,32 @@
     "provider_writes": 0,
     "confirmed_network_revocation": false,
     "alert_check": {
-      "checked_at": "2026-12-24T12:16:47Z",
+      "checked_at": "2026-12-24T15:12:31Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
     "archive": {
-      "run_id": 51553959970,
+      "run_id": 51583482953,
       "build": "success",
       "deploy": "success",
       "verification": "success",
-      "verification_job": 159334327446,
-      "public_files_verified": 99,
-      "recovered_prior_run": 51525911749,
-      "recovered_prior_verification_job": 159331728547
+      "verification_job": 159432183764,
+      "public_files_verified": 99
     },
     "watchdog": {
-      "run_id": 51553959917,
-      "job_id": 159332491325,
+      "run_id": 51583482957,
+      "job_id": 159431043598,
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness": "passed",
-      "basis": "previous committed evidence, not current live provider access"
+      "basis": "previous committed evidence, not current live provider access",
+      "status": "completed",
+      "observed_at": "2026-12-24T15:12:31Z"
     },
-    "next_action": "Restore non-interactive Metricool read access; refresh brand and full December/January calendars before any submission or claim. Preserve all prior receipts; verify Dec 25 pair after due time. Archive retry succeeded; do not restart completed dependencies.",
-    "anonymous_social_profile_verification": "unavailable"
+    "next_action": "Restore non-interactive Metricool access; refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery is closed.",
+    "anonymous_social_profile_verification": "unavailable",
+    "public_service_check": "Third-party public monitoring shows service reachable; official status page could not be opened; does not establish account access.",
+    "historical_one_off_config_note": "Both TT-008 exact post/platform/format/date records present; frozen source time 18:00. Config authorized_at 2026-11-13T13:06:04+00:00 differs from owner-stated 2026-11-13T13:20:50+01:00. Preserve historical published receipts; no action or change to authorization."
   }
 }
