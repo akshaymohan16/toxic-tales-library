@@ -23,7 +23,7 @@ Complete focal primary main text, methods, results, discussion, figure captions 
 
 The authors filmed the jumps at high speed. S1 shows preparation from above. S2 is a separate split-screen film. The upper view follows launch. These are separate excerpts, cropped and silent. The original source files are credited below. The artwork does not trace individual fish. The relative jump height comes from the main results.
 
-Toxic Tales • https://github.com/akshaymohan16/toxic-tales-library/blob/main/scripts/cinema/tt_020_v1.cpp • Original Toxic Tales illustration • https://github.com/akshaymohan16/toxic-tales-library/blob/main/scripts/cinema/tt_020_v1.cpp • Original three-dimensional illustration. Timing, movement and proportions are illustrative. Procedural sound effects, original logo and synthetic speech. • 1e3dd41125db6a1e17d65e046c2657ea1950b5ffa10582f7733aeadcfa782828
+Toxic Tales • https://github.com/akshaymohan16/toxic-tales-library/blob/main/scripts/cinema/tt_020_v1.cpp • Original Toxic Tales illustration • https://github.com/akshaymohan16/toxic-tales-library/blob/main/scripts/cinema/tt_020_v1.cpp • Original three-dimensional illustration. Timing, movement and proportions are illustrative. Procedural sound effects, original logo and synthetic speech. • db4f7e3b022a164d3bd391439c95b46c1f4356d1116182a2d725086e4c7d4e95
 
 Daphne Soares and Hilary S. Bierman (2013), Video S1 • https://doi.org/10.1371/journal.pone.0061617.s001 • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0/ • Silent high-speed study film. Overhead crop. Enlarged at one quarter of supplied playback speed with labels and captions. • 00c34315f0573bd52b59f682f6b2ce49929a70b5923e4837664061b0eba9813f
 

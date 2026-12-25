@@ -137,6 +137,7 @@ void setup(float p){
   camera(fish+V(.612f-.55f*p,-.53f,-.31f),3.29f-.523f*p,.23f-.641f*p,-.31f-.482f*p,6.12f);
  }else if(mode==FLEX){
   wetPlate=true;
+  p=sat((p-.37f)/.63f);
   float a=sm(.019f,.253f,p),b=sm(.256f,.684f,p),c=sm(.67f,.972f,p);
   impulse=sm(0,.15,p);arc=a-1.947f*b+1.12f*c;heave=.42f*c;
   fish={.537f*(b+c)-.19f,0,-3.15f+.372f*c};
