@@ -2,7 +2,7 @@
   "month": "2027-01",
   "timezone": "Europe/Vienna",
   "observed_at": "2026-12-24T06:21:06Z",
-  "updated_at": "2026-12-24T20:15:03Z",
+  "updated_at": "2026-12-25T06:13:05Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -404,22 +404,22 @@
       }
     ]
   },
-  "next_action": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
+  "next_action": "Metricool connector requires interactive authorization; brand and both calendars attempted and blocked. Restore access and refresh full December/January calendars before any submission or claim. Today TT-019 is due at 10:00 Vienna; preserve both reservations, verify PUBLISHED and matching live URLs after due time. Dec 29 and Jan 1 previously reserved on both networks. No retry or render. TT-015 original UUID already recovered and published; no action.",
   "last_provider_reconciled_at": "2026-12-24T06:21:06Z",
   "latest_post_reconciliation_verification": {
-    "run_id": 51632468179,
-    "job_id": 159594899229,
+    "run_id": 51659970589,
+    "job_id": 159686523360,
     "conclusion": "success",
     "tests_passed": 125,
     "policy_enforcement": "passed",
     "readiness": "passed",
     "basis": "Actual job logs; previously committed provider evidence, not current live provider access",
     "status": "completed",
-    "observed_at": "2026-12-24T20:15:03Z",
+    "observed_at": "2026-12-25T06:13:05Z",
     "readiness_errors": 0
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-24T20:15:03Z",
+    "attempted_at": "2026-12-25T06:13:05Z",
     "status": "blocked_live_provider_read",
     "brand_id": "7937614",
     "brand_read": "user_input_required",
@@ -432,38 +432,49 @@
     "provider_writes": 0,
     "confirmed_network_revocation": false,
     "alert_check": {
-      "checked_at": "2026-12-24T20:15:03Z",
+      "checked_at": "2026-12-25T06:13:05Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
     "archive": {
-      "run_id": 51632468235,
+      "run_id": 51659970675,
       "build": "success",
       "deploy": "success",
       "verification": "success",
-      "verification_job": 159596112213,
+      "verification_job": 159687813784,
       "public_files_verified": 99
     },
     "watchdog": {
-      "run_id": 51632468179,
-      "job_id": 159594899229,
+      "run_id": 51659970589,
+      "job_id": 159686523360,
       "conclusion": "success",
       "tests_passed": 125,
       "policy_enforcement": "passed",
       "readiness": "passed",
       "basis": "Actual job logs; previously committed provider evidence, not current live provider access",
       "status": "completed",
-      "observed_at": "2026-12-24T20:15:03Z",
+      "observed_at": "2026-12-25T06:13:05Z",
       "readiness_errors": 0
     },
-    "next_action": "Metricool connector still requires interactive user authorization. Restore access, refresh brand and full December/January calendars before any submission or claim. Preserve prior receipts and quota identities; verify TT-019 December 25 pair after due time. Latest archive and watchdog succeeded; no retry or render. TT-015 recovery remains closed.",
-    "anonymous_social_profile_verification": "unavailable",
-    "public_service_check": "Public third-party monitoring reports Metricool reachable on Dec 24; no account-level authorization evidence. https://uptimerankings.com/vendors/metricool",
+    "next_action": "Metricool connector requires interactive authorization; brand and both calendars attempted and blocked. Restore access and refresh full December/January calendars before any submission or claim. Today TT-019 is due at 10:00 Vienna; preserve both reservations, verify PUBLISHED and matching live URLs after due time. Dec 29 and Jan 1 previously reserved on both networks. No retry or render. TT-015 original UUID already recovered and published; no action.",
+    "anonymous_social_profile_verification": "not verified in this run",
+    "public_service_check": "Third-party public monitoring latest dated December 24 reports service reachable; no account-level authorization evidence. https://uptimerankings.com/vendors/metricool",
     "historical_one_off_config_note": "Both TT-008 exact post/platform/format/date records present; frozen source time 18:00. Config authorized_at 2026-11-13T13:06:04+00:00 differs from owner-stated 2026-11-13T13:20:50+01:00. Preserve historical published receipts; no action or change to authorization.",
     "at_risk_dates": [
       "2026-12-25",
       "2026-12-29",
       "2027-01-01"
-    ]
+    ],
+    "public_archive_lookup": "Web fetch unavailable; actual GitHub exact-media verification job succeeded Dec 24",
+    "today_slot": {
+      "episode_id": "TT-019",
+      "due": "2026-12-25T10:00:00+01:00",
+      "state": "not_due_at_check; last known reservations, current provider status unverified",
+      "instagram_id": "472734096",
+      "instagram_uuid": "2936081880227596097",
+      "youtube_id": "472735052",
+      "youtube_uuid": "-1906718878924714283"
+    },
+    "current_and_next_week": "Previously verified complete; fresh verification blocked."
   }
 }
