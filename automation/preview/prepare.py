@@ -19,23 +19,14 @@ def get(url,limit,domains):
         return b
 
 if sys.argv[1]=='footage':
-    records=[]
-    for i in [1,2,3]:
-        filename=f'With-a-Flick-of-the-Lid-A-Novel-Trapping-Mechanism-in-Nepenthes-gracilis-Pitcher-Plants-pone.0038951.s00{i}.ogv'
-        key=hashlib.md5(filename.encode(),usedforsecurity=False).hexdigest()
-        urls=[('https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0038951.s00'+str(i)+'&type=supplementary','avi'),(f'https://upload.wikimedia.org/wikipedia/commons/{key[0]}/{key[:2]}/{filename}','ogv')]
-        for url,ext in urls:
-            try:
-                b=get(url,30000000,['plos.org','wikimedia.org','amazonaws.com','figshare.com','plos.figshare.com'])
-                if b[:4] not in [b'RIFF',b'OggS']: raise ValueError('no media')
-                name=f's{i}.'+ext
-                (out/name).write_bytes(b)
-                records.append(dict(path=name,url=url,sha256=sha(b),author='Bauer et al. (2012)',credit='https://doi.org/'+p['doi']+f'.s00{i}',licence='CC BY 4.0' if ext=='avi' else 'CC BY 2.5',subject='ant' if i<3 else 'housefly',audio=False))
-                print(name,len(b),sha(b))
-                break
-            except Exception as e: print('Unavailable',i,ext,type(e).__name__,getattr(e,'code',''))
-    (out/'source.json').write_text(json.dumps(records,indent=2))
-    if not any(r['path'].startswith('s1.') for r in records): raise RuntimeError('No verified S1')
+    # Use the exact Commons copy timed in the edit. The AVI has different timestamps.
+    record={"path":"s1.ogv","url":"https://upload.wikimedia.org/wikipedia/commons/3/3b/With-a-Flick-of-the-Lid-A-Novel-Trapping-Mechanism-in-Nepenthes-gracilis-Pitcher-Plants-pone.0038951.s001.ogv","sha256":"290926d7ea2ad57bd9c2c5c2d3142f82793bf3490d679c9f3b0819bdf1fa7db8","author":"Bauer et al. (2012)","credit":"https://doi.org/10.1371/journal.pone.0038951.s001","licence":"CC BY 2.5","subject":"ant","audio":False}
+    b=get(record['url'],30000000,['wikimedia.org'])
+    if b[:4]!=b'OggS' or sha(b)!=record['sha256']:
+        raise RuntimeError('Source variant changed. Do not silently substitute another file.')
+    (out/record['path']).write_bytes(b)
+    (out/'source.json').write_text(json.dumps([record],indent=2))
+    print(record['path'],len(b),sha(b))
 elif sys.argv[1]=='speech':
     import soundfile as sf
     from kokoro_onnx import Kokoro
