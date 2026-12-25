@@ -5,7 +5,7 @@ rights process. This directory holds source code only. The optics fixture has
 no corresponding episode, paper, publication rights or release.
 
 The build requires cinema for every production ID from TT-022 onwards.
-TT-021 and earlier stay on their original frozen dispatchers. For TT-022,
+TT-020 and TT-021 have study-locked Living Proof editions. The archive retains the previous exports. TT-019 and earlier stay on their original frozen dispatchers. For TT-022,
 for example, write the original scenes in
 `scripts/cinema/tt_022_v1.cpp`. Its first line identifies the exact episode
 and paper. Replace the illustrative identifiers and scene names below.
@@ -80,13 +80,13 @@ compositor needs no stock asset when all imagery is original and credited.
 
 Run the existing script and automation tests plus the Reels-only check.
 Restore approved releases using preserve_current_releases.py before
-build_cinema.py and package_review_cinema.py --current. These are production
+build_recast.py and package_review_recast.py --current. These are production
 commands. The site includes all production episodes even before approval,
 so keep private proofs outside episodes and site. A passing render grants
 no approval. Complete independent review, review index and exact release
 checks and verify public bytes under the existing process.
 
-After the first release freeze build_cinema.py, production_cinema.py,
+Preserve build_recast.py, build_cinema.py, production_cinema.py,
 automation/field_footage.py and each released C++ file. Add topics by adding
 one reviewed source and its episode. Changes to shared code require a new
 versioned dispatcher delegating to this one for prior releases.

@@ -2,7 +2,7 @@
   "id": "TT-020",
   "slug": "tt-020-a-guppy-backwards-takeoff",
   "title": "A guppy's backwards takeoff",
-  "hook": "A guppy can jump out of water. But its takeoff begins backwards.",
+  "hook": "This guppy is about to jump. Which way does it move first?",
   "doi": "10.1371/journal.pone.0061617",
   "paper_title": "Aerial Jumping in the Trinidadian Guppy (Poecilia reticulata)",
   "citation": "Soares D, Bierman HS (2013), PLOS ONE 8(4): e61617",
@@ -13,15 +13,15 @@
     "locomotion",
     "dispersal"
   ],
-  "summary": "In a laboratory study of adult male Trinidadian guppies, spontaneous leaps began with slow backward swimming using the pectoral fins, followed by rapid body bends. The reported mean jump height was 3.52 body lengths. Dispersal was proposed, not tested.",
-  "evidence_note": "Repeated jumps from a small male sample in two recording setups; only underwater phase digitized in the second. Three peaks estimated. No field benefit or neural mechanism established.",
+  "summary": "In these lab recordings of male Trinidadian guppies, a leap began with a slow swim backwards. Fish that backed up farther tended to jump higher. Mean height was 3.52 body lengths. Dispersal remains a hypothesis.",
+  "evidence_note": "The researchers recorded multiple jumps from some individuals. Three peaks were estimated. The association does not establish a causal effect of backing up.",
   "source_url": "https://doi.org/10.1371/journal.pone.0061617",
   "review_status": "full_primary_main_text_checked",
   "publication_enabled": true,
   "is_ai_generated": true,
   "batch_id": "2026-12-28",
   "slides": [],
-  "evidence_file": "evidence/tt-020.md",
+  "evidence_file": "evidence/tt-020-cinema.md",
   "checks": {
     "full_text": true,
     "design": true,
@@ -31,7 +31,7 @@
   },
   "evidence": {
     "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3629028/",
-    "checked_at": "2026-12-21",
+    "checked_at": "2026-12-25",
     "design": "Laboratory high-speed observations of adult male guppies from one Guanapo high-predation locality lineage. Two-view setup: 20 jumps from five males; second setup: 22 jumps from four additional males, underwater phase only.",
     "claims": [
       {
@@ -53,6 +53,10 @@
       {
         "claim": "Dispersal is an author hypothesis, not tested as a fitness or wild movement benefit.",
         "location": "Discussion."
+      },
+      {
+        "claim": "The distance fish backed up was positively associated with jump height in these recordings. The authors did not manipulate the retreat to test causality.",
+        "location": "Results, opening paragraph of jump descriptions. Reported positive relation between backward distance and height, p = 0.01."
       }
     ],
     "limitations": [
@@ -60,255 +64,346 @@
       "Three out-of-frame peaks estimated; no raw video or measured trajectories reconstructed.",
       "No experimentally established adaptive function, neurological mechanism or field dispersal; other contexts not ruled out."
     ],
-    "correction_check": "21 December 2026 DOI, publisher, PubMed, PMC and notice search: no focal correction or retraction surfaced. Later cognitive-map study identified in context search but no claim taken from it; refresh focal notices before release.",
-    "access_note": "Official PMC complete main text and captions read; request/text/XML independently verified; pin run 50799893430. Supplemental videos not used."
+    "correction_check": "25 December 2026. A fresh title and DOI search for corrections and retractions plus a check of the primary study record returned no focal notice.",
+    "access_note": "Full PMC main text and captions verified in run 50799893430. Videos S1 and S2 separately retrieved and matched in run 51772163773 for the 25 December 2026 cinema edition."
   },
   "production": {
     "renderer": "nature-motion-10",
-    "scene_family": "guppy-jump-2013",
+    "scene_family": "cinema-tt-020-v1",
     "editorial_style": "science-journalism",
     "editorial_standard": "story-first-v1",
     "visual_standard": "nature-visuals-v1",
     "branding_standard": "toxic-tales-branding-v1",
-    "script_author": "21 December publisher TT-020 source and motion editor",
+    "script_author": "Toxic Tales • Living Proof story editor",
     "voice_speed": 0.98,
-    "cover_asset": "guppy_reference",
+    "cover_asset": "scene",
     "cover_focus": [
       0.5,
       0.5
     ],
     "cover_kicker": "TRINIDADIAN GUPPY",
-    "cover_title": "A guppy jumps",
-    "cover_subtitle": "How the takeoff begins backwards",
-    "takeaway": "Spontaneous laboratory guppy jumps began with backwards swimming followed by a rapid forward takeoff. Dispersal was hypothesized, not demonstrated.",
+    "cover_title": "Which way first?",
+    "cover_subtitle": "This guppy is about to jump. Which way does it move first?",
+    "takeaway": "These male guppies backed up before they jumped. We have seen how the leap begins, while an advantage for dispersal is still a hypothesis.",
     "critical_terms": [
       "guppy",
       "backwards",
-      "pectoral fins",
+      "jump",
       "body lengths",
-      "not"
+      "water"
     ],
     "assets": [
       {
-        "id": "guppy_reference",
-        "filename": "trinidadian-guppy-deacon-et-al-ccby4.png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Trinidadian_guppy_(Poecilia_reticulata)_male.png",
-        "creator": "Amy E. Deacon, Hideyasu Shimadzu, Maria Dornelas, Indar W. Ramnarine and Anne E. Magurran (2015); cropped by Ellicrum (5 June 2026)",
+        "id": "scene",
+        "media_type": "text/x-c++",
+        "filename": "tt_020_v1.cpp",
+        "sha256": "db4f7e3b022a164d3bd391439c95b46c1f4356d1116182a2d725086e4c7d4e95",
+        "creator": "Toxic Tales",
+        "source_page": "https://github.com/akshaymohan16/toxic-tales-library/blob/main/scripts/cinema/tt_020_v1.cpp",
+        "license": "Original Toxic Tales illustration",
+        "license_url": "https://github.com/akshaymohan16/toxic-tales-library/blob/main/scripts/cinema/tt_020_v1.cpp",
+        "changes": "Original three-dimensional illustration. Timing, movement and proportions are illustrative. Procedural sound effects, original logo and synthetic speech."
+      },
+      {
+        "id": "s1",
+        "filename": "pone.0061617.s001.wmv",
+        "media_type": "video/x-ms-wmv",
+        "creator": "Daphne Soares and Hilary S. Bierman (2013), Video S1",
         "license": "CC BY 4.0",
         "license_url": "https://creativecommons.org/licenses/by/4.0/",
-        "changes": "Commons crop of separate 2015 article photo; aspect-ratio-contained slight editorial drift, species reference only, not 2013 experimental footage.",
-        "sha256": "75ae9a87bb14048b2f5900bfe1ad50caddd21d7bbd354a6f8668559eeeb69430",
-        "focus": [
-          0.5,
-          0.5
-        ]
+        "source_page": "https://doi.org/10.1371/journal.pone.0061617.s001",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3629028.1/pone.0061617.s001.wmv",
+        "sha256": "00c34315f0573bd52b59f682f6b2ce49929a70b5923e4837664061b0eba9813f",
+        "changes": "Silent high-speed study film. Overhead crop. Enlarged at one quarter of supplied playback speed with labels and captions."
+      },
+      {
+        "id": "s2",
+        "filename": "pone.0061617.s002.wmv",
+        "media_type": "video/x-ms-wmv",
+        "creator": "Daphne Soares and Hilary S. Bierman (2013), Video S2",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_page": "https://doi.org/10.1371/journal.pone.0061617.s002",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3629028.1/pone.0061617.s002.wmv",
+        "sha256": "b3b65b622f9b4cf27a859233a1db4fa5d42442cd145dfec9940d4a201f08930d",
+        "changes": "Silent high-speed study film. Upper-panel side crop of a separate recording. Enlarged at one quarter of supplied playback speed with labels and captions."
       }
     ],
     "segments": [
       {
-        "speech": "A guppy can jump out of water. But its takeoff begins backwards.",
+        "speech": "This guppy is about to jump. Which way does it move first?",
         "captions": [
-          "A guppy can jump out of water.",
-          "But its takeoff begins backwards."
+          "This guppy is about to jump.",
+          "Which way does it move first?"
         ],
         "shots": [
           {
-            "kind": "portrait",
-            "title": "A backwards takeoff",
-            "title_size": 66,
-            "kicker": "TRINIDADIAN GUPPY",
-            "start": 0,
-            "end": 1,
-            "asset": "guppy_reference"
+            "kind": "cg:portrait",
+            "emphasis": "jump",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "drop",
+                "at": 0.03,
+                "gain": 0.47
+              }
+            ]
+          }
+        ],
+        "pause_after": 0.33
+      },
+      {
+        "speech": "Watch its first move in slow motion.",
+        "captions": [
+          "Watch its first move",
+          "in slow motion."
+        ],
+        "shots": [
+          {
+            "kind": "study",
+            "emphasis": "first",
+            "caption_position": "bottom",
+            "source_start": 0,
+            "asset": "s1",
+            "speed": 0.25,
+            "crop": [
+              154,
+              68,
+              300,
+              222
+            ]
+          }
+        ],
+        "pause_after": 0.59
+      },
+      {
+        "speech": "Backwards. The farther the fish backed up, the higher it tended to jump.",
+        "captions": [
+          "Backwards.",
+          "The farther the fish backed up,",
+          "the higher it tended to jump."
+        ],
+        "shots": [
+          {
+            "kind": "cg:reverse",
+            "emphasis": "higher",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "rush",
+                "at": 0.08,
+                "gain": 0.42
+              }
+            ]
           }
         ],
         "pause_after": 0.2
       },
       {
-        "speech": "In a laboratory, researchers filmed mature male guppies as they jumped.",
+        "speech": "Researchers filmed adult males in a lab, with a high speed camera.",
         "captions": [
-          "In a laboratory, researchers filmed",
-          "mature male guppies as they jumped."
+          "Researchers filmed adult males",
+          "in a lab,",
+          "with a high speed camera."
         ],
         "shots": [
           {
-            "kind": "gp_setup",
-            "title": "Watching a jump",
-            "title_size": 66,
-            "kicker": "HIGH-SPEED VIDEO",
-            "start": 0,
-            "end": 1
+            "kind": "cg:poise",
+            "emphasis": "camera",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "rain",
+                "at": 0,
+                "gain": 0.08
+              }
+            ]
+          }
+        ],
+        "pause_after": 0.12
+      },
+      {
+        "speech": "Those little fins just behind the gills do the reversing.",
+        "captions": [
+          "Those little fins",
+          "just behind the gills",
+          "do the reversing."
+        ],
+        "shots": [
+          {
+            "kind": "cg:scull",
+            "emphasis": "fins",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "drop",
+                "at": 0.06,
+                "gain": 0.21
+              }
+            ]
           }
         ],
         "pause_after": 0.2
       },
       {
-        "speech": "The fish started from rest, with no obvious external trigger for these jumps.",
+        "speech": "The body stays straight. Then it bends, one way and the other.",
         "captions": [
-          "The fish started from rest,",
-          "with no obvious external trigger",
-          "for these jumps."
+          "The body stays straight.",
+          "Then it bends,",
+          "one way and the other."
         ],
         "shots": [
           {
-            "kind": "gp_rest",
-            "title": "Starting from rest",
-            "title_size": 66,
-            "kicker": "OBSERVED IN THE LAB",
-            "start": 0,
-            "end": 1
+            "kind": "cg:flex",
+            "emphasis": "bends",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "rush",
+                "at": 0.54,
+                "gain": 0.46
+              }
+            ]
           }
         ],
-        "pause_after": 0.2
+        "pause_after": 0.13
       },
       {
-        "speech": "They first swam backwards slowly, moving their pectoral fins without bending their bodies.",
+        "speech": "And out it goes, straight through the surface.",
         "captions": [
-          "They first swam backwards slowly,",
-          "moving their pectoral fins",
-          "without bending their bodies."
+          "And out it goes,",
+          "straight through the surface."
         ],
         "shots": [
           {
-            "kind": "gp_back",
-            "title": "First, move backwards",
-            "title_size": 66,
-            "kicker": "PREPARATION",
-            "start": 0,
-            "end": 1
+            "kind": "cg:launch",
+            "emphasis": "out",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "splash",
+                "at": 0.47,
+                "gain": 0.79
+              }
+            ]
           }
         ],
-        "pause_after": 0.2
+        "pause_after": 0.18
       },
       {
-        "speech": "Then rapid body bends drove them forward and through the surface.",
+        "speech": "Here's another jump in slow motion. Watch the tail.",
         "captions": [
-          "Then rapid body bends drove them",
-          "forward and through the surface."
+          "Here's another jump",
+          "in slow motion.",
+          "Watch the tail."
         ],
         "shots": [
           {
-            "kind": "gp_bend",
-            "title": "Then launch forward",
-            "title_size": 66,
-            "kicker": "TAKEOFF",
-            "start": 0,
-            "end": 1
+            "kind": "study",
+            "emphasis": "tail",
+            "caption_position": "top",
+            "source_start": 1.425,
+            "asset": "s2",
+            "speed": 0.25,
+            "crop": [
+              421,
+              0,
+              193,
+              236
+            ]
           }
         ],
-        "pause_after": 0.2
+        "pause_after": 0.36
       },
       {
-        "speech": "The fish continued moving their bodies and tails even in the air.",
+        "speech": "It's still beating, even in the air.",
         "captions": [
-          "The fish continued moving their",
-          "bodies and tails even in the air."
+          "It's still beating,",
+          "even in the air."
         ],
         "shots": [
           {
-            "kind": "gp_air",
-            "title": "Still moving in air",
-            "title_size": 66,
-            "kicker": "AERIAL PHASE",
-            "start": 0,
-            "end": 1
+            "kind": "cg:flight",
+            "emphasis": "air",
+            "caption_position": "top",
+            "fx": [
+              {
+                "kind": "rush",
+                "at": 0.4,
+                "gain": 0.48
+              }
+            ]
           }
         ],
-        "pause_after": 0.2
+        "pause_after": 0.39
       },
       {
-        "speech": "The reported average jump height was more than three body lengths.",
+        "speech": "Average height in this study? More than three body lengths.",
         "captions": [
-          "The reported average jump height",
-          "was more than three body lengths."
+          "Average height in this study?",
+          "More than three body lengths."
         ],
         "shots": [
           {
-            "kind": "gp_height",
-            "title": "A remarkable height",
-            "title_size": 66,
-            "kicker": "REPORTED MEAN",
-            "start": 0,
-            "end": 1
+            "kind": "cg:height",
+            "emphasis": "three",
+            "caption_position": "top",
+            "fx": [
+              {
+                "kind": "splash",
+                "at": 0.3,
+                "gain": 0.57
+              }
+            ]
           }
         ],
-        "pause_after": 0.2
+        "pause_after": 0.32
       },
       {
-        "speech": "Researchers recorded repeated jumps by a small group of males, so jumps are not independent animals.",
+        "speech": "Could jumping help guppies reach new water? That's still a hypothesis.",
         "captions": [
-          "Researchers recorded repeated jumps",
-          "by a small group of males,",
-          "so jumps are not independent animals."
+          "Could jumping help guppies",
+          "reach new water?",
+          "That's still a hypothesis."
         ],
         "shots": [
           {
-            "kind": "gp_sample",
-            "title": "Jumps are not fish",
-            "title_size": 66,
-            "kicker": "SAMPLE SCOPE",
-            "start": 0,
-            "end": 1
+            "kind": "cg:stream",
+            "emphasis": "water",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "rain",
+                "at": 0.01,
+                "gain": 0.23
+              }
+            ]
           }
         ],
-        "pause_after": 0.2
+        "pause_after": 0.27
       },
       {
-        "speech": "The authors proposed that jumping could help guppies disperse between habitats.",
+        "speech": "To go up, these little fish started by swimming backwards.",
         "captions": [
-          "The authors proposed that jumping",
-          "could help guppies disperse",
-          "between habitats."
+          "To go up,",
+          "these little fish started",
+          "by swimming backwards."
         ],
         "shots": [
           {
-            "kind": "gp_question",
-            "title": "Could jumping help dispersal?",
-            "title_size": 66,
-            "kicker": "HYPOTHESIS",
-            "start": 0,
-            "end": 1
+            "kind": "cg:breach",
+            "emphasis": "backwards",
+            "caption_position": "bottom",
+            "fx": [
+              {
+                "kind": "splash",
+                "at": 0.49,
+                "gain": 0.68
+              }
+            ]
           }
         ],
-        "pause_after": 0.2
-      },
-      {
-        "speech": "But they did not test that benefit in the wild.",
-        "captions": [
-          "But they did not test that benefit",
-          "in the wild."
-        ],
-        "shots": [
-          {
-            "kind": "gp_limit",
-            "title": "A hypothesis, not a result",
-            "title_size": 66,
-            "kicker": "LIMIT OF THE STUDY",
-            "start": 0,
-            "end": 1
-          }
-        ],
-        "pause_after": 0.2
-      },
-      {
-        "speech": "They measured how the fish take off, not why jumping evolved.",
-        "captions": [
-          "They measured how the fish take off,",
-          "not why jumping evolved."
-        ],
-        "shots": [
-          {
-            "kind": "closing",
-            "title": "How, not why",
-            "title_size": 66,
-            "kicker": "THE BOUNDED ANSWER",
-            "start": 0,
-            "end": 1,
-            "asset": "guppy_reference"
-          }
-        ],
-        "pause_after": 0.2
+        "pause_after": 0.32
       }
     ],
     "logo": {
@@ -324,111 +419,119 @@
     },
     "motion": {
       "schema_version": 1,
-      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd"
+      "evidence_sha256": "a9128b7d82e556c64e76eeaed63007cb9d02de2dfe247fe4ba39780fbd09c5b2"
+    },
+    "cinema": {
+      "version": 1,
+      "cpp_sha256": "db4f7e3b022a164d3bd391439c95b46c1f4356d1116182a2d725086e4c7d4e95",
+      "cover_scene": "breach",
+      "cover_progress": 0.53
     }
   },
   "editorial_story": {
     "audience": "General audience curious about fish movement and surprising freshwater behaviour.",
     "subject": "Adult male Trinidadian guppies, Poecilia reticulata.",
     "setting": "Laboratory high-speed video of spontaneous jumps in male guppies from one high-predation source lineage.",
-    "opening_context": "Whole male reference image identifies the fish; question is how a forward leap begins backwards.",
+    "opening_context": "Jewelled male guppy turns into profile in moving water.",
     "normal_expectation": "A jump looks like sudden forward propulsion, but the focal observation begins with a slow preparatory movement in the opposite direction.",
-    "story_selection": "Trace the actual motion order from rest to backward swim to forward body thrust, aerial movement and reported jump height; distinguish observed mechanics from proposed adaptive benefit.",
+    "story_selection": "See a guppy poised below the surface. Guess its first move. Find the retreat in the top-down film, trace the fins and body, then look at the beat of a tail in air in a second recording.",
     "decisive_limit": "Small male lab sample and repeated jumps; no direct test of ecological function, no generalized claim about triggers or dispersal.",
-    "question": "How does a guppy's spontaneous leap begin?",
-    "why_it_matters": "Preparatory movements distinguish the observed behaviour from a simple description of the aerial phase; the adaptive reason remains open.",
-    "narrative_arc": "Recognize a guppy, establish the spontaneous lab jump, show rest/backwards/forward/air phases, summarize reported height, sample scope and untested dispersal hypothesis.",
-    "closing_payoff": "Slow backward movement precedes rapid forward takeoff; the laboratory study measured the movement, not why jumping evolved.",
+    "question": "Which way does a guppy move first when it launches itself out of water?",
+    "why_it_matters": "A movement easy to miss at normal speed helps explain how a fish leaves the water. Dispersal is an intriguing possibility with an open field question.",
+    "narrative_arc": "See a guppy poised below the surface. Guess its first move. Find the retreat in the top-down film, trace the fins and body, then look at the beat of a tail in air in a second recording.",
+    "closing_payoff": "These male guppies backed up before they jumped. We have seen how the leap begins, while an advantage for dispersal is still a hypothesis.",
     "context_sources": [
       {
         "citation": "Soares & Bierman (2013), PLOS ONE",
         "url": "https://doi.org/10.1371/journal.pone.0061617",
         "scope": "All focal behavioural findings and hypothesis."
-      },
-      {
-        "citation": "Deacon et al. (2015), CC BY 4.0 photo",
-        "url": "https://commons.wikimedia.org/wiki/File:Trinidadian_guppy_(Poecilia_reticulata)_male.png",
-        "scope": "Species reference only; distinct source, not experimental footage."
       }
     ],
-    "reporting_method": "Official full-text cache and report read and hashes verified; pin run 50799893430 independently checked exact image and source. No raw-data reanalysis or supplemental experimental videos used.",
+    "reporting_method": "Read the primary study and the two archived video supplements. Verified the pinned movie files and inspected the overhead preparation and side-view breach independently. All other views are original, qualitative animation.",
     "visual_plan": [
       {
         "segment": 1,
-        "visual": "portrait",
-        "purpose": "Whole male reference photo, no actual jump depicted.",
-        "source_or_concept": "Inspected pinned separately licensed species photo.",
-        "accuracy_note": "Reference only, not study footage."
+        "visual": "Jewelled male guppy turns into profile in moving water.",
+        "purpose": "Offer a direction prediction before revealing the answer.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 2,
-        "visual": "gp_setup",
-        "purpose": "Waterline, fish and camera icon establish the lab filming method, not the actual apparatus.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "Overhead study video S1, silent, enlarged, quarter source speed.",
+        "purpose": "The fish moves tail first before the rapid bend. Watch the centre of the dish.",
+        "source_or_concept": "Soares and Bierman (2013), Video S1",
+        "accuracy_note": "Silent cropped study clip at 0.25 times file speed, from a high-speed recording. No new measured trajectory."
       },
       {
         "segment": 3,
-        "visual": "gp_rest",
-        "purpose": "Stationary fish under waterline; no external threat or prey staged.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "A straight-bodied guppy moves tail first past a stationary background.",
+        "purpose": "Name the surprising direction. Describe the height association without implying an intervention.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 4,
-        "visual": "gp_back",
-        "purpose": "Backward translation of straight silhouette with moving side fin and backward arrow; illustrative.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "A fish suspended under a moving surface.",
+        "purpose": "Place the demonstrated movement in the lab study and establish the sample scope.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 5,
-        "visual": "gp_bend",
-        "purpose": "Bent fish silhouette turns upward and crosses waterline with direction arrow; qualitative only.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "Close on the small paired fins behind the gills.",
+        "purpose": "Associate the backwards movement with the right fins.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 6,
-        "visual": "gp_air",
-        "purpose": "Fish above waterline with tail/body motion; no measured trajectory or duration.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "Overhead view of an initially straight spine and rapid opposite bends.",
+        "purpose": "Separate the preparatory phase from propulsion.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 7,
-        "visual": "gp_height",
-        "purpose": "Two proportional length bars, one standard length and reported 3.52; no invented distribution.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "A fish breaks the reflective surface, scattering water.",
+        "purpose": "Give the first sequence its physical payoff.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 8,
-        "visual": "gp_sample",
-        "purpose": "Five males / 20 jumps in two views, separate four males / 22 water-only jumps; do not assign jumps to individuals.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "Side view from S2 at quarter source speed, cropped to the upper panel.",
+        "purpose": "Invite the viewer to inspect a separate recorded jump. The file is already high-speed film.",
+        "source_or_concept": "Soares and Bierman (2013), Video S2",
+        "accuracy_note": "Silent cropped study clip at 0.25 times file speed, from a high-speed recording. No new measured trajectory."
       },
       {
         "segment": 9,
-        "visual": "gp_question",
-        "purpose": "Two schematic pools and question arrow; no claimed field crossing.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "Reconstructed fish bends above the waterline in a cloud of drops.",
+        "purpose": "Show the continued tail beat in a clearer profile.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 10,
-        "visual": "gp_limit",
-        "purpose": "Separates lab movement evidence from field function question.",
-        "source_or_concept": "Original source-specific conceptual drawing based on reported methods, results or explicitly labeled hypothesis.",
-        "accuracy_note": "Illustrative motion not measured timing, trajectory, angle or reconstruction; exact labels only where supported."
+        "visual": "Wide view of a single leap, without rulers or measurement graphics.",
+        "purpose": "Provide a familiar unit for the reported mean. No height is measured from the animation.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       },
       {
         "segment": 11,
-        "visual": "closing",
-        "purpose": "Return to whole species image, concise answer and limitation.",
-        "source_or_concept": "Inspected pinned separately licensed species photo.",
-        "accuracy_note": "Reference only, not study footage."
+        "visual": "Stream habitat and water moving between stones.",
+        "purpose": "Present movement to new water as a question only.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
+      },
+      {
+        "segment": 12,
+        "visual": "Return to an illustrated breach at water level.",
+        "purpose": "Reconnect the height of the jump to how it began.",
+        "source_or_concept": "Illustration informed by Soares and Bierman (2013), Results and Discussion.",
+        "accuracy_note": "Illustrative reconstruction. Timing and proportions are not measurements."
       }
     ]
   },
@@ -437,46 +540,46 @@
       "id": "TT-020-REEL",
       "format": "REEL",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "caption": "A guppy's leap begins backwards. In laboratory recordings of adult male Trinidadian guppies, the fish started from rest, backed up using pectoral fins, then used rapid body bends to launch through the surface. Reported mean jump height: 3.52 +/- 0.96 body lengths (SD). The two-view setup recorded 20 jumps by five males; another setup recorded 22 by four other males, digitizing only underwater movement. Repeated jumps are not independent fish; some peaks were estimated. The authors proposed dispersal, but did not test its benefit or establish why jumping evolved.\n\nSoares & Bierman (2013), PLOS ONE. DOI: 10.1371/journal.pone.0061617\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3629028/\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-020.html\nSpecies photo: Deacon et al. (2015), CC BY 4.0, crop by Ellicrum; reference only. https://commons.wikimedia.org/wiki/File:Trinidadian_guppy_(Poecilia_reticulata)_male.png\nOriginal conceptual animation, not study footage or measured trajectory; synthetic neural narration.\n#ToxicTales #FreshwaterEcology #Guppy #AnimalBehaviour #Fish"
+      "caption": "Before the guppy jumps, watch which way its nose moves. Then look at the tail above the water. 🐟\n\nIn these lab recordings of adult male Trinidadian guppies, longer backward swims went with higher jumps. Average height was 3.52 body lengths. The researchers recorded repeated jumps from a small group of males and estimated three peaks that left the frame. Whether leaping helps them reach new habitat remains an open question.\n\nSoares & Bierman (2013), PLOS ONE\nhttps://doi.org/10.1371/journal.pone.0061617\nFull paper and videos in the research archive via the link in bio.\n\nStudy clips from Soares & Bierman, Videos S1 and S2, CC BY 4.0. Two cropped, silent high-speed excerpts at 0.25× file speed with text added. https://creativecommons.org/licenses/by/4.0/\nOther scenes are original illustrative animation. Synthetic narration.\n\n#ToxicTales #Guppy #FreshwaterEcology #AnimalBehaviour"
     }
   ],
   "editorial_review": {
     "standard": "story-first-v1",
-    "source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
-    "reviewed_at": "2026-12-21T17:17:56Z",
-    "reviewer": "21 December publisher, targeted duration and sample-scope repair after exact export review",
+    "reviewed_at": "2026-12-25T11:09:45Z",
+    "reviewer": "Toxic Tales • pre-render science and story editor",
     "decision": "pass",
     "checks": {
       "cold_viewer": {
         "decision": "pass",
-        "finding": "The named guppy, reference image and revised how-worded cover promise a description of its backwards preparation, not an unmeasured causal explanation.",
-        "basis": "Revised cover subtitle and opening context; segment 1 and separate species reference retained."
+        "finding": "The first question lets a viewer guess a direction before any terminology.",
+        "basis": "A male guppy fills the opening. The research footage follows the question, and the next setup establishes the lab."
       },
       "story": {
         "decision": "pass",
-        "finding": "Rest, reverse movement, forward thrust and airborne movement form a single answer, followed by a relative height and bounded interpretation.",
-        "basis": "Segments 2-7 follow the reported movement sequence; 8-11 delimit sample and ecological hypothesis."
+        "finding": "The overhead reversal and the later tail beat are two different things to watch.",
+        "basis": "The edit separates preparation, propulsion, emergence and a proposed function."
       },
       "visuals": {
         "decision": "pass",
-        "finding": "Directional arrows and moving body/fin schematics distinguish each phase; relative-length bars express the reported mean and separate sample labels prevent conflation.",
-        "basis": "Source-specific storyboard, explicit schematic labels and image credit; previous encoded export reviewed, new narration timing and captions require fresh exact review."
+        "finding": "The real films let the viewer check the movement, with clearer illustrations on either side.",
+        "basis": "The crop follows S1 at the centre of the tank and S2 near the upper right waterline. Both are credited and slowed."
       },
       "payoff": {
         "decision": "pass",
-        "finding": "The cover asks how a leap starts backwards, answered by slow backwards preparation and rapid forward body bends. The closing explicitly distinguishes movement from evolutionary function.",
-        "basis": "Revised cover and opening context, unchanged segments 4-6 and 9-11."
+        "finding": "The retreat answers the direction question early and the tail gives a second discovery.",
+        "basis": "The final line returns to the first prediction after the mean height comparison."
       },
       "scope": {
         "decision": "pass",
-        "finding": "Adult male laboratory sample, explicit distinction between repeated jumps and independent animals, separate underwater-only recordings, estimated peaks and untested dispersal are preserved.",
-        "basis": "Methods, Results, Table 1 and Discussion; evidence record and caption; revised segment 8 makes repeated-sample limit explicit without adding unsupported claims."
+        "finding": "Repeated jumps do not supply independent fish. The association cannot establish why fish jump.",
+        "basis": "The story says tended to, confines observations to laboratory males and labels dispersal a hypothesis."
       },
       "retelling": {
         "decision": "pass",
-        "finding": "A guppy backs up before it launches; the study describes the movement but does not establish why it evolved.",
-        "basis": "Opening/closing, reported preparation and hypothesis."
+        "finding": "Male guppies in this test began a leap by backing up.",
+        "basis": "This experiment did not track guppies travelling between habitats."
       }
-    }
+    },
+    "source_sha256": "7588fc2d361eae4962c4354685bbe2500555e2c4f0976875fbfc4d9441c260ec"
   }
 }

@@ -2,9 +2,9 @@
 
 **A wild thing happens. You get a guess. The experiment settles what it can.** Tell a friend what to watch, let them notice a change, then make the ecology worth retelling. Give the curious non-specialist a reason to watch without prior knowledge. Invite wildlife enthusiasts, students and researchers to check the evidence. Write plain spoken English. Use place and everyday sensory experience where relevant and true.
 
-## Active from TT-022
+## Active for the TT-020 and TT-021 recuts and all new films from TT-022
 
-Owner decision of 25 December 2026. Apply Living Proof automatically to the next unfilled production and all subsequent new episodes. The owner has approved the style. Keep independent research, rights, media and release checks. The review files remain outside the publication pipeline.
+Owner decision of 25 December 2026. Apply Living Proof to the two owner-approved recuts, the next unfilled production and all subsequent new episodes. The owner has approved the style. Keep independent research, rights, media and release checks. The review files remain outside the publication pipeline.
 
 ### Follow what viewers actually do
 

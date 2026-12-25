@@ -3593,91 +3593,91 @@
     "release_note": "Independent exact review build 49991218828, compact artifact 17087357600, Pages artifact 17087680993, public verification artifact 17086994659. Prior 3c07f49035c5 rejected for label overlap and never released. Release deployment and live queue verification required before submission."
   },
   "TT-020": {
-    "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+    "fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
     "files": {
-      "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
-      "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
+      "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+      "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c"
     },
-    "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-    "reviewer": "21 December late publisher exact-export review, separate run from source and duration-repair editing",
-    "reviewed_at": "2026-12-21T20:20:15Z",
+    "evidence_sha256": "a9128b7d82e556c64e76eeaed63007cb9d02de2dfe247fe4ba39780fbd09c5b2",
+    "source_sha256": "7588fc2d361eae4962c4354685bbe2500555e2c4f0976875fbfc4d9441c260ec",
+    "reviewer": "Independent science, motion and sound reviewer, TT-020 cinema edition",
+    "reviewed_at": "2026-12-25T11:18:59Z",
     "independent_from_script_author": true,
     "reviewed_encoded_frames": true,
-    "source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
     "decision": "release",
     "episode_id": "TT-020",
     "publication_enabled": true,
     "publication_eligible": true,
-    "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
-    "media_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
-    "verification_run": 50858136256,
-    "duration_seconds": 46.833008,
+    "source_commit": "e0b38eb0a31f8a0c860ab8e67ad20599e288acf1",
+    "media_commit": "e0b38eb0a31f8a0c860ab8e67ad20599e288acf1",
+    "verification_run": 51775618962,
+    "duration_seconds": 40.708333,
     "reviewed_contact_sheet": "qa/tt-020-contact.jpg",
-    "scientific_review": "Official cached full text PMC3629028, Soares and Bierman 2013 DOI 10.1371/journal.pone.0061617; methods, results and discussion checked. Five laboratory males contributed 20 jumps in the two-view setup; four additional males contributed 22 jumps digitized for water-phase only. Repeated jumps are not independent animals. Observed pectoral-fin backwards preparation followed by rapid forward axial propulsion and aerial body/tail movement; reported mean 3.52 +/- 0.96 body lengths, three peaks estimated. Dispersal proposed, not tested; no field benefit established. No supplemental footage used or claimed reviewed; core claims supported by complete main text. Fresh publisher/PubMed/PMC correction and retraction searches surfaced no focal notice. Separately licensed CC BY 4.0 guppy reference from Deacon et al. 2015, Commons crop and attribution checked; conceptual drawings not data or experiment footage. Exact research page hash matched public verification.",
-    "visual_review": "Independent actual encoded package inspection: 59 indexed member hashes matched. Actual Pages MP4, cover, research HTML and anonymous report matched. Inspected all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0 and 1 seconds, ending and cover. Recognizable guppy, distinct backwards pectoral, forward axial and aerial phases, separate sample scopes; conceptual labeling and readable main captions/numbers. Secondary provenance smaller; no material collisions seen. Cover now correctly asks HOW rather than asserting a reason. Real logo present. No uninterrupted playback claimed.",
-    "audio_review": "Exact MP4 fully decoded without errors: H264 1080x1920 24 fps and AAC; duration 46.833008 seconds meets 45–95 second envelope; independent EBU R128 measurement -16.62 LUFS and -5.32 dB true peak. Eleven segments, longest shot 6.259 seconds. Manifest final ASR similarity 0.9885931558935361, minimum segment similarity 0.88; first-segment take-off token split, no material scientific term or negation loss. Kokoro af_heart. Newly added spoken limitation distinguishes repeated jumps from independent animals. No perceptual listening, independent new ASR inference, uninterrupted playback or original-audio comparison claimed.",
-    "narrative_review": "Recognizable guppy and counterintuitive backwards takeoff establish a clear question; separate stages show the mechanism as observed, quantify the jump and delimit the evidence, ending with dispersal as an untested hypothesis.",
+    "scientific_review": "Checked Soares and Bierman (2013), DOI 10.1371/journal.pone.0061617, against the archived primary text PMC3629028, both original WMVs and the current source record. The lab filmed 20 jumps by five mature males from one Guanapo lineage in two views. The 22 jumps of four more fish supplied underwater observations only. The authors estimated three peaks. These are repeated events. Results and Fig. 2 support pectoral reversal with no observed body undulation followed by opposite bends. The abstract explicitly reports continued tail beats in air. Table 1 gives 3.52 ± 0.96 body lengths. Table 2 and Fig. 3 support the positive association between retreat distance and height. The script says “tended to” and treats dispersal as a hypothesis. The current record documents the 25 December notice check and identifies S1 and S2. Both file hashes match the credits.",
+    "visual_review": "I checked the staged MP4 and cover against the manifest, recomputed the render fingerprint, checked the review index and all 64 named member hashes in the ZIP. I inspected the contact sheet, two opening frames, 24 early views, all 12 midpoints, both sides of 11 cuts, final frame, cover, all 31 caption midpoints and denser image sequences around the laboratory clips, bends, airborne tail and height shot. The overhead fish holds straight for the first line. The tail tip briefly reaches the text edge during the bend, with the curve clearly visible. The top captions keep the second recording and wide leap unobstructed. Small provenance type remains readable at phone scale. The low-resolution side film shows the breach in distinct steps. The subsequent animation clarifies the tail stroke.",
+    "audio_review": "Listened through the final mix extracted from this MP4 as a mono MP3. The voice leaves a beat before “Backwards.” The soft hiss over the stream sits under the hypothesis line, whose last word remains clear. The closing “backwards” is complete. All 12 segment transcript scores are 1.0. The final recognizer gives “the study” for “this study” with no change in meaning, overall similarity 0.99194. Independent full decode found 977 H.264 frames at 1080 × 1920 and 24 fps, 40.708333 s of picture, 40.679 s of stereo 48 kHz AAC. Measured −16.69 LUFS integrated and −5.38 dBTP. I did not compare the mix with an original narration master.",
+    "narrative_review": "The cover invites a prediction. A close-up pulls back to reveal the whole fish and an overhead recording lets the viewer follow the nose. A second recording shifts attention to the tail above water. The stream poses the ecological question, and the final breach recalls the direction that began the leap.",
     "final_editorial_review": {
-      "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "files": {
-        "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
-        "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
+        "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c"
       },
-      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-      "reviewer": "21 December late publisher exact-export review, separate run from source and duration-repair editing",
-      "reviewed_at": "2026-12-21T20:20:15Z",
+      "evidence_sha256": "a9128b7d82e556c64e76eeaed63007cb9d02de2dfe247fe4ba39780fbd09c5b2",
+      "source_sha256": "7588fc2d361eae4962c4354685bbe2500555e2c4f0976875fbfc4d9441c260ec",
+      "reviewer": "Independent science, motion and sound reviewer, TT-020 cinema edition",
+      "reviewed_at": "2026-12-25T11:18:59Z",
       "independent_from_script_author": true,
       "reviewed_encoded_frames": true,
-      "source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
-      "decision": "pass",
       "standard": "story-first-v1",
+      "decision": "pass",
       "checks": {
         "cold_viewer": {
           "decision": "pass",
-          "finding": "Organism and backwards takeoff puzzle immediately clear.",
-          "basis": "Opening frames and first transcript"
+          "finding": "The viewer can guess which way the fish will move before hearing the answer.",
+          "basis": "At zero the eye fills the frame and the first line names the guppy. By the direction question the head and tail are both visible."
         },
         "story": {
           "decision": "pass",
-          "finding": "Preparation, propulsion, aerial phase, height and limits form a coherent answer.",
-          "basis": "All 11 shot midpoints and final transcript"
+          "finding": "Two short invitations to watch give a viewer a specific feature to track each time.",
+          "basis": "The first film shows a backwards drift. The second isolates the leap in side view just before the tail demonstration."
         },
         "visuals": {
           "decision": "pass",
-          "finding": "Conceptual pectoral and axial movements are distinct; height comparison and two sample scopes legible.",
-          "basis": "Early samples, midpoints, evidence and captions"
+          "finding": "The overhead illustration now separates the straight preparation from the propulsive bends.",
+          "basis": "At 18.5 s the spine is straight. Near 19.6 s it curves strongly, then bends the other way by 20.5 s."
         },
         "payoff": {
           "decision": "pass",
-          "finding": "Explains how a guppy launches, not why the behaviour evolved.",
-          "basis": "Cover, final shots and narration"
+          "finding": "The final breach makes sense of the apparently wrong-way start.",
+          "basis": "The answer arrives after the overhead clip at 6.32 s and comes back over the last ascent."
         },
         "scope": {
           "decision": "pass",
-          "finding": "Small male laboratory sample, repeated jumps not independent animals; dispersal untested.",
-          "basis": "Methods, results and discussion; sample scope and ending"
+          "finding": "The film separates a laboratory association from a proposed ecological benefit.",
+          "basis": "The lab and adult males are named. The stream appears with a question and the spoken qualification. The post adds repeated observations and estimated peaks."
         },
         "retelling": {
           "decision": "pass",
-          "finding": "Guppies back up with pectoral fins before rapid body-driven takeoff; dispersal hypothesis remains untested.",
-          "basis": "Opening to ending"
+          "finding": "Male guppies in these recordings swam backwards with their fins before bending their bodies to launch.",
+          "basis": "The study measured the leap. It did not follow these fish into a new habitat."
         }
       }
     },
     "branding_review": {
-      "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "files": {
-        "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
-        "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
+        "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c"
       },
-      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-      "reviewer": "21 December late publisher exact-export review, separate run from source and duration-repair editing",
-      "reviewed_at": "2026-12-21T20:20:15Z",
+      "evidence_sha256": "a9128b7d82e556c64e76eeaed63007cb9d02de2dfe247fe4ba39780fbd09c5b2",
+      "source_sha256": "7588fc2d361eae4962c4354685bbe2500555e2c4f0976875fbfc4d9441c260ec",
+      "reviewer": "Independent science, motion and sound reviewer, TT-020 cinema edition",
+      "reviewed_at": "2026-12-25T11:18:59Z",
       "independent_from_script_author": true,
       "reviewed_encoded_frames": true,
-      "source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
-      "decision": "pass",
       "standard": "toxic-tales-branding-v1",
+      "decision": "pass",
       "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
       "reviewed_opening_frames": true,
       "reviewed_every_shot_and_transition": true,
@@ -3687,243 +3687,250 @@
       "checks": {
         "actual_logo": {
           "decision": "pass",
-          "finding": "Real Toxic Tales logo appears upper left.",
-          "basis": "Opening and logo receipt"
+          "finding": "The circular green Toxic Tales flask is present in the opening close-up and on the cover.",
+          "basis": "The stored brand asset and manifest share the same SHA-256 and 140-pixel display box."
         },
         "placement": {
           "decision": "pass",
-          "finding": "Header and logo separated from visuals and bottom captions.",
-          "basis": "All sampled frames"
+          "finding": "The logo stays upper left with a distinct source label to its right.",
+          "basis": "The top speech lines on shots 8–10 sit below those two elements. The remainder use lower captions."
         },
         "clean_frames": {
           "decision": "pass",
-          "finding": "No material overlap or intrusive progress bar; neutral fades separate claims.",
-          "basis": "Midpoints, early and boundary samples"
+          "finding": "The fish can now be seen before takeoff in the dim lower-right corner of S2.",
+          "basis": "I checked the first two samples of shot 8 and the wide height shot. No footer, meter or episode number competes with the image."
         },
         "captions_and_labels": {
           "decision": "pass",
-          "finding": "Main labels and counts legible; provenance labels secondary.",
-          "basis": "Phone-scale frame sheets"
+          "finding": "The white outlined type and occasional lime word remain distinct against the cyan water and grey recordings.",
+          "basis": "I read each cue at scaled width including the short lab qualifier and the closing hypothesis. The source-speed line is smaller than the speech."
         },
         "scientific_limits": {
           "decision": "pass",
-          "finding": "Repeated events not independent animals; hypothesis not demonstrated.",
-          "basis": "Sample scope and ending"
+          "finding": "The animation is visibly labelled as illustration, including the wide leap.",
+          "basis": "The text gives a rounded mean and the study record supplies its exact value. The waterfall is shown under an explicitly tentative statement."
         },
         "provenance": {
           "decision": "pass",
-          "finding": "Conceptual graphics identified, not measured trajectory or experiment footage.",
-          "basis": "Sampled motion scenes and source record"
+          "finding": "Both monochrome inserts carry the study and quarter-source-speed disclosure.",
+          "basis": "S1 and S2 have different files, cameras and source windows. Both are attributed to Soares and Bierman under CC BY 4.0 with crops, silence and speed changes described."
         },
         "reference_imagery": {
           "decision": "pass",
-          "finding": "Guppy photo credited separately, species reference only.",
-          "basis": "Opening, ending and cover"
+          "finding": "There is no standalone reference photograph. The colour imagery is generated for this study.",
+          "basis": "The opening and cover carry the animation label. The manifest shows zero reference-photo seconds and separate receipts for the two study clips."
         }
       }
     },
     "motion_review": {
-      "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "files": {
-        "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
-        "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
+        "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c"
       },
-      "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-      "reviewer": "21 December late publisher exact-export review, separate run from source and duration-repair editing",
-      "reviewed_at": "2026-12-21T20:20:15Z",
+      "evidence_sha256": "a9128b7d82e556c64e76eeaed63007cb9d02de2dfe247fe4ba39780fbd09c5b2",
+      "source_sha256": "7588fc2d361eae4962c4354685bbe2500555e2c4f0976875fbfc4d9441c260ec",
+      "reviewer": "Independent science, motion and sound reviewer, TT-020 cinema edition",
+      "reviewed_at": "2026-12-25T11:18:59Z",
       "independent_from_script_author": true,
       "reviewed_encoded_frames": true,
-      "source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
-      "decision": "pass",
       "standard": "toxic-tales-motion-v1",
-      "motion_spec_sha256": "9ff144a056ede612ec79b253820de00f0755c341aacc0fb74bf3e8a1a182231f",
+      "decision": "pass",
+      "motion_spec_sha256": "8d851cb8d84453f6a2086f5ac30296be72130b2672b501d752f90541e830dc05",
       "reviewed_every_shot_and_transition": true,
       "reviewed_phone_scale": true,
       "moving_playback_review_claimed": false,
-      "review_method": "Actual encoded MP4 full decode, all shot and transition samples inspected, final and per-segment manifest ASR checked, loudness independently measured. No perceptual listening or continuous playback.",
+      "review_method": "Full video and audio decode, sequential stills from the actual MP4, all indexed images, 31 caption samples, quarter-second samples around the corrections, source-frame timestamp reconstruction and comparison of both WMV crops against the 147 exported study frames. I listened to the full soundtrack separately. Phone checks used scaled frames. No continuous audiovisual playback or physical handset test.",
       "checks": {
         "kinetic_text": {
           "decision": "pass",
-          "finding": "Titles settle without material collision.",
-          "basis": "Early and midpoint frames"
+          "finding": "Emphasis guides attention to fins, the bend and the tail.",
+          "basis": "Short caption entries settle in one or two lines. The tail tip nears “Then” very briefly without hiding the bend."
         },
         "transitions": {
           "decision": "pass",
-          "finding": "Neutral fades keep successive claims distinct.",
-          "basis": "All 20 boundary samples"
+          "finding": "The cuts distinguish the two raw-looking films from the colour illustrations.",
+          "basis": "All 22 boundary views were checked. The provenance label changes with the picture, and “another jump” introduces the second lab view."
         },
         "ecological_motion": {
           "decision": "pass",
-          "finding": "Backwards pectoral movement, forward body bend and aerial phase visibly distinct, explicitly conceptual.",
-          "basis": "Early vs midpoint phase-specific samples"
+          "finding": "Pectoral movement, the two opposing bends and the tail moving above the waterline can be distinguished.",
+          "basis": "I checked shot 6 and shots 8–10 at quarter-second intervals. S2 has sparse visual detail. The aerial beat is supported by the text and shown clearly in shot 9."
         },
         "camera_motion": {
           "decision": "pass",
-          "finding": "Recognizable reference fish retained through bounded photo drift.",
-          "basis": "Opening and ending samples"
+          "finding": "The pullback establishes fish orientation before the overhead cue. The wider view later shows the separation between fish and surface.",
+          "basis": "Opening samples, side-on reversal, the fin close-up and the high view across the leap maintain a readable silhouette."
         },
         "evidence_bound_data": {
           "decision": "pass",
-          "finding": "3.52 body lengths, separate 5 males/20 jumps and 4 males/22 water-phase jumps; not a measured trajectory.",
-          "basis": "Sample scope and height shots; full text"
+          "finding": "The spoken mean is a faithful rounding of 3.52 body lengths. The illustrations supply no measured trajectory.",
+          "basis": "S1 at 0–0.65625 s uses source indices 0–19. S2 at 1.425–2.300 s uses indices 21–34. Both advance at 0.25× file speed with no replay. Across 63 and 84 encoded frames the mean absolute luma differences outside captions after rescaling to crop size were 0.36 and 0.35 on a 255-point scale."
         },
         "caption_sync": {
           "decision": "pass",
-          "finding": "Sampled captions align with the spoken scene; critical terms and negations preserved.",
-          "basis": "Sampled encoded captions and manifest ASR"
+          "finding": "All 31 caption strings match the intended text, including the association and hypothesis qualifiers.",
+          "basis": "I compared frame samples to the timed cue list and listened separately. The straight-body line ends at 19.064 s before the clearly visible first bend."
         }
       }
     },
-    "listening_review_claimed": false,
+    "listening_review_claimed": true,
     "moving_playback_review_claimed": false,
     "original_audio_comparison_claimed": false,
-    "encoded_review_index_sha256": "3553d19c1194bbf5bce1552dc5e594359be008d005f77417228da16ece248cb3",
+    "encoded_review_index_sha256": "2966d151297ddcbf243b575119ca26fd0a7b2ff5691cf507021780c5bbe000f9",
+    "encoded_review_html_sha256": "7f2e80f118e4ae1e6cd24f9a9be9baaa8235b46e2e4d8bc9cb2eb3e34908ff3c",
+    "encoded_review_zip_sha256": "4b323c9ffd5655e41da38631f1fc734dc23d612764609dbc11e66cd061155348",
     "inspected_frame_paths": [
       "qa/tt-020-contact.jpg",
+      "qa/tt-020-shot-01.jpg",
+      "qa/tt-020-shot-02.jpg",
+      "qa/tt-020-boundary-01-before.jpg",
+      "qa/tt-020-boundary-01-after.jpg",
+      "qa/tt-020-shot-03.jpg",
+      "qa/tt-020-boundary-02-before.jpg",
+      "qa/tt-020-boundary-02-after.jpg",
+      "qa/tt-020-shot-04.jpg",
+      "qa/tt-020-boundary-03-before.jpg",
+      "qa/tt-020-boundary-03-after.jpg",
+      "qa/tt-020-shot-05.jpg",
+      "qa/tt-020-boundary-04-before.jpg",
+      "qa/tt-020-boundary-04-after.jpg",
+      "qa/tt-020-shot-06.jpg",
+      "qa/tt-020-boundary-05-before.jpg",
+      "qa/tt-020-boundary-05-after.jpg",
+      "qa/tt-020-shot-07.jpg",
+      "qa/tt-020-boundary-06-before.jpg",
+      "qa/tt-020-boundary-06-after.jpg",
+      "qa/tt-020-shot-08.jpg",
+      "qa/tt-020-boundary-07-before.jpg",
+      "qa/tt-020-boundary-07-after.jpg",
+      "qa/tt-020-shot-09.jpg",
+      "qa/tt-020-boundary-08-before.jpg",
+      "qa/tt-020-boundary-08-after.jpg",
+      "qa/tt-020-shot-10.jpg",
+      "qa/tt-020-boundary-09-before.jpg",
+      "qa/tt-020-boundary-09-after.jpg",
+      "qa/tt-020-shot-11.jpg",
+      "qa/tt-020-boundary-10-before.jpg",
+      "qa/tt-020-boundary-10-after.jpg",
+      "qa/tt-020-shot-12.jpg",
+      "qa/tt-020-boundary-11-before.jpg",
+      "qa/tt-020-boundary-11-after.jpg",
       "qa/tt-020-opening-0s.jpg",
       "qa/tt-020-opening-1s.jpg",
       "qa/tt-020-final-frame.jpg",
-      "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg",
-      "qa/tt-020-shot-01.jpg",
       "qa/tt-020-review-shot-01-plus-018.jpg",
       "qa/tt-020-review-shot-01-plus-070.jpg",
-      "qa/tt-020-boundary-01-before.jpg",
-      "qa/tt-020-boundary-01-after.jpg",
-      "qa/tt-020-shot-02.jpg",
       "qa/tt-020-review-shot-02-plus-018.jpg",
       "qa/tt-020-review-shot-02-plus-070.jpg",
-      "qa/tt-020-boundary-02-before.jpg",
-      "qa/tt-020-boundary-02-after.jpg",
-      "qa/tt-020-shot-03.jpg",
       "qa/tt-020-review-shot-03-plus-018.jpg",
       "qa/tt-020-review-shot-03-plus-070.jpg",
-      "qa/tt-020-boundary-03-before.jpg",
-      "qa/tt-020-boundary-03-after.jpg",
-      "qa/tt-020-shot-04.jpg",
       "qa/tt-020-review-shot-04-plus-018.jpg",
       "qa/tt-020-review-shot-04-plus-070.jpg",
-      "qa/tt-020-boundary-04-before.jpg",
-      "qa/tt-020-boundary-04-after.jpg",
-      "qa/tt-020-shot-05.jpg",
       "qa/tt-020-review-shot-05-plus-018.jpg",
       "qa/tt-020-review-shot-05-plus-070.jpg",
-      "qa/tt-020-boundary-05-before.jpg",
-      "qa/tt-020-boundary-05-after.jpg",
-      "qa/tt-020-shot-06.jpg",
       "qa/tt-020-review-shot-06-plus-018.jpg",
       "qa/tt-020-review-shot-06-plus-070.jpg",
-      "qa/tt-020-boundary-06-before.jpg",
-      "qa/tt-020-boundary-06-after.jpg",
-      "qa/tt-020-shot-07.jpg",
       "qa/tt-020-review-shot-07-plus-018.jpg",
       "qa/tt-020-review-shot-07-plus-070.jpg",
-      "qa/tt-020-boundary-07-before.jpg",
-      "qa/tt-020-boundary-07-after.jpg",
-      "qa/tt-020-shot-08.jpg",
       "qa/tt-020-review-shot-08-plus-018.jpg",
       "qa/tt-020-review-shot-08-plus-070.jpg",
-      "qa/tt-020-boundary-08-before.jpg",
-      "qa/tt-020-boundary-08-after.jpg",
-      "qa/tt-020-shot-09.jpg",
       "qa/tt-020-review-shot-09-plus-018.jpg",
       "qa/tt-020-review-shot-09-plus-070.jpg",
-      "qa/tt-020-boundary-09-before.jpg",
-      "qa/tt-020-boundary-09-after.jpg",
-      "qa/tt-020-shot-10.jpg",
       "qa/tt-020-review-shot-10-plus-018.jpg",
       "qa/tt-020-review-shot-10-plus-070.jpg",
-      "qa/tt-020-boundary-10-before.jpg",
-      "qa/tt-020-boundary-10-after.jpg",
-      "qa/tt-020-shot-11.jpg",
       "qa/tt-020-review-shot-11-plus-018.jpg",
-      "qa/tt-020-review-shot-11-plus-070.jpg"
+      "qa/tt-020-review-shot-11-plus-070.jpg",
+      "qa/tt-020-review-shot-12-plus-018.jpg",
+      "qa/tt-020-review-shot-12-plus-070.jpg",
+      "media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg"
     ],
-    "release_note": "Independent corrected exact export review, build/deploy/public verification run 50858136256; compact artifact 17461803715; Pages 17461588452; verification artifact 17461992949. Prior cover-scope and duration-failed fingerprints remain unreleased. Release-specific deployment and queue verification mandatory before scheduling."
+    "release_note": "Independent quality decision on corrected staging run 51775618962 for TT-020. Supersedes the earlier candidate with an early bend and obstructing captions. This review covers the identified export only. Distribution, public-byte verification and scheduling are separate steps."
   },
   "TT-021": {
-    "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+    "fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
     "files": {
-      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+      "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9.mp4": "aaecd0df8760483273b3fa70247e213863b7299211a991ba60a823f48578df5a",
+      "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9_cover.jpg": "e6e7adfb996169dee70c1a53332469c965df9a4de361b604bf10fba0d2ef4259"
     },
-    "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
-    "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
-    "reviewed_at": "2026-12-22T17:29:47Z",
+    "evidence_sha256": "58db234e090c754fe8b16ab94a9b48a585586a122101e49fdb34ea8d4a032f4f",
+    "reviewer": "Toxic Tales • independent encoded-film reviewer, TT-021 cinema edition",
+    "reviewed_at": "2026-12-25T11:13:39Z",
     "independent_from_script_author": true,
     "reviewed_encoded_frames": true,
-    "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+    "source_sha256": "aaec272e7d2a816263c842e29bacb14f736c4c778b571aaeff44914949d6c559",
     "decision": "release",
     "episode_id": "TT-021",
     "publication_enabled": true,
     "publication_eligible": true,
-    "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-    "media_commit": "67f04e2ac92607dd13f16ece8bcf3d77bf6dc6f2",
-    "verification_run": 51094443569,
-    "duration_seconds": 62.291667,
+    "source_commit": "68a1f2c05134987e0eda10c9a6d4b41ac718cc45",
+    "media_commit": "68a1f2c05134987e0eda10c9a6d4b41ac718cc45",
+    "verification_run": 51774467219,
+    "duration_seconds": 52.166667,
     "reviewed_contact_sheet": "qa/tt-021-contact.jpg",
-    "scientific_review": "Read full official cached PMC10354471, Gálvez 2023 DOI 10.1098/rsos.230530, including methods, results, discussion and data accessibility. Matching retrieval request hash 4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14; XML and text cache hashes match recorded metadata and successful pin workflow. Thirty-four paired field replicates, unique toads, ten guava seeds per cage with remnants of pulp, approximately equal distance to nearby nest per pair, every five minutes for two hours. Seed removal 25% with toad vs 32% control; paired Cox analysis; fewer ant visits. No witnessed predation does not establish absence; field mechanism uncertain and seed fate not followed. Visit n discrepancy between text and figure is not used. Laboratory treatments and learning are not claimed. Supplementary data were not reanalysed or used, field design/results/limits complete in main article. Fresh correction/retraction search surfaced no focal notice. Separately checked Biodiego88 Rhinella alata reference photo CC BY 4.0, exact asset pin 51020521450; source credited; diagrams original conceptual illustrations, not footage. Exact research page SHA matched public verification.",
-    "visual_review": "Actual encoded package: all 59 indexed file hashes match. Inspected contact sheet, all 11 shot midpoints, 22 early samples, 20 boundary frames, opening at 0 and 1 seconds, ending and cover. Recognizable toad reference, distinct matched cages and same food, clear pair unit, clock and ant seed-carrying schematic, fixed same-scale reported proportions and caution about seed fate. Phone-scale main captions legible, smaller secondary provenance labels; no material collisions seen. Real logo present. Not continuous playback.",
-    "audio_review": "Actual exact MP4 decoded completely without FFmpeg errors; H264 1080x1920 24 fps, AAC, duration 62.291667 seconds, 1495 frames; longest shot 7.219 seconds. Independent EBU R128 measurement -16.5 LUFS and -5.4 dBTP. Manifest final and all 11 segment ASR similarities 1.0; critical terms and negations retained. Kokoro af_heart 0.98. No perceptual listening, fresh independent ASR inference, uninterrupted playback or original-audio comparison claimed.",
-    "narrative_review": "Toad and seed hook introduces a three-species relationship, shows paired field design and removal contrast, then separates observed visits from uncertain mechanism and unmeasured seed fate.",
+    "scientific_review": "I checked the SHA-matched PMC10354471 text against the new evidence file, film and post. Gálvez used 34 matched cage pairs, ten pulpy guava seeds per cage and observations over two hours. Seed removal was 32% without a forest toad and 25% with one. The seven percentage point difference concerns removal, with no germination endpoint. Observers saw no predation and the caption leaves that possibility open. In experiment 3, prior exposure combined the toad and its droppings. Among responders, 59% of experienced versus 50% of inexperienced ants chose the empty exit. The abstract and §3.3 support the contrast despite the panel-letter discrepancy described in the evidence record. The two-exit animation correctly omits the model toad from experiment 2.",
+    "visual_review": "The forest floor, overhead dish and cool translucent Y-maze are readily distinguishable on a small display. The distant toad blends into the leaf litter, then reappears clearly beside the lid. Both comparison shots show offered seeds, with the removal rates carried by the words. Secondary overlaps at the worker’s back on the cover and its abdomen in the maze leave the principal action readable.",
+    "audio_review": "Listened through the full AAC soundtrack decoded to a mono MP3 monitoring copy and replayed the lab cue and ending. Guava, Panama, the fractions and “toad droppings” are intelligible. A brief rustle near the cage setup leaves the voice clear. One isolated segment transcript renders “toe” and the final automated transcript adds “You”. The full mix says “toad droppings” and ends on “toad” followed by about 0.43 s below −55 dB. The native stream measures −16.7 LUFS and −5.3 dB true peak. The 52.159 s narration fits the 1,252 frames at 24 fps.",
+    "narrative_review": "An apparently unlikely link between a toad and a guava tree becomes understandable once the worker picks up a seed. The matched controls resolve the prediction before the narrator poses a narrower question about a predator cue. The final carrier disappearing under a leaf keeps the focus on transport and leaves seed fate open.",
     "final_editorial_review": {
-      "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "files": {
-        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+        "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9.mp4": "aaecd0df8760483273b3fa70247e213863b7299211a991ba60a823f48578df5a",
+        "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9_cover.jpg": "e6e7adfb996169dee70c1a53332469c965df9a4de361b604bf10fba0d2ef4259"
       },
-      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
-      "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
-      "reviewed_at": "2026-12-22T17:29:47Z",
+      "evidence_sha256": "58db234e090c754fe8b16ab94a9b48a585586a122101e49fdb34ea8d4a032f4f",
+      "reviewer": "Toxic Tales • independent encoded-film reviewer, TT-021 cinema edition",
+      "reviewed_at": "2026-12-25T11:13:39Z",
       "independent_from_script_author": true,
       "reviewed_encoded_frames": true,
-      "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "source_sha256": "aaec272e7d2a816263c842e29bacb14f736c4c778b571aaeff44914949d6c559",
       "decision": "pass",
       "standard": "story-first-v1",
       "checks": {
         "cold_viewer": {
           "decision": "pass",
-          "finding": "Toad and seeds immediately establish unexpected relationship.",
-          "basis": "Opening frames and first transcript"
+          "finding": "The gold seed in the ant’s jaws and the two green eyes looming over it put the puzzle on screen immediately. The first question gives the guava connection a name.",
+          "basis": "Opening at 0 and 1 s, followed by the side view of the carrier at 2.89 s. The next cut identifies the predator’s diet."
         },
         "story": {
           "decision": "pass",
-          "finding": "Relationship, matched cages, food, replication, observation, contrast and limits form a coherent answer.",
-          "basis": "All 11 shot midpoints and final transcript"
+          "finding": "The close view of an ant lifting a seed makes the two-hour prediction easy to understand. The empty and occupied cages answer it in the same order used by the narrator.",
+          "basis": "Shots 4–9 move from a pair of mesh enclosures through the ten-seed dish, entry and pickup to the paired comparison."
         },
         "visuals": {
           "decision": "pass",
-          "finding": "Cage pairing, ten seeds, pair unit, clock and same-scale bars support narration.",
-          "basis": "Early samples, midpoints, captions"
+          "finding": "The overhead view gives the toad less prominence than its camouflage might warrant. The matched close angles at 24.61 and 28.12 s make the treatment difference clear. Both dishes illustrate the starting conditions.",
+          "basis": "I counted the two rows of five on the dish and saw the toad appear to the left of the second dish. The spoken fractions describe pooled removal across cages."
         },
         "payoff": {
           "decision": "pass",
-          "finding": "Shows lower removal in presence of predator without claiming plant outcomes.",
-          "basis": "Results and final shots"
+          "finding": "The field contrast answers how a toad can affect a seed. The two branches of the maze add a plausible explanation, then the worker carries the seed out of sight.",
+          "basis": "The quantity falls from nearly a third to a quarter. The last shot follows the worker under foliage without showing where the seed ends up."
         },
         "scope": {
           "decision": "pass",
-          "finding": "Field association under paired manipulation; mechanism unresolved and seed fate unmeasured.",
-          "basis": "Methods, results, discussion and closing"
+          "finding": "The observation about predation is limited to what people saw. The voice places the droppings result in a separate lab test and keeps the proposed link to the field conditional.",
+          "basis": "The occupied-cage sentence stays together across consecutive cues at 30.00–31.68 s. The verbal shift to the lab begins at 31.91 s. The closing phrase “might help explain” precedes the forest return."
         },
         "retelling": {
           "decision": "pass",
-          "finding": "Ant visits and seed removal were lower beside a forest toad; how that changes plants remains an open question.",
-          "basis": "Opening through ending"
+          "finding": "An ant predator was present in the cages that lost fewer guava seeds. Prior exposure to a toad and its droppings predicted more avoidance of the soiled maze exit.",
+          "basis": "The audience hears two distinct comparisons. The accompanying post gives 32% versus 25% of seeds for the field test and 59% versus 50% of responding workers choosing the empty exit in the lab."
         }
       }
     },
     "branding_review": {
-      "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "files": {
-        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+        "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9.mp4": "aaecd0df8760483273b3fa70247e213863b7299211a991ba60a823f48578df5a",
+        "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9_cover.jpg": "e6e7adfb996169dee70c1a53332469c965df9a4de361b604bf10fba0d2ef4259"
       },
-      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
-      "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
-      "reviewed_at": "2026-12-22T17:29:47Z",
+      "evidence_sha256": "58db234e090c754fe8b16ab94a9b48a585586a122101e49fdb34ea8d4a032f4f",
+      "reviewer": "Toxic Tales • independent encoded-film reviewer, TT-021 cinema edition",
+      "reviewed_at": "2026-12-25T11:13:39Z",
       "independent_from_script_author": true,
       "reviewed_encoded_frames": true,
-      "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "source_sha256": "aaec272e7d2a816263c842e29bacb14f736c4c778b571aaeff44914949d6c559",
       "decision": "pass",
       "standard": "toxic-tales-branding-v1",
       "logo_sha256": "1fc9f108600c91831e3ca3524a9f7b36ef5ff33a7a5248b403167cd78cd5b742",
@@ -3935,103 +3942,105 @@
       "checks": {
         "actual_logo": {
           "decision": "pass",
-          "finding": "Real Toxic Tales logo upper left.",
-          "basis": "Opening and pinned logo"
+          "finding": "The owner’s two-tone flask, sprout, aquatic animal and stacked name match the mark at the upper left.",
+          "basis": "Viewed the archived 240-pixel owner image, compared it to the opening, maze and ending samples and checked the logo digest in the export record."
         },
         "placement": {
           "decision": "pass",
-          "finding": "Logo/header separated from diagrams and captions.",
-          "basis": "All sampled frames"
+          "finding": "The circular logo and the Animation label share a clear upper-left line throughout. The top captions stay below that line.",
+          "basis": "Phone-size comparisons at the opening, the two-cage shot, both treatment angles, the light maze and the final leaf. The manifest places the 140-pixel logo at x 82, y 72."
         },
         "clean_frames": {
           "decision": "pass",
-          "finding": "Neutral backgrounds and fades; no material overlaps.",
-          "basis": "Early, midpoint and boundary samples"
+          "finding": "The frame opens on the animals. The end leaves the leaf and the retreating ant in view. Neither end has a title slate, timer or production strip.",
+          "basis": "The contact sheet and all twelve before-and-after cut pairs keep the image continuous to the edges."
         },
         "captions_and_labels": {
           "decision": "pass",
-          "finding": "Main labels and reported percentages readable; secondary provenance smaller.",
-          "basis": "Phone-size contact sheet and samples"
+          "finding": "Dark outlines keep the white text legible even on the pale lid. The cover title overlaps the upper edge of the worker and the maze captions cross its abdomen. The seed, toad eyes, antennae and decision fork remain visible.",
+          "basis": "Viewed the cover and a direct decode at the midpoint of each of the 38 caption phrases at phone scale. The lime emphasis picks out the contrast in thirds and quarters."
         },
         "scientific_limits": {
           "decision": "pass",
-          "finding": "No witnessed predation not ruled out; seed fate not followed.",
-          "basis": "Shots 9–11"
+          "finding": "The persistent Animation disclosure identifies the reconstructions. The field observation, prior exposure and later lab choice are distinct. No predation, field cue or germination outcome is pictured as established.",
+          "basis": "Shots 9–13, especially the single worker at the fork, and the post’s explicit note on uncertainty in the forest."
         },
         "provenance": {
           "decision": "pass",
-          "finding": "Conceptual relationships, simplified cages and reported proportions labeled.",
-          "basis": "Sampled diagrams and research record"
+          "finding": "The source identifies the original scene generator, the archived brand mark and the synthetic voice. The accompanying post names Gálvez, the journal, year and DOI and describes the paths as illustrative.",
+          "basis": "Compared the pinned code and logo with the source record. No study video or reference photographs are in this render."
         },
         "reference_imagery": {
           "decision": "pass",
-          "finding": "Toad reference only, separately licensed and credited.",
-          "basis": "Opening, ending and cover"
+          "finding": "The toad, seed carrier, cages and acrylic maze share one illustrated treatment. The changes of setting preserve the Animation label.",
+          "basis": "No external picture or clip is presented as an observation. The scene list and empty field-clip receipt agree with the inspected frames."
         }
       }
     },
     "motion_review": {
-      "fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "files": {
-        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-        "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
+        "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9.mp4": "aaecd0df8760483273b3fa70247e213863b7299211a991ba60a823f48578df5a",
+        "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9_cover.jpg": "e6e7adfb996169dee70c1a53332469c965df9a4de361b604bf10fba0d2ef4259"
       },
-      "evidence_sha256": "2750f757bedfbf622a8d84cfe93afc5296c9ba6dc1fa811719f242303361a8f2",
-      "reviewer": "22 December evening publisher independent exact-export review, separate run from script and packaging authorship",
-      "reviewed_at": "2026-12-22T17:29:47Z",
+      "evidence_sha256": "58db234e090c754fe8b16ab94a9b48a585586a122101e49fdb34ea8d4a032f4f",
+      "reviewer": "Toxic Tales • independent encoded-film reviewer, TT-021 cinema edition",
+      "reviewed_at": "2026-12-25T11:13:39Z",
       "independent_from_script_author": true,
       "reviewed_encoded_frames": true,
-      "source_sha256": "ab48868b61d45903d63ddd94cc5a55b8ace2465c173381daa0fdbf86ea4c9d68",
+      "source_sha256": "aaec272e7d2a816263c842e29bacb14f736c4c778b571aaeff44914949d6c559",
       "decision": "pass",
       "standard": "toxic-tales-motion-v1",
-      "motion_spec_sha256": "95891227cb9e264dc0319c97f60a025b37b099a5e1bd93c0e82009a88cb36ce4",
+      "motion_spec_sha256": "664c79deceac877c2d8cabf522f1b5647af18ce66ac827e97cc3ea40513cef63",
       "reviewed_every_shot_and_transition": true,
       "reviewed_phone_scale": true,
       "moving_playback_review_claimed": false,
-      "review_method": "Actual MP4 full decode, decoded sample comparisons, every shot and boundary sample, final/per-segment manifest ASR and independent loudness. No perceptual listening or continuous playback.",
+      "review_method": "Compared the contact sheet, 13 shot midpoints, 26 early samples and both sides of 12 cuts, plus first, one-second and final frames and the cover. Decoded a separate image for every caption midpoint and checked the final frames directly. Listened to the full soundtrack. Motion assessment used frame sequences.",
       "checks": {
         "kinetic_text": {
           "decision": "pass",
-          "finding": "Opening text, titles and captions remain separated and readable.",
-          "basis": "Early/midpoint samples"
+          "finding": "Phrases settle above the mesh and the treatment comparison. Below the seed macro they leave space to see the pickup. The words guava, ten, third, quarter and avoid draw the eye at useful moments.",
+          "basis": "Compared early samples and direct cue midpoints against their backgrounds, including the pale dish, bark and teal maze."
         },
         "transitions": {
           "decision": "pass",
-          "finding": "Neutral fades preserve distinctions between adjacent claims.",
-          "basis": "All 20 boundary frames"
+          "finding": "All twelve cuts retain the brand mark. The two cage views share camera placement, while the cut from the iris to the cool maze changes the setting decisively.",
+          "basis": "Inspected 24 boundary images, each subsequent early pair and all midpoints. The two-hour cue spans the entrance-to-lift cut coherently. A full decode found no black or prolonged frozen intervals."
         },
         "ecological_motion": {
           "decision": "pass",
-          "finding": "Conceptual ant carrying, cage access and observation clock movements are meaningful; fixed comparison diagrams preserve counts.",
-          "basis": "Actual decoded pixels at multiple times"
+          "finding": "The worker passes the mesh, lifts one seed and later approaches the fork. The maze closes in on the antennae without assigning the pictured ant a measured exit. The predator remains beside the offered seeds.",
+          "basis": "Compared the early and later frames of shots 6, 7, 9 and 11–13 against the field setup and individual Y-maze trial."
         },
         "camera_motion": {
           "decision": "pass",
-          "finding": "Bounded reference-photo drift retains recognizable toad.",
-          "basis": "Opening and ending decoded samples"
+          "finding": "The opening shifts focus from carrier to toad. Wider overhead views establish the paired cages and maze, then tighter moving views isolate handling and inspection of the fork.",
+          "basis": "The opening samples, the eye close-up, the three views within each maze shot and the end under the leaf show distinct changes of framing."
         },
         "evidence_bound_data": {
           "decision": "pass",
-          "finding": "34 cage pairs, 10 seeds each, two hours, 25 versus 32 percent; no invented visit counts or seed fate.",
-          "basis": "Paper and labeled encoded diagrams"
+          "finding": "Ten seeds are the offering per cage. The two narrated fractions summarise pooled field removal. The separate lab contrast concerns exit choice after combined exposure. The unchanged dishes depict the setup and cannot be used to count outcomes.",
+          "basis": "Gálvez §§2.1, 2.3, 3.1 and 3.3 and the abstract. There is no animated tally, path fitted to measurements or claim about dispersal distance."
         },
         "caption_sync": {
           "decision": "pass",
-          "finding": "Sampled captions follow scene narration; critical terms and negations retained.",
-          "basis": "Encoded samples and manifest segment/final ASR"
+          "finding": "Speech and all 38 cue texts agree after case and punctuation normalization. The brief qualification about witnessing predation stays in the same shot. The final statement clears before the last image.",
+          "basis": "Compared full decoded narration, segment and export transcripts, caption timings and the image at each cue midpoint. The last cue ends at 51.83 s with quiet remaining."
         }
       }
     },
-    "listening_review_claimed": false,
+    "listening_review_claimed": true,
     "moving_playback_review_claimed": false,
     "original_audio_comparison_claimed": false,
-    "encoded_review_index_sha256": "b7e38d0e0e178ed41a907f8fe3ae2d8ff1c65af114ef86e8b11aa89cfed5887c",
+    "encoded_review_index_sha256": "8fa4848420f80afa6092cf4294d54f18d71ae1dff5be514263c9d07f85c22e6c",
+    "encoded_review_zip_sha256": "578fe27a117e20c53940051fea80fadb40acf6ad60ebf8953ba152f833f7c062",
+    "encoded_review_html_sha256": "d6ff14acd74061404a2af79b48cc66129755ddfadb774f68da3c5785edf25c8f",
     "inspected_frame_paths": [
       "qa/tt-021-contact.jpg",
       "qa/tt-021-opening-0s.jpg",
       "qa/tt-021-opening-1s.jpg",
       "qa/tt-021-final-frame.jpg",
-      "media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg",
+      "media/tt-021-a-toad-an-ant-and-a-seed-1c85d31f9ab9_cover.jpg",
       "qa/tt-021-shot-01.jpg",
       "qa/tt-021-review-shot-01-plus-018.jpg",
       "qa/tt-021-review-shot-01-plus-070.jpg",
@@ -4084,8 +4093,18 @@
       "qa/tt-021-boundary-10-after.jpg",
       "qa/tt-021-shot-11.jpg",
       "qa/tt-021-review-shot-11-plus-018.jpg",
-      "qa/tt-021-review-shot-11-plus-070.jpg"
+      "qa/tt-021-review-shot-11-plus-070.jpg",
+      "qa/tt-021-boundary-11-before.jpg",
+      "qa/tt-021-boundary-11-after.jpg",
+      "qa/tt-021-shot-12.jpg",
+      "qa/tt-021-review-shot-12-plus-018.jpg",
+      "qa/tt-021-review-shot-12-plus-070.jpg",
+      "qa/tt-021-boundary-12-before.jpg",
+      "qa/tt-021-boundary-12-after.jpg",
+      "qa/tt-021-shot-13.jpg",
+      "qa/tt-021-review-shot-13-plus-018.jpg",
+      "qa/tt-021-review-shot-13-plus-070.jpg"
     ],
-    "release_note": "Independent corrected exact export review; build/deploy/public verification run 51094443569, review artifact 17562416829, Pages artifact 17562632492, verification artifact 17563370395. Previous failed packaging preserved. Release-specific deployment and queue verification mandatory before scheduling."
+    "release_note": "Independent review of the TT-021 cinema edition from staging run 51774467219. The local episode, evidence, scene source, encoded MP4, cover, index and archive contents match their recorded hashes. This decision applies only to the reviewed files and records no platform action."
   }
 }

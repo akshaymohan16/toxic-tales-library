@@ -90,7 +90,7 @@ class CinemaTest(unittest.TestCase):
             shot.update(original)
 
     def test_require_cinema_from_022_and_keep_the_real_021_fingerprint(self):
-        root = Path(__file__).resolve().parents[1]
+        root = Path(__file__).resolve().parents[1] / 'quality/history/pre-cinema-020-021'
         original = root/'episodes/tt-021.json'
         historical = json.loads(original.read_text(encoding='utf-8'))
         evidence = root/historical['evidence_file']
@@ -133,6 +133,22 @@ class CinemaTest(unittest.TestCase):
                 c._mux_receipt(output, 2.25)
         with self.assertRaisesRegex(ValueError, 'unexpected legacy mux'):
             mux(['ffmpeg','-i',video,'-shortest',output])
+
+    def test_partial_loudness_block_uses_exact_input_samples(self):
+        video, audio = self.root/'picture.mp4', self.root/'narration.wav'
+        output = self.root/'final.mp4'
+        c.nature.sh(['ffmpeg','-v','error','-f','lavfi','-i','testsrc2=s=90x160:r=24',
+                     '-frames:v','85','-an','-c:v','libx264','-bf','3',video])
+        c.nature.sh(['ffmpeg','-v','error','-f','lavfi','-i','sine=r=24000:f=380',
+                     '-t','3.501',audio])
+        mux = c._cinema_encoder().render.__globals__['sh']
+        mux(['ffmpeg','-v','error','-i',video,'-i',audio,'-map','0:v:0','-map','1:a:0',
+             '-c:v','copy','-af','loudnorm=I=-16:TP=-2.5:LRA=7','-c:a','aac',
+             '-ar','48000','-ac','2','-shortest',output])
+        with patch.object(c, 'W', 90), patch.object(c, 'H', 160):
+            receipt = c._mux_receipt(output, 3.501)
+            self.assertLess(abs(receipt['audio_seconds'] - 3.501), 0.002)
+            self.assertEqual(receipt['picture_frames'], 85)
 
     def test_fingerprint_changes_with_decoder_only_on_new_path(self):
         path = self.root/'tt-999.json'

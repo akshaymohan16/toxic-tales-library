@@ -413,6 +413,19 @@ def _cinema_sh(command):
                  and args[args.index('-c:v')+1] == 'copy' and args.count('-shortest') == 1,
                  'unexpected legacy mux command')
         args.remove('-shortest')
+        # loudnorm can extend an incomplete 100 ms analysis block. Keep all
+        # input samples and discard only that extra tail after resampling.
+        if '-af' in args:
+            import wave
+            wav = Path(args[[i for i, flag in enumerate(args) if flag == '-i'][1]+1])
+            with wave.open(str(wav), 'rb') as master:
+                count, channels, rate = master.getnframes(), master.getnchannels(), master.getframerate()
+            _require(count > 0 and channels == 1 and rate == 24000
+                     and args[args.index('-ar')+1] == '48000'
+                     and args[args.index('-af')+1] == 'loudnorm=I=-16:TP=-2.5:LRA=7',
+                     'unexpected loudness pass or master')
+            args[args.index('-af')+1] += (
+                f',aresample=48000,atrim=end_sample={count * 2},asetpts=N/SR/TB')
         return nature.sh(args)
     return nature.sh(command)
 

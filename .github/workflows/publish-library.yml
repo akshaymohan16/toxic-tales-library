@@ -5,6 +5,7 @@ on:
     paths: ['episodes/**', 'evidence/**', 'quality/**', 'assets/**', 'MEMORY.md', 'OPERATIONS.md', 'automation/config.json', 'automation/published.json', 'automation/enforce_reels_only.py', 'automation/test_enforce_reels_only.py', 'automation/story_selection.py', 'automation/story_leads.json', 'automation/test_story_selection.py', 'automation/field_footage.py', 'automation/test_field_footage.py', 'scripts/**', 'site/**', '.github/workflows/publish-library.yml', 'requirements.txt', 'requirements-motion.txt']
   workflow_dispatch:
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -42,14 +43,28 @@ jobs:
           python -m unittest discover -s automation -p 'test_story_selection.py' -v
           python -m unittest discover -s automation -p 'test_field_footage.py' -v
           python automation/enforce_reels_only.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: film-020
+          run-id: 51775618962
+          github-token: ${{ github.token }}
+          path: recast-intake
+      - uses: actions/download-artifact@v4
+        with:
+          name: film-021
+          run-id: 51774467219
+          github-token: ${{ github.token }}
+          path: recast-intake
+      - name: Install only reviewed recuts
+        run: python scripts/archive_recast.py --intake recast-intake
       - name: Restore exact approved exports before rendering
         run: python scripts/preserve_current_releases.py
       - name: Build reviewed stories and media
         env:
           OMP_NUM_THREADS: '2'
-        run: python scripts/build_cinema.py
+        run: python scripts/build_recast.py
       - name: Package exact encoded frames for current film reviews
-        run: python scripts/package_review_cinema.py --current
+        run: python scripts/package_review_recast.py --current
       - name: Save compact encoded review packages
         uses: actions/upload-artifact@v4
         with:
@@ -61,6 +76,8 @@ jobs:
         run: python automation/enforce_reels_only.py --sanitize-queue
       - name: Add confirmed social links and accurate visual provenance
         run: python scripts/enhance_archive.py
+      - name: Preserve the two original editions
+        run: python scripts/archive_recast.py
       - name: Create exact-byte site hash manifest without copying large videos
         run: |
           python - <<'PY'
@@ -128,6 +145,21 @@ jobs:
           python -m pip install Pillow==11.3.0
       - name: Verify anonymous downloads and exact media
         run: python scripts/verify_live.py
+      - name: Verify the historical and new releases
+        run: python scripts/archive_recast.py --verify-live
+      - name: Confirm the two Living Proof source records
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,html
+          for n in ('020', '021'):
+              ep=json.loads(Path('episodes/tt-'+n+'.json').read_text())
+              doc=html.unescape(Path('verification/sources/tt-'+n+'.html').read_text())
+              assert all(x in doc for x in (ep['doi'], ep['evidence']['full_text_url'], ep['source_url'], ep['evidence']['claims'][-1]['claim'], ep['evidence']['limitations'][-1]))
+              for asset in ep['production']['assets']:
+                  assert asset['source_page'] in doc and asset['changes'] in doc
+              print(ep['id'], 'verified full text, DOI, scope, credits and edition evidence')
+          PY
       - name: Save only QA findings and phone-size contact sheets
         if: always()
         uses: actions/upload-artifact@v4
