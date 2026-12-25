@@ -6,7 +6,7 @@
   "timezone": "Europe/Vienna",
   "created_at": "2026-12-17T12:12:15Z",
   "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-  "status": "scheduled_verified",
+  "status": "pending_confirmation",
   "source_video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
   "source_media_urls": [
     "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4"
@@ -53,11 +53,11 @@
     "metadata_sha256": "2369f1a1466bbd1f3111042f5118f3a885ab48f9236cd0e693719e9167709cec"
   },
   "schedule_readback_verified": true,
-  "last_reconciled_at": "2026-12-17T12:20:29Z",
+  "last_reconciled_at": "2026-12-25T09:16:26Z",
   "metricool_id": "472735052",
   "metricool_uuid": "-1906718878924714283",
   "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-9250360514492452422.mp4",
-  "provider_status": "PENDING",
+  "provider_status": "PUBLISHED",
   "provider_readback": {
     "id": 472735052,
     "publicationDate": {
@@ -73,8 +73,10 @@
     "providers": [
       {
         "network": "youtube",
-        "status": "PENDING",
-        "detailedStatus": "Pending"
+        "id": "EbP-juzZtCo",
+        "status": "PUBLISHED",
+        "publicUrl": "https://www.youtube.com/shorts/EbP-juzZtCo",
+        "detailedStatus": "Published"
       }
     ],
     "media": [
@@ -114,6 +116,8 @@
     },
     "hasNotReadNotes": false,
     "uuid": "-1906718878924714283",
+    "creatorUserMail": "akshaymohank21@gmail.com",
+    "creatorUserId": 6223629,
     "brandTags": []
   },
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=-1906718878924714283",
@@ -228,5 +232,8 @@
       "passed": true,
       "decision": "pass"
     }
-  }
+  },
+  "provider_detailed_status": "Published",
+  "reported_public_url": "https://www.youtube.com/shorts/EbP-juzZtCo",
+  "publication_confirmation": "Provider PUBLISHED; independent live URL/channel check pending."
 }

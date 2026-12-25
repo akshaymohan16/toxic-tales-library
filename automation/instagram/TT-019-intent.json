@@ -6,7 +6,7 @@
   "timezone": "Europe/Vienna",
   "created_at": "2026-12-17T12:12:15Z",
   "owner_run_id": "publisher:2026-12-17T12:12:15Z",
-  "status": "scheduled_verified",
+  "status": "pending_confirmation",
   "source_video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
   "source_media_urls": [
     "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006.mp4"
@@ -37,12 +37,12 @@
   "source_cover_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg",
   "reviewed_caption": "Can insecticide exposure change how many snails a water bug eats? In a four-day laboratory feeding trial, 24 independent tubs each held one water bug and ten snails; six tubs per nominal clothianidin treatment. At 0.1 ppm, total prey consumption was 62% lower than in controls. A separate 48-hour toxicity assay estimated an LC50 of 0.079 ppm. The feeding result does not isolate a behavioral mechanism or predator survival. Commercial formulation and nominal concentrations limit interpretation; no field or wild population inference.\n\nMiles et al. (2017), PLOS ONE. DOI: 10.1371/journal.pone.0174171\nFull text: https://pmc.ncbi.nlm.nih.gov/articles/PMC5363855/\n2018 field-data correction: https://doi.org/10.1371/journal.pone.0194634 (field results not used)\nEvidence and credits: https://akshaymohan16.github.io/toxic-tales-library/sources/tt-019.html\nPhoto: Christian Grenier / iNaturalist, CC0 1.0, species reference only: https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg\nOriginal conceptual animations, not study footage; synthetic neural narration.\n#ToxicTales #FreshwaterEcology #Ecotoxicology #WaterBugs #Predation",
   "schedule_readback_verified": true,
-  "last_reconciled_at": "2026-12-17T12:20:29Z",
+  "last_reconciled_at": "2026-12-25T09:16:26Z",
   "metricool_id": "472734096",
   "metricool_uuid": "2936081880227596097",
   "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-12613231612991217391.mp4",
   "provider_cover_url": "https://static.metricool.com/planner/202612/7937614-file-12620525876758304892.jpeg",
-  "provider_status": "PENDING",
+  "provider_status": "PUBLISHED",
   "provider_readback": {
     "id": 472734096,
     "publicationDate": {
@@ -58,8 +58,10 @@
     "providers": [
       {
         "network": "instagram",
-        "status": "PENDING",
-        "detailedStatus": "Pending"
+        "id": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+        "status": "PUBLISHED",
+        "publicUrl": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+        "detailedStatus": "Published"
       }
     ],
     "media": [
@@ -86,6 +88,8 @@
     },
     "hasNotReadNotes": false,
     "uuid": "2936081880227596097",
+    "creatorUserMail": "akshaymohank21@gmail.com",
+    "creatorUserId": 6223629,
     "brandTags": []
   },
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7937614&openWithPostUuid=2936081880227596097",
@@ -202,5 +206,8 @@
       "decision": "pass"
     }
   },
-  "provider_cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9"
+  "provider_cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
+  "provider_detailed_status": "Published",
+  "reported_public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+  "publication_confirmation": "Provider PUBLISHED; independent live URL/channel check pending."
 }
