@@ -1,0 +1,68 @@
+name: Review both cinematic recuts
+on:
+  push:
+    branches: [main]
+    paths: ['automation/recast/cuts/**','automation/recast/render.py','.github/workflows/recast-review.yml']
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    if: github.repository == 'akshaymohan16/toxic-tales-library'
+    outputs:
+      films: ${{ steps.list.outputs.films }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: list
+        run: |
+          python - <<'PY'
+          import json,os
+          films=json.load(open('automation/recast/cuts/render.json'))['films']
+          assert 1 <= len(films) <= 2 and all(f in ['020','021'] for f in films)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:print('films='+json.dumps(films),file=f)
+          PY
+  film:
+    needs: plan
+    runs-on: ubuntu-latest
+    if: github.repository == 'akshaymohan16/toxic-tales-library'
+    timeout-minutes: 42
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: ${{ fromJSON(needs.plan.outputs.films) }}
+    env:
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            render-cache
+            site/media
+            site/qa
+          key: toxic-tales-v4-${{ runner.os }}-${{ hashFiles('scripts/**', 'episodes/**', 'requirements.txt', 'requirements-motion.txt') }}
+          restore-keys: toxic-tales-v4-${{ runner.os }}-
+      - name: Install free offline tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq g++ ffmpeg espeak-ng fonts-dejavu-core
+          python -m pip install -r requirements-motion.txt
+      - name: Render only the selected replacement in the temporary checkout
+        run: python automation/recast/render.py ${{ matrix.edition }}
+      - name: Retain the complete exact export and encoded review without deploying
+        uses: actions/upload-artifact@v4
+        with:
+          name: film-${{ matrix.edition }}
+          path: |
+            site/media/
+            site/qa/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
