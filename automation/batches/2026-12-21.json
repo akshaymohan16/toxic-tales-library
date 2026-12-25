@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-21",
   "created_on": "2026-12-14",
-  "updated_at": "2026-12-25T09:16:26Z",
+  "updated_at": "2026-12-25T12:15:51Z",
   "timezone": "Europe/Vienna",
-  "status": "pending_public_verification",
+  "status": "published_verified",
   "required_success": 4,
   "slots": [
     {
@@ -16,7 +16,7 @@
       "metricool_uuid": "-1192184345366019955",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-25T09:16:26Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
       "public_url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
@@ -43,7 +43,7 @@
       "metricool_uuid": "5622574323872186979",
       "release_fingerprint": "f1ce0008b9ed70b79a0e0630bce6644f7c6317ba4600490bc45babfa5fc9847f",
       "provider_byte_verification_run": 49507784510,
-      "provider_readback_checked_at": "2026-12-25T09:16:26Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
       "public_url": "https://www.youtube.com/shorts/0ReBuCN28ng",
@@ -66,274 +66,192 @@
     {
       "date": "2026-12-25T10:00:00+01:00",
       "platform": "instagram",
-      "status": "pending_confirmation",
+      "status": "published",
       "episode_id": "TT-019",
       "format": "REEL",
       "metricool_id": "472734096",
       "metricool_uuid": "2936081880227596097",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_byte_verification_run": 50051291543,
-      "provider_readback_checked_at": "2026-12-25T09:16:26Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
       "live_verification": {
-        "decision": "pending",
-        "checked_at": "2026-12-25T09:16:26Z",
-        "reason": "No independent live evidence yet."
-      }
+        "decision": "pass",
+        "url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+        "checked_at": "2026-12-25T10:29:59Z",
+        "verification_basis": "Current authenticated Instagram Reel analytics for this account returned the exact caption, DOI, media ID and URL matching the original published reservation. Anonymous playback was not checked.",
+        "instagram_handle": "toxic_tales_eco",
+        "instagram_media_id": "18104102498655926",
+        "analytics_timestamp": "20261225090905"
+      },
+      "public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/"
     },
     {
       "date": "2026-12-25T10:00:00+01:00",
       "platform": "youtube",
-      "status": "pending_confirmation",
+      "status": "published",
       "episode_id": "TT-019",
       "format": "SHORT",
       "metricool_id": "472735052",
       "metricool_uuid": "-1906718878924714283",
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
       "provider_byte_verification_run": 50051291543,
-      "provider_readback_checked_at": "2026-12-25T09:16:26Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PUBLISHED",
       "reported_public_url": "https://www.youtube.com/shorts/EbP-juzZtCo",
       "live_verification": {
-        "decision": "pending",
-        "checked_at": "2026-12-25T09:16:26Z",
-        "reason": "No independent live evidence yet."
-      }
+        "decision": "pass",
+        "url": "https://www.youtube.com/shorts/EbP-juzZtCo",
+        "checked_at": "2026-12-25T09:21:08.944916+00:00",
+        "video_id": "EbP-juzZtCo",
+        "title": "Can Insecticides Change What Water Bugs Eat? | Toxic Tales",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "verification_basis": "Public YouTube oEmbed title and author matched. The channel page confirmed the channel ID in workflow 51762080322. No anonymous playback claim.",
+        "run_id": 51762080322,
+        "job_id": 160019411608
+      },
+      "public_url": "https://www.youtube.com/shorts/EbP-juzZtCo"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-25T09:16:26Z",
-    "month": "2026-12",
+    "checked_at": "2026-12-25T12:15:51Z",
+    "calendar_checked_at": "2026-12-25T12:15:51Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
       "youtube": "UCDvftxMMdtGSntm-ezcPfCg"
     },
     "timezone": "Europe/Vienna",
-    "november_entries": 16,
     "december_entries": 18,
-    "calendar_entries": 36,
-    "matched_provider_entries": 36,
-    "full_metadata_snapshots_matched": 36,
-    "legacy_partial_metadata": 0,
     "december_published": 16,
     "december_reserved": 2,
-    "december_unresolved": 0,
     "december_projected": 18,
-    "cap": 20,
-    "missing_next_week_destinations": 0,
-    "earliest_missing_slot": null,
-    "provider_writes": [],
-    "tt015_instagram": {
-      "id": "470711389",
-      "uuid": "5343518701117984295",
-      "provider_status": "PUBLISHED",
-      "public_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
-      "detail": "Published",
-      "verified_at": "2026-12-24T06:21:06Z",
-      "provider_recovery_time": "2026-12-16T08:46:00+01:00",
-      "verification": "Two authenticated Metricool calendar readbacks for @toxic_tales_eco show PUBLISHED and the same Instagram Reel permalink on the original UUID. Approved caption and exact hosted video and cover verified. Anonymous Instagram playback not checked.",
-      "analytics_checked": true,
-      "analytics_result": "Fresh authenticated exact caption and permalink matched; 269 organic views. No anonymous playback.",
-      "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
-      "organic_views": 269
-    },
-    "tt015_youtube": {
-      "id": "458896799",
-      "uuid": "8208963178835168797",
-      "provider_status": "PUBLISHED",
-      "public_url": "https://www.youtube.com/shorts/SnKlLUjYVM8"
-    },
-    "tt008_exact_records": true,
-    "tt008_authorization_timestamp_discrepancy_preserved": true,
-    "tt009_probe": {
-      "run_id": 51429092209,
-      "job_id": 158916990300,
-      "public_verification": "Actual watchdog job passed and retained independently verified public Short thumbnail ERROR warning."
-    },
-    "owner_action_blockers": [],
-    "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only.",
-    "active_production_claim": null,
-    "production_claim_recovered_and_released": true,
-    "access_alert_check": {
-      "checked_at": "2026-12-25T09:16:26Z",
-      "matching_messages": 0,
-      "newer_revocation_found": false
-    },
-    "metadata_variance": [],
-    "tt016_public_verification": {
-      "instagram": {
-        "state": "verified",
-        "checked_at": "2026-12-22T17:29:47Z",
-        "live_verification": {
-          "decision": "pass",
-          "url": "https://www.instagram.com/reel/DhFY6_6Ijwq/",
-          "checked_at": "2026-12-22T17:29:47Z",
-          "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns the exact TT-016 reviewed caption, DOI, provider permalink, Instagram media ID and organic views; calendar reports PUBLISHED for the original UUID. Anonymous public page retrieval unavailable; no playback claimed.",
-          "instagram_handle": "toxic_tales_eco",
-          "instagram_media_id": "18119078396272974",
-          "analytics_timestamp_raw": "20261218090536",
-          "analytics_organic_views": 562,
-          "analytics_exact_caption_match": true,
-          "anonymous_playback_verified": false
-        }
-      },
-      "youtube": {
-        "state": "verified",
-        "run_id": 50264545869,
-        "job_id": 155031183653,
-        "artifact_id": 17211639124,
-        "live_verification": {
-          "decision": "pass",
-          "url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
-          "video_id": "lQIxw3ETRbw",
-          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
-          "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
-          "checked_at": "2026-12-18T09:16:27.802914+00:00",
-          "verification_basis": "Public oEmbed exact title and author URL with pinned channel ID independently verified by GitHub Actions 50264545869. yt-dlp blocked by bot check; no playback claimed.",
-          "public_oembed_title_match": true,
-          "public_oembed_author_url": "https://www.youtube.com/@toxic_tales_eco",
-          "public_channel_page_id_match": true,
-          "independent_public_metadata_workflow": "https://github.com/akshaymohan16/toxic-tales-library/actions/runs/50264545869",
-          "workflow_job": 155031183653,
-          "artifact_id": 17211639124
-        }
-      },
-      "request": {
-        "repository": "akshaymohan16/toxic-tales-library",
-        "episode_id": "TT-016",
-        "post_id": "TT-016-YOUTUBE-SHORT",
-        "metricool_uuid": "-1216548662823860835",
-        "video_id": "lQIxw3ETRbw",
-        "public_url": "https://www.youtube.com/shorts/lQIxw3ETRbw",
-        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
-        "title": "Why Do Insects Circle Artificial Lights? | Toxic Tales",
-        "doi": "10.1038/s41467-024-44785-3",
-        "release_fingerprint": "0179f63252f035d1e70a399228d43cf8b4e482706a9c4e1b059e81d9f1371c20"
-      },
-      "requested_at": "2026-12-18T09:12:42Z",
-      "request_path": "automation/youtube-public-verification-request.json",
-      "run_id": 50264545869,
-      "status": "both_verified",
-      "checked_at": "2026-12-21T20:19:30Z",
-      "organic_views": 562
-    },
-    "readiness_issue": "Existing open historical readiness issue #2 retained; no new live-provider incident.",
-    "public_web_verification": "Direct TT-019 Reel, Short, and source page retrieval unavailable. Current-day analytics returned zero rows on both networks. Independent public verification remains pending.",
-    "public_retrieval_this_run": "TT-018 exact Reel analytics matched; TT-019 not yet returned.",
-    "public_retrieval_limit": "Anonymous social playback and perceptual listening not verified.",
-    "tt018_publication": [
-      {
-        "id": "469117260",
-        "uuid": "-1192184345366019955",
-        "network": "instagram",
-        "status": "PUBLISHED",
-        "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
-        "independent_live_verification": "passed",
-        "live_verification": {
-          "decision": "pass",
-          "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/",
-          "checked_at": "2026-12-22T17:29:47Z",
-          "verification_basis": "Fresh authenticated own-account Instagram Reel analytics independently returns exact reviewed TT-018 caption, DOI, permalink and media ID; Metricool calendar reports PUBLISHED for original UUID. Anonymous playback not verified.",
-          "instagram_handle": "toxic_tales_eco",
-          "instagram_media_id": "18153856642566879",
-          "analytics_timestamp_raw": "20261222090856",
-          "analytics_organic_views": 175,
-          "analytics_exact_caption_match": true,
-          "anonymous_playback_verified": false
-        }
-      },
-      {
-        "id": "469117966",
-        "uuid": "5622574323872186979",
-        "network": "youtube",
-        "status": "PUBLISHED",
-        "url": "https://www.youtube.com/shorts/0ReBuCN28ng",
-        "independent_live_verification": "passed"
-      }
-    ],
-    "anonymous_public_lookup": "Direct web retrieval unavailable.",
+    "december_unresolved": 0,
     "january_entries": 2,
-    "alert_check": {
-      "checked_at": "2026-12-25T09:16:26Z",
-      "matching_messages": 0,
-      "newer_revocation_found": false
-    },
-    "public_lookup_limit": "No social playback or perceptual listening claimed.",
     "january_published": 0,
     "january_reserved": 2,
     "january_projected": 18,
+    "calendar_entries": 36,
+    "cap": 20,
+    "missing_next_week_destinations": 0,
+    "provider_writes": [],
+    "created_destinations": 0,
+    "owner_action_blockers": [],
+    "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
+    "provider_receipts": [
+      {
+        "episode_id": "TT-020",
+        "platform": "instagram",
+        "metricool_id": "485432714",
+        "metricool_uuid": "-6461459604921564508",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777473962,
+        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
+      },
+      {
+        "episode_id": "TT-020",
+        "platform": "youtube",
+        "metricool_id": "485432834",
+        "metricool_uuid": "8515818468290150853",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777473962,
+        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
+      },
+      {
+        "episode_id": "TT-021",
+        "platform": "instagram",
+        "metricool_id": "485433044",
+        "metricool_uuid": "3686828789759626488",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777522631,
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+      },
+      {
+        "episode_id": "TT-021",
+        "platform": "youtube",
+        "metricool_id": "485433089",
+        "metricool_uuid": "-4718834084926962199",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777522631,
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+      }
+    ],
+    "verified_release_run": 51776796934,
+    "verification_by_episode": {
+      "TT-020": 51777473962,
+      "TT-021": 51777522631
+    },
+    "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
+    "status": "scheduled_verified",
+    "note": "Owner-approved cinematic remakes in the original four reservations. Both projected month totals include remaining regular dates.",
+    "november_entries": 16,
+    "matched_provider_entries": 36,
+    "access_alert_check": {
+      "checked_at": "2026-12-25T12:15:51Z",
+      "matching_messages": 0,
+      "newer_revocation_found": false
+    },
+    "tt008_exact_records": true,
+    "tt008_authorization_timestamp_discrepancy_preserved": true,
+    "tt009_warning_retained": true,
+    "tt015_original_uuid_published": true,
+    "tt019_both_verified": true,
+    "metadata_variance": [],
+    "latest_watchdog": {
+      "run_id": 51777656732,
+      "job_id": 160069470908,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_run": 138,
+      "tests_passed": 134,
+      "tests_skipped": 4,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-25T12:15:51Z",
+      "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed."
+    },
     "latest_archive_attempt": {
-      "run_id": 51737959267,
-      "source_commit": "f85484f394e28e22379a48e17a0f24b2bd1bbc37",
+      "run_id": 51777656790,
+      "source_commit": "10c93d7fa880de4e2b308fb48b3186b4a49073bd",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 159941942946,
+          "job_id": 160069471257,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 159942816783,
+          "job_id": 160070086964,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 159943216544,
+          "job_id": 160070347443,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-25T06:18:44.357174Z",
-      "observed_at": "2026-12-25T09:16:26Z"
+      "verified_at": "2026-12-25T11:29:12.158182Z",
+      "observed_at": "2026-12-25T12:15:51Z"
     },
-    "latest_watchdog": {
-      "run_id": 51737959281,
-      "job_id": 159941942704,
-      "status": "completed",
-      "conclusion": "success",
-      "tests_passed": 125,
-      "policy_enforcement": "passed",
-      "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-25T09:16:26Z",
-      "basis": "Actual pre-update logs; not proof of TT-019 publication."
-    },
-    "calendar_checked_at": "2026-12-25T09:16:26Z",
-    "fresh_reel_analytics": [
-      {
-        "uuid": "-1192184345366019955",
-        "match": true,
-        "views": 1102,
-        "media_id": "18153856642566879",
-        "url": "https://www.instagram.com/reel/DhPsTn0h8Hs/"
-      }
-    ],
-    "tt019_publication": [
-      {
-        "post_id": "TT-019-REEL",
-        "id": "472734096",
-        "uuid": "2936081880227596097",
-        "platform": "instagram",
-        "provider_status": "PUBLISHED",
-        "reported_public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
-        "independent_live_verification": "pending",
-        "metadata_match": true
-      },
-      {
-        "post_id": "TT-019-YOUTUBE-SHORT",
-        "id": "472735052",
-        "uuid": "-1906718878924714283",
-        "platform": "youtube",
-        "provider_status": "PUBLISHED",
-        "reported_public_url": "https://www.youtube.com/shorts/EbP-juzZtCo",
-        "independent_live_verification": "pending",
-        "metadata_match": true
-      }
-    ]
+    "public_lookup_limit": "Anonymous social playback not verified; retained independent TT-019 account analytics and successful exact title/channel public metadata workflow.",
+    "readiness_issue": "Historical W51 issue remains open; current readiness passed."
   },
   "owner_action_blocker": null,
   "production_claim": {
@@ -383,18 +301,20 @@
     ],
     "observed_at": "2026-12-21T12:17:11Z"
   },
-  "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only.",
+  "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
   "latest_post_reconciliation_verification": {
-    "run_id": 51737959281,
-    "job_id": 159941942704,
+    "run_id": 51777656732,
+    "job_id": 160069470908,
     "status": "completed",
     "conclusion": "success",
-    "tests_passed": 125,
+    "tests_run": 138,
+    "tests_passed": 134,
+    "tests_skipped": 4,
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-25T09:16:26Z",
-    "basis": "Actual pre-update logs; not proof of TT-019 publication."
+    "observed_at": "2026-12-25T12:15:51Z",
+    "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed."
   },
   "pending_archive_verification": {
     "run_id": 50655243983,
@@ -1754,87 +1674,13 @@
     ]
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-25T09:16:26Z",
-    "status": "live_provider_reconciled_pending_independent_publication_verification",
+    "attempted_at": "2026-12-25T12:15:51Z",
+    "status": "complete_no_provider_writes",
     "brand_id": "7937614",
     "brand_read": "success",
+    "november_calendar": "success",
     "december_calendar": "success",
     "january_calendar": "success",
-    "fresh_quota_verified": true,
-    "confirmed_network_revocation": false,
-    "alert_check": {
-      "checked_at": "2026-12-25T09:16:26Z",
-      "matching_messages": 0,
-      "newer_revocation_found": false
-    },
-    "archive": {
-      "run_id": 51737959267,
-      "source_commit": "f85484f394e28e22379a48e17a0f24b2bd1bbc37",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 159941942946,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 159942816783,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 159943216544,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-25T06:18:44.357174Z",
-      "observed_at": "2026-12-25T09:16:26Z"
-    },
-    "watchdog": {
-      "run_id": 51737959281,
-      "job_id": 159941942704,
-      "status": "completed",
-      "conclusion": "success",
-      "tests_passed": 125,
-      "policy_enforcement": "passed",
-      "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-25T09:16:26Z",
-      "basis": "Actual pre-update logs; not proof of TT-019 publication."
-    },
-    "provider_writes": 0,
-    "at_risk_dates": [],
-    "today_slot": {
-      "episode_id": "TT-019",
-      "due": "2026-12-25T10:00:00+01:00",
-      "state": "provider_published_both_independent_verification_pending",
-      "receipts": [
-        {
-          "post_id": "TT-019-REEL",
-          "id": "472734096",
-          "uuid": "2936081880227596097",
-          "platform": "instagram",
-          "provider_status": "PUBLISHED",
-          "reported_public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
-          "independent_live_verification": "pending",
-          "metadata_match": true
-        },
-        {
-          "post_id": "TT-019-YOUTUBE-SHORT",
-          "id": "472735052",
-          "uuid": "-1906718878924714283",
-          "platform": "youtube",
-          "provider_status": "PUBLISHED",
-          "reported_public_url": "https://www.youtube.com/shorts/EbP-juzZtCo",
-          "independent_live_verification": "pending",
-          "metadata_match": true
-        }
-      ]
-    },
-    "current_and_next_week": "All eight destination receipts present; today's two reported PUBLISHED and awaiting independent verification; all four next-week reservations verified.",
-    "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only."
+    "fresh_quota_verified": true
   }
 }

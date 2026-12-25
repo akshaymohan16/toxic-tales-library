@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2026-12-25T11:25:44Z",
+  "updated_at": "2026-12-25T12:15:51Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -16,7 +16,7 @@
       "metricool_uuid": "-6461459604921564508",
       "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "provider_byte_verification_run": 51777473962,
-      "provider_readback_checked_at": "2026-12-25T11:25:44Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PENDING"
     },
     {
@@ -29,7 +29,7 @@
       "metricool_uuid": "8515818468290150853",
       "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "provider_byte_verification_run": 51777473962,
-      "provider_readback_checked_at": "2026-12-25T11:25:44Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PENDING"
     },
     {
@@ -42,7 +42,7 @@
       "metricool_uuid": "3686828789759626488",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-25T11:25:44Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PENDING"
     },
     {
@@ -55,13 +55,13 @@
       "metricool_uuid": "-4718834084926962199",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-25T11:25:44Z",
+      "provider_readback_checked_at": "2026-12-25T12:15:51Z",
       "provider_status": "PENDING"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-25T11:25:44Z",
-    "calendar_checked_at": "2026-12-25T11:25:44Z",
+    "checked_at": "2026-12-25T12:15:51Z",
+    "calendar_checked_at": "2026-12-25T12:15:51Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -77,38 +77,13 @@
     "january_published": 0,
     "january_reserved": 2,
     "january_projected": 18,
-    "calendar_entries": 20,
+    "calendar_entries": 36,
     "cap": 20,
     "missing_next_week_destinations": 0,
-    "provider_writes": [
-      {
-        "action": "update_existing",
-        "uuid": "-6461459604921564508",
-        "previous_id": "479877028",
-        "metricool_id": "485432714"
-      },
-      {
-        "action": "update_existing",
-        "uuid": "8515818468290150853",
-        "previous_id": "479878007",
-        "metricool_id": "485432834"
-      },
-      {
-        "action": "update_existing",
-        "uuid": "3686828789759626488",
-        "previous_id": "481187020",
-        "metricool_id": "485433044"
-      },
-      {
-        "action": "update_existing",
-        "uuid": "-4718834084926962199",
-        "previous_id": "481187866",
-        "metricool_id": "485433089"
-      }
-    ],
+    "provider_writes": [],
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Keep all four confirmed Living Proof reservations. Verify each network by original UUID after its due time. Report live URLs only when published. Continue production from TT-022 for the next unfilled Tuesday and Friday.",
+    "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -166,7 +141,62 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "scheduled_verified",
-    "note": "Owner-approved cinematic remakes in the original four reservations. Both projected month totals include remaining regular dates."
+    "note": "Owner-approved cinematic remakes in the original four reservations. Both projected month totals include remaining regular dates.",
+    "november_entries": 16,
+    "matched_provider_entries": 36,
+    "access_alert_check": {
+      "checked_at": "2026-12-25T12:15:51Z",
+      "matching_messages": 0,
+      "newer_revocation_found": false
+    },
+    "tt008_exact_records": true,
+    "tt008_authorization_timestamp_discrepancy_preserved": true,
+    "tt009_warning_retained": true,
+    "tt015_original_uuid_published": true,
+    "tt019_both_verified": true,
+    "metadata_variance": [],
+    "latest_watchdog": {
+      "run_id": 51777656732,
+      "job_id": 160069470908,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_run": 138,
+      "tests_passed": 134,
+      "tests_skipped": 4,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-25T12:15:51Z",
+      "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed."
+    },
+    "latest_archive_attempt": {
+      "run_id": 51777656790,
+      "source_commit": "10c93d7fa880de4e2b308fb48b3186b4a49073bd",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 160069471257,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 160070086964,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 160070347443,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-25T11:29:12.158182Z",
+      "observed_at": "2026-12-25T12:15:51Z"
+    },
+    "public_lookup_limit": "Anonymous social playback not verified; retained independent TT-019 account analytics and successful exact title/channel public metadata workflow.",
+    "readiness_issue": "Historical W51 issue remains open; current readiness passed."
   },
   "owner_action_blocker": null,
   "tt021_pending_provider_byte_verification": {
@@ -283,24 +313,27 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "Keep all four confirmed Living Proof reservations. Verify each network by original UUID after its due time. Report live URLs only when published. Continue production from TT-022 for the next unfilled Tuesday and Friday.",
+  "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
   "latest_post_reconciliation_verification": {
-    "run_id": 51737959281,
-    "job_id": 159941942704,
+    "run_id": 51777656732,
+    "job_id": 160069470908,
     "status": "completed",
     "conclusion": "success",
-    "tests_passed": 125,
+    "tests_run": 138,
+    "tests_passed": 134,
+    "tests_skipped": 4,
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-25T09:16:26Z",
-    "basis": "Actual pre-update logs; not proof of TT-019 publication."
+    "observed_at": "2026-12-25T12:15:51Z",
+    "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed."
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-25T11:25:44Z",
-    "status": "four_original_uuids_reconciled_after_media_replacement",
+    "attempted_at": "2026-12-25T12:15:51Z",
+    "status": "complete_no_provider_writes",
     "brand_id": "7937614",
     "brand_read": "success",
+    "november_calendar": "success",
     "december_calendar": "success",
     "january_calendar": "success",
     "fresh_quota_verified": true
