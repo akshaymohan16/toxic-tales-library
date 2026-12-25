@@ -2,7 +2,7 @@ name: Build and deploy Toxic Tales
 on:
   push:
     branches: [main]
-    paths: ['episodes/**', 'evidence/**', 'quality/**', 'assets/**', 'MEMORY.md', 'OPERATIONS.md', 'automation/config.json', 'automation/published.json', 'automation/enforce_reels_only.py', 'automation/test_enforce_reels_only.py', 'scripts/**', 'site/**', '.github/workflows/publish-library.yml', 'requirements.txt', 'requirements-motion.txt']
+    paths: ['episodes/**', 'evidence/**', 'quality/**', 'assets/**', 'MEMORY.md', 'OPERATIONS.md', 'automation/config.json', 'automation/published.json', 'automation/enforce_reels_only.py', 'automation/test_enforce_reels_only.py', 'automation/story_selection.py', 'automation/story_leads.json', 'automation/test_story_selection.py', 'automation/field_footage.py', 'automation/test_field_footage.py', 'scripts/**', 'site/**', '.github/workflows/publish-library.yml', 'requirements.txt', 'requirements-motion.txt']
   workflow_dispatch:
 permissions:
   contents: read
@@ -39,6 +39,8 @@ jobs:
       - name: Test and enforce Reels-only source policy
         run: |
           python -m unittest discover -s automation -p 'test_enforce_reels_only.py' -v
+          python -m unittest discover -s automation -p 'test_story_selection.py' -v
+          python -m unittest discover -s automation -p 'test_field_footage.py' -v
           python automation/enforce_reels_only.py
       - name: Restore exact approved exports before rendering
         run: python scripts/preserve_current_releases.py

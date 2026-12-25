@@ -12,6 +12,11 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+if __package__:
+    from .story_selection import serial, validate_contests
+else:
+    from story_selection import serial, validate_contests
+
 
 ZONE = ZoneInfo("Europe/Vienna")
 FROZEN_EPISODES = frozenset(f"TT-{i:03}" for i in range(1, 8))
@@ -190,13 +195,21 @@ def sanitize_queue(queue, ledger, first_slot, now, config=None):
 def run(root, sanitize=False, now=None):
     config = read(root / "automation/config.json")
     first_slot = validate_config(config)
-    for path in sorted((root / "episodes").glob("*.json")):
-        validate_episode(read(path), first_slot, config)
+    episodes = [read(path) for path in sorted((root / "episodes").glob("*.json"))]
+    for episode in episodes:
+        validate_episode(episode, first_slot, config)
+    future = any(serial(ep.get("id")) > 21 for ep in episodes)
+    ledger = read(root / "automation/published.json") if future or sanitize else None
+    if future:
+        decisions = validate_contests(episodes, read(root / "automation/story_leads.json"), ledger["posts"])
     if not sanitize:
+        if future:
+            return {"decision": "pass", "scope": "source cadence and future story selection",
+                    "story_contests": decisions}
         return {"decision": "pass", "scope": "new source cadence; legacy sources untouched"}
     now = now or datetime.now(timezone.utc)
     queue_path = root / "site/publish-queue.json"
-    queue, removed = sanitize_queue(read(queue_path), read(root / "automation/published.json"), first_slot, now, config)
+    queue, removed = sanitize_queue(read(queue_path), ledger, first_slot, now, config)
     write(queue_path, queue)
     health_path = root / "site/health.json"
     if health_path.exists():
@@ -205,6 +218,8 @@ def run(root, sanitize=False, now=None):
         write(health_path, health)
     result = {"decision": "pass", "checked_at": now.isoformat(), "queue_count": len(queue), "removed": removed,
               "note": "Policy filtering only; no release approval, scheduling or publication performed."}
+    if future:
+        result["story_contests"] = decisions
     write(root / "site/qa/reels-only-policy.json", result)
     return result
 

@@ -1,6 +1,6 @@
 # Toxic Tales automatic production and publishing
 
-Current owner instructions: 13 November 2026. Read automation/REELS_ONLY_POLICY.md and automation/config.json first. This document contains the active runbook; superseded instructions are archived in automation/history/HANDS_OFF_RUNBOOK_pre_cleanup_2026-11-13.md.
+Editorial update 25 December 2026. For every new story, follow automation/CREATIVE_DIRECTION.md and the story selection checks before signing the source. Keep all automation/preview/ media and the pitcher plant story outside the release path until the owner decides on the format. Existing episodes, reservations, publishing safeguards and schedules stay in force. Read automation/REELS_ONLY_POLICY.md and automation/config.json first. This document contains the active runbook; superseded instructions are archived in automation/history/HANDS_OFF_RUNBOOK_pre_cleanup_2026-11-13.md.
 
 ## Scope and schedule
 Only akshaymohan16/toxic-tales-library; Metricool brand 7937614; Instagram @toxic_tales_eco; YouTube UCDvftxMMdtGSntm-ezcPfCg. No other accounts or repositories. Hard EUR 0 additional cost: connected Metricool MCP, standard free public GitHub Actions, GitHub Pages and existing free local models only.
@@ -30,7 +30,7 @@ Screen at least six varied peer-reviewed ecology/ecotoxicology candidates for ge
 
 Apply quality/SCIENCE_JOURNALISM.md, PRODUCTION_STANDARD.md, VISUAL_STANDARD.md, EDITORIAL_REVIEW_SCHEMA.md, VISUAL_UPGRADE_2026-11.md, BRANDING_STANDARD.md and MOTION_STANDARD.md. Historical commentary in MEMORY.md/OPERATIONS.md cannot override current cadence or authorization.
 
-Use scripts/build_current.py with nature-motion-10. The current entrypoint dispatches current source-specific scenes and delegates legacy episodes to the unchanged scripts/build_motion.py implementation, preserving frozen release fingerprints and exports. Develop source-specific scenes when needed; never downgrade to a generic slideshow. Preserve the real logo, neural voice, captions, scientific uncertainty and actual rights. Actual study footage and reference footage must be labelled accurately. Never animate invented measurements.
+Use the current production_entrypoint in automation/config.json with nature-motion-10. The current entrypoint dispatches current source-specific scenes and delegates legacy episodes to the unchanged scripts/build_motion.py implementation, preserving frozen release fingerprints and exports. Develop source-specific scenes when needed; never downgrade to a generic slideshow. Preserve the real logo, neural voice, captions, scientific uncertainty and actual rights. Actual study footage and reference footage must be labelled accurately. Never animate invented measurements.
 
 Run python automation/enforce_reels_only.py before production. Render on standard GitHub-hosted runners so video creation does not require the owner's computer. A push touching episode/evidence/quality/renderer files triggers .github/workflows/publish-library.yml. Inspect actual run jobs/logs; never equate a committed request with a completed render. Use a separate reviewer to inspect the actual encoded export, all scenes/transitions and phone-scale text, and verify audio/ASR and critical terminology. Never claim playback/listening/review that did not occur. Failed review means repair or another candidate, not bypass.
 
