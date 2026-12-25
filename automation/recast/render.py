@@ -11,7 +11,7 @@ for i,relative in enumerate(('episodes','site/media','site/qa','quality/releases
     p=root/relative
     if p.exists():
         p.rename(root/('saved-'+str(i)))
-for name in ['scripts/build_recast.py','scripts/package_review_recast.py',f'scripts/cinema/tt_{number}_v1.cpp',f'episodes/tt-{number}.json',f'evidence/tt-{number}-cinema.md']:
+for name in ['scripts/production_cinema.py','scripts/build_recast.py','scripts/package_review_recast.py',f'scripts/cinema/tt_{number}_v1.cpp',f'episodes/tt-{number}.json',f'evidence/tt-{number}-cinema.md']:
     dest=root/name
     dest.parent.mkdir(parents=True,exist_ok=True)
     shutil.copyfile(staging/name,dest)
