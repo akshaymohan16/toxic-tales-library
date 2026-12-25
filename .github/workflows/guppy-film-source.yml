@@ -1,0 +1,23 @@
+name: Review original guppy study films
+on:
+  push:
+    branches: [main]
+    paths: ['automation/recast/source_check.py']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    if: github.repository == 'akshaymohan16/toxic-tales-library'
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python automation/recast/source_check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guppy-study-films
+          path: checked/
+          retention-days: 2
+          if-no-files-found: error
