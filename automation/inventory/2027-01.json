@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-25T12:15:51Z",
-  "updated_at": "2026-12-25T12:15:51Z",
+  "observed_at": "2026-12-25T15:14:19Z",
+  "updated_at": "2026-12-25T15:14:19Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -20,8 +20,8 @@
   "quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-25T12:15:51Z",
-    "observed_at": "2026-12-25T12:15:51Z",
+    "calendar_checked_at": "2026-12-25T15:14:19Z",
+    "observed_at": "2026-12-25T15:14:19Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -42,8 +42,8 @@
     "observation_detail": "0 published destinations, 2 scheduled and 16 further regular destinations. In-place updates retain both UUIDs."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-25T12:15:51Z",
-    "calendar_checked_at": "2026-12-25T12:15:51Z",
+    "checked_at": "2026-12-25T15:14:19Z",
+    "calendar_checked_at": "2026-12-25T15:14:19Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -62,7 +62,7 @@
     "calendar_entries": 36,
     "cap": 20,
     "missing_next_week_destinations": 0,
-    "provider_writes": [],
+    "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
     "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
@@ -127,7 +127,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-25T12:15:51Z",
+      "checked_at": "2026-12-25T15:14:19Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -138,8 +138,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 51777656732,
-      "job_id": 160069470908,
+      "run_id": 51783933262,
+      "job_id": 160089572169,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -148,36 +148,36 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-25T12:15:51Z",
-      "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed."
+      "observed_at": "2026-12-25T15:14:19Z",
+      "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed. TT-009 public metadata verified; provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 51777656790,
-      "source_commit": "10c93d7fa880de4e2b308fb48b3186b4a49073bd",
+      "run_id": 51783933270,
+      "source_commit": "35ae903559cda085dc13beb6a34694964fb454b4",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 160069471257,
+          "job_id": 160089571851,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 160070086964,
+          "job_id": 160090326094,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 160070347443,
+          "job_id": 160090578907,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-25T11:29:12.158182Z",
-      "observed_at": "2026-12-25T12:15:51Z"
+      "verified_at": "2026-12-25T12:22:00.312896Z",
+      "observed_at": "2026-12-25T15:14:19Z"
     },
-    "public_lookup_limit": "Anonymous social playback not verified; retained independent TT-019 account analytics and successful exact title/channel public metadata workflow.",
+    "public_lookup_limit": "Direct public web lookups of TT-019 social URLs and TT-020/021 source pages unavailable; no new playback claim. Existing independent TT-019 analytics and YouTube title/channel verification retained. Latest anonymous archive verification job verified 99 public files.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed."
   },
   "tt021_pending_provider_byte_verification": {
@@ -295,10 +295,10 @@
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
   "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
-  "last_provider_reconciled_at": "2026-12-25T12:15:51Z",
+  "last_provider_reconciled_at": "2026-12-25T15:14:19Z",
   "latest_post_reconciliation_verification": {
-    "run_id": 51777656732,
-    "job_id": 160069470908,
+    "run_id": 51783933262,
+    "job_id": 160089572169,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -307,11 +307,11 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-25T12:15:51Z",
-    "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed."
+    "observed_at": "2026-12-25T15:14:19Z",
+    "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed. TT-009 public metadata verified; provider ERROR retained."
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-25T12:15:51Z",
+    "attempted_at": "2026-12-25T15:14:19Z",
     "status": "complete_no_provider_writes",
     "brand_id": "7937614",
     "brand_read": "success",
@@ -432,5 +432,5 @@
     "workflow_prompts_verified": true,
     "alerts": "Creation records for the two replacements only. No publication notification."
   },
-  "last_calendar_readback": "2026-12-25T12:15:51Z"
+  "last_calendar_readback": "2026-12-25T15:14:19Z"
 }
