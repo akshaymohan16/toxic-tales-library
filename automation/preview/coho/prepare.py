@@ -11,7 +11,7 @@ out=Path('preview-inputs')
 out.mkdir(exist_ok=True)
 def get(url,limit,domains):
     request=urllib.request.Request(url,headers={'User-Agent':'ToxicTalesReview/1.0 (academic science communication; CC BY)'})
-    with urllib.request.urlopen(request,timeout=80) as r:
+    with urllib.request.urlopen(request,timeout=185) as r:
         u=urllib.parse.urlparse(r.geturl())
         assert u.scheme=='https' and any(u.hostname==d or u.hostname.endswith('.'+d) for d in domains)
         b=r.read(limit+1)
@@ -20,17 +20,45 @@ def get(url,limit,domains):
 
 if sys.argv[1]=='footage':
     import zipfile,io
-    url='https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5019255/supplementaryFiles'
+    import xml.etree.ElementTree as ET, re, tarfile
+    movie="JPE-53-398-s008.mov"
+    assert movie in Path("research/fulltext/PMC5019255/article.xml").read_text()
+    bucket="https://pmc-oa-opendata.s3.amazonaws.com/"
+    sources=[]
     try:
-        z=zipfile.ZipFile(io.BytesIO(get(url,95000000,['ebi.ac.uk','europepmc.org'])))
-        movie=next(n for n in z.namelist() if n.lower().endswith(('s008.mov','videos3.mov')))
-        if z.getinfo(movie).file_size>35000000: raise ValueError('bad movie size')
-        b=z.read(movie)
-    except Exception as e:
-        print('Supplementary package',type(e).__name__,getattr(e,'code',''))
-        url='https://onlinelibrary.wiley.com/doi/suppl/10.1111/1365-2664.12534/supinfo/jpe12534-sup-0008-videos3.mov'
-        b=get(url,35000000,['wiley.com','wileycdn.com','amazonaws.com'])
-        movie='jpe12534-sup-0008-VideoS3.mov'
+        index=ET.fromstring(get(bucket+"?list-type=2&prefix=PMC5019255.",100000,["amazonaws.com"]))
+        names=[n.text for n in index.findall(".//{*}Key") if n.text]
+        print('Found',len(names),'open objects')
+        for k in sorted(names,reverse=True):
+            if re.fullmatch(r'PMC5019255\.\d+/[\w/.-]*JPE-53-398-s008\.mov',k,re.I):
+                sources.append(bucket+k)
+    except Exception as e: print('PMC index',type(e).__name__)
+    sources.append(bucket+'PMC5019255.1/'+movie)
+    try:
+        raw=urllib.request.urlopen('https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC5019255',timeout=18).read(16000)
+        for link in ET.fromstring(raw).findall('.//link'):
+            f=link.get('href','')
+            if f.startswith('ftp://ftp.ncbi.nlm.nih.gov/pub/pmc/oa_package/') and f.endswith('PMC5019255.tar.gz'):
+                sources.append(f.replace('ftp://','https://'))
+    except Exception as e: print('OA',type(e).__name__)
+    sources.append('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5019255/supplementaryFiles')
+    for url in dict.fromkeys(sources):
+        try:
+            print('Reading',url,flush=True)
+            data=get(url,125000000,['amazonaws.com','nih.gov','ebi.ac.uk','europepmc.org'])
+            if url.endswith('.tar.gz'):
+                with tarfile.open(fileobj=io.BytesIO(data),mode='r:gz') as f:
+                    m=next(x for x in f if x.isfile() and x.name.endswith('/'+movie) and x.size<35000000)
+                    b=f.extractfile(m).read()
+            elif url.endswith('Files'):
+                with zipfile.ZipFile(io.BytesIO(data)) as z:
+                    member=next(n for n in z.namelist() if n.endswith(movie))
+                    if z.getinfo(member).file_size>35000000: raise ValueError('bad movie size')
+                    b=z.read(member)
+            else: b=data
+            if len(b)>1000000 and any(x in b[:64] for x in (b'moov',b'mdat',b'ftyp',b'wide')):break
+        except Exception as e:print(type(e).__name__,getattr(e,'code',''))
+    else: raise RuntimeError('No valid S3 footage')
     if not any(k in b[:64] for k in [b'ftyp',b'mdat',b'moov']):raise ValueError('Invalid file')
     (out/'s3.mov').write_bytes(b)
     (out/'source.json').write_text(json.dumps(dict(author='Spromberg et al. (2016)',url=url,member=movie,sha256=sha(b),license='CC BY 4.0',doi=p['doi'],clip='Video S3'),indent=2))

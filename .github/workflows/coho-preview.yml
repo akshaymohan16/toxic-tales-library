@@ -2,7 +2,7 @@ name: Prepare unpublished coho film
 on:
   push:
     branches: [main]
-    paths: ['automation/preview/coho/film.json']
+    paths: ['automation/preview/coho/film.json', 'automation/preview/coho/prepare.py']
   workflow_dispatch:
 permissions:
   contents: read
