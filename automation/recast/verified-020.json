@@ -1,0 +1,114 @@
+{
+  "episode_id": "TT-020",
+  "status": "success",
+  "conclusion": "success",
+  "request_path": "automation/recast/verification-020.json",
+  "request": {
+    "repository": "akshaymohan16/toxic-tales-library",
+    "brand_id": "7937614",
+    "episode_id": "TT-020",
+    "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
+    "source_commit": "e0b38eb0a31f8a0c860ab8e67ad20599e288acf1",
+    "files": [
+      {
+        "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4",
+        "role": "source_video",
+        "expected_sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c"
+      },
+      {
+        "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg",
+        "role": "source_cover",
+        "expected_sha256": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c"
+      },
+      {
+        "url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
+        "role": "provider_video",
+        "expected_sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c"
+      },
+      {
+        "url": "https://static.metricool.com/planner/202612/7937614-file-14646992581073302183.jpeg",
+        "role": "provider_cover",
+        "expected_sha256": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c"
+      },
+      {
+        "url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
+        "role": "provider_video",
+        "expected_sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c"
+      }
+    ]
+  },
+  "source_commit": "e0b38eb0a31f8a0c860ab8e67ad20599e288acf1",
+  "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
+  "run_id": 51777473962,
+  "job_id": 160068874810,
+  "artifact_id": 17845002327,
+  "checked_at": "2026-12-25T11:25:06.875499+00:00",
+  "report": {
+    "checked_at": "2026-12-25T11:25:06.875499+00:00",
+    "repository": "akshaymohan16/toxic-tales-library",
+    "brand_id": "7937614",
+    "episode_id": "TT-020",
+    "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
+    "source_commit": "e0b38eb0a31f8a0c860ab8e67ad20599e288acf1",
+    "files": {
+      "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4": {
+        "role": "source_video",
+        "expected_sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "http_status": 200,
+        "bytes": 38834620,
+        "decision": "pass",
+        "attempts": 1,
+        "checked_at": "2026-12-25T11:25:02.906790+00:00",
+        "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86.mp4"
+      },
+      "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg": {
+        "role": "source_cover",
+        "expected_sha256": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c",
+        "sha256": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c",
+        "http_status": 200,
+        "bytes": 651148,
+        "decision": "pass",
+        "attempts": 1,
+        "checked_at": "2026-12-25T11:25:03.217187+00:00",
+        "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg"
+      },
+      "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4": {
+        "role": "provider_video",
+        "expected_sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "http_status": 200,
+        "bytes": 38834620,
+        "decision": "pass",
+        "attempts": 1,
+        "checked_at": "2026-12-25T11:25:04.723192+00:00",
+        "final_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4"
+      },
+      "https://static.metricool.com/planner/202612/7937614-file-14646992581073302183.jpeg": {
+        "role": "provider_cover",
+        "expected_sha256": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c",
+        "sha256": "3443d891044c8950ce8bbdb599577196adbbeca25c98601b1a92bd0d53b9ae1c",
+        "http_status": 200,
+        "bytes": 651148,
+        "decision": "pass",
+        "attempts": 1,
+        "checked_at": "2026-12-25T11:25:05.410061+00:00",
+        "final_url": "https://static.metricool.com/planner/202612/7937614-file-14646992581073302183.jpeg"
+      },
+      "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4": {
+        "role": "provider_video",
+        "expected_sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "sha256": "be172be35a54f0c43dfa1e51eee17ef9c5ac6a998bcf0841c6cf0d910d41540c",
+        "http_status": 200,
+        "bytes": 38834620,
+        "decision": "pass",
+        "attempts": 1,
+        "checked_at": "2026-12-25T11:25:06.875461+00:00",
+        "final_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4"
+      }
+    },
+    "passed": true,
+    "decision": "pass"
+  },
+  "next_action": "Retain the two reservations and confirm actual publication after the due time."
+}
