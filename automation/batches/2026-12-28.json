@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2026-12-25T15:14:19Z",
+  "updated_at": "2026-12-25T17:19:45Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -16,7 +16,7 @@
       "metricool_uuid": "-6461459604921564508",
       "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "provider_byte_verification_run": 51777473962,
-      "provider_readback_checked_at": "2026-12-25T15:14:19Z",
+      "provider_readback_checked_at": "2026-12-25T17:19:45Z",
       "provider_status": "PENDING"
     },
     {
@@ -29,7 +29,7 @@
       "metricool_uuid": "8515818468290150853",
       "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "provider_byte_verification_run": 51777473962,
-      "provider_readback_checked_at": "2026-12-25T15:14:19Z",
+      "provider_readback_checked_at": "2026-12-25T17:19:45Z",
       "provider_status": "PENDING"
     },
     {
@@ -42,7 +42,7 @@
       "metricool_uuid": "3686828789759626488",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-25T15:14:19Z",
+      "provider_readback_checked_at": "2026-12-25T17:19:45Z",
       "provider_status": "PENDING"
     },
     {
@@ -55,13 +55,13 @@
       "metricool_uuid": "-4718834084926962199",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-25T15:14:19Z",
+      "provider_readback_checked_at": "2026-12-25T17:19:45Z",
       "provider_status": "PENDING"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-25T15:14:19Z",
-    "calendar_checked_at": "2026-12-25T15:14:19Z",
+    "checked_at": "2026-12-25T17:19:45Z",
+    "calendar_checked_at": "2026-12-25T17:19:45Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -145,7 +145,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-25T15:14:19Z",
+      "checked_at": "2026-12-25T17:19:45Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -156,8 +156,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 51783933262,
-      "job_id": 160089572169,
+      "run_id": 51805736813,
+      "job_id": 160158989014,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -166,36 +166,36 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-25T15:14:19Z",
+      "observed_at": "2026-12-25T17:19:45Z",
       "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed. TT-009 public metadata verified; provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 51783933270,
-      "source_commit": "35ae903559cda085dc13beb6a34694964fb454b4",
+      "run_id": 51805736810,
+      "source_commit": "26d3cdc84c4874ae17ae588ffb8df3978cf8fb1c",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 160089571851,
+          "job_id": 160158988927,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 160090326094,
+          "job_id": 160159592502,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 160090578907,
+          "job_id": 160159854466,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-25T12:22:00.312896Z",
-      "observed_at": "2026-12-25T15:14:19Z"
+      "verified_at": "2026-12-25T15:19:31.446548Z",
+      "observed_at": "2026-12-25T17:19:45Z"
     },
-    "public_lookup_limit": "Direct public web lookups of TT-019 social URLs and TT-020/021 source pages unavailable; no new playback claim. Existing independent TT-019 analytics and YouTube title/channel verification retained. Latest anonymous archive verification job verified 99 public files.",
+    "public_lookup_limit": "Direct public web lookups of TT-019 social URLs and TT-020/021 source pages unavailable; no new playback claim. Prior independently verified TT-019 analytics and YouTube title/channel retained; current GitHub anonymous archive verification confirms 99 files.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed."
   },
   "owner_action_blocker": null,
@@ -315,8 +315,8 @@
   },
   "next_action": "Current and following week complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. TT-022 is next new film when a genuine buffer vacancy arises.",
   "latest_post_reconciliation_verification": {
-    "run_id": 51783933262,
-    "job_id": 160089572169,
+    "run_id": 51805736813,
+    "job_id": 160158989014,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -325,11 +325,11 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-25T15:14:19Z",
+    "observed_at": "2026-12-25T17:19:45Z",
     "basis": "Actual job log: Ran 138 tests, OK (skipped=4); policy and readiness passed. TT-009 public metadata verified; provider ERROR retained."
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-25T15:14:19Z",
+    "attempted_at": "2026-12-25T17:19:45Z",
     "status": "complete_no_provider_writes",
     "brand_id": "7937614",
     "brand_read": "success",
