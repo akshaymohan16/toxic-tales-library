@@ -6,7 +6,7 @@
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only.",
+  "decision": "TT-019 both verified on the original platform IDs. Direct links shared in chat. No provider writes. Living Proof now active for new episodes.",
   "quota": {
     "month": "2026-12",
     "observed_used": 16,
@@ -82,9 +82,11 @@
       "TT-016-YOUTUBE-SHORT",
       "TT-016-REEL",
       "TT-018-YOUTUBE-SHORT",
-      "TT-018-REEL"
+      "TT-018-REEL",
+      "TT-019-REEL",
+      "TT-019-YOUTUBE-SHORT"
     ],
-    "latest_delivery": "2026-12-22T12:16:34.984Z",
+    "latest_delivery": "2026-12-25T10:29:59Z",
     "delivery_status": "TT-018 Instagram task-result publication confirmation; device/email delivery unverified."
   },
   "next_batch": {
@@ -521,7 +523,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only.",
+  "automatic_next_step": "Verify the deployed TT-019 links on the research archive. Preserve both existing reservations on 29 December and 1 January. Use Living Proof for new episodes from TT-022 and follow the current calendar.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 2,
   "published_provider_receipts": 29,
@@ -6340,7 +6342,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only.",
+  "next_action": "Verify the deployed TT-019 links on the research archive. Preserve both existing reservations on 29 December and 1 January. Use Living Proof for new episodes from TT-022 and follow the current calendar.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -8140,7 +8142,7 @@
     "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only."
   },
   "tt019_public_verification": {
-    "state": "pending",
+    "state": "both_verified",
     "request_path": "automation/youtube-public-verification-request.json",
     "request": {
       "repository": "akshaymohan16/toxic-tales-library",
@@ -8155,8 +8157,38 @@
       "release_fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189"
     },
     "requested_at": "2026-12-25T09:16:26Z",
-    "instagram_analytics_rows_today": 0,
+    "instagram_analytics_rows_today": 1,
     "youtube_analytics_rows_today": 0,
-    "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only."
+    "next_action": "Verify the deployed TT-019 links on the research archive. Preserve both existing reservations on 29 December and 1 January. Use Living Proof for new episodes from TT-022 and follow the current calendar.",
+    "instagram": {
+      "decision": "pass",
+      "url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+      "checked_at": "2026-12-25T10:29:59Z",
+      "verification_basis": "Current authenticated Instagram Reel analytics for this account returned the exact caption, DOI, media ID and URL matching the original published reservation. Anonymous playback was not checked.",
+      "instagram_handle": "toxic_tales_eco",
+      "instagram_media_id": "18104102498655926",
+      "analytics_timestamp": "20261225090905"
+    },
+    "youtube": {
+      "decision": "pass",
+      "url": "https://www.youtube.com/shorts/EbP-juzZtCo",
+      "checked_at": "2026-12-25T09:21:08.944916+00:00",
+      "video_id": "EbP-juzZtCo",
+      "title": "Can Insecticides Change What Water Bugs Eat? | Toxic Tales",
+      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+      "verification_basis": "Public YouTube oEmbed title and author matched. The channel page confirmed the channel ID in workflow 51762080322. No anonymous playback claim.",
+      "run_id": 51762080322,
+      "job_id": 160019411608
+    },
+    "status": "both_verified",
+    "checked_at": "2026-12-25T10:29:59Z"
+  },
+  "cinema_activation": {
+    "commit": "f6094583749b69bf37670a542d133358904bca80",
+    "checked_at": "2026-12-25T10:29:59Z",
+    "weekly_and_publisher_instructions_verified": true,
+    "original_schedules_preserved": true,
+    "calendar_verified_through": "2027-01-08",
+    "provider_writes": 0
   }
 }

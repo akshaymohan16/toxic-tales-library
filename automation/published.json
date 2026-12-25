@@ -3706,7 +3706,7 @@
       "metricool_uuid": "2936081880227596097",
       "publication_date": "2026-12-25T10:00:00+01:00",
       "timezone": "Europe/Vienna",
-      "status": "pending_confirmation",
+      "status": "published",
       "provider_status": "PUBLISHED",
       "auto_publish": true,
       "draft": false,
@@ -3779,7 +3779,7 @@
         "creatorUserId": 6223629,
         "brandTags": []
       },
-      "publication_confirmation": "Metricool PUBLISHED and expected permalink; independent live evidence pending. No duplicate or resubmission.",
+      "publication_confirmation": "Current authenticated Instagram Reel analytics for this account returned the exact caption, DOI, media ID and URL matching the original published reservation. Anonymous playback was not checked.",
       "duplicate_guard": "Original exact slot claimed and intent saved; independently read back. Never repeat provider submission.",
       "last_provider_reconciled_at": "2026-12-25T09:16:26Z",
       "source_cover_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-019-when-a-water-bug-eats-less-6c17b8e94006_cover.jpg",
@@ -3790,7 +3790,18 @@
       "provider_byte_verification_run": 50051291543,
       "metricool_cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
       "provider_detailed_status": "Published",
-      "reported_public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/"
+      "reported_public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+      "public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+      "live_verification": {
+        "decision": "pass",
+        "url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
+        "checked_at": "2026-12-25T10:29:59Z",
+        "verification_basis": "Current authenticated Instagram Reel analytics for this account returned the exact caption, DOI, media ID and URL matching the original published reservation. Anonymous playback was not checked.",
+        "instagram_handle": "toxic_tales_eco",
+        "instagram_media_id": "18104102498655926",
+        "analytics_timestamp": "20261225090905"
+      },
+      "published_confirmed_at": "2026-12-25T10:29:59Z"
     },
     {
       "post_id": "TT-019-YOUTUBE-SHORT",
@@ -3802,7 +3813,7 @@
       "metricool_uuid": "-1906718878924714283",
       "publication_date": "2026-12-25T10:00:00+01:00",
       "timezone": "Europe/Vienna",
-      "status": "pending_confirmation",
+      "status": "published",
       "provider_status": "PUBLISHED",
       "auto_publish": true,
       "draft": false,
@@ -3888,7 +3899,7 @@
         "creatorUserId": 6223629,
         "brandTags": []
       },
-      "publication_confirmation": "Metricool PUBLISHED and expected permalink; independent live evidence pending. No duplicate or resubmission.",
+      "publication_confirmation": "Public YouTube oEmbed title and author matched. The channel page confirmed the channel ID in workflow 51762080322. No anonymous playback claim.",
       "duplicate_guard": "Original exact slot claimed and intent saved; independently read back. Never repeat provider submission.",
       "last_provider_reconciled_at": "2026-12-25T09:16:26Z",
       "source_post_id": "TT-019-REEL",
@@ -3916,7 +3927,20 @@
       },
       "provider_byte_verification_run": 50051291543,
       "provider_detailed_status": "Published",
-      "reported_public_url": "https://www.youtube.com/shorts/EbP-juzZtCo"
+      "reported_public_url": "https://www.youtube.com/shorts/EbP-juzZtCo",
+      "public_url": "https://www.youtube.com/shorts/EbP-juzZtCo",
+      "live_verification": {
+        "decision": "pass",
+        "url": "https://www.youtube.com/shorts/EbP-juzZtCo",
+        "checked_at": "2026-12-25T09:21:08.944916+00:00",
+        "video_id": "EbP-juzZtCo",
+        "title": "Can Insecticides Change What Water Bugs Eat? | Toxic Tales",
+        "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+        "verification_basis": "Public YouTube oEmbed title and author matched. The channel page confirmed the channel ID in workflow 51762080322. No anonymous playback claim.",
+        "run_id": 51762080322,
+        "job_id": 160019411608
+      },
+      "published_confirmed_at": "2026-12-25T10:29:59Z"
     },
     {
       "post_id": "TT-020-REEL",
@@ -4376,7 +4400,9 @@
     "TT-016-YOUTUBE-SHORT",
     "TT-016-REEL",
     "TT-018-YOUTUBE-SHORT",
-    "TT-018-REEL"
+    "TT-018-REEL",
+    "TT-019-REEL",
+    "TT-019-YOUTUBE-SHORT"
   ],
   "last_provider_reconciled_at": "2026-12-25T09:16:26Z",
   "last_provider_reconciliation": {
@@ -4928,5 +4954,13 @@
     },
     "current_and_next_week": "All eight destination receipts present; today's two reported PUBLISHED and awaiting independent verification; all four next-week reservations verified.",
     "next_action": "Metricool access restored; preserve original receipts. TT-019 both provider PUBLISHED with matching exact reviewed metadata, independent live evidence pending: retry authenticated Instagram Reel analytics and read exact YouTube public verification workflow result. No duplicate, update, render or publication alert until verification. Dec 29 and Jan 1 both pairs present; reconcile only."
+  },
+  "tt019_live_confirmation": {
+    "confirmed_at": "2026-12-25T10:29:59Z",
+    "post_ids": [
+      "TT-019-REEL",
+      "TT-019-YOUTUBE-SHORT"
+    ],
+    "basis": "TT-019 both verified on the original platform IDs. Direct links shared in chat. No provider writes. Living Proof now active for new episodes."
   }
 }
