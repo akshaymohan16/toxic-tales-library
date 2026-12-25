@@ -2730,508 +2730,70 @@
       "provider_byte_verification_run": 50051291543
     },
     "production:2026-12-29": {
-      "owner_run_id": "publisher:2026-12-21T20:19:30Z",
-      "phase": "release_deployment_handoff",
-      "claimed_at": "2026-12-21T20:19:30Z",
-      "expires_at": "2026-12-21T21:19:30Z",
-      "status": "released",
-      "publication_date": "2026-12-29T10:00:00+01:00",
-      "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
-      "pending_paper_retrieval": {
-        "request_id": "dec29-jan01-behaviour-reserve-20261221",
-        "request_path": "automation/paper-retrieval-request.json",
-        "status": "completed_success",
-        "requested_at": "2026-12-21T09:13:33Z",
-        "slot": "2026-12-29T10:00:00+01:00",
-        "papers": [
-          {
-            "pmcid": "PMC3629028",
-            "expected_doi": "10.1371/journal.pone.0061617"
-          },
-          {
-            "pmcid": "PMC10354471",
-            "expected_doi": "10.1098/rsos.230530"
-          },
-          {
-            "pmcid": "PMC5156895",
-            "expected_doi": "10.1093/conphys/cow064"
-          }
-        ],
-        "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
-        "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
-        "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
-        "run_id": 50768038729,
-        "test_job_id": 156663534276,
-        "test_status": "completed",
-        "conclusion": "success",
-        "test_conclusion": "success",
-        "retrieve_job_id": 156663823758,
-        "retrieve_status": "completed",
-        "retrieve_conclusion": "success",
-        "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
-        "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
-        "cached_pmcids": [
-          "PMC3629028",
-          "PMC10354471",
-          "PMC5156895"
-        ],
-        "observed_at": "2026-12-21T12:17:11Z"
-      },
       "episode_id": "TT-020",
-      "doi": "10.1371/journal.pone.0061617",
-      "prior_claim_owner": "publisher:2026-12-21T17:17:56Z",
-      "reason": "No Dec 29 reservations; prior claim released; actual corrected export review passed.",
-      "pending_reference_pin": {
-        "episode_id": "TT-020",
-        "status": "completed_success_log_reviewed",
-        "request_path": "automation/qa/tt-020-asset-request.json",
-        "workflow": ".github/workflows/tt020-reference-pin.yml",
-        "requested_at": "2026-12-21T12:17:11Z",
-        "next_action": "Use exact pinned bytes in source. No repeat pin; complete source-specific pre-render, then independently review exact encoded export.",
-        "source_commit": "2fc5057585d97aa293ee525eae07952fc161e981",
-        "run_id": 50799893430,
-        "job_id": 156771055726,
-        "conclusion": "success",
-        "actual_jobs": [
-          {
-            "id": 156771055726,
-            "name": "pin",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "observed_at": "2026-12-21T12:24:00.7409712Z",
-        "request_sha256": "d62fdf8356e9fcdeb2b4b571d1b763df1447841323720fcc65db8d83abe61afd",
-        "asset_sha256": "75ae9a87bb14048b2f5900bfe1ad50caddd21d7bbd354a6f8668559eeeb69430",
-        "asset_bytes": 992186,
-        "licence": "CC BY 4.0",
-        "asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Trinidadian_guppy_%28Poecilia_reticulata%29_male.png"
-      },
-      "provider_write_occurred": false,
-      "pending_build": {
-        "episode_id": "TT-020",
-        "status": "in_progress",
-        "source_path": "episodes/tt-020.json",
-        "editorial_source_sha256": "63105181a07d419965ab7c3426a5ae7ba46c7b225a5136c8d145b9a219b47cce",
-        "source_episode_file_sha256": "e6eacde70ac3ccb5fee0b7eb0ac5ce561df79d70ed296d664ad506b2463f511a",
-        "evidence_sha256": "75e7345e1af4678c8ffd31890f26237d809047f19b0b3c06046a730a703640cd",
-        "entrypoint": "scripts/build_guppy.py",
-        "renderer_path": "scripts/production_guppy.py",
-        "requested_at": "2026-12-21T17:17:56Z",
-        "prior_completed_build": {
-          "run_id": 50832162487,
-          "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
-          "actual_jobs": [
-            {
-              "job_id": 156883907913,
-              "name": "build",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "job_id": 156886190204,
-              "name": "deploy",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "job_id": 156886545736,
-              "name": "verify-public-media",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "review_artifact_id": 17452171673,
-          "pages_artifact_id": 17452276391,
-          "conclusion": "success"
-        },
-        "prior_export_review": {
-          "episode_id": "TT-020",
-          "status": "completed_success_export_review_held_duration",
-          "run_id": 50832162487,
-          "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
-          "actual_jobs": [
-            {
-              "job_id": 156883907913,
-              "name": "build",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "job_id": 156886190204,
-              "name": "deploy",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "job_id": 156886545736,
-              "name": "verify-public-media",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "review_artifact_id": 17452171673,
-          "pages_artifact_id": 17452276391,
-          "live_verification_artifact_id": 17450698806,
-          "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
-          "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
-          "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
-          "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
-          "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
-          "package_members_verified": 59,
-          "public_files_verified": 95,
-          "duration_seconds": 44.583008,
-          "technical_decode": "pass",
-          "loudness_lufs": -16.6,
-          "true_peak_dbtp": -5.3,
-          "final_asr_similarity": 0.9880478,
-          "minimum_segment_similarity": 0.88,
-          "reviewed_at": "2026-12-21T17:17:56Z",
-          "review_decision": "hold",
-          "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
-          "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
-          "release": false
-        },
-        "repair": "Only unreleased segment 8 speech/captions and exact pre-render review metadata changed. Adds explicit study-supported repeated-measures limitation; no padding, frozen renderer or evidence changes.",
-        "next_action": "Resume exact new source build for TT-020 after adding the spoken repeated-jumps/independent-animals distinction to segment 8. Verify actual jobs/artifacts, 45–95s written envelope and all independent encoded review and release gates before Dec 29 submission. No restart of completed old render; January 1 pair remains missing.",
-        "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
-        "run_id": 50858136256,
-        "actual_jobs": [
-          {
-            "job_id": 156972482107,
-            "name": "build",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "watchdog_run_id": 50858136259,
-        "watchdog_actual_jobs": [
-          {
-            "job_id": 156972482157,
-            "name": "audit",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ]
-      },
-      "prior_export_review": {
-        "episode_id": "TT-020",
-        "status": "completed_success_export_review_held_duration",
-        "run_id": 50832162487,
-        "source_commit": "1e153d375b70a9f5649bd97960c8c28bf52aca61",
-        "actual_jobs": [
-          {
-            "job_id": 156883907913,
-            "name": "build",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "job_id": 156886190204,
-            "name": "deploy",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "job_id": 156886545736,
-            "name": "verify-public-media",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "review_artifact_id": 17452171673,
-        "pages_artifact_id": 17452276391,
-        "live_verification_artifact_id": 17450698806,
-        "review_index_sha256": "3f68f179f328d306b342a2f4134c71522bd54f77db7447ad64d30fa7ff0fe331",
-        "manifest_sha256": "6cf18c6fe07ef3b9c5eb9d35d46d6bb6504a55a6386e833e588eb09fb4240121",
-        "fingerprint": "6de852373bfe8ba5f79b4e656673d7b539504071ffcb48daee3d9c413c47e21c",
-        "video_sha256": "af8242123bbe1619f04fb11f433826646960a6f467458d2fd1005a1841bbb480",
-        "cover_sha256": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868",
-        "package_members_verified": 59,
-        "public_files_verified": 95,
-        "duration_seconds": 44.583008,
-        "technical_decode": "pass",
-        "loudness_lufs": -16.6,
-        "true_peak_dbtp": -5.3,
-        "final_asr_similarity": 0.9880478,
-        "minimum_segment_similarity": 0.88,
-        "reviewed_at": "2026-12-21T17:17:56Z",
-        "review_decision": "hold",
-        "finding": "Actual corrected cover now promises how, not why. Independent exact Pages MP4 and cover hashes, research HTML and anonymous report matched. Full decode clean, 1080x1920 24 fps AAC. All 11 midpoints, 22 early shot samples, 20 boundary frames, opening at 0/1s, final and cover inspected. No obvious collisions; minor small secondary labels, meaningful phase-specific conceptual motion, reference imagery and scientific scope clear. No perceptual listening or continuous playback claimed. Duration 44.583008s is below the written 45–95s envelope in quality/PRODUCTION_STANDARD.md, despite active nature renderer allowing 35–80s. Preserve stricter written standard and precedent TT-015; do not approve. Improve narration by explicitly distinguishing repeated jumps from independent animals.",
-        "science": "Original complete PMC3629028 main text and exact cache record previously verified; focal paper and evidence reread, fresh PLOS/PubMed notice searches no focal correction found. Separate 5 males/20 jumps and 4 males/22 water-only phase; reported 3.52 mean body lengths; dispersal untested. Supplemental videos not used or viewed. Separately licensed CC BY 4.0 guppy reference source reconfirmed, exact pinned receipt retained.",
-        "release": false
-      },
-      "released_at": "2026-12-21T20:20:15Z",
-      "release_reason": "Exact independent release committed; no provider write; next run reconcile and verify release deployment.",
-      "pending_release_deployment": {
-        "episode_id": "TT-020",
-        "status": "pending_release_deployment",
-        "fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
-        "source_commit": "2506057f5516491800279d268b1bb14a1b444cb4",
-        "review_run": 50858136256,
-        "review_artifact_id": 17461803715,
-        "source_files_sha256": {
-          "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab.mp4": "ff6ac23d510e1e12d12fb812d5b6d08ad2cccbd117c5504f8e859725ea64c273",
-          "media/tt-020-a-guppy-backwards-takeoff-446fcd7465ab_cover.jpg": "07e9a8d8a62fd5910bedcd03a174addf4d173a00b023a3e9b19be46a9496a868"
-        },
-        "requested_at": "2026-12-21T20:20:15Z",
-        "next_action": "Resume actual release deployment run 50890621089; inspect build, deploy and public verification jobs; match queue exact fingerprint, media and research SHA before both Dec 29 submissions. No restart.",
-        "release_commit": "0ce0b2b3d1fb5cd06577e0954c8d491648a10003",
-        "run_id": 50890621089,
-        "actual_jobs": [],
-        "observed_at": "2026-12-21T20:22:23Z"
-      }
+      "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
+      "claimed_at": "2026-12-25T10:40:45Z",
+      "expires_at": "2026-12-25T12:06:00Z",
+      "phase": "owner_authorized_cinematic_replacement",
+      "publication_date": "2026-12-29T10:00:00+01:00",
+      "guard": "Replace existing reservations in place only after independent exact export review, verified hosting, calendar and quota checks. Never create duplicates. Preserve originals until verified."
     },
     "submission:instagram:2026-12-29T10:00:Europe/Vienna": {
-      "owner_run_id": "publisher:2026-12-22T06:23:15Z",
-      "phase": "receipt_and_bytes_verified",
-      "claimed_at": "2026-12-22T06:23:15Z",
-      "expires_at": "2026-12-22T06:53:15Z",
-      "status": "complete",
       "episode_id": "TT-020",
-      "doi": "10.1371/journal.pone.0061617",
-      "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
+      "claimed_at": "2026-12-25T10:40:45Z",
+      "expires_at": "2026-12-25T12:06:00Z",
+      "phase": "owner_authorized_cinematic_replacement",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "intent_path": "automation/instagram/TT-020-intent.json",
-      "provider_write_occurred": true,
+      "platform": "instagram",
       "metricool_uuid": "-6461459604921564508",
-      "metricool_id": "479877028",
-      "completed_at": "2026-12-22T06:25:22Z",
-      "hash_verified_at": "2026-12-22T06:27:37.426616+00:00",
-      "provider_byte_verification_run": 50990379275
+      "metricool_id": 479877028,
+      "guard": "Replace existing reservations in place only after independent exact export review, verified hosting, calendar and quota checks. Never create duplicates. Preserve originals until verified."
     },
     "submission:youtube:2026-12-29T10:00:Europe/Vienna": {
-      "owner_run_id": "publisher:2026-12-22T06:23:15Z",
-      "phase": "receipt_and_bytes_verified",
-      "claimed_at": "2026-12-22T06:25:22Z",
-      "expires_at": "2026-12-22T06:55:22Z",
-      "status": "complete",
       "episode_id": "TT-020",
-      "doi": "10.1371/journal.pone.0061617",
-      "release_fingerprint": "446fcd7465abada9c5b401eba259b5054e89e83e44ebb0ea70e36ad08305c82c",
+      "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
+      "claimed_at": "2026-12-25T10:40:45Z",
+      "expires_at": "2026-12-25T12:06:00Z",
+      "phase": "owner_authorized_cinematic_replacement",
       "publication_date": "2026-12-29T10:00:00+01:00",
-      "intent_path": "automation/youtube/TT-020-intent.json",
-      "provider_write_occurred": true,
+      "platform": "youtube",
       "metricool_uuid": "8515818468290150853",
-      "metricool_id": "479878007",
-      "completed_at": "2026-12-22T06:27:00Z",
-      "hash_verified_at": "2026-12-22T06:27:37.426616+00:00",
-      "provider_byte_verification_run": 50990379275
+      "metricool_id": 479878007,
+      "guard": "Replace existing reservations in place only after independent exact export review, verified hosting, calendar and quota checks. Never create duplicates. Preserve originals until verified."
     },
     "production:2027-01-01": {
-      "owner_run_id": "publisher:2026-12-22T17:21:32Z",
-      "phase": "both_destinations_verified",
-      "claimed_at": "2026-12-22T17:26:10Z",
-      "expires_at": "2026-12-22T18:26:10Z",
-      "status": "complete",
       "episode_id": "TT-021",
-      "doi": "10.1098/rsos.230530",
+      "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
+      "claimed_at": "2026-12-25T10:40:45Z",
+      "expires_at": "2026-12-25T12:06:00Z",
+      "phase": "owner_authorized_cinematic_replacement",
       "publication_date": "2027-01-01T10:00:00+01:00",
-      "required_destinations": [
-        "instagram",
-        "youtube"
-      ],
-      "reconciliation": {
-        "calendar_checked": "2026-12-22T17:26:10Z",
-        "january_calendar_entries": 0,
-        "ledger_slot_absent": true,
-        "other_claim_absent": true,
-        "provider_writes": false
-      },
-      "note": "Exact export passed independent review. Release added atomically; deployment and provider reservation pending.",
-      "pending_dependency": {
-        "episode_id": "TT-021",
-        "status": "completed_success",
-        "conclusion": "success",
-        "request_path": "automation/media-verification-request.json",
-        "request": {
-          "repository": "akshaymohan16/toxic-tales-library",
-          "brand_id": "7937614",
-          "episode_id": "TT-021",
-          "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
-          "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-          "files": [
-            {
-              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4",
-              "role": "source_video",
-              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
-            },
-            {
-              "url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg",
-              "role": "source_cover",
-              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
-            },
-            {
-              "url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
-              "role": "provider_video",
-              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
-            },
-            {
-              "url": "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg",
-              "role": "provider_cover",
-              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b"
-            },
-            {
-              "url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
-              "role": "provider_video",
-              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0"
-            }
-          ]
-        },
-        "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-        "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
-        "run_id": 51160044296,
-        "job_id": 158002630030,
-        "artifact_id": 17588593745,
-        "checked_at": "2026-12-22T20:19:39.808565+00:00",
-        "observed_at": "2026-12-22T20:20:18Z",
-        "report": {
-          "checked_at": "2026-12-22T20:19:39.808565+00:00",
-          "repository": "akshaymohan16/toxic-tales-library",
-          "brand_id": "7937614",
-          "episode_id": "TT-021",
-          "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
-          "source_commit": "1b889538f20c1d02816ebbfded55411968e32982",
-          "files": {
-            "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4": {
-              "role": "source_video",
-              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-              "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-              "http_status": 200,
-              "bytes": 4081047,
-              "decision": "pass",
-              "attempts": 1,
-              "checked_at": "2026-12-22T20:19:37.719867+00:00",
-              "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051.mp4"
-            },
-            "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg": {
-              "role": "source_cover",
-              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
-              "sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
-              "http_status": 200,
-              "bytes": 407667,
-              "decision": "pass",
-              "attempts": 1,
-              "checked_at": "2026-12-22T20:19:38.086482+00:00",
-              "final_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-021-a-toad-an-ant-and-a-seed-5500548de051_cover.jpg"
-            },
-            "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4": {
-              "role": "provider_video",
-              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-              "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-              "http_status": 200,
-              "bytes": 4081047,
-              "decision": "pass",
-              "attempts": 1,
-              "checked_at": "2026-12-22T20:19:39.003449+00:00",
-              "final_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4"
-            },
-            "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg": {
-              "role": "provider_cover",
-              "expected_sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
-              "sha256": "4ea5cd901f854135b0916e15c3164420d38c4333718cbb4294b4e94a21c8627b",
-              "http_status": 200,
-              "bytes": 407667,
-              "decision": "pass",
-              "attempts": 1,
-              "checked_at": "2026-12-22T20:19:39.241648+00:00",
-              "final_url": "https://static.metricool.com/planner/202612/7937614-file-3764252453405653395.jpeg"
-            },
-            "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4": {
-              "role": "provider_video",
-              "expected_sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-              "sha256": "4d3bb7a11e64160bb1434196562c754ed90d95e1747de57dcef08f3c06be52d0",
-              "http_status": 200,
-              "bytes": 4081047,
-              "decision": "pass",
-              "attempts": 1,
-              "checked_at": "2026-12-22T20:19:39.808531+00:00",
-              "final_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4"
-            }
-          },
-          "passed": true,
-          "decision": "pass"
-        },
-        "next_action": "Both original January 1 receipts and exact hosted media verified. Preserve reservations; verify actual publication after due slot.",
-        "provider_receipts": [
-          {
-            "platform": "instagram",
-            "metricool_id": "481187020",
-            "metricool_uuid": "3686828789759626488",
-            "provider_status": "PENDING",
-            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
-            "verified_readback": true,
-            "provider_bytes_verified": true
-          },
-          {
-            "platform": "youtube",
-            "metricool_id": "481187866",
-            "metricool_uuid": "-4718834084926962199",
-            "provider_status": "PENDING",
-            "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
-            "verified_readback": true,
-            "provider_bytes_verified": true
-          }
-        ]
-      },
-      "released_at": "2026-12-22T17:29:47Z",
-      "completed_at": "2026-12-22T20:20:18Z",
-      "provider_receipts": [
-        {
-          "platform": "instagram",
-          "metricool_id": "481187020",
-          "metricool_uuid": "3686828789759626488",
-          "provider_status": "PENDING",
-          "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4143720259700081091.mp4",
-          "verified_readback": true,
-          "provider_bytes_verified": true
-        },
-        {
-          "platform": "youtube",
-          "metricool_id": "481187866",
-          "metricool_uuid": "-4718834084926962199",
-          "provider_status": "PENDING",
-          "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4978579946127547493.mp4",
-          "verified_readback": true,
-          "provider_bytes_verified": true
-        }
-      ]
+      "guard": "Replace existing reservations in place only after independent exact export review, verified hosting, calendar and quota checks. Never create duplicates. Preserve originals until verified."
     },
     "submission:instagram:2027-01-01T10:00:Europe/Vienna": {
-      "owner_run_id": "publisher:2026-12-22T20:17:30Z",
-      "phase": "receipt_and_bytes_verified",
-      "claimed_at": "2026-12-22T20:17:30Z",
-      "expires_at": "2026-12-22T20:47:30Z",
-      "status": "complete",
       "episode_id": "TT-021",
-      "doi": "10.1098/rsos.230530",
-      "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
+      "claimed_at": "2026-12-25T10:40:45Z",
+      "expires_at": "2026-12-25T12:06:00Z",
+      "phase": "owner_authorized_cinematic_replacement",
       "publication_date": "2027-01-01T10:00:00+01:00",
-      "intent_path": "automation/instagram/TT-021-intent.json",
-      "provider_write_occurred": true,
-      "metricool_id": "481187020",
+      "platform": "instagram",
       "metricool_uuid": "3686828789759626488",
-      "completed_at": "2026-12-22T20:20:18Z",
-      "hash_verified_at": "2026-12-22T20:19:39.808565+00:00",
-      "provider_byte_verification_run": 51160044296
+      "metricool_id": 481187020,
+      "guard": "Replace existing reservations in place only after independent exact export review, verified hosting, calendar and quota checks. Never create duplicates. Preserve originals until verified."
     },
     "submission:youtube:2027-01-01T10:00:Europe/Vienna": {
-      "owner_run_id": "publisher:2026-12-22T20:17:30Z",
-      "phase": "receipt_and_bytes_verified",
-      "claimed_at": "2026-12-22T20:17:30Z",
-      "expires_at": "2026-12-22T20:47:30Z",
-      "status": "complete",
       "episode_id": "TT-021",
-      "doi": "10.1098/rsos.230530",
-      "release_fingerprint": "5500548de051b551bb1a0e51e9cd7c88c51bfa4e58797c217b6c5438c34b6fab",
+      "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
+      "claimed_at": "2026-12-25T10:40:45Z",
+      "expires_at": "2026-12-25T12:06:00Z",
+      "phase": "owner_authorized_cinematic_replacement",
       "publication_date": "2027-01-01T10:00:00+01:00",
-      "intent_path": "automation/youtube/TT-021-intent.json",
-      "provider_write_occurred": true,
-      "metricool_id": "481187866",
+      "platform": "youtube",
       "metricool_uuid": "-4718834084926962199",
-      "completed_at": "2026-12-22T20:20:18Z",
-      "hash_verified_at": "2026-12-22T20:19:39.808565+00:00",
-      "provider_byte_verification_run": 51160044296
+      "metricool_id": 481187866,
+      "guard": "Replace existing reservations in place only after independent exact export review, verified hosting, calendar and quota checks. Never create duplicates. Preserve originals until verified."
     },
     "preview:rain-lid-20261225": {
       "owner_run_id": "creative-pilot-2026-12-25T09:33:48Z",
@@ -3262,5 +2824,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-25T10:26:40Z"
+  "updated_at": "2026-12-25T10:40:45Z"
 }
