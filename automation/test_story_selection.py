@@ -118,12 +118,11 @@ class SelectionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "pair conflicts"):
             self.check()
 
-    def test_unapproved_pilot_cannot_win(self):
+    def test_approved_format_allows_pilot_paper_to_compete(self):
         self.rows[0].update(doi="10.1371/journal.pone.0038951", pmcid="PMC3374759")
         self.ep["doi"] = self.rows[0]["doi"]
         self.ep["evidence"]["full_text_url"] = "https://pmc.ncbi.nlm.nih.gov/articles/PMC3374759/"
-        with self.assertRaisesRegex(ValueError, "Pilot held"):
-            self.check()
+        self.assertEqual(self.check()["doi"], self.ep["doi"])
 
     def test_enforcer_runs_before_queue_changes(self):
         with tempfile.TemporaryDirectory() as tmp:

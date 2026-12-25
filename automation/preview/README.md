@@ -10,6 +10,6 @@ Use a disposable checkout at the repository root. The read-only field-preview ac
 
 The editor needs Debian 13 x86-64, Embree 4 runtime, GCC with OpenMP, FFmpeg and ffprobe with libass, libx264 and Theora, Python with NumPy and SciPy, plus Inter Bold installed or in preview-inputs/fonts. The approved brand mark is verified by digest. Run `bash automation/preview/render.sh` from the checkout root. The text animation is in captions.py, the animated insect in ant.cpp, the pitcher, rain and anatomy in botany.cpp and the narration, water effects and silence in mix.py. An optional original 36 s environmental bed goes in preview-inputs/rain.wav. The default rebuild uses procedural ambience if that private bed is absent. This is a new rendition and its file hash can differ. The accompanying source-usage.json records the actual film timing and changes.
 
-## Hold
+## Decision of 25 December 2026
 
-There is no posting job, provider call, public media file, release record or episode here. Do not send the preview to the publishing system. The handoff requires an explicit format decision from the owner, followed by the normal production cycle, including editorial selection and independent final-media review. No existing source or receipt is superseded. The hold on this paper in story_selection.py and its test stay in place until the format is decided.
+The owner approved this style. Living Proof is active for new episodes. See ../CREATIVE_DIRECTION.md and ../../scripts/cinema/README.md. This sample and the coho comparison belong only to the development collection. Their studies may be selected under the normal rules. Use a new full production, evidence record and independent review before any release. Do not book the development exports themselves.

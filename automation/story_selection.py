@@ -147,9 +147,6 @@ def validate_contests(episodes, slate, posts):
             if not eligible:
                 raise ValueError(f"{name}: no story clears both quality floors")
             winner = min(eligible, key=rank_key)
-            # Keep the commissioned preview separate pending the owner's format decision.
-            if _identity(winner)[0] == "10.1371/journal.pone.0038951" or _identity(winner)[1] == "PMC3374759":
-                raise ValueError(f"{name}: Pilot held for format review. Select a different eligible paper.")
             if _identity(winner) != (str(ep.get("doi")).casefold(), _pmcid(ep)):
                 raise ValueError(f"{name}: DOI and full-text URL must match best eligible paper {winner['doi']}")
             story = ep.get("editorial_story")

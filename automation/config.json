@@ -129,7 +129,7 @@
   "branding_supplement": "quality/BRANDING_STANDARD.md",
   "future_reel_renderer": "nature-motion-10",
   "motion_supplement": "quality/MOTION_STANDARD.md",
-  "production_entrypoint": "scripts/build_ant_seed.py",
+  "production_entrypoint": "scripts/build_cinema.py",
   "canonical_brand_asset": "assets/branding/toxic-tales-logo.json",
   "future_reel_renderer_required": true,
   "reels_only_effective_at": "2026-11-13T00:00:00+01:00",
@@ -176,5 +176,17 @@
     "platform_permission_controls_unchanged": true,
     "authorized_on": "2026-11-13"
   },
-  "production_entrypoint_versioning_note": "TT-021 additive source-specific dispatch delegates TT-020 and all earlier releases unchanged to build_guppy.py; frozen dependencies and all quality gates unchanged."
+  "production_entrypoint_versioning_note": "Living Proof, approved 2026-12-25. Require the native cinema path for TT-022 onward. Delegate TT-001 to TT-021 unchanged to build_ant_seed.py and prior dispatchers.",
+  "creative_direction": {
+    "name": "Living Proof",
+    "approved_on": "2026-12-25",
+    "first_new_episode": "TT-022",
+    "owner_format_review_required": false,
+    "reference_previews_release_eligible": false,
+    "guide": "automation/CREATIVE_DIRECTION.md",
+    "renderer_instructions": "scripts/cinema/README.md",
+    "review_entrypoint": "scripts/package_review_cinema.py --current",
+    "independent_exact_export_review_required": true,
+    "verify_archive_before_scheduling": true
+  }
 }

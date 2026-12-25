@@ -4,7 +4,7 @@
 
 ## Active from TT-022
 
-Apply selection and storytelling now in the existing approved production route. The new visual format, test Reel and paper 10.1371/journal.pone.0038951 are on hold for the owner's decision. Never promote, schedule or post the preview or count it as a slot, archive episode, reserve or released film. No social submission or deployment from the preview directory. Continue ordinary production independently. A later style decision would still require the regular episode, evidence, renderer, quality, permission, exact review, deployment and quota checks.
+Owner decision of 25 December 2026. Apply Living Proof automatically to the next unfilled production and all subsequent new episodes. The owner has approved the style. Keep independent research, rights, media and release checks. The review files remain outside the publication pipeline.
 
 ### Follow what viewers actually do
 
@@ -42,6 +42,24 @@ Pick the form that best suits the discovery. Try spotting an animal and replayin
 
 A cut should follow a movement, bridge two scales of the same feature or reveal the comparison. Hold when looking is the pleasure. Show the real action if rights permit. Use field_footage.extract_clip with a verified local asset, its timing and separate provenance receipt for new footage shots. Label study footage, reference imagery, replay, altered speed and reconstruction accurately. Never splice different animals into false continuity. Use animation for what the camera misses, with honest labels and physically legible geometry. Keep space around a moving animal. In every commissioned review ask a fresh viewer to retell what happened, what changed and what the study actually established. Repair the confusing part and review the exact export again.
 
-## Proposed look under review
+## Living Proof is the approved identity
 
-Full-height macro world. Bottle green shadows, warm subject light, off-white captions with electric lime for one clue. Keep the real logo modest. Let a single splash, wingbeat or moment of silence carry a transition. A sudden change in scale, an evidence shot, then a short replay with new meaning. No decorative template cutaways. This is a direction for private tests, not automatic permission to change the approved renderer. See preview/README.md for the commissioned example.
+The viewer gets to make a discovery. Open inside a moving scene. A single physical detail should make someone curious before they hear the species name. Try to make the clue legible with the phone muted. If the story needs an invitation, name exactly what to watch. Let the first action land quickly and leave a second question open.
+
+### Direct the film
+
+- Begin at animal scale. Let highlights rake across a textured surface, give water or air depth and make the direction of movement easy to follow. Use deep green or blue shadows, warm natural colour and one lime accent on the clue. Protect the original small brand mark, clean sentence-case captions, voice and breathing room. Move a caption out of the action when needed.
+- Follow something the eye already cares about across a cut. Match a droplet to a drain, an animal's gaze to a threat or an impact to the same event in the authors' recording. Show a wide view before a close crop if a viewer could lose their bearings. Give the important action time. Drop the sound at a genuine change. Prefer an original, precisely timed contact, ripple, wingbeat or rustle over a stock transition. No purchased or uncleared sound. Silence can carry the prediction.
+- Stand behind the comparison. Look for an authorised original movie or image in the primary study and assess its readability. Use the most revealing seconds if the rights and identity hold. Mark it on screen. Show the difference in a repeated view with the same scale, labels and denominator where justified. Distinguish exposure, subsequent observation and measured outcome. Do not treat symptom footage as observed mortality. Keep all generalisations inside the evidence. A measured rate gets its own clear payoff even when its comparison is zero.
+- Recognisable does not mean identical. Use the experiment, animal and location to choose the camera move and rhythm. Give every film a different world. Use a short replay only if it reveals something new. Close on an animal or an everyday place the viewer will now see differently. Trim out the second explanation of a joke, a generic call to follow or an extra title card.
+- Watch the entire final export muted, then with audio. Can a new viewer point to the source of the surprise, describe what changed and retell why it matters? If the answer hinges on small print, fix the picture or rewrite the line. Never use public view counts as evidence of completion. Review retention and sends at matched ages on each platform and use a specific weak moment to guide the next episode.
+
+### Make and publish without routine owner approval
+
+For every new episode, use the native 1080 × 1920, 24 fps cinema build described in scripts/cinema/README.md. Produce original study-specific moving geometry and truthful evidence shots. Write the new versioned scene program in scripts/cinema, attach its digest and match the topic, version and DOI. Use the real logo, aligned neural narration, restrained original effects and readable disclosure labels. Preserve existing source, evidence, release, rights and editorial gates. Secure independent exact-film review before release. If a render or review fails, repair it and review the new bytes independently. Do not fall back to a generic renderer. No approval request for ordinary creative decisions.
+
+Publish each new release's research record to the bio archive before scheduling it. Check the live page, working primary DOI and full-text links, exact claim locations, limitations, credit/licence links and media access. Keep the citation and links even when third-party PDF redistribution is unavailable. Attach verified social links after confirmed publication. Notify only under the existing rules. Leave already approved and reserved episodes intact.
+
+### Two examples, one identity
+
+The pitcher plant shows why a wet lid and an impact are different explanations. The coho example follows ordinary rain to two experimentally different outcomes. Both underlying papers are eligible to enter the normal contest. These short review files are creative references only. Rebuild any winning story as an independently checked native release with its own evidence page. Neither preview is a calendar reservation. Field Notes and After Dark were alternative treatments, not rotating templates.
