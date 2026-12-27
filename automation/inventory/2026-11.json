@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-27T06:15:16.337Z",
+  "observed_at": "2026-12-27T09:18:49Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -65,14 +65,14 @@
   "new_scheduling_conditions": "Further work remains subject to per-slot CAS claim, full-month quota and exact release/rights/byte/readback checks",
   "provider_confirmed_publications": 13,
   "known_usage_lower_bound": 13,
-  "last_calendar_readback": "2026-12-27T06:15:16.337Z",
+  "last_calendar_readback": "2026-12-27T09:18:49Z",
   "pending_release_ids": [],
   "quota_refresh_blocked_since": null,
   "quota": {
     "month": "2026-11",
     "observed_used": 13,
-    "observed_at": "2026-12-27T06:15:16.337Z",
-    "calendar_checked_at": "2026-12-27T06:15:16.337Z",
+    "observed_at": "2026-12-27T09:18:49Z",
+    "calendar_checked_at": "2026-12-27T09:18:49Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -129,8 +129,8 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-27T06:15:16.337Z",
-    "calendar_checked_at": "2026-12-27T06:15:16.337Z",
+    "checked_at": "2026-12-27T09:18:49Z",
+    "calendar_checked_at": "2026-12-27T09:18:49Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -214,7 +214,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-27T06:15:16.337Z",
+      "checked_at": "2026-12-27T09:18:49Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -225,8 +225,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52003078165,
-      "job_id": 160787652421,
+      "run_id": 52067589800,
+      "job_id": 160994708460,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -235,63 +235,63 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-27T06:15:16.337Z",
-      "basis": "Actual job log: 138 tests, OK (skipped=4); policy and readiness passed. Original TT-009 provider thumbnail ERROR retained."
+      "observed_at": "2026-12-27T09:18:49Z",
+      "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52003078167,
-      "source_commit": "bc492957dd13ebb0cd2a1bdb6db6a7b8ac206c2e",
+      "run_id": 52067589700,
+      "source_commit": "0114a058821231415a11fed0698e21891e12fa23",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 160787652442,
+          "job_id": 160994708497,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 160788374959,
+          "job_id": 160995187007,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 160788632125,
+          "job_id": 160995361148,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-26T20:21:43.404006+00:00",
-      "observed_at": "2026-12-27T06:15:16.337Z"
+      "verified_at": "2026-12-27T06:17:47.011164Z",
+      "observed_at": "2026-12-27T09:18:49Z"
     },
-    "public_lookup_limit": "Direct anonymous TT-020/021 archive and TT-019/009 YouTube lookup unavailable in this run; actual latest archive job verified 99 public files. Prior independent metadata evidence retained; no playback claimed.",
+    "public_lookup_limit": "Direct anonymous TT-020/021 archive and TT-019/009 YouTube pages and YouTube oEmbed inaccessible through public web lookup this run. Actual latest archive job verified 99 public files; latest readiness log independently confirmed public TT-009. Prior TT-019 metadata evidence retained; no anonymous playback claimed.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52003078167,
-      "source_commit": "bc492957dd13ebb0cd2a1bdb6db6a7b8ac206c2e",
+      "run_id": 52067589700,
+      "source_commit": "0114a058821231415a11fed0698e21891e12fa23",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 160787652442,
+          "job_id": 160994708497,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 160788374959,
+          "job_id": 160995187007,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 160788632125,
+          "job_id": 160995361148,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-26T20:21:43.404006+00:00",
-      "observed_at": "2026-12-27T06:15:16.337Z"
+      "verified_at": "2026-12-27T06:17:47.011164Z",
+      "observed_at": "2026-12-27T09:18:49Z"
     }
   },
   "provider_warning_ids": [
@@ -325,11 +325,11 @@
     "pages_artifact_id": 14959793328,
     "next_action": "Completed; exact reservations remain verified."
   },
-  "updated_at": "2026-12-27T06:15:16.337Z",
-  "last_provider_reconciled_at": "2026-12-27T06:15:16.337Z",
+  "updated_at": "2026-12-27T09:18:49Z",
+  "last_provider_reconciled_at": "2026-12-27T09:18:49Z",
   "latest_post_reconciliation_verification": {
-    "run_id": 52003078165,
-    "job_id": 160787652421,
+    "run_id": 52067589800,
+    "job_id": 160994708460,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -338,8 +338,8 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-27T06:15:16.337Z",
-    "basis": "Actual job log: 138 tests, OK (skipped=4); policy and readiness passed. Original TT-009 provider thumbnail ERROR retained."
+    "observed_at": "2026-12-27T09:18:49Z",
+    "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
   },
   "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope."
 }
