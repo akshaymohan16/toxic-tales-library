@@ -1,7 +1,7 @@
 {
   "batch_id": "2027-01-04",
   "created_on": "2026-12-28",
-  "updated_at": "2026-12-28T06:17:55Z",
+  "updated_at": "2026-12-28T09:20:00Z",
   "timezone": "Europe/Vienna",
   "status": "in_production",
   "required_success": 4,
@@ -32,8 +32,8 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-28T06:17:55Z",
-    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "checked_at": "2026-12-28T09:20:00Z",
+    "calendar_checked_at": "2026-12-28T09:20:00Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -55,7 +55,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+    "next_action": "Four current-week receipts unchanged. TT-022 retrieval completed successfully; four main texts reviewed provisionally, four remain; finish evidence/rights checks and scored contest before any render. TT-023 still requires separate contest. No provider writes.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -117,7 +117,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-28T06:17:55Z",
+      "checked_at": "2026-12-28T09:20:00Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -128,8 +128,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52165687069,
-      "job_id": 161308722971,
+      "run_id": 52239004398,
+      "job_id": 161543920026,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -138,8 +138,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-28T06:17:55Z",
-      "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
+      "observed_at": "2026-12-28T09:20:00Z",
+      "basis": "Actual completed audit job and log inspected."
     },
     "latest_archive_attempt": {
       "run_id": 52165687003,
@@ -170,7 +170,7 @@
       "verified_at": "2026-12-27T20:20:28.422636Z",
       "observed_at": "2026-12-28T06:17:55Z"
     },
-    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019 Instagram/YouTube unavailable; latest actual archive job verified 99 public files, latest audit log verified TT-009 Short title/channel. Existing positive account analytics and publication evidence preserved; anonymous playback not independently verified.",
+    "public_lookup_limit": "Direct archive page requests unavailable; prior positive public archive job retained. No anonymous playback claim.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
@@ -206,7 +206,7 @@
   "pending_paper_retrieval": {
     "request_id": "tt022-contest-20261228",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "in_progress",
+    "status": "completed_success",
     "requested_at": "2026-12-28T06:17:55Z",
     "slot": "2027-01-05T10:00:00+01:00",
     "episode_id": "TT-022",
@@ -223,8 +223,8 @@
       {
         "job_id": 161542841990,
         "name": "retrieve",
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
     "papers": [
@@ -265,26 +265,65 @@
       "PMC6065530",
       "PMC3537660"
     ],
-    "observed_at": "2026-12-28T06:17:55Z",
+    "observed_at": "2026-12-28T09:20:00Z",
     "scientific_review_complete": false,
-    "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest.",
+    "report_request_sha256": "a1f92291a131de042f6b4fe1bcb0859d4f133e4ed530ab26dabea4627848cfb0",
+    "cache_commit": "847d65569d5918fb6164d9e5d3619fae3297c44a",
+    "review_progress": {
+      "main_text_read": [
+        "PMC5019255",
+        "PMC3374759",
+        "PMC6884498",
+        "PMC5431978"
+      ],
+      "remaining_main_text": [
+        "PMC11939058",
+        "PMC5289105",
+        "PMC6065530",
+        "PMC3537660"
+      ],
+      "notes": [
+        {
+          "pmcid": "PMC5019255",
+          "note": "Nine storm samples: all raw runoff fish symptomatic/dead at 4h; remaining dead by 24h. Filtered 20/20 survived respective endpoints, one 4h trial and four 24h trials; do not claim all 20 survived 24h. Shared tanks, one road location, pooled columns. Chemical not identified in this study; check later 6PPD-quinone evidence. S3 depicts symptoms, not mortality."
+        },
+        {
+          "pmcid": "PMC3374759",
+          "note": "Five pitchers, 10min phases before/during/after rain; 40.61±9.62% lid visitors fell during, none before/after. One colony; field PDMS comparison 15 vs 15, 19 days. S3 is a fly, not ant. Separate footage rights pending."
+        },
+        {
+          "pmcid": "PMC6884498",
+          "note": "33 reefs, sound/dummy/no-speaker treatments; 5 recordings, 34–36 playback nights in 40 days; approximately twice juvenile abundance, 50% greater species richness locally. Not proof of regional population growth or coral recovery. Supplemental model tables and audio rights pending."
+        },
+        {
+          "pmcid": "PMC5431978",
+          "note": "14 filmed captures, some repeated traps; 9±3.3ms opening-to-closure, excludes prior snap-buckling. No escape in observed captures, not general capture probability. Pressure and 3D geometry not directly measured. Video rights pending."
+        }
+      ],
+      "scientific_review_complete": false,
+      "correction_checks_complete": false,
+      "asset_rights_complete": false,
+      "request_hash_independently_recomputed": false,
+      "contest_complete": false,
+      "creative_test": "Test immediate visible clue followed by a matched experimental comparison, without inferring causality from unmatched-age engagement. Instagram eight comparable recent rows available; YouTube query returned no rows. No private metrics stored.",
+      "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest."
+    }
   },
   "production_claim": {
-    "key": "production:2027-01-05",
     "episode_id": "TT-022",
-    "owner_run_id": "publisher:2026-12-28T06:17:55Z",
-    "claimed_at": "2026-12-28T06:17:55Z",
-    "expires_at": "2026-12-28T10:17:55Z",
-    "phase": "paper_retrieval_handoff",
+    "owner_run_id": "publisher:2026-12-28T09:20:00Z",
+    "claimed_at": "2026-12-28T09:20:00Z",
+    "expires_at": "2026-12-28T12:15:00Z",
+    "phase": "candidate_review_handoff",
     "publication_date": "2027-01-05T10:00:00+01:00",
     "status": "released",
     "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
     "provider_write_occurred": false,
-    "released_at": "2026-12-28T06:17:55Z",
     "pending_paper_retrieval": {
       "request_id": "tt022-contest-20261228",
       "request_path": "automation/paper-retrieval-request.json",
-      "status": "in_progress",
+      "status": "completed_success",
       "requested_at": "2026-12-28T06:17:55Z",
       "slot": "2027-01-05T10:00:00+01:00",
       "episode_id": "TT-022",
@@ -301,8 +340,8 @@
         {
           "job_id": 161542841990,
           "name": "retrieve",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "papers": [
@@ -343,12 +382,54 @@
         "PMC6065530",
         "PMC3537660"
       ],
-      "observed_at": "2026-12-28T06:17:55Z",
+      "observed_at": "2026-12-28T09:20:00Z",
       "scientific_review_complete": false,
-      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+      "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest.",
+      "report_request_sha256": "a1f92291a131de042f6b4fe1bcb0859d4f133e4ed530ab26dabea4627848cfb0",
+      "cache_commit": "847d65569d5918fb6164d9e5d3619fae3297c44a",
+      "review_progress": {
+        "main_text_read": [
+          "PMC5019255",
+          "PMC3374759",
+          "PMC6884498",
+          "PMC5431978"
+        ],
+        "remaining_main_text": [
+          "PMC11939058",
+          "PMC5289105",
+          "PMC6065530",
+          "PMC3537660"
+        ],
+        "notes": [
+          {
+            "pmcid": "PMC5019255",
+            "note": "Nine storm samples: all raw runoff fish symptomatic/dead at 4h; remaining dead by 24h. Filtered 20/20 survived respective endpoints, one 4h trial and four 24h trials; do not claim all 20 survived 24h. Shared tanks, one road location, pooled columns. Chemical not identified in this study; check later 6PPD-quinone evidence. S3 depicts symptoms, not mortality."
+          },
+          {
+            "pmcid": "PMC3374759",
+            "note": "Five pitchers, 10min phases before/during/after rain; 40.61±9.62% lid visitors fell during, none before/after. One colony; field PDMS comparison 15 vs 15, 19 days. S3 is a fly, not ant. Separate footage rights pending."
+          },
+          {
+            "pmcid": "PMC6884498",
+            "note": "33 reefs, sound/dummy/no-speaker treatments; 5 recordings, 34–36 playback nights in 40 days; approximately twice juvenile abundance, 50% greater species richness locally. Not proof of regional population growth or coral recovery. Supplemental model tables and audio rights pending."
+          },
+          {
+            "pmcid": "PMC5431978",
+            "note": "14 filmed captures, some repeated traps; 9±3.3ms opening-to-closure, excludes prior snap-buckling. No escape in observed captures, not general capture probability. Pressure and 3D geometry not directly measured. Video rights pending."
+          }
+        ],
+        "scientific_review_complete": false,
+        "correction_checks_complete": false,
+        "asset_rights_complete": false,
+        "request_hash_independently_recomputed": false,
+        "contest_complete": false,
+        "creative_test": "Test immediate visible clue followed by a matched experimental comparison, without inferring causality from unmatched-age engagement. Instagram eight comparable recent rows available; YouTube query returned no rows. No private metrics stored.",
+        "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest."
+      }
     },
-    "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest.",
+    "released_at": "2026-12-28T09:20:00Z"
   },
-  "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+  "next_action": "Four current-week receipts unchanged. TT-022 retrieval completed successfully; four main texts reviewed provisionally, four remain; finish evidence/rights checks and scored contest before any render. TT-023 still requires separate contest. No provider writes.",
   "owner_action_blocker": null
 }

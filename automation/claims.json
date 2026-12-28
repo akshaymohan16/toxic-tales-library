@@ -2939,9 +2939,9 @@
       "owner_run_id": "publisher:2026-12-28T09:20:00Z",
       "claimed_at": "2026-12-28T09:20:00Z",
       "expires_at": "2026-12-28T12:15:00Z",
-      "phase": "cached_candidate_review",
+      "phase": "candidate_review_handoff",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3008,11 +3008,51 @@
         ],
         "observed_at": "2026-12-28T09:20:00Z",
         "scientific_review_complete": false,
-        "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved.",
+        "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest.",
         "report_request_sha256": "a1f92291a131de042f6b4fe1bcb0859d4f133e4ed530ab26dabea4627848cfb0",
-        "cache_commit": "847d65569d5918fb6164d9e5d3619fae3297c44a"
+        "cache_commit": "847d65569d5918fb6164d9e5d3619fae3297c44a",
+        "review_progress": {
+          "main_text_read": [
+            "PMC5019255",
+            "PMC3374759",
+            "PMC6884498",
+            "PMC5431978"
+          ],
+          "remaining_main_text": [
+            "PMC11939058",
+            "PMC5289105",
+            "PMC6065530",
+            "PMC3537660"
+          ],
+          "notes": [
+            {
+              "pmcid": "PMC5019255",
+              "note": "Nine storm samples: all raw runoff fish symptomatic/dead at 4h; remaining dead by 24h. Filtered 20/20 survived respective endpoints, one 4h trial and four 24h trials; do not claim all 20 survived 24h. Shared tanks, one road location, pooled columns. Chemical not identified in this study; check later 6PPD-quinone evidence. S3 depicts symptoms, not mortality."
+            },
+            {
+              "pmcid": "PMC3374759",
+              "note": "Five pitchers, 10min phases before/during/after rain; 40.61±9.62% lid visitors fell during, none before/after. One colony; field PDMS comparison 15 vs 15, 19 days. S3 is a fly, not ant. Separate footage rights pending."
+            },
+            {
+              "pmcid": "PMC6884498",
+              "note": "33 reefs, sound/dummy/no-speaker treatments; 5 recordings, 34–36 playback nights in 40 days; approximately twice juvenile abundance, 50% greater species richness locally. Not proof of regional population growth or coral recovery. Supplemental model tables and audio rights pending."
+            },
+            {
+              "pmcid": "PMC5431978",
+              "note": "14 filmed captures, some repeated traps; 9±3.3ms opening-to-closure, excludes prior snap-buckling. No escape in observed captures, not general capture probability. Pressure and 3D geometry not directly measured. Video rights pending."
+            }
+          ],
+          "scientific_review_complete": false,
+          "correction_checks_complete": false,
+          "asset_rights_complete": false,
+          "request_hash_independently_recomputed": false,
+          "contest_complete": false,
+          "creative_test": "Test immediate visible clue followed by a matched experimental comparison, without inferring causality from unmatched-age engagement. Instagram eight comparable recent rows available; YouTube query returned no rows. No private metrics stored.",
+          "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest."
+        }
       },
-      "next_action": "Read complete candidate articles and verify hashes and current notices; no source approval or provider write."
+      "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest.",
+      "released_at": "2026-12-28T09:20:00Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
