@@ -2936,19 +2936,18 @@
     },
     "production:2027-01-05": {
       "episode_id": "TT-022",
-      "owner_run_id": "publisher:2026-12-28T06:17:55Z",
-      "claimed_at": "2026-12-28T06:17:55Z",
-      "expires_at": "2026-12-28T10:17:55Z",
-      "phase": "paper_retrieval_handoff",
+      "owner_run_id": "publisher:2026-12-28T09:20:00Z",
+      "claimed_at": "2026-12-28T09:20:00Z",
+      "expires_at": "2026-12-28T12:15:00Z",
+      "phase": "cached_candidate_review",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
       "provider_write_occurred": false,
-      "released_at": "2026-12-28T06:17:55Z",
       "pending_paper_retrieval": {
         "request_id": "tt022-contest-20261228",
         "request_path": "automation/paper-retrieval-request.json",
-        "status": "in_progress",
+        "status": "completed_success",
         "requested_at": "2026-12-28T06:17:55Z",
         "slot": "2027-01-05T10:00:00+01:00",
         "episode_id": "TT-022",
@@ -2965,8 +2964,8 @@
           {
             "job_id": 161542841990,
             "name": "retrieve",
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
         "papers": [
@@ -3007,13 +3006,15 @@
           "PMC6065530",
           "PMC3537660"
         ],
-        "observed_at": "2026-12-28T06:17:55Z",
+        "observed_at": "2026-12-28T09:20:00Z",
         "scientific_review_complete": false,
-        "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+        "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved.",
+        "report_request_sha256": "a1f92291a131de042f6b4fe1bcb0859d4f133e4ed530ab26dabea4627848cfb0",
+        "cache_commit": "847d65569d5918fb6164d9e5d3619fae3297c44a"
       },
-      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+      "next_action": "Read complete candidate articles and verify hashes and current notices; no source approval or provider write."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-28T06:17:55Z"
+  "updated_at": "2026-12-28T09:20:00Z"
 }
