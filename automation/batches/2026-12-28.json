@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2026-12-27T20:17:37.347Z",
+  "updated_at": "2026-12-28T06:17:55Z",
   "timezone": "Europe/Vienna",
   "status": "scheduled_verified",
   "required_success": 4,
@@ -16,7 +16,7 @@
       "metricool_uuid": "-6461459604921564508",
       "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "provider_byte_verification_run": 51777473962,
-      "provider_readback_checked_at": "2026-12-27T20:17:37.347Z",
+      "provider_readback_checked_at": "2026-12-28T06:17:55Z",
       "provider_status": "PENDING"
     },
     {
@@ -29,7 +29,7 @@
       "metricool_uuid": "8515818468290150853",
       "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
       "provider_byte_verification_run": 51777473962,
-      "provider_readback_checked_at": "2026-12-27T20:17:37.347Z",
+      "provider_readback_checked_at": "2026-12-28T06:17:55Z",
       "provider_status": "PENDING"
     },
     {
@@ -42,7 +42,7 @@
       "metricool_uuid": "3686828789759626488",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-27T20:17:37.347Z",
+      "provider_readback_checked_at": "2026-12-28T06:17:55Z",
       "provider_status": "PENDING"
     },
     {
@@ -55,13 +55,13 @@
       "metricool_uuid": "-4718834084926962199",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-27T20:17:37.347Z",
+      "provider_readback_checked_at": "2026-12-28T06:17:55Z",
       "provider_status": "PENDING"
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -79,11 +79,11 @@
     "january_projected": 18,
     "calendar_entries": 36,
     "cap": 20,
-    "missing_next_week_destinations": 0,
+    "missing_next_week_destinations": 4,
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -140,12 +140,12 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "scheduled_verified",
-    "note": "Owner-approved cinematic remakes in the original four reservations. Both projected month totals include remaining regular dates.",
+    "status": "current_week_scheduled_verified_following_week_in_preproduction",
+    "note": "Current week four prior exact byte verified reservations remain PENDING. Following week is vacant, no new reservation.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -156,8 +156,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52143689893,
-      "job_id": 161238283509,
+      "run_id": 52165687069,
+      "job_id": 161308722971,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -166,69 +166,69 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-27T20:17:37.347Z",
+      "observed_at": "2026-12-28T06:17:55Z",
       "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52143689848,
-      "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161238283807,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161238888674,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161239145797,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T17:19:37.419189+00:00",
-      "observed_at": "2026-12-27T20:17:37.347Z"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     },
-    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019/009 YouTube and TT-015 Instagram URLs unavailable. Actual archive verification job verified 99 public files; actual latest readiness log independently confirmed public TT-009. Prior positive account and publication evidence retained. No anonymous playback claimed.",
+    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019 Instagram/YouTube unavailable; latest actual archive job verified 99 public files, latest audit log verified TT-009 Short title/channel. Existing positive account analytics and publication evidence preserved; anonymous playback not independently verified.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52143689848,
-      "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161238283807,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161238888674,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161239145797,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T17:19:37.419189+00:00",
-      "observed_at": "2026-12-27T20:17:37.347Z"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     }
   },
   "owner_action_blocker": null,
@@ -346,10 +346,10 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+  "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
   "latest_post_reconciliation_verification": {
-    "run_id": 52143689893,
-    "job_id": 161238283509,
+    "run_id": 52165687069,
+    "job_id": 161308722971,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -358,11 +358,11 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-27T20:17:37.347Z",
+    "observed_at": "2026-12-28T06:17:55Z",
     "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-27T20:17:37.347Z",
+    "attempted_at": "2026-12-28T06:17:55Z",
     "status": "success",
     "brand_id": 7937614,
     "brand_read": "verified",
@@ -371,11 +371,11 @@
     "january_calendar": "verified",
     "fresh_quota_verified": true,
     "alert_check": {
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
-    "public_lookup": "Direct web access to TT-020/021 archive pages and TT-019/009 YouTube and TT-015 Instagram URLs unavailable. Actual archive verification job verified 99 public files; actual latest readiness log independently confirmed public TT-009. Prior positive account and publication evidence retained. No anonymous playback claimed.",
+    "public_lookup": "Direct web access to TT-020/021 archive pages and TT-019 Instagram/YouTube unavailable; latest actual archive job verified 99 public files, latest audit log verified TT-009 Short title/channel. Existing positive account analytics and publication evidence preserved; anonymous playback not independently verified.",
     "open_readiness_issue": {
       "number": 2,
       "scope": "Historical TT-009 thumbnail warning only; original public Short and provider ERROR preserved."

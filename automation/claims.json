@@ -2939,11 +2939,79 @@
       "owner_run_id": "publisher:2026-12-28T06:17:55Z",
       "claimed_at": "2026-12-28T06:17:55Z",
       "expires_at": "2026-12-28T10:17:55Z",
-      "phase": "candidate_fulltext_retrieval",
+      "phase": "paper_retrieval_handoff",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
-      "provider_write_occurred": false
+      "provider_write_occurred": false,
+      "released_at": "2026-12-28T06:17:55Z",
+      "pending_paper_retrieval": {
+        "request_id": "tt022-contest-20261228",
+        "request_path": "automation/paper-retrieval-request.json",
+        "status": "in_progress",
+        "requested_at": "2026-12-28T06:17:55Z",
+        "slot": "2027-01-05T10:00:00+01:00",
+        "episode_id": "TT-022",
+        "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+        "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+        "run_id": 52238639007,
+        "actual_jobs": [
+          {
+            "job_id": 161542757937,
+            "name": "tests",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 161542841990,
+            "name": "retrieve",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "papers": [
+          {
+            "pmcid": "PMC5019255",
+            "expected_doi": "10.1111/1365-2664.12534"
+          },
+          {
+            "pmcid": "PMC3374759",
+            "expected_doi": "10.1371/journal.pone.0038951"
+          },
+          {
+            "pmcid": "PMC6884498",
+            "expected_doi": "10.1038/s41467-019-13186-2"
+          },
+          {
+            "pmcid": "PMC5431978",
+            "expected_doi": "10.1038/s41598-017-01954-3"
+          },
+          {
+            "pmcid": "PMC11939058",
+            "expected_doi": "10.1126/sciadv.adr3686"
+          },
+          {
+            "pmcid": "PMC5289105",
+            "expected_doi": "10.7717/peerj.2954"
+          },
+          {
+            "pmcid": "PMC6065530",
+            "expected_doi": "10.1016/j.cub.2018.05.057"
+          },
+          {
+            "pmcid": "PMC3537660",
+            "expected_doi": "10.1371/journal.pone.0053274"
+          }
+        ],
+        "fresh_discovery_pmcids": [
+          "PMC6065530",
+          "PMC3537660"
+        ],
+        "observed_at": "2026-12-28T06:17:55Z",
+        "scientific_review_complete": false,
+        "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+      },
+      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",

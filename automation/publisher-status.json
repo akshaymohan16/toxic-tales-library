@@ -1,19 +1,19 @@
 {
-  "checked_on": "2026-12-27",
-  "updated_at": "2026-12-27T20:17:37.347Z",
+  "checked_on": "2026-12-28",
+  "updated_at": "2026-12-28T06:17:55Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+  "decision": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
   "quota": {
     "month": "2026-12",
     "observed_used": 16,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "observed_at": "2026-12-27T20:17:37.347Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "observed_at": "2026-12-28T06:17:55Z",
     "published_destination_keys": [
       "instagram:-1192184345366019955",
       "instagram:-1315898713251099208",
@@ -94,410 +94,74 @@
     "delivery_status": "TT-018 Instagram task-result publication confirmation; device/email delivery unverified."
   },
   "next_batch": {
-    "week_start": "2026-12-21",
-    "slots": [
-      "2026-12-22T10:00:00+01:00",
-      "2026-12-25T10:00:00+01:00"
-    ],
+    "week_start": "2026-12-28",
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
-    "producer_due": "2026-12-06T10:00:00+01:00",
-    "hard_readiness_due": "2026-12-07T23:59:59+01:00",
-    "status": "published_verified",
-    "existing_videos_count": 2,
-    "expired_claims_need_reconciliation": [],
-    "owned_production_claims": [],
-    "research_readiness_note": "automation/qa/2026-11-23-evening-qa.json",
-    "reconciled_handoff_claims": [
-      "production:2026-11-24",
-      "production:2026-11-27"
-    ],
-    "current_render_failure_run": null,
-    "current_render_run": 46505952881,
-    "missed_destinations": 0,
-    "future_missing_destinations": 0,
-    "reserved_destination_receipts": 0,
-    "published_destination_receipts": 4,
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "complete": true,
+    "reserved_destination_receipts": 4,
+    "published_destination_receipts": 0,
     "remaining_missing_destinations": 0,
+    "complete": true,
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "status": "scheduled_verified",
     "earliest_missing_slot": null,
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
     "pending_public_verification_destinations": 0,
-    "pending_build": {
-      "episode_id": "TT-019",
-      "status": "completed_success",
-      "conclusion": "success",
-      "source_path": "episodes/tt-019.json",
-      "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
-      "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
-      "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-      "entrypoint": "scripts/build_waterbug.py",
-      "renderer_path": "scripts/production_waterbug.py",
-      "observed_at": "2026-12-17T06:22:30Z",
-      "prior_completed_build": {
-        "episode_id": "TT-019",
-        "status": "completed_success",
-        "conclusion": "success",
-        "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-        "source_path": "episodes/tt-019.json",
-        "source_git_blob_sha": "a164c934fd9de55aef89f726a4eb714b728dc62f",
-        "editorial_source_sha256": "17e92db86988228bf89e7269ec2f1cea85d846599c0dedc1ca32067fda25f252",
-        "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-        "entrypoint": "scripts/build_waterbug.py",
-        "run_id": 49895049067,
-        "actual_jobs": [
-          {
-            "job_id": 153765916184,
-            "name": "build",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "job_id": 153768435043,
-            "name": "deploy",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "job_id": 153769017515,
-            "name": "verify-public-media",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "observed_at": "2026-12-16T20:15:29Z",
-        "prior_failed_build": {
-          "episode_id": "TT-019",
-          "status": "completed_failure",
-          "conclusion": "failure",
-          "source_commit": "c34645f106266b585be2ac3830e63e7e268a8955",
-          "source_path": "episodes/tt-019.json",
-          "source_git_blob_sha": "e2381b4a5faaf2b307a11d5f9ffaa6d8fc761de3",
-          "editorial_source_sha256": "8f5f406561be48a3df97e3f54647cb6ab13ac9fdc1c0bf80864cf4bfd08ea695",
-          "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-          "entrypoint": "scripts/build_waterbug.py",
-          "run_id": 49863826505,
-          "actual_jobs": [
-            {
-              "job_id": 153655518949,
-              "name": "build",
-              "status": "completed",
-              "conclusion": "failure"
-            },
-            {
-              "job_id": 153656503791,
-              "name": "deploy",
-              "status": "completed",
-              "conclusion": "skipped"
-            },
-            {
-              "job_id": 153656506022,
-              "name": "verify-public-media",
-              "status": "completed",
-              "conclusion": "skipped"
-            }
-          ],
-          "observed_at": "2026-12-16T20:15:29Z",
-          "prior_failed_build": {
-            "episode_id": "TT-019",
-            "status": "completed_failure",
-            "conclusion": "failure",
-            "source_commit": "aab1bed685df7bdf295004d79c2252fc2a5585a6",
-            "source_path": "episodes/tt-019.json",
-            "source_git_blob_sha": "cf4230a5778ff70e623d2560d339f17eafff2742",
-            "editorial_source_sha256": "0b4ed799a5aacb7a84ca1e6e064c1c4fb63c579536a655dc072b7b29d2947fdb",
-            "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-            "entrypoint": "scripts/build_waterbug.py",
-            "run_id": 49830073532,
-            "actual_jobs": [
-              {
-                "job_id": 153535387945,
-                "name": "build",
-                "status": "completed",
-                "conclusion": "failure"
-              },
-              {
-                "job_id": 153537309964,
-                "name": "deploy",
-                "status": "completed",
-                "conclusion": "skipped"
-              },
-              {
-                "job_id": 153537310586,
-                "name": "verify-public-media",
-                "status": "completed",
-                "conclusion": "skipped"
-              }
-            ],
-            "observed_at": "2026-12-16T17:47:10Z",
-            "prior_failed_build": {
-              "episode_id": "TT-019",
-              "status": "completed_failure",
-              "conclusion": "failure",
-              "source_commit": "eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb",
-              "source_path": "episodes/tt-019.json",
-              "source_git_blob_sha": "30df8d46c41e0f0d33abfad18f45bd4df883469a",
-              "editorial_source_sha256": "85576c264009e337d419022bc3fc1f5e4c94e30b4a67466d90d3e00a1810250b",
-              "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-              "entrypoint": "scripts/build_waterbug.py",
-              "run_id": 49794394499,
-              "actual_jobs": [
-                {
-                  "job_id": 153410093701,
-                  "name": "build",
-                  "status": "completed",
-                  "conclusion": "failure"
-                },
-                {
-                  "job_id": 153411171439,
-                  "name": "verify-public-media",
-                  "status": "completed",
-                  "conclusion": "skipped"
-                }
-              ],
-              "observed_at": "2026-12-16T15:13:01Z",
-              "prior_failed_build": {
-                "episode_id": "TT-019",
-                "status": "completed_failure",
-                "conclusion": "failure",
-                "source_commit": "a086fa6bbbc917bcf19ac44186e0ba8d7cd92343",
-                "source_path": "episodes/tt-019.json",
-                "source_git_blob_sha": "a7ee11b12e2c864cf4dd5c68429332e3e5159cb1",
-                "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-                "entrypoint": "scripts/build_waterbug.py",
-                "run_id": 49793906843,
-                "actual_jobs": [
-                  {
-                    "job_id": 153408260598,
-                    "name": "build",
-                    "status": "completed",
-                    "conclusion": "failure"
-                  },
-                  {
-                    "job_id": 153408818796,
-                    "name": "deploy",
-                    "status": "completed",
-                    "conclusion": "skipped"
-                  },
-                  {
-                    "job_id": 153408819781,
-                    "name": "verify-public-media",
-                    "status": "completed",
-                    "conclusion": "skipped"
-                  }
-                ],
-                "observed_at": "2026-12-16T12:12:10Z",
-                "prior_failed_build": {
-                  "episode_id": "TT-019",
-                  "status": "completed_failure",
-                  "conclusion": "failure",
-                  "source_commit": "f48c34f0fe7a16ca860d1052a915a0cf90b4fce4",
-                  "source_path": "episodes/tt-019.json",
-                  "editorial_source_sha256": "a2f130d77da8c630c469c30c029b65ade9c127de013890f4bc738a905b92bcaf",
-                  "evidence_sha256": "4b29e92c7221fa74bf6cd0af2b23018a9a779b4e0fd8e63196039bdde35d092d",
-                  "entrypoint": "scripts/build_waterbug.py",
-                  "run_id": 49762884928,
-                  "job_id": 153301942493,
-                  "actual_jobs": [
-                    {
-                      "job_id": 153301942493,
-                      "name": "build",
-                      "status": "in_progress",
-                      "conclusion": null
-                    }
-                  ],
-                  "observed_at": "2026-12-16T09:21:46.231Z",
-                  "prior_failed_build": {
-                    "run_id": 49762481052,
-                    "job_id": 153300586569,
-                    "source_commit": "ad71b7abdb5188e55add31d69aee7a6af7cbbe03",
-                    "conclusion": "failure",
-                    "error": "AssertionError: Caption/script mismatch; pre-render validation rejected paraphrased/number-normalized captions. No encode."
-                  },
-                  "repair": "Aligned every caption token exactly with unchanged narration, max length 83; moved replicated-tubs label upward to avoid the note. No frozen inputs or quality gates modified.",
-                  "error": "Caption overflow: a median lethal concentration below that highest feeding-test dose. Pre-render validation failed; deploy and verify skipped.",
-                  "next_action": "December 25 remains unreserved on both destinations. Resume exact repaired TT-019 build 49762884928, commit f48c34f0fe7a16ca860d1052a915a0cf90b4fce4; inspect actual jobs and retrieve exact compact review and MP4 artifacts on success. Independently inspect every scene/transition, opening, cover, ASR/audio, exact SHA, fresh correction and asset rights before release/deployment/reservations.  Preserve TT-015 recovered original UUID, and TT-016/018 reservations. No provider writes."
-                },
-                "repair": "Rechunked all ten segments at natural phrase boundaries, maximum 41 characters per caption; concatenated caption strings match every spoken segment exactly. No narration, evidence, renderer, or gate changes. Exact Git source readback matched.",
-                "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-width repair run 49793906843 (source a086fa6bbbc917bcf19ac44186e0ba8d7cd92343). Check actual job conclusions and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. If failure diagnose actual log; no repeat unchanged build. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-                "error": "Editorial review stale after caption rechunking; exact pre-render source gate rejected before encode."
-              },
-              "superseded_parallel_archive_build": {
-                "run_id": 49794120071,
-                "source_commit": "cc9f1db5cc7476e1766c7cc338b40ff8870e90af",
-                "actual_jobs": [
-                  {
-                    "job_id": 153409003351,
-                    "name": "build",
-                    "status": "completed",
-                    "conclusion": "failure"
-                  },
-                  {
-                    "job_id": 153410090792,
-                    "name": "deploy",
-                    "status": "completed",
-                    "conclusion": "skipped"
-                  },
-                  {
-                    "job_id": 153410091258,
-                    "name": "verify-public-media",
-                    "status": "completed",
-                    "conclusion": "skipped"
-                  }
-                ],
-                "reason": "Automatically triggered by ledger heartbeat; old editorial binding, no approval or submission."
-              },
-              "repair": "Rechecked complete source and evidence; independently reproduced previous canonical editorial SHA and exact evidence SHA, verified only caption strings changed, all spoken words preserved, maximum 41 characters. Rebound pre-render editorial review to new exact source SHA. No frozen inputs or quality gates modified; independent encoded-export review remains outstanding.",
-              "next_action": "December 25 pair unreserved. Resume exact TT-019 caption-only editorial-rebound build 49794394499 (source eea3f5b2ffeff7e249a1bbd7aec78cefb8774ebb). Check actual jobs, and on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, corrections and public deployment before release and both reservations. Older same-source-with-stale-review run 49794120071 is superseded; inspect conclusion but do not restart. Preserve TT-015 recovered original UUID and TT-016/018 reservations.",
-              "error": "Segment 6 voice transcription mismatch: expected sixty-two percent fewer snails, ASR returned 862%. No final encode or release. Gate retained."
-            },
-            "repair": "Segment six revised to accurately state more than half, retaining exact 62% at 0.1 ppm in unchanged planned graphic and research evidence. Matched captions to speech and independently reproduced old canonical editorial hash and evidence hash before rebinding new pre-render source. No frozen renderer or quality gate changes. Final encoded review outstanding.",
-            "next_action": "December 25 pair unreserved. Resume exact TT-019 narration-repaired run 49830073532 (source aab1bed685df7bdf295004d79c2252fc2a5585a6). Inspect actual build/deploy/public verification jobs and logs. If successful retrieve exact compact review package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source, rights, correction and public deployment before release and both reservations. If failed diagnose actual fault or evaluate eligible alternative; no unchanged rerender. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-            "error": "Shot exceeds 8 seconds after all 10 segments synthesize and align; actual offending shot not identified by log. No encode/release."
-          },
-          "repair": "Shortened longer narration segments 3, 4, 8, 9 and 10; exact spoken captions, unchanged visual/evidence claims and eight-second gate. Corrected CC0 photo URL typo. Reproduced prior canonical editorial and evidence SHA before rebinding and verified new source bytes. No final encode or release approval.",
-          "next_action": "December 25 pair unreserved. Resume exact TT-019 shot-duration repaired build 49863826505, commit c34645f106266b585be2ac3830e63e7e268a8955; actual build job 153655518949 in progress. Inspect final job conclusions; if success retrieve exact compact review and MP4, verify SHA, all scenes/transitions, audio/ASR, corrections, rights, release and deployment before both reservations. If duration gate still fails, diagnose specific source timing or park candidate. Never rerun unchanged. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-          "error": "Voice transcription mismatch TT-019/2: 24 separate tubs, 4 treatments, 6 independent tubs per treatment. Spoken number words versus ASR digits; gate failed before encoding."
-        },
-        "repair": "Only segment 3 narration and captions changed to describe independent tubs without numeric ASR tokens; exact 24/4/6 numerical graphics, post caption and evidence unchanged. Reproduced old editorial/evidence SHA, verified new exact source, captions match speech. No frozen renderer or gate modification. Final export review outstanding.",
-        "next_action": "December 25 pair unreserved. Resume exact TT-019 ASR-repaired build 49895049067 (source b55a8bc2585350849860d288055b2dac82336668; build job 153765916184). Inspect actual conclusion, on success retrieve review package and exact encoded MP4, verify SHA, all scenes/transitions, opening/cover/audio/ASR, source rights/corrections and public deployment before release and both reservations. On failure diagnose actual log or park candidate; no unchanged rerender. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-        "review_artifact_id": 17045465298
+    "missing_destinations": [],
+    "unreserved_destinations": 0,
+    "confirmed_metricool_reservations": 4,
+    "provider_receipts_pending_hash": [],
+    "provider_receipts": [
+      {
+        "episode_id": "TT-020",
+        "platform": "instagram",
+        "metricool_id": "485432714",
+        "metricool_uuid": "-6461459604921564508",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777473962,
+        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
       },
-      "prior_export_review": {
-        "episode_id": "TT-019",
-        "status": "failed_independent_visual_gate",
-        "run_id": 49895049067,
-        "source_commit": "b55a8bc2585350849860d288055b2dac82336668",
-        "actual_jobs": [
-          {
-            "job_id": 153765916184,
-            "name": "build",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "job_id": 153768435043,
-            "name": "deploy",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "job_id": 153769017515,
-            "name": "verify-public-media",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "review_artifact_id": 17045465298,
-        "pages_artifact_id": 17045080620,
-        "live_verification_artifact_id": 17044732658,
-        "site_manifest_artifact_id": 17042799195,
-        "outer_zip_sha256": "7fc89b8d14c8002bb174929eab50ccc31b9a07405586d12f77021779d889d19d",
-        "review_zip_sha256": "d1ceb32227771df7ac66585a14038a8bfbc70d8faee02cfed56f30bf5eb29633",
-        "review_index_sha256": "e009fa1263ffcdb2cd58c0e5da620c48bf7bdaa8db492e94724a98db9bee9dca",
-        "manifest_sha256": "978703e1cc82ce0ada6762a194ef68c20184c5e313f4e0d731616af9d965a67b",
-        "fingerprint": "3c07f49035c57b1320e56772c730de6b14446d90ae863cef8762bc41ef8ea652",
-        "encoded_video_sha256_reported": "d85b3605aa1904b8f817ebb0e5591611d534ef83be9b8ec96f7dc1f978d003a0",
-        "cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
-        "source_episode_file_sha256": "360b13617dbf71af59525d6e7f6a067f851d90300ca308556f42b109fa5e1ad9",
-        "package_members_verified": 54,
-        "reviewed_at": "2026-12-17T06:21:00Z",
-        "visual_frames_inspected": "All ten shot midpoints, 20 early samples, 18 boundary samples, contact sheet, opening 0/1s, final and cover at phone size.",
-        "findings": [
-          "Shot 2: 10 SNAILS label overlaps bottom row of snail icons in midpoint and both early encoded samples. Fail readable explanatory graphic.",
-          "Other inspected samples: neutral fades between scenes, photo contained, branded opening, exact 62% relative result, nominal dose and separate LC50/formulation limits legible; no other obvious collisions identified."
-        ],
-        "reported_audio": {
-          "duration_seconds": 51.291667,
-          "max_shot_seconds": 6.536,
-          "final_asr_similarity": 0.9921259842519685,
-          "minimum_segment_similarity": 0.9167,
-          "reported_output_lufs": -15.95,
-          "reported_output_peak_dbtp": -4.72
-        },
-        "audio_review_limit": "Manifest segment/final ASR and loudness reviewed, including ten/10, clothianidin, and negations. Exact independent MP4 retrieval via public path unavailable; no independent MP4 decode/hash or listening/playback claimed after visual rejection. Cloud public-byte verifier reports success on 91 files, not a substitute for independent exact-byte review.",
-        "fresh_correction_check": "17 Dec publisher and PubMed records show 15 Mar 2018 correction DOI 10.1371/journal.pone.0194634; field correction only, not the laboratory claim. Fresh Wikimedia Commons CC0 author Christian Grenier and original SHA1/size matched prior pin record.",
-        "release": false,
-        "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build."
+      {
+        "episode_id": "TT-020",
+        "platform": "youtube",
+        "metricool_id": "485432834",
+        "metricool_uuid": "8515818468290150853",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777473962,
+        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
       },
-      "repair": "Move only the ten snail icon rows upward and reduce vertical spacing from 90 to 78 px: last shell center 1072, shell bottom <=1090, label center 1160. Keeps all ten icons, label, assay, narration, evidence and frozen prior renderers unchanged. New TT-019-only module hash forces new fingerprint. Confirm actual encoded phone-size spacing after new build.",
-      "next_action": "TT-019 exact new export passed independent review and is released in quality/releases.json. December 25 pair remains unreserved until release deployment and exact public queue/media verify. Locate actual push build for this release commit (never restart prior finished render); refresh accounts/calendar/quota, acquire submission claims/intents, read back and verify both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-      "source_commit": "6147fc5e04deab1a93da31206c7ceea3abc72b55",
-      "renderer_git_blob_sha": "614b38cb549b28a46c9f24e5621393c104a36e4e",
-      "run_id": 49991218828,
-      "actual_jobs": [
-        {
-          "job_id": 154095069555,
-          "name": "build",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 154096407032,
-          "name": "deploy",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 154096571615,
-          "name": "verify-public-media",
-          "status": "completed",
-          "conclusion": "success"
-        }
-      ],
-      "review_artifact_id": 17087357600,
-      "pages_artifact_id": 17087680993,
-      "live_verification_artifact_id": 17086994659,
-      "site_manifest_artifact_id": 17087376488,
-      "review_index_sha256": "74b91ef93b3547f2bf3a59ab4e13de3669f97ce798ec948cccd495df24c23c9a",
-      "manifest_sha256": "e8a5aa724cefb141ffead109c760a7a8aa5248046fd31cfe0697c126d82aa3a4",
-      "fingerprint": "6c17b8e94006cd949a999d68d54db03d100b082a439193bdd3fe56c8742c3189",
-      "video_sha256": "51228f043b9db5720ed4e7c58cb5923f34645e63e03042cec003d7de50ed6cce",
-      "cover_sha256": "f7154d2b2975fd6f13855e6d0ea9d5742c5b2ce90ceaf37a4ee7d6022e9a7ed9",
-      "source_episode_file_sha256": "360b13617dbf71af59525d6e7f6a067f851d90300ca308556f42b109fa5e1ad9",
-      "package_members_verified": 54,
-      "duration_seconds": 51.291667,
-      "final_asr_similarity": 0.9921259842519685,
-      "public_files_verified": 91,
-      "review_decision": "release",
-      "reviewed_at": "2026-12-17T09:24:45Z",
-      "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
-      "release_record": "quality/releases.json"
-    },
-    "working_candidate": {
-      "episode_id": "TT-019",
-      "pmcid": "PMC5363855",
-      "doi": "10.1371/journal.pone.0174171",
-      "title": "Effects of clothianidin on aquatic communities: Evaluating the impacts of lethal and sublethal exposure to neonicotinoids",
-      "status": "visual_repaired_build_in_progress_no_release",
-      "reviewed_at": "2026-12-16T06:15:13Z",
-      "main_text_review": "Cached methods, results, discussion and table/figure captions reviewed. Water bug feeding trial: 24 separate tubs, one Belostoma flumineum and ten Physa acuta per tub, six tubs per nominal treatment (control, 0.01, 0.05, 0.1 ppm), four days. Total prey consumption lower by 62% at 0.1 ppm versus control, one-way ANOVA F(3,20)=5.86 p=0.005. Commercial Arena granules; individual tub concentrations not independently measured. Separate 48-hour acute LC50 0.079 ppm (95% CI 0.052–0.107) means highest feeding concentration cannot be described as purely nonlethal; predator mortality/feeding mechanism not established by feeding endpoint. No field extrapolation or benefit claim.",
-      "notices": "Fresh PubMed/PMC/PLOS correction check: correction 15 March 2018 DOI 10.1371/journal.pone.0194634, corrects thiamethoxam field survey values, Figure 8 and S6. Laboratory feeding results not identified as corrected. Exclude all field measurements and field realism assertions; correction text reviewed, replacement image/table not independently inspected.",
-      "supplement_check": "No supplemental binary used for the narrow laboratory feeding claim; main methods and results contain design, endpoint and statistics. Field and mesocosm claims excluded because supplemental evidence not reviewed.",
-      "rights_status": "CC0 source and visual reference reviewed; original JPEG exact size, SHA1 and SHA256 verified by actual pin job. Not experiment footage. Render and final review outstanding.",
-      "cache_metadata_text_sha256": "89f460441dfdce0f36fd83a8f3761e9e9ee344157f7af315a55fb04a2008d30b",
-      "cache_metadata_xml_sha256": "353c25783c577d4ac3fe85a207c7a3e32f371ba5e058a7e9e259df7246056ae2",
-      "request_sha256_reported": "776ef46076476202e3f74f7e2fe5af4435efb7f01bb02934c04efa124ddfd7c1",
-      "hashes_independently_matched": true,
-      "asset": {
-        "species": "Belostoma flumineum",
-        "licence": "CC0 1.0",
-        "creator": "Christian Grenier / iNaturalist",
-        "source_page": "https://commons.wikimedia.org/wiki/File:Belostoma_flumineum.jpg",
-        "asset_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Belostoma_flumineum.jpg",
-        "expected_bytes": 527193,
-        "expected_sha1": "9c1c87bc533fb90d3f853c607396e4649eff7537",
-        "sha256": "e9163613157a571e007376b6708883714472427eb98282cca258893ef72e580a"
+      {
+        "episode_id": "TT-021",
+        "platform": "instagram",
+        "metricool_id": "485433044",
+        "metricool_uuid": "3686828789759626488",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777522631,
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
       },
-      "approval": false,
-      "story_draft": "When a water bug eats less: open with predator and prey; explain four-day replicated tub test; show four nominal treatments and 62% less prey eaten at highest concentration; distinguish consumption from feeding mechanism or survival; disclose commercial formulation and lab-only scope. Original conceptual schematic, real logo and neural narration; no approval or render yet.",
-      "source_commit": "aab1bed685df7bdf295004d79c2252fc2a5585a6",
-      "next_action": "December 25 pair unreserved. Resume exact TT-019 targeted visual repair build 49991218828, source commit 6147fc5e04deab1a93da31206c7ceea3abc72b55, job 154095069555. Previous build 49895049067 technically succeeded but 10 SNAILS label overlaps bottom icons; reject that export. New module shifts rows upward without changing scientific content or gates. Inspect actual jobs, retrieve exact new package and MP4, verify SHA, all scenes/transitions, cover/audio/ASR, source/rights/correction and public deployment before release and both reservations. Preserve TT-015 recovered UUID and TT-016/018 reservations.",
-      "source_git_blob_sha": "cf4230a5778ff70e623d2560d339f17eafff2742",
-      "editorial_source_sha256": "0b4ed799a5aacb7a84ca1e6e064c1c4fb63c579536a655dc072b7b29d2947fdb"
-    }
+      {
+        "episode_id": "TT-021",
+        "platform": "youtube",
+        "metricool_id": "485433089",
+        "metricool_uuid": "-4718834084926962199",
+        "provider_status": "PENDING",
+        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
+        "verified_readback": true,
+        "provider_bytes_verified": true,
+        "provider_byte_verification_run": 51777522631,
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+      }
+    ],
+    "reason": "In-place cinema replacements verified against the original UUIDs and the public export bytes."
   },
   "recurring_tasks": [
     {
@@ -527,7 +191,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+  "automatic_next_step": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 2,
   "published_provider_receipts": 29,
@@ -535,20 +199,20 @@
     "485432714",
     "485432834"
   ],
-  "last_successful_deployment_run": 52143689848,
+  "last_successful_deployment_run": 52165687003,
   "validation": {
     "script_tests": 165,
     "automation_tests": 125,
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 52143689893,
+    "latest_watchdog_run": 52165687069,
     "latest_watchdog_conclusion": "success",
     "latest_build_run": 52003078167,
     "latest_build_verified_steps": [],
     "latest_paper_retrieval_run": 49508726343,
     "latest_paper_retrieval_conclusion": "success",
-    "fresh_live_metricool_reconciliation_at": "2026-12-27T20:17:37.347Z",
+    "fresh_live_metricool_reconciliation_at": "2026-12-28T06:17:55Z",
     "latest_build_conclusion": "success",
     "latest_build_failure_step": "Package exact encoded frames",
     "latest_build_failure_cause": "ValueError: Unknown/unbound motion scene: at_carry; package_review_guppy.py selected legacy dispatcher after encoding.",
@@ -561,11 +225,11 @@
     "public_youtube_verification_conclusion": "success",
     "latest_archive_confirmed_social_links": 23,
     "public_files_verified": 99,
-    "last_public_media_verification_checked_at": "2026-12-27T12:18:26.947701+00:00",
-    "last_successful_deployment_run": 52143689848,
+    "last_public_media_verification_checked_at": "2026-12-27T20:20:28.422636Z",
+    "last_successful_deployment_run": 52165687003,
     "youtube_public_verification_requested_at": "2026-11-20T09:40:02.763Z",
     "youtube_public_verification_request_commit": "2b8367cc26ed98dddf1bb08515c78da2d3d0677d",
-    "latest_new_workflow_result": "Actual previous heartbeat jobs passed; verification for this heartbeat pending.",
+    "latest_new_workflow_result": "Previous heartbeat actual jobs passed; new heartbeat requires verification.",
     "youtube_public_verification_run": 48812206151,
     "youtube_public_verification_conclusion": "success",
     "youtube_public_verification_basis": "Actual watchdog 48812206151 log reports independent public YouTube Short verification; Metricool ERROR unchanged.",
@@ -579,35 +243,35 @@
     "latest_asset_pin_conclusion": "success",
     "last_inspected_watchdog_run": 50624584750,
     "last_inspected_watchdog_conclusion": "success",
-    "latest_archive_build_run": 52143689848,
+    "latest_archive_build_run": 52165687003,
     "latest_archive_verification": {
-      "run_id": 52087343193,
-      "source_commit": "3a31573c7ecdba38905fb5baff8b41afe8b6cf19",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161057751440,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161058478135,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161058777329,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T09:24:49.710029+00:00",
-      "observed_at": "2026-12-27T15:13:37+00:00"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     },
     "last_test_count_from_workflow": 138,
     "tests_run_again_after_this_commit": false,
@@ -1041,8 +705,8 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -1060,11 +724,11 @@
     "january_projected": 18,
     "calendar_entries": 36,
     "cap": 20,
-    "missing_next_week_destinations": 0,
+    "missing_next_week_destinations": 4,
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -1121,12 +785,12 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "scheduled_verified",
-    "note": "Owner-approved cinematic remakes in the original four reservations. Both projected month totals include remaining regular dates.",
+    "status": "current_week_scheduled_verified_following_week_in_preproduction",
+    "note": "Current week four prior exact byte verified reservations remain PENDING. Following week is vacant, no new reservation.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -1137,8 +801,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52143689893,
-      "job_id": 161238283509,
+      "run_id": 52165687069,
+      "job_id": 161308722971,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -1147,286 +811,360 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-27T20:17:37.347Z",
+      "observed_at": "2026-12-28T06:17:55Z",
       "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52143689848,
-      "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161238283807,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161238888674,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161239145797,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T17:19:37.419189+00:00",
-      "observed_at": "2026-12-27T20:17:37.347Z"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     },
-    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019/009 YouTube and TT-015 Instagram URLs unavailable. Actual archive verification job verified 99 public files; actual latest readiness log independently confirmed public TT-009. Prior positive account and publication evidence retained. No anonymous playback claimed.",
+    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019 Instagram/YouTube unavailable; latest actual archive job verified 99 public files, latest audit log verified TT-009 Short title/channel. Existing positive account analytics and publication evidence preserved; anonymous playback not independently verified.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52143689848,
-      "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161238283807,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161238888674,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161239145797,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T17:19:37.419189+00:00",
-      "observed_at": "2026-12-27T20:17:37.347Z"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     }
   },
   "claim_coordination": {
-    "owner_run_id": "living-proof-recut-2026-12-25T10:40:45Z",
-    "released_at": "2026-12-25T11:25:44Z",
-    "decision": "All six replacement claims complete."
+    "owner_run_id": "publisher:2026-12-28T06:17:55Z",
+    "released_at": "2026-12-28T06:17:55Z",
+    "decision": "TT-022 claim released with read-only retrieval dependency and no provider write.",
+    "claim_key": "production:2027-01-05",
+    "pending_run_id": 52238639007
   },
   "following_week_readiness": {
-    "week_start": "2026-12-28",
-    "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "reserved_destination_receipts": 4,
-    "published_destination_receipts": 0,
-    "remaining_missing_destinations": 0,
-    "complete": true,
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "status": "scheduled_verified",
-    "earliest_missing_slot": null,
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
-    "pending_public_verification_destinations": 0,
-    "missing_destinations": [],
-    "unreserved_destinations": 0,
-    "confirmed_metricool_reservations": 4,
-    "provider_receipts_pending_hash": [],
-    "provider_receipts": [
-      {
-        "episode_id": "TT-020",
-        "platform": "instagram",
-        "metricool_id": "485432714",
-        "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-020",
-        "platform": "youtube",
-        "metricool_id": "485432834",
-        "metricool_uuid": "8515818468290150853",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "instagram",
-        "metricool_id": "485433044",
-        "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "youtube",
-        "metricool_id": "485433089",
-        "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      }
+    "week_start": "2027-01-04",
+    "slots": [
+      "2027-01-05T10:00:00+01:00",
+      "2027-01-08T10:00:00+01:00"
     ],
-    "reason": "In-place cinema replacements verified against the original UUIDs and the public export bytes."
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "published_destination_receipts": 0,
+    "remaining_missing_destinations": 4,
+    "complete": false,
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "status": "in_production",
+    "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+    "pending_public_verification_destinations": 0,
+    "missing_destinations": [
+      "2027-01-05 instagram",
+      "2027-01-05 youtube",
+      "2027-01-08 instagram",
+      "2027-01-08 youtube"
+    ],
+    "unreserved_destinations": 4,
+    "confirmed_metricool_reservations": 0,
+    "provider_receipts": [],
+    "pending_paper_retrieval": {
+      "request_id": "tt022-contest-20261228",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "in_progress",
+      "requested_at": "2026-12-28T06:17:55Z",
+      "slot": "2027-01-05T10:00:00+01:00",
+      "episode_id": "TT-022",
+      "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+      "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+      "run_id": 52238639007,
+      "actual_jobs": [
+        {
+          "job_id": 161542757937,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 161542841990,
+          "name": "retrieve",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "papers": [
+        {
+          "pmcid": "PMC5019255",
+          "expected_doi": "10.1111/1365-2664.12534"
+        },
+        {
+          "pmcid": "PMC3374759",
+          "expected_doi": "10.1371/journal.pone.0038951"
+        },
+        {
+          "pmcid": "PMC6884498",
+          "expected_doi": "10.1038/s41467-019-13186-2"
+        },
+        {
+          "pmcid": "PMC5431978",
+          "expected_doi": "10.1038/s41598-017-01954-3"
+        },
+        {
+          "pmcid": "PMC11939058",
+          "expected_doi": "10.1126/sciadv.adr3686"
+        },
+        {
+          "pmcid": "PMC5289105",
+          "expected_doi": "10.7717/peerj.2954"
+        },
+        {
+          "pmcid": "PMC6065530",
+          "expected_doi": "10.1016/j.cub.2018.05.057"
+        },
+        {
+          "pmcid": "PMC3537660",
+          "expected_doi": "10.1371/journal.pone.0053274"
+        }
+      ],
+      "fresh_discovery_pmcids": [
+        "PMC6065530",
+        "PMC3537660"
+      ],
+      "observed_at": "2026-12-28T06:17:55Z",
+      "scientific_review_complete": false,
+      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    }
   },
   "automation_tasks_verified_at": "2026-11-18T17:09:08.853Z",
   "next_week": {
-    "week_start": "2026-12-28",
-    "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "reserved_destination_receipts": 4,
-    "published_destination_receipts": 0,
-    "remaining_missing_destinations": 0,
-    "complete": true,
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "status": "scheduled_verified",
-    "earliest_missing_slot": null,
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
-    "pending_public_verification_destinations": 0,
-    "missing_destinations": [],
-    "unreserved_destinations": 0,
-    "confirmed_metricool_reservations": 4,
-    "provider_receipts_pending_hash": [],
-    "provider_receipts": [
-      {
-        "episode_id": "TT-020",
-        "platform": "instagram",
-        "metricool_id": "485432714",
-        "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-020",
-        "platform": "youtube",
-        "metricool_id": "485432834",
-        "metricool_uuid": "8515818468290150853",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "instagram",
-        "metricool_id": "485433044",
-        "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "youtube",
-        "metricool_id": "485433089",
-        "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      }
+    "week_start": "2027-01-04",
+    "slots": [
+      "2027-01-05T10:00:00+01:00",
+      "2027-01-08T10:00:00+01:00"
     ],
-    "reason": "In-place cinema replacements verified against the original UUIDs and the public export bytes."
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "published_destination_receipts": 0,
+    "remaining_missing_destinations": 4,
+    "complete": false,
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "status": "in_production",
+    "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+    "pending_public_verification_destinations": 0,
+    "missing_destinations": [
+      "2027-01-05 instagram",
+      "2027-01-05 youtube",
+      "2027-01-08 instagram",
+      "2027-01-08 youtube"
+    ],
+    "unreserved_destinations": 4,
+    "confirmed_metricool_reservations": 0,
+    "provider_receipts": [],
+    "pending_paper_retrieval": {
+      "request_id": "tt022-contest-20261228",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "in_progress",
+      "requested_at": "2026-12-28T06:17:55Z",
+      "slot": "2027-01-05T10:00:00+01:00",
+      "episode_id": "TT-022",
+      "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+      "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+      "run_id": 52238639007,
+      "actual_jobs": [
+        {
+          "job_id": 161542757937,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 161542841990,
+          "name": "retrieve",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "papers": [
+        {
+          "pmcid": "PMC5019255",
+          "expected_doi": "10.1111/1365-2664.12534"
+        },
+        {
+          "pmcid": "PMC3374759",
+          "expected_doi": "10.1371/journal.pone.0038951"
+        },
+        {
+          "pmcid": "PMC6884498",
+          "expected_doi": "10.1038/s41467-019-13186-2"
+        },
+        {
+          "pmcid": "PMC5431978",
+          "expected_doi": "10.1038/s41598-017-01954-3"
+        },
+        {
+          "pmcid": "PMC11939058",
+          "expected_doi": "10.1126/sciadv.adr3686"
+        },
+        {
+          "pmcid": "PMC5289105",
+          "expected_doi": "10.7717/peerj.2954"
+        },
+        {
+          "pmcid": "PMC6065530",
+          "expected_doi": "10.1016/j.cub.2018.05.057"
+        },
+        {
+          "pmcid": "PMC3537660",
+          "expected_doi": "10.1371/journal.pone.0053274"
+        }
+      ],
+      "fresh_discovery_pmcids": [
+        "PMC6065530",
+        "PMC3537660"
+      ],
+      "observed_at": "2026-12-28T06:17:55Z",
+      "scientific_review_complete": false,
+      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    }
   },
   "next_week_completeness": {
-    "week_start": "2026-12-28",
-    "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "reserved_destination_receipts": 4,
-    "published_destination_receipts": 0,
-    "remaining_missing_destinations": 0,
-    "complete": true,
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "status": "scheduled_verified",
-    "earliest_missing_slot": null,
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
-    "pending_public_verification_destinations": 0,
-    "missing_destinations": [],
-    "unreserved_destinations": 0,
-    "confirmed_metricool_reservations": 4,
-    "provider_receipts_pending_hash": [],
-    "provider_receipts": [
-      {
-        "episode_id": "TT-020",
-        "platform": "instagram",
-        "metricool_id": "485432714",
-        "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-020",
-        "platform": "youtube",
-        "metricool_id": "485432834",
-        "metricool_uuid": "8515818468290150853",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "instagram",
-        "metricool_id": "485433044",
-        "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "youtube",
-        "metricool_id": "485433089",
-        "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      }
+    "week_start": "2027-01-04",
+    "slots": [
+      "2027-01-05T10:00:00+01:00",
+      "2027-01-08T10:00:00+01:00"
     ],
-    "reason": "In-place cinema replacements verified against the original UUIDs and the public export bytes."
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "published_destination_receipts": 0,
+    "remaining_missing_destinations": 4,
+    "complete": false,
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "status": "in_production",
+    "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+    "pending_public_verification_destinations": 0,
+    "missing_destinations": [
+      "2027-01-05 instagram",
+      "2027-01-05 youtube",
+      "2027-01-08 instagram",
+      "2027-01-08 youtube"
+    ],
+    "unreserved_destinations": 4,
+    "confirmed_metricool_reservations": 0,
+    "provider_receipts": [],
+    "pending_paper_retrieval": {
+      "request_id": "tt022-contest-20261228",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "in_progress",
+      "requested_at": "2026-12-28T06:17:55Z",
+      "slot": "2027-01-05T10:00:00+01:00",
+      "episode_id": "TT-022",
+      "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+      "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+      "run_id": 52238639007,
+      "actual_jobs": [
+        {
+          "job_id": 161542757937,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 161542841990,
+          "name": "retrieve",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "papers": [
+        {
+          "pmcid": "PMC5019255",
+          "expected_doi": "10.1111/1365-2664.12534"
+        },
+        {
+          "pmcid": "PMC3374759",
+          "expected_doi": "10.1371/journal.pone.0038951"
+        },
+        {
+          "pmcid": "PMC6884498",
+          "expected_doi": "10.1038/s41467-019-13186-2"
+        },
+        {
+          "pmcid": "PMC5431978",
+          "expected_doi": "10.1038/s41598-017-01954-3"
+        },
+        {
+          "pmcid": "PMC11939058",
+          "expected_doi": "10.1126/sciadv.adr3686"
+        },
+        {
+          "pmcid": "PMC5289105",
+          "expected_doi": "10.7717/peerj.2954"
+        },
+        {
+          "pmcid": "PMC6065530",
+          "expected_doi": "10.1016/j.cub.2018.05.057"
+        },
+        {
+          "pmcid": "PMC3537660",
+          "expected_doi": "10.1371/journal.pone.0053274"
+        }
+      ],
+      "fresh_discovery_pmcids": [
+        "PMC6065530",
+        "PMC3537660"
+      ],
+      "observed_at": "2026-12-28T06:17:55Z",
+      "scientific_review_complete": false,
+      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    }
   },
   "production_claim_recovery": {
     "at": "2026-11-24T08:45:26Z",
@@ -1443,8 +1181,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-27T20:17:37.347Z",
-  "last_checked_at": "2026-12-27T20:17:37.347Z",
+  "last_run_at": "2026-12-28T06:17:55Z",
+  "last_checked_at": "2026-12-28T06:17:55Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
     "status": "completed_success",
@@ -1624,8 +1362,8 @@
     "observed_at": "2026-12-23T17:15:07Z"
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -1643,11 +1381,11 @@
     "january_projected": 18,
     "calendar_entries": 36,
     "cap": 20,
-    "missing_next_week_destinations": 0,
+    "missing_next_week_destinations": 4,
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -1704,12 +1442,12 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "scheduled_verified",
-    "note": "Owner-approved cinematic remakes in the original four reservations. Both projected month totals include remaining regular dates.",
+    "status": "current_week_scheduled_verified_following_week_in_preproduction",
+    "note": "Current week four prior exact byte verified reservations remain PENDING. Following week is vacant, no new reservation.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -1720,8 +1458,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52143689893,
-      "job_id": 161238283509,
+      "run_id": 52165687069,
+      "job_id": 161308722971,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -1730,140 +1468,164 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-27T20:17:37.347Z",
+      "observed_at": "2026-12-28T06:17:55Z",
       "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52143689848,
-      "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161238283807,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161238888674,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161239145797,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T17:19:37.419189+00:00",
-      "observed_at": "2026-12-27T20:17:37.347Z"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     },
-    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019/009 YouTube and TT-015 Instagram URLs unavailable. Actual archive verification job verified 99 public files; actual latest readiness log independently confirmed public TT-009. Prior positive account and publication evidence retained. No anonymous playback claimed.",
+    "public_lookup_limit": "Direct web access to TT-020/021 archive pages and TT-019 Instagram/YouTube unavailable; latest actual archive job verified 99 public files, latest audit log verified TT-009 Short title/channel. Existing positive account analytics and publication evidence preserved; anonymous playback not independently verified.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52143689848,
-      "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+      "run_id": 52165687003,
+      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161238283807,
+          "job_id": 161308723047,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161238888674,
+          "job_id": 161309421005,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161239145797,
+          "job_id": 161309608103,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T17:19:37.419189+00:00",
-      "observed_at": "2026-12-27T20:17:37.347Z"
+      "verified_at": "2026-12-27T20:20:28.422636Z",
+      "observed_at": "2026-12-28T06:17:55Z"
     }
   },
   "forward_buffer": {
-    "week_start": "2026-12-28",
-    "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "reserved_destination_receipts": 4,
-    "published_destination_receipts": 0,
-    "remaining_missing_destinations": 0,
-    "complete": true,
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "status": "scheduled_verified",
-    "earliest_missing_slot": null,
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
-    "pending_public_verification_destinations": 0,
-    "missing_destinations": [],
-    "unreserved_destinations": 0,
-    "confirmed_metricool_reservations": 4,
-    "provider_receipts_pending_hash": [],
-    "provider_receipts": [
-      {
-        "episode_id": "TT-020",
-        "platform": "instagram",
-        "metricool_id": "485432714",
-        "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-020",
-        "platform": "youtube",
-        "metricool_id": "485432834",
-        "metricool_uuid": "8515818468290150853",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "instagram",
-        "metricool_id": "485433044",
-        "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "youtube",
-        "metricool_id": "485433089",
-        "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      }
+    "week_start": "2027-01-04",
+    "slots": [
+      "2027-01-05T10:00:00+01:00",
+      "2027-01-08T10:00:00+01:00"
     ],
-    "reason": "In-place cinema replacements verified against the original UUIDs and the public export bytes."
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "published_destination_receipts": 0,
+    "remaining_missing_destinations": 4,
+    "complete": false,
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "status": "in_production",
+    "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+    "pending_public_verification_destinations": 0,
+    "missing_destinations": [
+      "2027-01-05 instagram",
+      "2027-01-05 youtube",
+      "2027-01-08 instagram",
+      "2027-01-08 youtube"
+    ],
+    "unreserved_destinations": 4,
+    "confirmed_metricool_reservations": 0,
+    "provider_receipts": [],
+    "pending_paper_retrieval": {
+      "request_id": "tt022-contest-20261228",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "in_progress",
+      "requested_at": "2026-12-28T06:17:55Z",
+      "slot": "2027-01-05T10:00:00+01:00",
+      "episode_id": "TT-022",
+      "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+      "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+      "run_id": 52238639007,
+      "actual_jobs": [
+        {
+          "job_id": 161542757937,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 161542841990,
+          "name": "retrieve",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "papers": [
+        {
+          "pmcid": "PMC5019255",
+          "expected_doi": "10.1111/1365-2664.12534"
+        },
+        {
+          "pmcid": "PMC3374759",
+          "expected_doi": "10.1371/journal.pone.0038951"
+        },
+        {
+          "pmcid": "PMC6884498",
+          "expected_doi": "10.1038/s41467-019-13186-2"
+        },
+        {
+          "pmcid": "PMC5431978",
+          "expected_doi": "10.1038/s41598-017-01954-3"
+        },
+        {
+          "pmcid": "PMC11939058",
+          "expected_doi": "10.1126/sciadv.adr3686"
+        },
+        {
+          "pmcid": "PMC5289105",
+          "expected_doi": "10.7717/peerj.2954"
+        },
+        {
+          "pmcid": "PMC6065530",
+          "expected_doi": "10.1016/j.cub.2018.05.057"
+        },
+        {
+          "pmcid": "PMC3537660",
+          "expected_doi": "10.1371/journal.pone.0053274"
+        }
+      ],
+      "fresh_discovery_pmcids": [
+        "PMC6065530",
+        "PMC3537660"
+      ],
+      "observed_at": "2026-12-28T06:17:55Z",
+      "scientific_review_complete": false,
+      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    }
   },
   "previous_month_quota": {
     "month": "2026-11",
@@ -1926,74 +1688,98 @@
     "conservative_accounting_note": "13 confirmed PUBLISHED + 1 TT-009 thumbnail-only provider ERROR =14; no remaining regular November slots, no backfill."
   },
   "next_calendar_week_readiness": {
-    "week_start": "2026-12-28",
-    "required_destination_receipts": 4,
-    "verified_destination_receipts": 4,
-    "reserved_destination_receipts": 4,
-    "published_destination_receipts": 0,
-    "remaining_missing_destinations": 0,
-    "complete": true,
-    "checked_at": "2026-12-27T20:17:37.347Z",
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "status": "scheduled_verified",
-    "earliest_missing_slot": null,
-    "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
-    "pending_public_verification_destinations": 0,
-    "missing_destinations": [],
-    "unreserved_destinations": 0,
-    "confirmed_metricool_reservations": 4,
-    "provider_receipts_pending_hash": [],
-    "provider_receipts": [
-      {
-        "episode_id": "TT-020",
-        "platform": "instagram",
-        "metricool_id": "485432714",
-        "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-020",
-        "platform": "youtube",
-        "metricool_id": "485432834",
-        "metricool_uuid": "8515818468290150853",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "instagram",
-        "metricool_id": "485433044",
-        "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "youtube",
-        "metricool_id": "485433089",
-        "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
-      }
+    "week_start": "2027-01-04",
+    "slots": [
+      "2027-01-05T10:00:00+01:00",
+      "2027-01-08T10:00:00+01:00"
     ],
-    "reason": "In-place cinema replacements verified against the original UUIDs and the public export bytes."
+    "required_destination_receipts": 4,
+    "verified_destination_receipts": 0,
+    "reserved_destination_receipts": 0,
+    "published_destination_receipts": 0,
+    "remaining_missing_destinations": 4,
+    "complete": false,
+    "checked_at": "2026-12-28T06:17:55Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "status": "in_production",
+    "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
+    "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
+    "pending_public_verification_destinations": 0,
+    "missing_destinations": [
+      "2027-01-05 instagram",
+      "2027-01-05 youtube",
+      "2027-01-08 instagram",
+      "2027-01-08 youtube"
+    ],
+    "unreserved_destinations": 4,
+    "confirmed_metricool_reservations": 0,
+    "provider_receipts": [],
+    "pending_paper_retrieval": {
+      "request_id": "tt022-contest-20261228",
+      "request_path": "automation/paper-retrieval-request.json",
+      "status": "in_progress",
+      "requested_at": "2026-12-28T06:17:55Z",
+      "slot": "2027-01-05T10:00:00+01:00",
+      "episode_id": "TT-022",
+      "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+      "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+      "run_id": 52238639007,
+      "actual_jobs": [
+        {
+          "job_id": 161542757937,
+          "name": "tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 161542841990,
+          "name": "retrieve",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "papers": [
+        {
+          "pmcid": "PMC5019255",
+          "expected_doi": "10.1111/1365-2664.12534"
+        },
+        {
+          "pmcid": "PMC3374759",
+          "expected_doi": "10.1371/journal.pone.0038951"
+        },
+        {
+          "pmcid": "PMC6884498",
+          "expected_doi": "10.1038/s41467-019-13186-2"
+        },
+        {
+          "pmcid": "PMC5431978",
+          "expected_doi": "10.1038/s41598-017-01954-3"
+        },
+        {
+          "pmcid": "PMC11939058",
+          "expected_doi": "10.1126/sciadv.adr3686"
+        },
+        {
+          "pmcid": "PMC5289105",
+          "expected_doi": "10.7717/peerj.2954"
+        },
+        {
+          "pmcid": "PMC6065530",
+          "expected_doi": "10.1016/j.cub.2018.05.057"
+        },
+        {
+          "pmcid": "PMC3537660",
+          "expected_doi": "10.1371/journal.pone.0053274"
+        }
+      ],
+      "fresh_discovery_pmcids": [
+        "PMC6065530",
+        "PMC3537660"
+      ],
+      "observed_at": "2026-12-28T06:17:55Z",
+      "scientific_review_complete": false,
+      "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
+    }
   },
   "tt015_pending_release_deployment": {
     "episode_id": "TT-015",
@@ -2239,7 +2025,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "Current and following calendar weeks complete; preserve all four Living Proof reservations, no new production or provider write. Confirm by original UUID after due time. Earliest subsequent buffer vacancies Jan 5 and Jan 8; TT-022 is next new film when the next week enters scope.",
+  "next_action": "Current week Dec 29/Jan 1: four exact Living Proof reservations verified. Following week Jan 5/8: four vacancies. TT-022 candidate retrieval initiated; inspect actual run 52238639007 and matching report/cache before contest or production. Then finish TT-022 and a separate TT-023 contest (including two new discoveries beyond TT-022 contest). No provider write or preview scheduling.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -2422,33 +2208,33 @@
     }
   },
   "latest_archive_workflow": {
-    "run_id": 52143689848,
-    "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+    "run_id": 52165687003,
+    "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 161238283807,
+        "job_id": 161308723047,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 161238888674,
+        "job_id": 161309421005,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 161239145797,
+        "job_id": 161309608103,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 99,
-    "verified_at": "2026-12-27T17:19:37.419189+00:00",
-    "observed_at": "2026-12-27T20:17:37.347Z"
+    "verified_at": "2026-12-27T20:20:28.422636Z",
+    "observed_at": "2026-12-28T06:17:55Z"
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -2791,7 +2577,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "last_provider_reconciled_at": "2026-12-27T20:17:37.347Z",
+  "last_provider_reconciled_at": "2026-12-28T06:17:55Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -3044,51 +2830,77 @@
   },
   "unresolved_submissions": [],
   "pending_paper_retrieval": {
-    "request_id": "dec29-jan01-behaviour-reserve-20261221",
+    "request_id": "tt022-contest-20261228",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "completed_success",
-    "requested_at": "2026-12-21T09:13:33Z",
-    "slot": "2026-12-29T10:00:00+01:00",
-    "papers": [
+    "status": "in_progress",
+    "requested_at": "2026-12-28T06:17:55Z",
+    "slot": "2027-01-05T10:00:00+01:00",
+    "episode_id": "TT-022",
+    "source_commit": "e317bab93b90b5057d700b39b0c6d9b6ef11515c",
+    "request_git_blob_sha": "bf0da8f7ee9c84a38a1fa274745ce8c038435db4",
+    "run_id": 52238639007,
+    "actual_jobs": [
       {
-        "pmcid": "PMC3629028",
-        "expected_doi": "10.1371/journal.pone.0061617"
+        "job_id": 161542757937,
+        "name": "tests",
+        "status": "completed",
+        "conclusion": "success"
       },
       {
-        "pmcid": "PMC10354471",
-        "expected_doi": "10.1098/rsos.230530"
-      },
-      {
-        "pmcid": "PMC5156895",
-        "expected_doi": "10.1093/conphys/cow064"
+        "job_id": 161542841990,
+        "name": "retrieve",
+        "status": "in_progress",
+        "conclusion": null
       }
     ],
-    "next_action": "Reuse cached articles; independently compare request and article hashes, complete scientific/notice/asset checks and source-specific preproduction for Dec 29, then Jan 1. No reretrieval or approval inferred.",
-    "source_commit": "adb3bbce3289e74f4f4272a7a236fe75397b4f77",
-    "request_git_blob_sha": "ad30102ff66baef629c73aea3e75f2308d4f9314",
-    "run_id": 50768038729,
-    "test_job_id": 156663534276,
-    "test_status": "completed",
-    "conclusion": "success",
-    "test_conclusion": "success",
-    "retrieve_job_id": 156663823758,
-    "retrieve_status": "completed",
-    "retrieve_conclusion": "success",
-    "cache_commit": "b9f02a6d11684a912ea5fe6df3bfa25a49a4b7a7",
-    "request_sha256": "4fd98079879d0c746d826c0035278dcdf34907c527f944f387ba106b68aa2d14",
-    "cached_pmcids": [
-      "PMC3629028",
-      "PMC10354471",
-      "PMC5156895"
+    "papers": [
+      {
+        "pmcid": "PMC5019255",
+        "expected_doi": "10.1111/1365-2664.12534"
+      },
+      {
+        "pmcid": "PMC3374759",
+        "expected_doi": "10.1371/journal.pone.0038951"
+      },
+      {
+        "pmcid": "PMC6884498",
+        "expected_doi": "10.1038/s41467-019-13186-2"
+      },
+      {
+        "pmcid": "PMC5431978",
+        "expected_doi": "10.1038/s41598-017-01954-3"
+      },
+      {
+        "pmcid": "PMC11939058",
+        "expected_doi": "10.1126/sciadv.adr3686"
+      },
+      {
+        "pmcid": "PMC5289105",
+        "expected_doi": "10.7717/peerj.2954"
+      },
+      {
+        "pmcid": "PMC6065530",
+        "expected_doi": "10.1016/j.cub.2018.05.057"
+      },
+      {
+        "pmcid": "PMC3537660",
+        "expected_doi": "10.1371/journal.pone.0053274"
+      }
     ],
-    "observed_at": "2026-12-21T12:17:11Z"
+    "fresh_discovery_pmcids": [
+      "PMC6065530",
+      "PMC3537660"
+    ],
+    "observed_at": "2026-12-28T06:17:55Z",
+    "scientific_review_complete": false,
+    "next_action": "Read actual retrieve conclusion and request-hash report, all cached full texts, verify prior contests and corrections, rights, compare at least six eligible candidates including two fresh. Record contest before rendering. No candidate selected/approved."
   },
   "provider_access": {
     "instagram": {
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -3098,7 +2910,7 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-27T20:17:37.347Z",
+        "checked_at": "2026-12-28T06:17:55Z",
         "matching_messages": 0,
         "newer_revocation_found": false
       },
@@ -3109,14 +2921,14 @@
         "public_url": "https://www.instagram.com/reel/DhXaxM9hXoE/",
         "independent_account_analytics_verified": true
       },
-      "latest_alert_check_at": "2026-12-27T20:17:37.347Z"
+      "latest_alert_check_at": "2026-12-28T06:17:55Z"
     },
     "youtube": {
       "state": "connected",
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "evidence": "Expected channel; original TT-019 PUBLISHED and independently verified title/channel in successful workflow 51762080322.",
       "latest_alert_check": {
-        "checked_at": "2026-12-27T20:17:37.347Z",
+        "checked_at": "2026-12-28T06:17:55Z",
         "matching_messages": 0,
         "newer_revocation_found": false
       }
@@ -3154,8 +2966,8 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "latest_watchdog": {
-    "run_id": 52143689893,
-    "job_id": 161238283509,
+    "run_id": 52165687069,
+    "job_id": 161308722971,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -3164,7 +2976,7 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-27T20:17:37.347Z",
+    "observed_at": "2026-12-28T06:17:55Z",
     "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
   },
   "tt019_prior_export_review": {
@@ -3694,8 +3506,8 @@
     "checked_at": "2026-12-22T12:16:34.984Z"
   },
   "latest_watchdog_after_reconciliation": {
-    "run_id": 52128655348,
-    "job_id": 161190049958,
+    "run_id": 52165687069,
+    "job_id": 161308722971,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -3704,7 +3516,7 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-27T17:14:26+00:00",
+    "observed_at": "2026-12-28T06:17:55Z",
     "basis": "Actual audit log: 138 tests, OK (skipped=4); policy and readiness passed. Public TT-009 YouTube Short verified; thumbnail-only provider ERROR retained."
   },
   "tt021_pending_reference_pin": {
@@ -3859,8 +3671,8 @@
   "january_quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-27T20:17:37.347Z",
-    "observed_at": "2026-12-27T20:17:37.347Z",
+    "calendar_checked_at": "2026-12-28T06:17:55Z",
+    "observed_at": "2026-12-28T06:17:55Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -3995,36 +3807,36 @@
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
   "latest_archive_attempt": {
-    "run_id": 52143689848,
-    "source_commit": "1af29c80c9f3bc991ef33f914f5ed56f63bb92b4",
+    "run_id": 52165687003,
+    "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 161238283807,
+        "job_id": 161308723047,
         "name": "build",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 161238888674,
+        "job_id": 161309421005,
         "name": "deploy",
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "job_id": 161239145797,
+        "job_id": 161309608103,
         "name": "verify-public-media",
         "status": "completed",
         "conclusion": "success"
       }
     ],
     "public_files_verified": 99,
-    "verified_at": "2026-12-27T17:19:37.419189+00:00",
-    "observed_at": "2026-12-27T20:17:37.347Z"
+    "verified_at": "2026-12-27T20:20:28.422636Z",
+    "observed_at": "2026-12-28T06:17:55Z"
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-27T20:17:37.347Z",
+    "attempted_at": "2026-12-28T06:17:55Z",
     "status": "success",
     "brand_id": 7937614,
     "brand_read": "verified",
@@ -4033,11 +3845,11 @@
     "january_calendar": "verified",
     "fresh_quota_verified": true,
     "alert_check": {
-      "checked_at": "2026-12-27T20:17:37.347Z",
+      "checked_at": "2026-12-28T06:17:55Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
-    "public_lookup": "Direct web access to TT-020/021 archive pages and TT-019/009 YouTube and TT-015 Instagram URLs unavailable. Actual archive verification job verified 99 public files; actual latest readiness log independently confirmed public TT-009. Prior positive account and publication evidence retained. No anonymous playback claimed.",
+    "public_lookup": "Direct web access to TT-020/021 archive pages and TT-019 Instagram/YouTube unavailable; latest actual archive job verified 99 public files, latest audit log verified TT-009 Short title/channel. Existing positive account analytics and publication evidence preserved; anonymous playback not independently verified.",
     "open_readiness_issue": {
       "number": 2,
       "scope": "Historical TT-009 thumbnail warning only; original public Short and provider ERROR preserved."
