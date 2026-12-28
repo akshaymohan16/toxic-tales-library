@@ -2936,12 +2936,12 @@
     },
     "production:2027-01-05": {
       "episode_id": "TT-022",
-      "owner_run_id": "publisher:2026-12-28T17:12:23Z",
-      "claimed_at": "2026-12-28T17:12:23Z",
-      "expires_at": "2026-12-28T17:12:23Z",
-      "phase": "candidate_review_handoff",
+      "owner_run_id": "publisher:2026-12-28T20:13:52Z",
+      "claimed_at": "2026-12-28T20:13:52Z",
+      "expires_at": "2026-12-29T00:13:52Z",
+      "phase": "candidate_review",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3183,7 +3183,13 @@
         }
       },
       "next_action": "Finish candidate-specific notices, omitted scientific passages, essential supplements and historical contest eligibility, then score at least six eligible candidates and proceed with original Living Proof production. No approved winner yet. TT-023 separate contest remains outstanding.",
-      "released_at": "2026-12-28T17:12:23Z"
+      "reconciliation": {
+        "calendar_checked": "2026-12-28T20:13:52Z",
+        "instagram_exists": false,
+        "youtube_exists": false,
+        "previous_claim_released": true
+      },
+      "previous_owner": "publisher:2026-12-28T17:12:23Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
