@@ -125,7 +125,7 @@
     "status": "current_week_scheduled_verified_following_week_in_preproduction",
     "note": "Current week four prior exact byte verified reservations remain PENDING. Following week is vacant, no new reservation.",
     "november_entries": 16,
-    "matched_provider_entries": 28,
+    "matched_provider_entries": 36,
     "access_alert_check": {
       "checked_at": "2026-12-28T15:16:57Z",
       "matching_messages": 0,
@@ -182,48 +182,7 @@
     },
     "public_lookup_limit": "Direct archive page requests unavailable; prior positive public archive job retained. No anonymous playback claim.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
-    "metadata_discrepancies": [
-      [
-        "instagram:6027580248989713344",
-        "not in ledger",
-        true
-      ],
-      [
-        "instagram:-6872348896682359981",
-        "not in ledger",
-        false
-      ],
-      [
-        "instagram:-3158597333632725768",
-        "not in ledger",
-        false
-      ],
-      [
-        "instagram:3228865276435317523",
-        "not in ledger",
-        true
-      ],
-      [
-        "instagram:8432780738091634663",
-        "not in ledger",
-        false
-      ],
-      [
-        "instagram:2386175407143797944",
-        "not in ledger",
-        false
-      ],
-      [
-        "instagram:-7609883982228992318",
-        "not in ledger",
-        false
-      ],
-      [
-        "instagram:-5193152553705388348",
-        "not in ledger",
-        false
-      ]
-    ],
+    "metadata_discrepancies": [],
     "latest_archive": {
       "run_id": 52293127020,
       "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
@@ -281,7 +240,8 @@
       "public_files_verified": 99,
       "verified_at": "2026-12-28T12:20:23.697635+00:00",
       "observed_at": "2026-12-28T15:16:57Z"
-    }
+    },
+    "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated."
   },
   "tt021_pending_provider_byte_verification": {
     "episode_id": "TT-021",
