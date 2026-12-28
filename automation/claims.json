@@ -2933,8 +2933,19 @@
       "provider_writes": 0,
       "preview_sha256": "a037147f9c89af5710bd0bfb910acdfac0ca552063b759ed19c513721991c205",
       "note": "Development copy only. Living Proof now applies to regular production. No episode or social submission here."
+    },
+    "production:2027-01-05": {
+      "episode_id": "TT-022",
+      "owner_run_id": "publisher:2026-12-28T06:17:55Z",
+      "claimed_at": "2026-12-28T06:17:55Z",
+      "expires_at": "2026-12-28T10:17:55Z",
+      "phase": "candidate_fulltext_retrieval",
+      "publication_date": "2027-01-05T10:00:00+01:00",
+      "status": "active",
+      "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
+      "provider_write_occurred": false
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-25T11:25:44Z"
+  "updated_at": "2026-12-28T06:17:55Z"
 }
