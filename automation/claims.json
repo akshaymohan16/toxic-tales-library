@@ -2936,12 +2936,12 @@
     },
     "production:2027-01-05": {
       "episode_id": "TT-022",
-      "owner_run_id": "publisher:2026-12-28T09:20:00Z",
-      "claimed_at": "2026-12-28T09:20:00Z",
-      "expires_at": "2026-12-28T12:15:00Z",
-      "phase": "candidate_review_handoff",
+      "owner_run_id": "publisher:2026-12-28T17:12:23Z",
+      "claimed_at": "2026-12-28T17:12:23Z",
+      "expires_at": "2026-12-28T19:12:23Z",
+      "phase": "candidate_review",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3051,10 +3051,9 @@
           "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest."
         }
       },
-      "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest.",
-      "released_at": "2026-12-28T09:20:00Z"
+      "next_action": "Read remaining four main texts and needed supplements, independently check request hash, prior contests, correction records and licences; compare at least six eligible candidates including two fresh. Record scored contest before rendering. Then separate TT-023 contest."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-28T09:20:00Z"
+  "updated_at": "2026-12-28T17:12:23Z"
 }
