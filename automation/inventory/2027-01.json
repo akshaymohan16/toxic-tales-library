@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-28T12:11:39Z",
-  "updated_at": "2026-12-28T12:11:39Z",
+  "observed_at": "2026-12-28T15:16:57Z",
+  "updated_at": "2026-12-28T15:16:57Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -20,8 +20,8 @@
   "quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-28T12:11:39Z",
-    "observed_at": "2026-12-28T12:11:39Z",
+    "calendar_checked_at": "2026-12-28T15:16:57Z",
+    "observed_at": "2026-12-28T15:16:57Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -42,8 +42,8 @@
     "observation_detail": "0 published destinations, 2 scheduled and 16 further regular destinations. Original UUIDs retained."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-28T12:11:39Z",
-    "calendar_checked_at": "2026-12-28T12:11:39Z",
+    "checked_at": "2026-12-28T15:16:57Z",
+    "calendar_checked_at": "2026-12-28T15:16:57Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -65,7 +65,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022 eight candidates provisionally compared; finish remaining article passages, essential supplements, request-hash and correction/rights checks, then record final scored contest and acquire production claim before render. TT-023 separate contest still required. Four current-week receipts preserved.",
+    "next_action": "TT-022 retrieval request SHA-256 independently matched; cuttlefish and boxer crab methods/discussion rechecked, including repeated measures, tethered prey and raw table availability. Finish remaining omitted passages and essential supplements, candidate-specific correction/rights and unused-DOI checks before final contest. TT-023 separate contest still required. Four current-week receipts preserved.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -125,9 +125,9 @@
     "status": "current_week_scheduled_verified_following_week_in_preproduction",
     "note": "Current week four prior exact byte verified reservations remain PENDING. Following week is vacant, no new reservation.",
     "november_entries": 16,
-    "matched_provider_entries": 36,
+    "matched_provider_entries": 28,
     "access_alert_check": {
-      "checked_at": "2026-12-28T12:11:39Z",
+      "checked_at": "2026-12-28T15:16:57Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -138,8 +138,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52265912452,
-      "job_id": 161630764758,
+      "run_id": 52293127057,
+      "job_id": 161721298719,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 138,
@@ -148,98 +148,139 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-28T12:11:39Z",
+      "observed_at": "2026-12-28T15:16:57Z",
       "basis": "Actual completed audit job log; TT-009 public metadata verified, provider ERROR retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52165687003,
-      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
+      "run_id": 52293127020,
+      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161308723047,
+          "job_id": 161721299409,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161309421005,
+          "job_id": 161722335012,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161309608103,
+          "job_id": 161722831654,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T20:20:28.422636Z",
-      "observed_at": "2026-12-28T06:17:55Z"
+      "verified_at": "2026-12-28T12:20:23.697635+00:00",
+      "observed_at": "2026-12-28T15:16:57Z"
     },
     "public_lookup_limit": "Direct archive page requests unavailable; prior positive public archive job retained. No anonymous playback claim.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
-    "metadata_discrepancies": [],
+    "metadata_discrepancies": [
+      [
+        "instagram:6027580248989713344",
+        "not in ledger",
+        true
+      ],
+      [
+        "instagram:-6872348896682359981",
+        "not in ledger",
+        false
+      ],
+      [
+        "instagram:-3158597333632725768",
+        "not in ledger",
+        false
+      ],
+      [
+        "instagram:3228865276435317523",
+        "not in ledger",
+        true
+      ],
+      [
+        "instagram:8432780738091634663",
+        "not in ledger",
+        false
+      ],
+      [
+        "instagram:2386175407143797944",
+        "not in ledger",
+        false
+      ],
+      [
+        "instagram:-7609883982228992318",
+        "not in ledger",
+        false
+      ],
+      [
+        "instagram:-5193152553705388348",
+        "not in ledger",
+        false
+      ]
+    ],
     "latest_archive": {
-      "run_id": 52165687003,
-      "source_commit": "fd7da96e14a7c8deaa8dc5d70791c3227eaacd80",
+      "run_id": 52293127020,
+      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161308723047,
+          "job_id": 161721299409,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161309421005,
+          "job_id": 161722335012,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161309608103,
+          "job_id": 161722831654,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-27T20:20:28.422636Z",
-      "observed_at": "2026-12-28T06:17:55Z"
+      "verified_at": "2026-12-28T12:20:23.697635+00:00",
+      "observed_at": "2026-12-28T15:16:57Z"
     },
     "latest_archive_workflow": {
-      "run_id": 52265912257,
-      "source_commit": "bfdf6e5b327e3cbdacc456e8e4eb36dd5b1c429a",
+      "run_id": 52293127020,
+      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161630764252,
+          "job_id": 161721299409,
           "name": "build",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161631827702,
+          "job_id": 161722335012,
           "name": "deploy",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161632123974,
+          "job_id": 161722831654,
           "name": "verify-public-media",
           "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-28T09:29:23.452189Z",
-      "observed_at": "2026-12-28T12:11:39Z"
+      "verified_at": "2026-12-28T12:20:23.697635+00:00",
+      "observed_at": "2026-12-28T15:16:57Z"
     }
   },
   "tt021_pending_provider_byte_verification": {
@@ -356,11 +397,11 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "TT-022 eight candidates provisionally compared; finish remaining article passages, essential supplements, request-hash and correction/rights checks, then record final scored contest and acquire production claim before render. TT-023 separate contest still required. Four current-week receipts preserved.",
-  "last_provider_reconciled_at": "2026-12-28T12:11:39Z",
+  "next_action": "TT-022 retrieval request SHA-256 independently matched; cuttlefish and boxer crab methods/discussion rechecked, including repeated measures, tethered prey and raw table availability. Finish remaining omitted passages and essential supplements, candidate-specific correction/rights and unused-DOI checks before final contest. TT-023 separate contest still required. Four current-week receipts preserved.",
+  "last_provider_reconciled_at": "2026-12-28T15:16:57Z",
   "latest_post_reconciliation_verification": {
-    "run_id": 52265912452,
-    "job_id": 161630764758,
+    "run_id": 52293127057,
+    "job_id": 161721298719,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 138,
@@ -369,11 +410,11 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-28T12:11:39Z",
+    "observed_at": "2026-12-28T15:16:57Z",
     "basis": "Actual completed audit job log; TT-009 public metadata verified, provider ERROR retained."
   },
   "latest_reconciliation_attempt": {
-    "attempted_at": "2026-12-28T12:11:39Z",
+    "attempted_at": "2026-12-28T15:16:57Z",
     "status": "success",
     "brand_id": 7937614,
     "brand_read": "verified",
@@ -382,11 +423,11 @@
     "january_calendar": "verified",
     "fresh_quota_verified": true,
     "alert_check": {
-      "checked_at": "2026-12-28T12:11:39Z",
+      "checked_at": "2026-12-28T15:16:57Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
-    "public_lookup": "Prior exact archive verification inspected from actual successful job; no fresh anonymous social-video playback claimed.",
+    "public_lookup": "Current actual archive job verified 99 public files; no anonymous social-video playback claimed.",
     "open_readiness_issue": {
       "number": 2,
       "scope": "Historical TT-009 thumbnail warning only; original public Short and provider ERROR preserved."
@@ -504,7 +545,7 @@
     "workflow_prompts_verified": true,
     "alerts": "Creation records for the two replacements only. No publication notification."
   },
-  "last_calendar_readback": "2026-12-28T09:20:00Z",
+  "last_calendar_readback": "2026-12-28T15:16:57Z",
   "pending_paper_retrieval": {
     "request_id": "tt022-contest-20261228",
     "request_path": "automation/paper-retrieval-request.json",
@@ -567,9 +608,9 @@
       "PMC6065530",
       "PMC3537660"
     ],
-    "observed_at": "2026-12-28T12:11:39Z",
+    "observed_at": "2026-12-28T15:16:57Z",
     "scientific_review_complete": false,
-    "next_action": "TT-022 eight candidates provisionally compared; finish remaining article passages, essential supplements, request-hash and correction/rights checks, then record final scored contest and acquire production claim before render. TT-023 separate contest still required. Four current-week receipts preserved.",
+    "next_action": "TT-022 retrieval request SHA-256 independently matched; cuttlefish and boxer crab methods/discussion rechecked, including repeated measures, tethered prey and raw table availability. Finish remaining omitted passages and essential supplements, candidate-specific correction/rights and unused-DOI checks before final contest. TT-023 separate contest still required. Four current-week receipts preserved.",
     "report_request_sha256": "a1f92291a131de042f6b4fe1bcb0859d4f133e4ed530ab26dabea4627848cfb0",
     "cache_commit": "847d65569d5918fb6164d9e5d3619fae3297c44a",
     "review_progress": {
@@ -622,10 +663,10 @@
       "scientific_review_complete": false,
       "correction_checks_complete": false,
       "asset_rights_complete": false,
-      "request_hash_independently_recomputed": false,
+      "request_hash_independently_recomputed": true,
       "contest_complete": false,
       "creative_test": "Eight recent Instagram rows with watch time, share and three-second hold/skip data inspected; test visible clue before controlled reveal. Unequal post ages prevent causal ranking. YouTube query returned no video rows; do not treat as zero engagement. No private metrics stored.",
-      "next_action": "TT-022 eight candidates provisionally compared; finish remaining article passages, essential supplements, request-hash and correction/rights checks, then record final scored contest and acquire production claim before render. TT-023 separate contest still required. Four current-week receipts preserved.",
+      "next_action": "TT-022 retrieval request SHA-256 independently matched; cuttlefish and boxer crab methods/discussion rechecked, including repeated measures, tethered prey and raw table availability. Finish remaining omitted passages and essential supplements, candidate-specific correction/rights and unused-DOI checks before final contest. TT-023 separate contest still required. Four current-week receipts preserved.",
       "main_text_review_advanced": [
         "PMC11939058",
         "PMC5289105",
@@ -703,7 +744,17 @@
           }
         ],
         "decision": "No winner; confirm unused eligibility, request hash, correction records, required supplements and asset rights before final contest."
-      }
+      },
+      "request_sha256_computed": "a1f92291a131de042f6b4fe1bcb0859d4f133e4ed530ab26dabea4627848cfb0",
+      "request_hash_checked_at": "2026-12-28T15:16:57Z",
+      "correction_search_progress": {
+        "checked_at": "2026-12-28T15:16:57Z",
+        "notes": "Targeted notice searches on eight candidates; no candidate-specific notice surfaced in these search results, but direct publisher/PubMed notice checks remain incomplete. Later 6PPD-quinone Science paper has a 2022 erratum (10.1126/science.abo5785); do not conflate with the 2015 filtration experiment."
+      },
+      "additional_review_notes": [
+        "Cuttlefish experiment: 55 crabs tested all stimuli in randomized order; manually scored blind within 10 seconds, Bernoulli multilevel model random crab intercept/slopes; natural hunts use tethered prey and motion model does not simulate specific neural pathways. No claim of natural predation success.",
+        "Boxer crab discussion: splitting takes 1 minute to over 2 hours, usually about 20 minutes; all split anemones regenerated in days; no wild mechanism established; main tables include relevant raw count data. Supplementary videos not inspected or cleared; any original reconstruction must be labeled."
+      ]
     }
   }
 }
