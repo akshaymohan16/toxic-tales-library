@@ -1,5 +1,7 @@
 # Toxic Tales automatic production and publishing
 
+Editorial update 29 December 2026. Apply the discovery criteria and two independent vetoes in [CREATIVE_DIRECTION.md](CREATIVE_DIRECTION.md) to all new work, including recovery and resubmission. Use the [queue audit](DISCOVERY_AUDIT_2026-12-29.md) for the first open choices. Preserve existing reservations. Recheck every new winning script and DOI before submission. If no qualifying idea remains, search again and keep the vacancy open.
+
 Editorial update 25 December 2026. For every new story, follow automation/CREATIVE_DIRECTION.md and the story selection checks before signing the source. The owner approved Living Proof on 25 December 2026. Automatically create every new film from TT-022 using scripts/cinema/README.md, scripts/build_recast.py and scripts/package_review_recast.py --current. Keep development exports separate. Both test papers can compete for new production. No routine owner approval. Verify each new live research page, DOI, full text, limitations and media credit links before scheduling on either network. Existing episodes, reservations, publishing safeguards and schedules stay in force. Read automation/REELS_ONLY_POLICY.md and automation/config.json first. This document contains the active runbook; superseded instructions are archived in automation/history/HANDS_OFF_RUNBOOK_pre_cleanup_2026-11-13.md.
 
 ## Scope and schedule

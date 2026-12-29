@@ -136,6 +136,8 @@ def validate_config(config):
 
 
 def validate_episode(episode, first_slot, config=None):
+    if episode.get("id") == "TT-017" and episode.get("production"):
+        raise ValueError("TT-017 was archived unreleased. Use a new ID with a discovery review.")
     if episode.get("id") in FROZEN_EPISODES:
         return
     if not episode.get("production"):
@@ -200,6 +202,7 @@ def run(root, sanitize=False, now=None):
         validate_episode(episode, first_slot, config)
     future = any(serial(ep.get("id")) > 21 for ep in episodes)
     ledger = read(root / "automation/published.json") if future or sanitize else None
+    decisions = {}
     if future:
         decisions = validate_contests(episodes, read(root / "automation/story_leads.json"), ledger["posts"])
     if not sanitize:
@@ -210,6 +213,14 @@ def run(root, sanitize=False, now=None):
     now = now or datetime.now(timezone.utc)
     queue_path = root / "site/publish-queue.json"
     queue, removed = sanitize_queue(read(queue_path), ledger, first_slot, now, config)
+    for item in queue:
+        name = item.get("episode_id")
+        number = serial(name)
+        if name == "TT-017" or item["id"] != name + "-REEL":
+            raise ValueError(f"{name}: mismatched queue identity")
+        if number > 21 and (name not in decisions or
+                str(item.get("doi")).casefold() != decisions[name]["doi"].casefold()):
+            raise ValueError(f"{name}: queued paper has no matching validated discovery")
     write(queue_path, queue)
     health_path = root / "site/health.json"
     if health_path.exists():

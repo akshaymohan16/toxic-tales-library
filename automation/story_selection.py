@@ -3,13 +3,15 @@
 Keep story_contest inside the episode, before signing its editorial source.
 Each candidate records doi, pmcid, topic (organism + phenomenon), hook,
 finding, limit, visual, viewer (why watch), scientist (evidence and insight),
-story and science. The contest also records comparison (why this wins over
+story, science and discovery. The contest also records two independent
+reviews of the winning script, comparison (why this wins over
 the alternative) and novelty (how it differs from prior coverage). Append
 future story_leads.json entries with from_episode set to the next unused ID.
 
 This checks the decision record and source identity. It cannot verify the
 paper, licensing, semantic originality, a score's accuracy or audience appeal.
 """
+import hashlib
 import re
 from urllib.parse import urlsplit
 
@@ -88,6 +90,83 @@ def rank_key(row):
     return -(55 * row["story"] + 45 * row["science"]), -row["science"], row["doi"].casefold()
 
 
+QUALIFYING = {"tested_consequence", "tested_explanation", "unexpected_interaction"}
+EXCLUDED = {"description_only", "predictable", "speculation_only", "vetoed"}
+FACTORS = ("surprise", "stakes", "evidence", "clarity", "retell")
+
+
+def _discovery_passes(row, used):
+    """Keep the reasons for rejecting a lead. Never promote it on total score."""
+    d = row.get("discovery")
+    if (not isinstance(d, dict) or not isinstance(d.get("kind"), str)
+            or d["kind"] not in QUALIFYING | EXCLUDED):
+        raise ValueError("Missing or unknown discovery kind")
+    _require_text(d, {"expectation": 5, "comparison": 6, "consequence": 5}, used)
+    if d["kind"] in EXCLUDED:
+        _require_text(d, {"reason": 6}, used)
+    scores = d.get("scores")
+    if (not isinstance(scores, dict) or set(scores) != set(FACTORS)
+            or any(type(v) is not int or v not in (0, 1, 2) for v in scores.values())
+            or row["story"] != max(1, sum(scores.values()))):
+        raise ValueError("Story must match five discovery scores of 0, 1 or 2")
+    return (d["kind"] in QUALIFYING and row["story"] >= 9 and row["science"] >= 8
+            and all(scores[key] == 2 for key in ("surprise", "stakes", "evidence")))
+
+
+def _narration(ep):
+    production = ep.get("production")
+    segments = production.get("segments") if isinstance(production, dict) else None
+    if not isinstance(segments, list) or not all(isinstance(s, dict) for s in segments):
+        raise ValueError("Missing spoken script for discovery review")
+    lines = [s.get("speech", "") for s in segments]
+    if not all(isinstance(line, str) for line in lines) or not any(lines):
+        raise ValueError("Invalid spoken script for discovery review")
+    return "\n".join(lines)
+
+
+def narration_sha256(ep):
+    return hashlib.sha256(_narration(ep).encode("utf-8")).hexdigest()
+
+
+def _check_reviews(ep, contest, winner, used):
+    """Both reviewers may veto. Check their observations against the actual narration."""
+    reviews = contest.get("reviews")
+    if not isinstance(reviews, dict) or str(reviews.get("doi")).casefold() != winner["doi"].casefold():
+        raise ValueError("Independent reviews must identify the winning DOI")
+    if reviews.get("narration_sha256") != narration_sha256(ep):
+        raise ValueError("Missing or stale independent reviews of this narration")
+    authors = {tuple(_words(source.get("script_author"))) for source in (ep, ep["production"])}
+    authors.discard(())
+    if not authors:
+        raise ValueError("Missing script author for independent reviews")
+    reviewers = set(authors)
+    for role, fields in (("scientist", {"objection": 5, "support": 6, "boundary": 5}),
+                         ("viewer", {"takeaway": 5, "why_share": 5})):
+        review = reviews.get(role)
+        if not isinstance(review, dict) or review.get("decision") != "pass":
+            raise ValueError(f"{role} veto or missing independent review")
+        reviewer = tuple(_words(review.get("reviewer")))
+        if (not reviewer or reviewer in reviewers or review.get("independent_from_script_author") is not True or
+                set(reviewer) & {"todo", "tbd", "placeholder", "none", "unknown", "pass"}):
+            raise ValueError("Require two distinct independent reviewers")
+        reviewers.add(reviewer)
+        _require_text(review, fields, used)
+    viewer = reviews["viewer"]
+    if len(_words(viewer["takeaway"])) > 25:
+        raise ValueError("Cold viewer takeaway must fit in 25 words")
+    speech = _words(_narration(ep))
+    # Word budgets are a pre-render proxy. Time the actual export separately.
+    previous_end = 0
+    for field, end in (("stakes_quote", 22), ("result_quote", (len(speech) + 1) // 2)):
+        quote = _words(viewer.get(field))
+        start = next((i for i in range(previous_end, min(end, len(speech)) - len(quote) + 1)
+                      if speech[i:i + len(quote)] == quote), None)
+        if (len(set(quote)) < 4 or start is None or
+                (field == "result_quote" and quote == _words(viewer["stakes_quote"]))):
+            raise ValueError(f"Missing, late or repeated spoken {field}")
+        previous_end = start + len(quote)
+
+
 def validate_contests(episodes, slate, posts):
     """Check in production-ID order. Never compare a decision against future choices."""
     if not isinstance(slate, list) or not slate:
@@ -140,15 +219,16 @@ def validate_contests(episodes, slate, posts):
                                     "viewer": 5, "scientist": 5}, used)
                 if any(type(row.get(k)) is not int or not 1 <= row[k] <= 10 for k in ("story", "science")):
                     raise ValueError(f"{name}: story and science must be integers from 1 to 10")
-                if row["story"] >= 8 and row["science"] >= 7:
+                if _discovery_passes(row, used):
                     eligible.append(row)
             if fresh < 2:
                 raise ValueError(f"{name}: need two fresh leads beyond slate and earlier contests")
             if not eligible:
-                raise ValueError(f"{name}: no story clears both quality floors")
+                raise ValueError(f"{name}: no discovery clears the quality floors, seek new studies")
             winner = min(eligible, key=rank_key)
             if _identity(winner) != (str(ep.get("doi")).casefold(), _pmcid(ep)):
                 raise ValueError(f"{name}: DOI and full-text URL must match best eligible paper {winner['doi']}")
+            _check_reviews(ep, contest, winner, used)
             story = ep.get("editorial_story")
             if not isinstance(story, dict):
                 raise ValueError(f"{name}: missing editorial story")
