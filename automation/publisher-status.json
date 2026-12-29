@@ -1,12 +1,12 @@
 {
   "checked_on": "2026-12-29",
-  "updated_at": "2026-12-29T09:14:16Z",
+  "updated_at": "2026-12-29T09:17:08.408457Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
   "youtube_channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
   "youtube_connection_verified": true,
-  "decision": "tt020_provider_published_independent_verification_pending",
+  "decision": "tt020_youtube_published_instagram_independent_verification_pending",
   "quota": {
     "month": "2026-12",
     "observed_used": 18,
@@ -87,25 +87,26 @@
       "TT-018-YOUTUBE-SHORT",
       "TT-018-REEL",
       "TT-019-REEL",
-      "TT-019-YOUTUBE-SHORT"
+      "TT-019-YOUTUBE-SHORT",
+      "TT-020-YOUTUBE-SHORT"
     ],
-    "latest_delivery": "2026-12-25T10:29:59Z",
-    "delivery_status": "TT-018 Instagram task-result publication confirmation; device/email delivery unverified."
+    "latest_delivery": "2026-12-29T09:17:08.408457Z",
+    "delivery_status": "TT-020 YouTube publication alert prepared; device/email delivery unverified."
   },
   "next_batch": {
     "week_start": "2026-12-28",
     "required_destination_receipts": 4,
     "verified_destination_receipts": 4,
     "reserved_destination_receipts": 2,
-    "published_destination_receipts": 0,
+    "published_destination_receipts": 1,
     "remaining_missing_destinations": 0,
     "complete": true,
     "checked_at": "2026-12-29T09:14:16Z",
     "calendar_checked_at": "2026-12-29T09:14:16Z",
     "status": "publication_confirmation_pending",
     "earliest_missing_slot": null,
-    "next_action": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
-    "pending_public_verification_destinations": 2,
+    "next_action": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
+    "pending_public_verification_destinations": 1,
     "missing_destinations": [],
     "unreserved_destinations": 0,
     "confirmed_metricool_reservations": 4,
@@ -135,7 +136,20 @@
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
         "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk"
+        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+        "public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+          "checked_at": "2026-12-29T09:17:06.513030+00:00",
+          "video_id": "ptCszuX0xgk",
+          "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+          "run_id": 52489397928,
+          "job_id": 162383438353,
+          "artifact_id": 18130787529
+        }
       },
       {
         "episode_id": "TT-021",
@@ -192,7 +206,7 @@
   ],
   "deployment_and_media": "All 59 compact package member hashes and outer artifact SHA verified; exact review index, manifest and cover matched. Pages artifact extracted exact MP4 SHA independently; anonymous public report matches exact video, cover, manifest and source. Inspected contact sheet, all 11 midpoints, 22 early samples, 20 boundary frames, opening at 0/1s, final and cover at phone scale. Corrected LIGHT/DARK beside lamp and 7 CM EXIT RADIUS above circle no collisions. Actual logo and captions clear, secondary provenance labels small but intact. Neutral fades separate claims. Species photo shown whole, schematic labels distinguish reference and conceptual motion from measurements.",
   "review_limit": "Exact MP4 bytes/full decode, sampled encoded frames and manifest ASR; no perceptual listening or uninterrupted playback.",
-  "automatic_next_step": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete. Resume TT-022 contest under existing gates.",
+  "automatic_next_step": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete. Resume TT-022 contest under existing gates.",
   "notification_delivery": "TT-015 YouTube publication and TT-018 paired creation alerts prepared once; delivery unverified.",
   "scheduled_posts_returned": 2,
   "published_provider_receipts": 31,
@@ -207,14 +221,14 @@
     "local_font_checks_skipped": 2,
     "live_pages_checked": true,
     "provider_byte_verification_run": 49746483450,
-    "latest_watchdog_run": 52463786847,
-    "latest_watchdog_conclusion": "success",
-    "latest_build_run": 52463786711,
+    "latest_watchdog_run": 52489397941,
+    "latest_watchdog_conclusion": "failure",
+    "latest_build_run": 52489397886,
     "latest_build_verified_steps": [],
     "latest_paper_retrieval_run": 52238639007,
     "latest_paper_retrieval_conclusion": "success",
     "fresh_live_metricool_reconciliation_at": "2026-12-29T09:14:16Z",
-    "latest_build_conclusion": "success",
+    "latest_build_conclusion": null,
     "latest_build_failure_step": "Package exact encoded frames",
     "latest_build_failure_cause": "ValueError: Unknown/unbound motion scene: at_carry; package_review_guppy.py selected legacy dispatcher after encoding.",
     "claim_ownership_verified": true,
@@ -286,7 +300,7 @@
     "policy_enforcer": "pass",
     "public_youtube_verification_basis": "Actual completed watchdog log: public Short independently verified, thumbnail ERROR retained.",
     "readiness_rechecked_this_commit": false,
-    "post_heartbeat_verification": "pending new commit workflows",
+    "post_heartbeat_verification": "new commit workflows required",
     "tt011_public_youtube_verification_run": 45972447095,
     "tt011_public_youtube_verification_job": 140415902142,
     "tt011_public_youtube_verification_conclusion": "success",
@@ -695,7 +709,9 @@
     },
     "tests_run": 138,
     "tests_skipped": 4,
-    "latest_test_count_from_workflow": 138
+    "latest_test_count_from_workflow": 138,
+    "tt020_public_youtube_verification_run": 52489397928,
+    "tt020_public_youtube_verification_conclusion": "success"
   },
   "current_one_off": {
     "episode_id": "TT-008",
@@ -755,7 +771,20 @@
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
         "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk"
+        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+        "public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+          "checked_at": "2026-12-29T09:17:06.513030+00:00",
+          "video_id": "ptCszuX0xgk",
+          "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+          "run_id": 52489397928,
+          "job_id": 162383438353,
+          "artifact_id": 18130787529
+        }
       },
       {
         "episode_id": "TT-021",
@@ -788,8 +817,8 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "tt020_provider_published_independent_verification_pending",
-    "note": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
+    "status": "tt020_youtube_published_instagram_independent_verification_pending",
+    "note": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -897,6 +926,32 @@
       "checked_at": "2026-12-29T09:14:16Z",
       "matching_messages": 0,
       "newer_revocation_found": false
+    },
+    "tt020_youtube_public_verification": {
+      "decision": "pass",
+      "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+      "checked_at": "2026-12-29T09:17:06.513030+00:00",
+      "video_id": "ptCszuX0xgk",
+      "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
+      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+      "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+      "run_id": 52489397928,
+      "job_id": 162383438353,
+      "artifact_id": 18130787529
+    },
+    "tt020_instagram_independent_verification": "Pending: current authenticated analytics no matching permalink; anonymous web inaccessible.",
+    "post_update_watchdog": {
+      "run_id": 52489397941,
+      "job_id": 162383438365,
+      "conclusion": "failure",
+      "tests_run": 138,
+      "tests_passed": 134,
+      "tests_skipped": 4,
+      "reason": "Both TT-020 provider PUBLISHED rows awaiting independent live verification at time of audit. Correctly failed closed; YouTube now independently verified; Instagram pending."
+    },
+    "post_update_archive_run": {
+      "run_id": 52489397886,
+      "status": "queued_at_initial_read"
     }
   },
   "claim_coordination": {
@@ -3003,7 +3058,7 @@
     "listening_review_claimed": false,
     "moving_playback_review_claimed": false
   },
-  "next_action": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete. Resume TT-022 contest under existing gates.",
+  "next_action": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete. Resume TT-022 contest under existing gates.",
   "tt016_exact_export_review": {
     "episode_id": "TT-016",
     "source_commit": "a385a120beac1b60dd35a8800d5a0b33e448b14e",
@@ -5047,7 +5102,20 @@
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
         "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk"
+        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+        "public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+          "checked_at": "2026-12-29T09:17:06.513030+00:00",
+          "video_id": "ptCszuX0xgk",
+          "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+          "run_id": 52489397928,
+          "job_id": 162383438353,
+          "artifact_id": 18130787529
+        }
       },
       {
         "episode_id": "TT-021",
@@ -5080,8 +5148,8 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "tt020_provider_published_independent_verification_pending",
-    "note": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
+    "status": "tt020_youtube_published_instagram_independent_verification_pending",
+    "note": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -5189,6 +5257,32 @@
       "checked_at": "2026-12-29T09:14:16Z",
       "matching_messages": 0,
       "newer_revocation_found": false
+    },
+    "tt020_youtube_public_verification": {
+      "decision": "pass",
+      "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
+      "checked_at": "2026-12-29T09:17:06.513030+00:00",
+      "video_id": "ptCszuX0xgk",
+      "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
+      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+      "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+      "run_id": 52489397928,
+      "job_id": 162383438353,
+      "artifact_id": 18130787529
+    },
+    "tt020_instagram_independent_verification": "Pending: current authenticated analytics no matching permalink; anonymous web inaccessible.",
+    "post_update_watchdog": {
+      "run_id": 52489397941,
+      "job_id": 162383438365,
+      "conclusion": "failure",
+      "tests_run": 138,
+      "tests_passed": 134,
+      "tests_skipped": 4,
+      "reason": "Both TT-020 provider PUBLISHED rows awaiting independent live verification at time of audit. Correctly failed closed; YouTube now independently verified; Instagram pending."
+    },
+    "post_update_archive_run": {
+      "run_id": 52489397886,
+      "status": "queued_at_initial_read"
     }
   },
   "tt019_public_verification": {
