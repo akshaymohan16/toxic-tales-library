@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-29T09:14:16Z",
-  "updated_at": "2026-12-29T09:49:39.352Z",
+  "observed_at": "2026-12-29T12:12:26Z",
+  "updated_at": "2026-12-29T12:12:26Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -20,8 +20,8 @@
   "quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-29T09:14:16Z",
-    "observed_at": "2026-12-29T09:14:16Z",
+    "calendar_checked_at": "2026-12-29T12:12:26Z",
+    "observed_at": "2026-12-29T12:12:26Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -42,8 +42,8 @@
     "observation_detail": "0 published destinations, 2 scheduled and 16 further regular destinations. Original UUIDs retained."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-29T09:14:16Z",
-    "calendar_checked_at": "2026-12-29T09:14:16Z",
+    "checked_at": "2026-12-29T12:12:26Z",
+    "calendar_checked_at": "2026-12-29T12:12:26Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -65,7 +65,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Resolve remaining essential supplements or exclude inaccessible candidates; complete historical contest checks, scored eligible contest, source-specific cinema production and independent exact-export review. TT-023 requires its own contest. No new render or submission in this run.",
+    "next_action": "Apply the 29 December evidence-first discovery gate to TT-022; complete six eligible full-text comparisons, correction/essential supplement and asset checks, independently review exact script before source signing and rendering. TT-023 separate contest remains open.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -148,11 +148,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "tt020_published_both_verified",
-    "note": "TT-020 confirmed published on both original destinations. Instagram Reel analytics match the caption, DOI and permalink. YouTube title and channel were independently verified. Preserve both posts and the two scheduled TT-021 entries. Apply the 29 December discovery criteria to all open choices.",
+    "note": "36 live provider entries matched ledger by UUID/network, numeric ID, status and media where recorded. TT-020 both published, exact Instagram analytics match, YouTube previously independently verified. TT-021 both PENDING in original slots. TT-008 exact original 14:10 records retained; TT-015 original repaired UUID published; TT-009 thumbnail-only ERROR retained. No duplicate writes. Anonymous Instagram and archive web probe unavailable in this run; actual archive public-file verification job passed.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-28T20:13:52Z",
+      "checked_at": "2026-12-29T12:12:26Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -163,97 +163,103 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52463786847,
-      "job_id": 162298739619,
+      "run_id": 52494811605,
+      "job_id": 162401724817,
+      "status": "completed",
       "conclusion": "success",
-      "observed_at": "2026-12-29T09:14:16Z"
+      "tests_run": 142,
+      "tests_passed": 138,
+      "tests_skipped": 4,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-29T12:12:26Z",
+      "basis": "Actual latest audit log inspected; TT-009 public Short verified with thumbnail warning retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52293127020,
-      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161721299409,
+          "job_id": 162401820977,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722335012,
+          "job_id": 162402568617,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722831654,
+          "job_id": 162402898958,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-28T12:20:23.697635+00:00",
-      "observed_at": "2026-12-28T17:12:23Z"
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
     },
     "public_lookup_limit": "No anonymous playback check. The original Instagram publication is confirmed through account analytics and the YouTube Short through public title and channel evidence.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52463786711,
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162298739574,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162299465491,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162299758499,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T09:14:16Z"
-    },
-    "latest_archive_workflow": {
-      "run_id": 52293127020,
-      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161721299409,
+          "job_id": 162401820977,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722335012,
+          "job_id": 162402568617,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722831654,
+          "job_id": 162402898958,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-28T12:20:23.697635+00:00",
-      "observed_at": "2026-12-28T17:12:23Z"
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
+    },
+    "latest_archive_workflow": {
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 162401820977,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402568617,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402898958,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
     },
     "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-29T09:14:16Z",
+      "checked_at": "2026-12-29T12:12:26Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -271,17 +277,44 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52489397941,
-      "job_id": 162383438365,
-      "conclusion": "failure",
-      "tests_run": 138,
-      "tests_passed": 134,
+      "run_id": 52494811605,
+      "job_id": 162401724817,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_run": 142,
+      "tests_passed": 138,
       "tests_skipped": 4,
-      "reason": "Both TT-020 provider PUBLISHED rows awaiting independent live verification at time of audit. Correctly failed closed; YouTube now independently verified; Instagram pending."
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-29T12:12:26Z",
+      "basis": "Actual latest audit log inspected; TT-009 public Short verified with thumbnail warning retained."
     },
     "post_update_archive_run": {
-      "run_id": 52489397886,
-      "status": "queued_at_initial_read"
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 162401820977,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402568617,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402898958,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
     }
   },
   "tt021_pending_provider_byte_verification": {
@@ -398,8 +431,8 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "TT-020 confirmed published on both original destinations. Instagram Reel analytics match the caption, DOI and permalink. YouTube title and channel were independently verified. Preserve both posts and the two scheduled TT-021 entries. Apply the 29 December discovery criteria to all open choices. Resume TT-022 paper checks and run a separate TT-023 contest.",
-  "last_provider_reconciled_at": "2026-12-29T09:14:16Z",
+  "next_action": "Apply the 29 December evidence-first discovery gate to TT-022; complete six eligible full-text comparisons, correction/essential supplement and asset checks, independently review exact script before source signing and rendering. TT-023 separate contest remains open.",
+  "last_provider_reconciled_at": "2026-12-29T12:12:26Z",
   "latest_post_reconciliation_verification": {
     "run_id": 52293127057,
     "job_id": 161721298719,
@@ -415,8 +448,8 @@
     "basis": "Actual completed audit job log; TT-009 public metadata verified, provider ERROR retained."
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-29T09:14:16Z",
-    "calendar_checked_at": "2026-12-29T09:14:16Z",
+    "checked_at": "2026-12-29T12:12:26Z",
+    "calendar_checked_at": "2026-12-29T12:12:26Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -438,7 +471,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Resolve remaining essential supplements or exclude inaccessible candidates; complete historical contest checks, scored eligible contest, source-specific cinema production and independent exact-export review. TT-023 requires its own contest. No new render or submission in this run.",
+    "next_action": "Apply the 29 December evidence-first discovery gate to TT-022; complete six eligible full-text comparisons, correction/essential supplement and asset checks, independently review exact script before source signing and rendering. TT-023 separate contest remains open.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -521,11 +554,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "tt020_published_both_verified",
-    "note": "TT-020 confirmed published on both original destinations. Instagram Reel analytics match the caption, DOI and permalink. YouTube title and channel were independently verified. Preserve both posts and the two scheduled TT-021 entries. Apply the 29 December discovery criteria to all open choices.",
+    "note": "36 live provider entries matched ledger by UUID/network, numeric ID, status and media where recorded. TT-020 both published, exact Instagram analytics match, YouTube previously independently verified. TT-021 both PENDING in original slots. TT-008 exact original 14:10 records retained; TT-015 original repaired UUID published; TT-009 thumbnail-only ERROR retained. No duplicate writes. Anonymous Instagram and archive web probe unavailable in this run; actual archive public-file verification job passed.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-28T20:13:52Z",
+      "checked_at": "2026-12-29T12:12:26Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -536,97 +569,103 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52463786847,
-      "job_id": 162298739619,
+      "run_id": 52494811605,
+      "job_id": 162401724817,
+      "status": "completed",
       "conclusion": "success",
-      "observed_at": "2026-12-29T09:14:16Z"
+      "tests_run": 142,
+      "tests_passed": 138,
+      "tests_skipped": 4,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-29T12:12:26Z",
+      "basis": "Actual latest audit log inspected; TT-009 public Short verified with thumbnail warning retained."
     },
     "latest_archive_attempt": {
-      "run_id": 52293127020,
-      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161721299409,
+          "job_id": 162401820977,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722335012,
+          "job_id": 162402568617,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722831654,
+          "job_id": 162402898958,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-28T12:20:23.697635+00:00",
-      "observed_at": "2026-12-28T17:12:23Z"
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
     },
     "public_lookup_limit": "No anonymous playback check. The original Instagram publication is confirmed through account analytics and the YouTube Short through public title and channel evidence.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52463786711,
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162298739574,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162299465491,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162299758499,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T09:14:16Z"
-    },
-    "latest_archive_workflow": {
-      "run_id": 52293127020,
-      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161721299409,
+          "job_id": 162401820977,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722335012,
+          "job_id": 162402568617,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722831654,
+          "job_id": 162402898958,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-28T12:20:23.697635+00:00",
-      "observed_at": "2026-12-28T17:12:23Z"
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
+    },
+    "latest_archive_workflow": {
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 162401820977,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402568617,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402898958,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
     },
     "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-29T09:14:16Z",
+      "checked_at": "2026-12-29T12:12:26Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -644,17 +683,44 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52489397941,
-      "job_id": 162383438365,
-      "conclusion": "failure",
-      "tests_run": 138,
-      "tests_passed": 134,
+      "run_id": 52494811605,
+      "job_id": 162401724817,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_run": 142,
+      "tests_passed": 138,
       "tests_skipped": 4,
-      "reason": "Both TT-020 provider PUBLISHED rows awaiting independent live verification at time of audit. Correctly failed closed; YouTube now independently verified; Instagram pending."
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-29T12:12:26Z",
+      "basis": "Actual latest audit log inspected; TT-009 public Short verified with thumbnail warning retained."
     },
     "post_update_archive_run": {
-      "run_id": 52489397886,
-      "status": "queued_at_initial_read"
+      "run_id": 52494811766,
+      "source_commit": "04357695d7a738df6789a3e0d522b831d078b9d0",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 162401820977,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402568617,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 162402898958,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-29T09:53:13.833982+00:00",
+      "observed_at": "2026-12-29T12:12:26Z"
     }
   },
   "living_proof_replacements": {
@@ -1019,5 +1085,51 @@
         "final_eligibility": false
       }
     }
+  },
+  "discovery_recovery": {
+    "checked_at": "2026-12-29T12:12:26Z",
+    "rule": "29 December evidence-first: surprise, biological stakes, measured support 2/2; story >=9, science >=8; distinct science and cold-viewer veto reviews, exact narration and encoded export.",
+    "status": "provisional_not_signed",
+    "old_scores_discarded": true,
+    "coho": {
+      "doi": "10.1111/1365-2664.12534",
+      "evidence": "Read cached methods/results/discussion and Table 3, compared current Wiley paper. Five paired soil filtration trials: 20/20 untreated symptomatic/dead at endpoint and 0/20 filtered symptomatic/dead; 4 fish at 4h and 16 at 24h. Four columns pooled into single treatment volume; one roadway. Strong result and direct survival stakes; no chemical identity or population-scale claim. No supplementary footage clearance; original labeled geometry is an alternative.",
+      "notice_check": "Current publisher and targeted correction search consulted; formal final clearance pending."
+    },
+    "excluded_pitches": [
+      {
+        "doi": "10.1371/journal.pone.0053274",
+        "reason": "Kinematic description does not establish a tested biological consequence or evolutionary direction."
+      },
+      {
+        "doi": "10.1038/s41598-017-01954-3",
+        "reason": "Single fast blocked capture cannot establish blockage effect; current pitch fails causal stakes."
+      }
+    ],
+    "fresh_leads_for_tt023": [
+      {
+        "pmcid": "PMC10842534",
+        "doi": "10.1016/j.cub.2023.09.002",
+        "finding": "Snow flies amputating a freezing limb had longer time before whole-body freezing in laboratory trials; comparison is observational within the experiment, not randomized amputation.",
+        "status": "new lead; licence and cache eligibility unverified"
+      },
+      {
+        "pmcid": "PMC12586561",
+        "doi": "10.1038/s41598-025-22596-w",
+        "finding": "Predator awareness training before release of western ringtail possums; verify survival contrast and exclusions.",
+        "status": "new lead; historical contest and full text pending"
+      },
+      {
+        "pmcid": "PMC12214444",
+        "doi": "10.1111/1365-2656.70062",
+        "finding": "Tawny owl prey-cue detection under combined artificial light and traffic noise; verify interaction and outcome.",
+        "status": "new lead; historical contest and full text pending"
+      }
+    ],
+    "analytics": {
+      "instagram": "9 current Reel rows returned; last eight excluding today's very young post have watch time, share/reach and three-second rates. Retention field null; ages differ, no causal or equal-age comparison. TT-020 exact caption/permalink and media ID matched.",
+      "youtube": "Video-level query returned zero rows; watch time/sharing unknown, not zero."
+    },
+    "creator_test": "Current public HabitatForge jar experiment examples and stored creator examples reviewed for concrete before/after payoff. Put a measured outcome, not a movement, before halfway; no claim of public retention."
   }
 }

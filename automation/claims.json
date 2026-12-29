@@ -2936,13 +2936,13 @@
     },
     "production:2027-01-05": {
       "episode_id": "TT-022",
-      "owner_run_id": "publisher:2026-12-28T20:13:52Z",
-      "claimed_at": "2026-12-28T20:13:52Z",
-      "expires_at": "2026-12-28T20:13:52Z",
-      "phase": "candidate_review_handoff",
+      "owner_run_id": "publisher:2026-12-29T12:12:26Z",
+      "claimed_at": "2026-12-29T12:12:26Z",
+      "expires_at": "2026-12-29T16:12:26Z",
+      "phase": "evidence_first_contest_review",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "released",
-      "guard": "No provider writes before full contest, independent exact export review and public deployment. Calendar verified vacant; preserve TT-020/021.",
+      "status": "active",
+      "guard": "Live calendar reconciled, no 5 Jan reservations, previous claim released, no external writes. Reacquire only via expected-head CAS.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
         "request_id": "tt022-contest-20261228",
@@ -3194,15 +3194,14 @@
           }
         }
       },
-      "next_action": "Complete essential supplements and candidate-specific correction checks, historical contest eligibility and separate asset rights. Goby main scientific sections and table distinctions rechecked; no supplements listed. Spider S1 still pending. Final scored contest, source, cinema and exact review required; TT-023 separate contest outstanding.",
+      "next_action": "Apply the 29 December evidence-first discovery gate to TT-022; complete six eligible full-text comparisons, correction/essential supplement and asset checks, independently review exact script before source signing and rendering. TT-023 separate contest remains open.",
       "reconciliation": {
-        "calendar_checked": "2026-12-28T20:13:52Z",
-        "instagram_exists": false,
-        "youtube_exists": false,
-        "previous_claim_released": true
+        "checked_at": "2026-12-29T12:12:26Z",
+        "calendar_entries": 36,
+        "jan5_reservations": 0,
+        "prior_claim_released": true
       },
-      "previous_owner": "publisher:2026-12-28T17:12:23Z",
-      "released_at": "2026-12-28T20:13:52Z"
+      "previous_owner": "publisher:2026-12-28T20:13:52Z"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
