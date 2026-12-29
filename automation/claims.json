@@ -2936,12 +2936,12 @@
     },
     "production:2027-01-05": {
       "episode_id": "TT-022",
-      "owner_run_id": "publisher:2026-12-29T15:13:24Z",
-      "claimed_at": "2026-12-29T15:13:24Z",
-      "expires_at": "2026-12-29T15:13:24Z",
-      "phase": "candidate_review_handoff",
+      "owner_run_id": "publisher:2026-12-29T17:15:36Z",
+      "claimed_at": "2026-12-29T17:15:36Z",
+      "expires_at": "2026-12-29T21:15:36Z",
+      "phase": "research_recovery",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "released",
+      "status": "active",
       "guard": "Live calendar reconciled, no 5 Jan reservations, previous claim released, no external writes. Reacquire only via expected-head CAS.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3194,19 +3194,36 @@
           }
         }
       },
-      "next_action": "Complete candidate-specific notice and essential supplement review; for TT-022 narrow the draft to the paired Table 3 fish endpoints rather than unverified chemistry or footage; obtain actual independent scientist and cold viewer reviews before signing. TT-023 snow-fly and possum leads advanced but separate contest and official cache eligibility required.",
+      "next_action": "Read-only research recovery and official cache preparation; no provider writes.",
       "reconciliation": {
-        "checked_at": "2026-12-29T15:13:24Z",
+        "checked_at": "2026-12-29T17:15:36Z",
         "calendar_entries": 36,
         "jan5_reservations": 0,
+        "jan8_reservations": 0,
         "prior_claim_released": true
       },
       "previous_owner": "publisher:2026-12-29T12:12:26Z",
       "released_at": "2026-12-29T15:13:24Z",
       "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
       "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json"
+    },
+    "production:2027-01-08": {
+      "owner_run_id": "publisher:2026-12-29T17:15:36Z",
+      "status": "active",
+      "phase": "research_recovery",
+      "claimed_at": "2026-12-29T17:15:36Z",
+      "expires_at": "2026-12-29T21:15:36Z",
+      "episode_id": "TT-023",
+      "reconciliation": {
+        "checked_at": "2026-12-29T17:15:36Z",
+        "calendar_entries": 36,
+        "jan5_reservations": 0,
+        "jan8_reservations": 0,
+        "prior_claim_released": true
+      },
+      "next_action": "Read-only research recovery and official cache preparation; no provider writes."
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-29T15:13:24Z"
+  "updated_at": "2026-12-29T17:15:36Z"
 }
