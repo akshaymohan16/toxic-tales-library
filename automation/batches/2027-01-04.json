@@ -140,7 +140,7 @@
     "status": "reconciled",
     "note": "All current four receipts preserved; exact TT-015 original repaired UUID remains PUBLISHED; historical TT-009 ERROR and legacy pending preserved. No new provider submission. Open W51 readiness issue still listed; latest actual watchdog success. Independent current public lookup not re-established via anonymous search; existing exact same-account and channel verification retained.",
     "november_entries": 16,
-    "matched_provider_entries": 28,
+    "matched_provider_entries": 36,
     "access_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -153,8 +153,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52550568106,
-      "job_id": 162591489795,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -163,8 +163,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T17:15:36Z",
-      "basis": "Actual completed audit job and decoded log inspected."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "latest_archive_attempt": {
       "run_id": 52518702478,
@@ -243,7 +243,7 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
+    "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -263,8 +263,8 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52519358718,
-      "job_id": 162484559953,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -273,32 +273,14 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T15:13:24Z",
-      "basis": "Actual audit steps and decoded log inspected: 142 tests, 4 skipped, enforcer and readiness passed with errors []."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "post_update_archive_run": {
-      "run_id": 52518702478,
-      "source_commit": "e27f6aa69ff178662e4f7ef79f61b78a1d1bef8e",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162482346365,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483314511,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483793631,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T15:13:24Z"
+      "run_id": 52573554126,
+      "job_id": 162671654814,
+      "status": "build_in_progress",
+      "observed_at": "2026-12-29T17:20:45Z"
     }
   },
   "pending_paper_retrieval": {
@@ -934,7 +916,7 @@
     "status": "reconciled",
     "note": "All current four receipts preserved; exact TT-015 original repaired UUID remains PUBLISHED; historical TT-009 ERROR and legacy pending preserved. No new provider submission. Open W51 readiness issue still listed; latest actual watchdog success. Independent current public lookup not re-established via anonymous search; existing exact same-account and channel verification retained.",
     "november_entries": 16,
-    "matched_provider_entries": 28,
+    "matched_provider_entries": 36,
     "access_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -947,8 +929,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52550568106,
-      "job_id": 162591489795,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -957,8 +939,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T17:15:36Z",
-      "basis": "Actual completed audit job and decoded log inspected."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "latest_archive_attempt": {
       "run_id": 52518702478,
@@ -1037,7 +1019,7 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
+    "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -1057,8 +1039,8 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52519358718,
-      "job_id": 162484559953,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -1067,32 +1049,14 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T15:13:24Z",
-      "basis": "Actual audit steps and decoded log inspected: 142 tests, 4 skipped, enforcer and readiness passed with errors []."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "post_update_archive_run": {
-      "run_id": 52518702478,
-      "source_commit": "e27f6aa69ff178662e4f7ef79f61b78a1d1bef8e",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162482346365,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483314511,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483793631,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T15:13:24Z"
+      "run_id": 52573554126,
+      "job_id": 162671654814,
+      "status": "build_in_progress",
+      "observed_at": "2026-12-29T17:20:45Z"
     }
   },
   "discovery_recovery": {
@@ -1240,9 +1204,27 @@
             "expected_doi": "10.1111/1365-2656.70062"
           }
         ],
-        "status": "request_committed_pending_actual_workflow",
+        "status": "queued_retrieve_after_tests_passed",
         "prior_report_path": "automation/history/paper-retrieval-report-tt022-20261228.json",
-        "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest."
+        "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest.",
+        "run_id": 52573554146,
+        "request_commit": "e0cc21d17779d68168904e32ee88323b227119fa",
+        "actual_jobs": [
+          {
+            "job_id": 162671655138,
+            "name": "tests",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 162671825318,
+            "name": "retrieve",
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "observed_at": "2026-12-29T17:20:45Z",
+        "next_action": "Read actual retrieve conclusion and matching request SHA-256 report; review eligible cached full texts, never restart an already completed retrieval."
       },
       "fresh_leads": [
         {
@@ -1287,8 +1269,8 @@
     }
   },
   "latest_post_reconciliation_verification": {
-    "run_id": 52550568106,
-    "job_id": 162591489795,
+    "run_id": 52573554121,
+    "job_id": 162671655054,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 142,
@@ -1297,8 +1279,8 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-29T17:15:36Z",
-    "basis": "Actual completed audit job and decoded log inspected."
+    "observed_at": "2026-12-29T17:20:45Z",
+    "basis": "Actual completed audit job log inspected."
   },
   "tt023_pending_paper_retrieval": {
     "request_id": "tt023-reserve-20261229",
@@ -1332,8 +1314,26 @@
         "expected_doi": "10.1111/1365-2656.70062"
       }
     ],
-    "status": "request_committed_pending_actual_workflow",
+    "status": "queued_retrieve_after_tests_passed",
     "prior_report_path": "automation/history/paper-retrieval-report-tt022-20261228.json",
-    "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest."
+    "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest.",
+    "run_id": 52573554146,
+    "request_commit": "e0cc21d17779d68168904e32ee88323b227119fa",
+    "actual_jobs": [
+      {
+        "job_id": 162671655138,
+        "name": "tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 162671825318,
+        "name": "retrieve",
+        "status": "queued",
+        "conclusion": null
+      }
+    ],
+    "observed_at": "2026-12-29T17:20:45Z",
+    "next_action": "Read actual retrieve conclusion and matching request SHA-256 report; review eligible cached full texts, never restart an already completed retrieval."
   }
 }

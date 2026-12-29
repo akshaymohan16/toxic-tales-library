@@ -4495,7 +4495,7 @@
     "status": "reconciled",
     "note": "All current four receipts preserved; exact TT-015 original repaired UUID remains PUBLISHED; historical TT-009 ERROR and legacy pending preserved. No new provider submission. Open W51 readiness issue still listed; latest actual watchdog success. Independent current public lookup not re-established via anonymous search; existing exact same-account and channel verification retained.",
     "november_entries": 16,
-    "matched_provider_entries": 28,
+    "matched_provider_entries": 36,
     "access_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -4508,8 +4508,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52550568106,
-      "job_id": 162591489795,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -4518,8 +4518,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T17:15:36Z",
-      "basis": "Actual completed audit job and decoded log inspected."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "latest_archive_attempt": {
       "run_id": 52518702478,
@@ -4598,7 +4598,7 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
+    "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -4618,8 +4618,8 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52519358718,
-      "job_id": 162484559953,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -4628,32 +4628,14 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T15:13:24Z",
-      "basis": "Actual audit steps and decoded log inspected: 142 tests, 4 skipped, enforcer and readiness passed with errors []."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "post_update_archive_run": {
-      "run_id": 52518702478,
-      "source_commit": "e27f6aa69ff178662e4f7ef79f61b78a1d1bef8e",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162482346365,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483314511,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483793631,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T15:13:24Z"
+      "run_id": 52573554126,
+      "job_id": 162671654814,
+      "status": "build_in_progress",
+      "observed_at": "2026-12-29T17:20:45Z"
     }
   },
   "last_live_reconciliation": {
@@ -4765,7 +4747,7 @@
     "status": "reconciled",
     "note": "All current four receipts preserved; exact TT-015 original repaired UUID remains PUBLISHED; historical TT-009 ERROR and legacy pending preserved. No new provider submission. Open W51 readiness issue still listed; latest actual watchdog success. Independent current public lookup not re-established via anonymous search; existing exact same-account and channel verification retained.",
     "november_entries": 16,
-    "matched_provider_entries": 28,
+    "matched_provider_entries": 36,
     "access_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -4778,8 +4760,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52550568106,
-      "job_id": 162591489795,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -4788,8 +4770,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T17:15:36Z",
-      "basis": "Actual completed audit job and decoded log inspected."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "latest_archive_attempt": {
       "run_id": 52518702478,
@@ -4868,7 +4850,7 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
+    "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -4888,8 +4870,8 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52519358718,
-      "job_id": 162484559953,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -4898,32 +4880,14 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T15:13:24Z",
-      "basis": "Actual audit steps and decoded log inspected: 142 tests, 4 skipped, enforcer and readiness passed with errors []."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "post_update_archive_run": {
-      "run_id": 52518702478,
-      "source_commit": "e27f6aa69ff178662e4f7ef79f61b78a1d1bef8e",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162482346365,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483314511,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483793631,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T15:13:24Z"
+      "run_id": 52573554126,
+      "job_id": 162671654814,
+      "status": "build_in_progress",
+      "observed_at": "2026-12-29T17:20:45Z"
     }
   },
   "latest_reconciliation_attempt": {
@@ -5035,7 +4999,7 @@
     "status": "reconciled",
     "note": "All current four receipts preserved; exact TT-015 original repaired UUID remains PUBLISHED; historical TT-009 ERROR and legacy pending preserved. No new provider submission. Open W51 readiness issue still listed; latest actual watchdog success. Independent current public lookup not re-established via anonymous search; existing exact same-account and channel verification retained.",
     "november_entries": 16,
-    "matched_provider_entries": 28,
+    "matched_provider_entries": 36,
     "access_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -5048,8 +5012,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52550568106,
-      "job_id": 162591489795,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -5058,8 +5022,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T17:15:36Z",
-      "basis": "Actual completed audit job and decoded log inspected."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "latest_archive_attempt": {
       "run_id": 52518702478,
@@ -5138,7 +5102,7 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
+    "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
       "checked_at": "2026-12-29T17:15:36Z",
       "matching_messages": 0,
@@ -5158,8 +5122,8 @@
     },
     "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
-      "run_id": 52519358718,
-      "job_id": 162484559953,
+      "run_id": 52573554121,
+      "job_id": 162671655054,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -5168,32 +5132,14 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-29T15:13:24Z",
-      "basis": "Actual audit steps and decoded log inspected: 142 tests, 4 skipped, enforcer and readiness passed with errors []."
+      "observed_at": "2026-12-29T17:20:45Z",
+      "basis": "Actual completed audit job log inspected."
     },
     "post_update_archive_run": {
-      "run_id": 52518702478,
-      "source_commit": "e27f6aa69ff178662e4f7ef79f61b78a1d1bef8e",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 162482346365,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483314511,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 162483793631,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "observed_at": "2026-12-29T15:13:24Z"
+      "run_id": 52573554126,
+      "job_id": 162671654814,
+      "status": "build_in_progress",
+      "observed_at": "2026-12-29T17:20:45Z"
     }
   },
   "tt019_live_confirmation": {
