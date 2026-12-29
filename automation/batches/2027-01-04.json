@@ -1,7 +1,7 @@
 {
   "batch_id": "2027-01-04",
   "created_on": "2026-12-28",
-  "updated_at": "2026-12-29T06:19:21Z",
+  "updated_at": "2026-12-29T09:14:16Z",
   "timezone": "Europe/Vienna",
   "status": "in_production",
   "required_success": 4,
@@ -32,8 +32,8 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-29T06:19:21Z",
-    "calendar_checked_at": "2026-12-29T06:19:21Z",
+    "checked_at": "2026-12-29T09:14:16Z",
+    "calendar_checked_at": "2026-12-29T09:14:16Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -41,8 +41,8 @@
     },
     "timezone": "Europe/Vienna",
     "december_entries": 18,
-    "december_published": 16,
-    "december_reserved": 2,
+    "december_published": 18,
+    "december_reserved": 0,
     "december_projected": 18,
     "december_unresolved": 0,
     "january_entries": 2,
@@ -62,24 +62,26 @@
         "platform": "instagram",
         "metricool_id": "485432714",
         "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
         "verified_readback": true,
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
+        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
+        "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/"
       },
       {
         "episode_id": "TT-020",
         "platform": "youtube",
         "metricool_id": "485432834",
         "metricool_uuid": "8515818468290150853",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
         "verified_readback": true,
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f"
+        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
+        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk"
       },
       {
         "episode_id": "TT-021",
@@ -112,8 +114,8 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "current_week_scheduled_verified_following_week_in_preproduction",
-    "note": "Fresh live November, December and January calendar matched persisted UUIDs, IDs, statuses and four scheduled media URLs; TT-008 both PUBLISHED at 14:10, TT-015 original repaired UUID PUBLISHED, TT-009 provider ERROR retained. No social-video playback claimed.",
+    "status": "tt020_provider_published_independent_verification_pending",
+    "note": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -128,18 +130,10 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52345462225,
-      "job_id": 161899276963,
-      "status": "completed",
+      "run_id": 52463786847,
+      "job_id": 162298739619,
       "conclusion": "success",
-      "tests_run": 138,
-      "tests_passed": 134,
-      "tests_skipped": 4,
-      "policy_enforcement": "passed",
-      "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-28T20:13:52Z",
-      "basis": "Actual completed audit job log; TT-009 warning preserved."
+      "observed_at": "2026-12-29T09:14:16Z"
     },
     "latest_archive_attempt": {
       "run_id": 52293127020,
@@ -170,37 +164,30 @@
       "verified_at": "2026-12-28T12:20:23.697635+00:00",
       "observed_at": "2026-12-28T17:12:23Z"
     },
-    "public_lookup_limit": "Public Linktree indexed; no direct anonymous social-video playback verified. Prior exact archive/media verification retained.",
+    "public_lookup_limit": "Direct public Reel, Short, archive and YouTube oEmbed unavailable via web; own Instagram analytics eight earlier rows, YouTube none; no independent confirmation or playback claimed.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52293127020,
-      "source_commit": "da43bc9dd57e4a267ef645c72bb1167046a21075",
-      "status": "completed_success",
+      "run_id": 52463786711,
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 161721299409,
+          "job_id": 162298739574,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722335012,
+          "job_id": 162299465491,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 161722831654,
+          "job_id": 162299758499,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-28T12:20:23.697635+00:00",
-      "observed_at": "2026-12-28T17:12:23Z"
+      "observed_at": "2026-12-29T09:14:16Z"
     },
     "latest_archive_workflow": {
       "run_id": 52293127020,
@@ -233,7 +220,7 @@
     },
     "legacy_platform_match": "Eight historical rows lack explicit platform; original Instagram UUID, numeric ID and status confirmed against live calendar; no historic row recreated.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-29T06:19:21Z",
+      "checked_at": "2026-12-29T09:14:16Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     }
@@ -739,6 +726,6 @@
     "next_action": "Finish candidate-specific notices, omitted scientific passages, essential supplements and historical contest eligibility, then score at least six eligible candidates and proceed with original Living Proof production. No approved winner yet. TT-023 separate contest remains outstanding.",
     "released_at": "2026-12-28T20:13:52Z"
   },
-  "next_action": "Resolve remaining essential supplements or exclude inaccessible candidates; complete historical contest checks, scored eligible contest, source-specific cinema production and independent exact-export review. TT-023 requires its own contest. No new render or submission in this run.",
+  "next_action": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete. Resume TT-022 contest under existing gates.",
   "owner_action_blocker": null
 }
