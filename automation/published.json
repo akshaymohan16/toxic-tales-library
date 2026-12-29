@@ -3894,7 +3894,7 @@
       "metricool_uuid": "-6461459604921564508",
       "publication_date": "2026-12-29T10:00:00+01:00",
       "timezone": "Europe/Vienna",
-      "status": "pending_confirmation",
+      "status": "published",
       "provider_status": "PUBLISHED",
       "auto_publish": true,
       "draft": false,
@@ -3916,7 +3916,7 @@
       "receipt_saved_on": "2026-12-25",
       "publication_eligible": true,
       "metricool_hosted_bytes_verified": true,
-      "publication_confirmation": "TT-020 both original UUIDs report PUBLISHED and matching provider URLs; independent public/channel verification pending (anonymous web opens unavailable, fresh Instagram analytics lacks today's Reel, YouTube video rows empty). Never resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
+      "publication_confirmation": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
       "duplicate_guard": "Original UUID retained. Do not resubmit. See automation/recast/intents.json for the reviewed update.",
       "last_provider_reconciled_at": "2026-12-29T09:14:16Z",
       "source_cover_url": "https://akshaymohan16.github.io/toxic-tales-library/media/tt-020-a-guppy-backwards-takeoff-dbd0d4c88b86_cover.jpg",
@@ -3981,11 +3981,16 @@
       "provider_detailed_status": "Published",
       "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
       "live_verification": {
-        "decision": "pending",
+        "decision": "pass",
         "url": "https://www.instagram.com/reel/DhhuFnIN8um/",
-        "checked_at": "2026-12-29T09:14:16Z",
-        "verification_basis": "Provider PUBLISHED; independent live evidence not yet available"
-      }
+        "checked_at": "2026-12-29T09:49:39.352Z",
+        "verification_basis": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
+        "instagram_handle": "toxic_tales_eco",
+        "instagram_media_id": "18137499244745411",
+        "analytics_timestamp": "20261229091005"
+      },
+      "public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+      "published_confirmed_at": "2026-12-29T09:49:39.352Z"
     },
     {
       "post_id": "TT-020-YOUTUBE-SHORT",
@@ -4377,7 +4382,8 @@
     "TT-018-REEL",
     "TT-019-REEL",
     "TT-019-YOUTUBE-SHORT",
-    "TT-020-YOUTUBE-SHORT"
+    "TT-020-YOUTUBE-SHORT",
+    "TT-020-REEL"
   ],
   "last_provider_reconciled_at": "2026-12-29T09:14:16Z",
   "last_provider_reconciliation": {
@@ -4624,7 +4630,17 @@
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
         "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/"
+        "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+        "public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+          "checked_at": "2026-12-29T09:49:39.352Z",
+          "verification_basis": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
+          "instagram_handle": "toxic_tales_eco",
+          "instagram_media_id": "18137499244745411",
+          "analytics_timestamp": "20261229091005"
+        }
       },
       {
         "episode_id": "TT-020",
@@ -4683,8 +4699,8 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "tt020_youtube_published_instagram_independent_verification_pending",
-    "note": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
+    "status": "tt020_published_both_verified",
+    "note": "TT-020 confirmed published on both original destinations. Instagram Reel analytics match the caption, DOI and permalink. YouTube title and channel were independently verified. Preserve both posts and the two scheduled TT-021 entries. Apply the 29 December discovery criteria to all open choices.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -4733,7 +4749,7 @@
       "verified_at": "2026-12-28T12:20:23.697635+00:00",
       "observed_at": "2026-12-28T17:12:23Z"
     },
-    "public_lookup_limit": "Direct public Reel, Short, archive and YouTube oEmbed unavailable via web; own Instagram analytics eight earlier rows, YouTube none; no independent confirmation or playback claimed.",
+    "public_lookup_limit": "No anonymous playback check. The original Instagram publication is confirmed through account analytics and the YouTube Short through public title and channel evidence.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
@@ -4805,7 +4821,7 @@
       "job_id": 162383438353,
       "artifact_id": 18130787529
     },
-    "tt020_instagram_independent_verification": "Pending: current authenticated analytics no matching permalink; anonymous web inaccessible.",
+    "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
       "run_id": 52489397941,
       "job_id": 162383438365,
@@ -4857,7 +4873,17 @@
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777473962,
         "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/"
+        "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+        "public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+        "live_verification": {
+          "decision": "pass",
+          "url": "https://www.instagram.com/reel/DhhuFnIN8um/",
+          "checked_at": "2026-12-29T09:49:39.352Z",
+          "verification_basis": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
+          "instagram_handle": "toxic_tales_eco",
+          "instagram_media_id": "18137499244745411",
+          "analytics_timestamp": "20261229091005"
+        }
       },
       {
         "episode_id": "TT-020",
@@ -4916,8 +4942,8 @@
       "TT-021": 51777522631
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "tt020_youtube_published_instagram_independent_verification_pending",
-    "note": "TT-020 YouTube positively PUBLISHED and independent exact public title/channel verified. Instagram original UUID reports PUBLISHED and expected URL, but analytics not yet returning today's item and direct public lookup unavailable; independent confirmation remains pending. Preserve both, do not resubmit. TT-021 both PENDING in original slots; TT-022/023 research not complete.",
+    "status": "tt020_published_both_verified",
+    "note": "TT-020 confirmed published on both original destinations. Instagram Reel analytics match the caption, DOI and permalink. YouTube title and channel were independently verified. Preserve both posts and the two scheduled TT-021 entries. Apply the 29 December discovery criteria to all open choices.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -4966,7 +4992,7 @@
       "verified_at": "2026-12-28T12:20:23.697635+00:00",
       "observed_at": "2026-12-28T17:12:23Z"
     },
-    "public_lookup_limit": "Direct public Reel, Short, archive and YouTube oEmbed unavailable via web; own Instagram analytics eight earlier rows, YouTube none; no independent confirmation or playback claimed.",
+    "public_lookup_limit": "No anonymous playback check. The original Instagram publication is confirmed through account analytics and the YouTube Short through public title and channel evidence.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
@@ -5038,7 +5064,7 @@
       "job_id": 162383438353,
       "artifact_id": 18130787529
     },
-    "tt020_instagram_independent_verification": "Pending: current authenticated analytics no matching permalink; anonymous web inaccessible.",
+    "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
     "post_update_watchdog": {
       "run_id": 52489397941,
       "job_id": 162383438365,
