@@ -2938,10 +2938,10 @@
       "episode_id": "TT-022",
       "owner_run_id": "publisher:2026-12-29T15:13:24Z",
       "claimed_at": "2026-12-29T15:13:24Z",
-      "expires_at": "2026-12-29T16:13:24Z",
-      "phase": "discovery_evidence_review",
+      "expires_at": "2026-12-29T15:13:24Z",
+      "phase": "candidate_review_handoff",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "guard": "Live calendar reconciled, no 5 Jan reservations, previous claim released, no external writes. Reacquire only via expected-head CAS.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3194,7 +3194,7 @@
           }
         }
       },
-      "next_action": "Resume provisional discovery audit at automation/qa/tt022-discovery-2026-12-29.json; independent science and cold-viewer reviews still outstanding. No provider writes.",
+      "next_action": "Complete candidate-specific notice and essential supplement review; for TT-022 narrow the draft to the paired Table 3 fish endpoints rather than unverified chemistry or footage; obtain actual independent scientist and cold viewer reviews before signing. TT-023 snow-fly and possum leads advanced but separate contest and official cache eligibility required.",
       "reconciliation": {
         "checked_at": "2026-12-29T15:13:24Z",
         "calendar_entries": 36,
@@ -3202,10 +3202,11 @@
         "prior_claim_released": true
       },
       "previous_owner": "publisher:2026-12-29T12:12:26Z",
-      "released_at": "2026-12-29T12:12:26Z",
-      "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json"
+      "released_at": "2026-12-29T15:13:24Z",
+      "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
+      "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json"
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-29T12:12:26Z"
+  "updated_at": "2026-12-29T15:13:24Z"
 }
