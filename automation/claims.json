@@ -2938,10 +2938,10 @@
       "episode_id": "TT-022",
       "owner_run_id": "publisher:2026-12-29T17:15:36Z",
       "claimed_at": "2026-12-29T17:15:36Z",
-      "expires_at": "2026-12-29T21:15:36Z",
+      "expires_at": "2026-12-29T17:15:36Z",
       "phase": "research_recovery",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "guard": "Live calendar reconciled, no 5 Jan reservations, previous claim released, no external writes. Reacquire only via expected-head CAS.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3194,7 +3194,7 @@
           }
         }
       },
-      "next_action": "Read-only research recovery and official cache preparation; no provider writes.",
+      "next_action": "TT-022: verify remaining eligible comparisons and exact independent narration veto reviews; coho publisher and PubMed match, no final selection. Resume official seven-paper retrieval for TT-023 and possible stronger reserve alternatives using matching request report and full text. Preserve all reservations. No render or submission until all gates pass.",
       "reconciliation": {
         "checked_at": "2026-12-29T17:15:36Z",
         "calendar_entries": 36,
@@ -3203,16 +3203,52 @@
         "prior_claim_released": true
       },
       "previous_owner": "publisher:2026-12-29T12:12:26Z",
-      "released_at": "2026-12-29T15:13:24Z",
+      "released_at": "2026-12-29T17:15:36Z",
       "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
-      "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json"
+      "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json",
+      "tt023_pending_paper_retrieval": {
+        "request_id": "tt023-reserve-20261229",
+        "papers": [
+          {
+            "pmcid": "PMC10842534",
+            "expected_doi": "10.1016/j.cub.2023.09.002"
+          },
+          {
+            "pmcid": "PMC12586561",
+            "expected_doi": "10.1038/s41598-025-22596-w"
+          },
+          {
+            "pmcid": "PMC10936874",
+            "expected_doi": "10.1126/sciadv.adk3870"
+          },
+          {
+            "pmcid": "PMC12064801",
+            "expected_doi": "10.1038/s41467-025-59601-9"
+          },
+          {
+            "pmcid": "PMC11686003",
+            "expected_doi": "10.1038/s41598-024-82032-3"
+          },
+          {
+            "pmcid": "PMC12675940",
+            "expected_doi": "10.1002/ece3.72489"
+          },
+          {
+            "pmcid": "PMC12214444",
+            "expected_doi": "10.1111/1365-2656.70062"
+          }
+        ],
+        "status": "request_committed_pending_actual_workflow",
+        "prior_report_path": "automation/history/paper-retrieval-report-tt022-20261228.json",
+        "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest."
+      }
     },
     "production:2027-01-08": {
       "owner_run_id": "publisher:2026-12-29T17:15:36Z",
-      "status": "active",
+      "status": "released",
       "phase": "research_recovery",
       "claimed_at": "2026-12-29T17:15:36Z",
-      "expires_at": "2026-12-29T21:15:36Z",
+      "expires_at": "2026-12-29T17:15:36Z",
       "episode_id": "TT-023",
       "reconciliation": {
         "checked_at": "2026-12-29T17:15:36Z",
@@ -3221,7 +3257,44 @@
         "jan8_reservations": 0,
         "prior_claim_released": true
       },
-      "next_action": "Read-only research recovery and official cache preparation; no provider writes."
+      "next_action": "TT-022: verify remaining eligible comparisons and exact independent narration veto reviews; coho publisher and PubMed match, no final selection. Resume official seven-paper retrieval for TT-023 and possible stronger reserve alternatives using matching request report and full text. Preserve all reservations. No render or submission until all gates pass.",
+      "released_at": "2026-12-29T17:15:36Z",
+      "tt023_pending_paper_retrieval": {
+        "request_id": "tt023-reserve-20261229",
+        "papers": [
+          {
+            "pmcid": "PMC10842534",
+            "expected_doi": "10.1016/j.cub.2023.09.002"
+          },
+          {
+            "pmcid": "PMC12586561",
+            "expected_doi": "10.1038/s41598-025-22596-w"
+          },
+          {
+            "pmcid": "PMC10936874",
+            "expected_doi": "10.1126/sciadv.adk3870"
+          },
+          {
+            "pmcid": "PMC12064801",
+            "expected_doi": "10.1038/s41467-025-59601-9"
+          },
+          {
+            "pmcid": "PMC11686003",
+            "expected_doi": "10.1038/s41598-024-82032-3"
+          },
+          {
+            "pmcid": "PMC12675940",
+            "expected_doi": "10.1002/ece3.72489"
+          },
+          {
+            "pmcid": "PMC12214444",
+            "expected_doi": "10.1111/1365-2656.70062"
+          }
+        ],
+        "status": "request_committed_pending_actual_workflow",
+        "prior_report_path": "automation/history/paper-retrieval-report-tt022-20261228.json",
+        "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
