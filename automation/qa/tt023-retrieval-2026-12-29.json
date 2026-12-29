@@ -1,0 +1,167 @@
+{
+  "episode": "TT-023",
+  "checked_at": "2026-12-29T20:16:47Z",
+  "status": "provisional_research_only_not_release_eligible",
+  "retrieval": {
+    "request_id": "tt023-reserve-20261229",
+    "papers": [
+      {
+        "pmcid": "PMC10842534",
+        "expected_doi": "10.1016/j.cub.2023.09.002"
+      },
+      {
+        "pmcid": "PMC12586561",
+        "expected_doi": "10.1038/s41598-025-22596-w"
+      },
+      {
+        "pmcid": "PMC10936874",
+        "expected_doi": "10.1126/sciadv.adk3870"
+      },
+      {
+        "pmcid": "PMC12064801",
+        "expected_doi": "10.1038/s41467-025-59601-9"
+      },
+      {
+        "pmcid": "PMC11686003",
+        "expected_doi": "10.1038/s41598-024-82032-3"
+      },
+      {
+        "pmcid": "PMC12675940",
+        "expected_doi": "10.1002/ece3.72489"
+      },
+      {
+        "pmcid": "PMC12214444",
+        "expected_doi": "10.1111/1365-2656.70062"
+      }
+    ],
+    "status": "completed_success_partial_cache",
+    "prior_report_path": "automation/history/paper-retrieval-report-tt022-20261228.json",
+    "note": "All seven DOI strings absent from story_leads.json and published ledger; complete historical episode/contest screening still required. Four newly identified in this run. Cache licence eligibility unknown until workflow. Not a signed contest.",
+    "run_id": 52573554146,
+    "request_commit": "e0cc21d17779d68168904e32ee88323b227119fa",
+    "actual_jobs": [
+      {
+        "job_id": 162671655138,
+        "name": "tests",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 162671825318,
+        "name": "retrieve",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "observed_at": "2026-12-29T20:16:47Z",
+    "next_action": "TT-022: complete final eligible six-study contest and exact scientist/cold-viewer reviews; coho remains provisional. TT-023: official retrieval finished, 3/7 cached and four ineligible, including snow fly; complete venom study methods/supplements and select additional eligible fresh papers. No render or provider submission until all gates pass.",
+    "cache_commit": "9803373c570e3369e3b97c5e231c5b57769140c5",
+    "report_request_sha256": "c41dfe72bd4fa6f8359b4298dff7d609f63e5521158a1d3ed6803fc40cb8827e",
+    "request_sha256_independently_recomputed": "c41dfe72bd4fa6f8359b4298dff7d609f63e5521158a1d3ed6803fc40cb8827e",
+    "report_results": [
+      {
+        "pmcid": "PMC10842534",
+        "expected_doi": "10.1016/j.cub.2023.09.002",
+        "status": "skipped",
+        "reason": "API HTTP status 500; Public cache requires unambiguous article-level CC BY or CC0 licence"
+      },
+      {
+        "pmcid": "PMC12586561",
+        "expected_doi": "10.1038/s41598-025-22596-w",
+        "status": "skipped",
+        "reason": "Oversized XML or forbidden document declaration; Public cache requires unambiguous article-level CC BY or CC0 licence"
+      },
+      {
+        "pmcid": "PMC10936874",
+        "expected_doi": "10.1126/sciadv.adk3870",
+        "status": "cached",
+        "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10936874/fullTextXML",
+        "xml_sha256": "ee6b60e2357b1b9fdc360174eede8d6f77a6742a7a1df6bfd2f4c43ff5044131",
+        "title": "Venom trade-off shapes interspecific interactions, physiology, and reproduction"
+      },
+      {
+        "pmcid": "PMC12064801",
+        "expected_doi": "10.1038/s41467-025-59601-9",
+        "status": "cached",
+        "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12064801/fullTextXML",
+        "xml_sha256": "d5b6a3e2db62cd77469fef8d54a0d0f103b883148e0de92a4f68a4c22e14d1c6",
+        "title": "Ectoparasites enhance survival by suppressing host exploration and limiting dispersal"
+      },
+      {
+        "pmcid": "PMC11686003",
+        "expected_doi": "10.1038/s41598-024-82032-3",
+        "status": "skipped",
+        "reason": "Oversized XML or forbidden document declaration; Public cache requires unambiguous article-level CC BY or CC0 licence"
+      },
+      {
+        "pmcid": "PMC12675940",
+        "expected_doi": "10.1002/ece3.72489",
+        "status": "skipped",
+        "reason": "Oversized XML or forbidden document declaration; Article title unavailable"
+      },
+      {
+        "pmcid": "PMC12214444",
+        "expected_doi": "10.1111/1365-2656.70062",
+        "status": "cached",
+        "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12214444/fullTextXML",
+        "xml_sha256": "d86e91b5bd3ef23f99b8411de274630435cf4bacb96652dcff53ce2390248d74",
+        "title": "Experimental noise and light pollution alter prey detection in a nocturnal bird of prey"
+      }
+    ],
+    "scientific_review_complete": false
+  },
+  "review_notes": [
+    {
+      "doi": "10.1126/sciadv.adk3870",
+      "status": "promising; introduction/abstract and results through early discussion inspected, full methods and essential supplementary tables pending",
+      "discovery_provisional": {
+        "surprise": 2,
+        "stakes": 2,
+        "evidence": 2,
+        "clarity": 2,
+        "retell": 2,
+        "story": 10,
+        "science": 8
+      },
+      "evidence": "Genetic knockdown of Nv1 ~90% at RNA and protein levels; shrimp proximity increased vs control (Tukey p=.007), fish proximity decreased (p=.004); knockdown increased asexual budding (p=.0016) and offspring production (p=.03; after starvation p=.04). Direct three-way protection not measured in this experiment; prior separate study cited. Avoid implying actual predation survival from proximity; no exact magnitude of budding or offspring difference until supplementary data reviewed.",
+      "rights": "Article-level CC BY in cache, no study footage rights reviewed, some figures use third-party BioRender/PhyloPic. Original labelled geometry only pending review."
+    },
+    {
+      "doi": "10.1111/1365-2656.70062",
+      "status": "main scientific sections inspected; deprioritize",
+      "discovery_provisional": {
+        "surprise": 2,
+        "stakes": 1,
+        "evidence": 2,
+        "clarity": 1,
+        "retell": 1,
+        "story": 7,
+        "science": 7
+      },
+      "evidence": "38 captive tawny owls all four treatments; fixed dark/silent first and light/noise last, 1213 observations, 521 responses, no attack or perch departure. Acoustic response probability interaction +0.319 (95% CI .170–.467) deviation from additive expectation, not a 32% absolute improvement over control. No capture, survival, or fitness measured. Supplement tables S1–S5 not read. No extrapolation to hunting success."
+    },
+    {
+      "doi": "10.1038/s41467-025-59601-9",
+      "status": "abstract/intro and publisher selected results inspected, partial; deprioritize until fitness inference clarified",
+      "evidence": "Field non-capture used as inferred escape, female hamster center time changed but males did not; modeled distribution and parasite benefit not direct causal proof that movement suppression increases flea survival. Publisher correction 28 May 2025 is affiliation only."
+    }
+  ],
+  "creator_check": {
+    "sources": [
+      "https://picmany.com/bbcearth",
+      "https://viralspot.ai/profile_audit/sandiegozoo",
+      "https://viralspot.ai/profile_audit/bbcearth"
+    ],
+    "examples": "BBC Earth public third-party counts: Dec 11 leopard shark restoration 731.2K plays vs Dec 18 mallard ducklings 227K, Dec 17 concrete 203.7K; Dec 7 fin whale onboard 390K vs Dec 6 whale/krill competition 242.2K. Zoo audit piha 1.4M vs recap 68K. Public captions and counts only, ages differ; no retention/causal claim. Test early concrete stakes, one legible experimental contrast before midpoint."
+  },
+  "analytics": {
+    "instagram": "Nine organic Reels returned; prior eight varied in age, watch time and shares available, duration and retention absent. Current TT-020 very small reach; no causal comparisons or private numeric data persisted.",
+    "youtube": "Published-in-range watch duration/share query returned zero rows; unavailable, not zero engagement."
+  },
+  "reviews": {
+    "scientist": "not performed independently",
+    "cold_viewer": "not performed independently",
+    "exact_export": "not produced"
+  },
+  "next_action": "TT-022: complete final eligible six-study contest and exact scientist/cold-viewer reviews; coho remains provisional. TT-023: official retrieval finished, 3/7 cached and four ineligible, including snow fly; complete venom study methods/supplements and select additional eligible fresh papers. No render or provider submission until all gates pass."
+}
