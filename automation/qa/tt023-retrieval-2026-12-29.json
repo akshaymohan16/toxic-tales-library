@@ -163,5 +163,78 @@
     "cold_viewer": "not performed independently",
     "exact_export": "not produced"
   },
-  "next_action": "TT-022: complete final eligible six-study contest and exact scientist/cold-viewer reviews; coho remains provisional. TT-023: official retrieval finished, 3/7 cached and four ineligible, including snow fly; complete venom study methods/supplements and select additional eligible fresh papers. No render or provider submission until all gates pass."
+  "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
+  "additional_retrieval_20261230": {
+    "checked_at": "2026-12-30T12:18:18Z",
+    "request_id": "tt023-reserve-20261230",
+    "run_id": 52719765878,
+    "status": "completed_success",
+    "actual_jobs": [
+      {
+        "job_id": 163162310395,
+        "name": "tests",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 163162585250,
+        "name": "retrieve",
+        "conclusion": "success"
+      }
+    ],
+    "report_request_sha256": "62072e4cf5ca923510cd4e2e1de709250c6f21b35efc46435d4cb1b78b0356c7",
+    "request_identity_matched": true,
+    "request_sha256_independently_recomputed": false,
+    "results": [
+      {
+        "pmcid": "PMC12100763",
+        "doi": "10.1002/ece3.71277",
+        "status": "cached_but_vetoed_for_now",
+        "finding": "Already-infected versus uninfected animals, not randomized infection; 1/8 vs 6/8 survive at day 9, mean offspring 2.25 vs 14.75. Direct embryo consumption was not observed. Recomputed two-sided Fisher from published counts: 522/12870 = 0.04055944, not reported 0.0152. Do not narrate causality or egg consumption; raw data link could not be opened; exclude until discrepancy resolved.",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12100763/",
+          "https://doi.org/10.6084/m9.figshare.28380659.v1"
+        ],
+        "score_provisional": {
+          "surprise": 2,
+          "stakes": 2,
+          "evidence": 1,
+          "clarity": 2,
+          "retell": 2,
+          "story": 9,
+          "science": 6
+        }
+      },
+      {
+        "pmcid": "PMC11268889",
+        "doi": "10.7554/eLife.87775",
+        "status": "cached_promising_observational_reserve",
+        "finding": "163 tracked wild barn owls; pre-strike perching force association from 3040 strikes in 151 birds: sit-and-wait odds ratio 0.85 per 1 N (reported CI 0.79–0.99), no clear association for on-wing (OR 1.07 CI 0.97–1.17). Sound and prey detection not directly measured, no causal or fitness claim. Peer-review record confirms limitations. Do not reuse permission-only owl illustrations. Appendix model details, full cache integrity, independent reviews and contest eligibility not finished.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39046781/",
+          "https://elifesciences.org/articles/87775/peer-reviews"
+        ],
+        "score_provisional": {
+          "surprise": 2,
+          "stakes": 2,
+          "evidence": 2,
+          "clarity": 2,
+          "retell": 1,
+          "story": 9,
+          "science": 8
+        }
+      },
+      {
+        "pmcid": "PMC12501158",
+        "doi": "10.1073/pnas.2518989122",
+        "status": "skipped",
+        "reason": "API HTTP 500; article title unavailable."
+      }
+    ],
+    "notice_check": "Current publisher and PubMed search returned matching records for flatworm, barn owl and coho; no correction surfaced in returned results; comprehensive clearance not asserted.",
+    "reviews": {
+      "scientist": "not independently performed",
+      "cold_viewer": "not independently performed",
+      "exact_export": "not produced"
+    }
+  }
 }
