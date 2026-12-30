@@ -1,0 +1,734 @@
+Landing force reveals new form of motion-induced sound camouflage in a wild predator
+DOI: 10.7554/elife.87775
+PMCID: PMC11268889
+Source API: https://pmc.ncbi.nlm.nih.gov/api/oai/v1/mh/?verb=GetRecord&identifier=oai%3Apubmedcentral.nih.gov%3A11268889&metadataPrefix=pmc
+Retrieved: 2026-12-30T09:20:00.064377+00:00
+Licence: https://creativecommons.org/licenses/by/4.0/
+XML SHA256: 8d93804d19867dd54f2119191bfc48396b902430366ad44fcd9d8204a20793a3
+Text extraction from licensed JATS XML; layout changed, article wording retained.
+Access verified only. Scientific review, current notices and asset rights still require checks.
+
+pmc
+eLifeElife1894elife101579614eLifeeLife2050-084XeLife Sciences Publications, LtdPMC11268889PMC11268889.111268889112688893904678110.7554/eLife.87775877751Research ArticleEcology
+Landing force reveals new form of motion-induced sound camouflage in a wild predator
+SchalcherKimhttps://orcid.org/0000-0003-0719-2765kim.schalcher@unil.ch1
+MillietEstelle1
+SéchaudRobin12
+BühlerRomanhttps://orcid.org/0000-0002-4883-49233
+AlmasiBettina3
+PotierSimon45
+BecciuPaolohttps://orcid.org/0000-0003-2145-66671†
+RoulinAlexandrehttps://orcid.org/0000-0003-1940-69271†
+ShepardEmily LChttps://orcid.org/0000-0001-7325-63986†
+1
+https://ror.org/019whta54Department of Ecology and Evolution, University of Lausanne
+Lausanne
+Switzerland
+2
+https://ror.org/04d8ztx87Agroecology and Environment, Agroscope
+Zurich
+Switzerland
+3
+https://ror.org/03mcsbr76Swiss Ornithological Institute
+Sempach
+Switzerland
+4
+https://ror.org/012a77v79Department of Biology, Lund University
+Lund
+Sweden
+5
+Les Ailes de l’Urga
+Marcilly-la-Campagne
+France
+6
+https://ror.org/053fq8t95Department of Biosciences, Swansea University
+Swansea
+United Kingdom
+WatanabeYuuki YReviewing Editor
+https://ror.org/0516ah480Graduate University for Advanced Studies, SOKENDAI
+Japan
+RutzChristianSenior Editor
+https://ror.org/02wn5qz54University of St Andrews
+United Kingdom
+†
+These authors contributed equally to this work.
+2472024202412425216RP877750252023240720242407202425072024This manuscript was published as a preprint.1732023This manuscript was published as a reviewed preprint.3182023The reviewed preprint was revised.0472024© 2023, Schalcher et al2023Schalcher et alhttps://creativecommons.org/licenses/by/4.0/This article is distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use and redistribution provided that the original author and source are credited.10.1101/2023.03.07.53152310.7554/eLife.87775.110.7554/eLife.87775.2
+Predator-prey arms races have led to the evolution of finely tuned disguise strategies. While the theoretical benefits of predator camouflage are well established, no study has yet been able to quantify its consequences for hunting success in natural conditions. We used high-resolution movement data to quantify how barn owls (Tyto alba) conceal their approach when using a sit-and-wait strategy. We hypothesized that hunting barn owls would modulate their landing force, potentially reducing noise levels in the vicinity of prey. Analysing 87,957 landings by 163 individuals equipped with GPS tags and accelerometers, we show that barn owls reduce their landing force as they approach their prey, and that landing force predicts the success of the following hunting attempt. Landing force also varied with the substrate, being lowest on man-made poles in field boundaries. The physical environment, therefore, affects the capacity for sound camouflage, providing an unexpected link between predator-prey interactions and land use. Finally, hunting strike forces in barn owls were the highest recorded in any bird, relative to body mass, highlighting the range of selective pressures that act on landings and the capacity of these predators to modulate their landing force. Overall, our results provide the first measurements of landing force in a wild setting, revealing a new form of motion-induced sound camouflage and its link to hunting success.
+acoustic camouflageanimal movementprey-predator relationshipbarn owlbio-logginghunting success
+Research organism
+Otherhttp://dx.doi.org/10.13039/501100001711Swiss National Science Foundation31003A_173178RoulinAlexandreThe funders had no role in study design, data collection and interpretation, or the decision to submit the work for publication.pmc-status-qastatus0pmc-status-liveyespmc-status-embargonopmc-status-releasedyespmc-prop-open-accessyespmc-prop-olfnopmc-prop-manuscriptnopmc-prop-legally-suppressednopmc-prop-has-pdfyespmc-prop-has-supplementyespmc-prop-pdf-onlynopmc-prop-suppress-copyrightnopmc-prop-is-real-versionnopmc-prop-is-scanned-articlenopmc-prop-preprintnopmc-prop-in-epmcyespmc-license-refCC BYAuthor impact statementBio-logging reveals that barn owls enhance hunting success by using man-made poles to silently approach their prey, emphasizing a link between predator-prey interactions and land-use in the agricultural landscape.publishing-routeprc
+Introduction
+Predation represents one of the strongest forms of selection in nature (Grant and Clarke, 2001; Cook and Saccheri, 2013; Cuthill, 2019; Stevens and Merilaita, 2011; Hall et al., 2013; Dawkins and Krebs, 1979). As a result, animals have evolved sophisticated adaptations to modify the sensory information they emit (Stevens and Merilaita, 2011; Brooker and Wong, 2020; Ruxton, 2009; Garrouste et al., 2016; Caro et al., 2014). Camouflage has been widely studied as an anti-predator defence, with mechanisms including background matching, disruption, and self-shadow concealment facilitating predator avoidance (Stuart-fox et al., 2006; Stevens et al., 2011; Ruxton et al., 2018; Ancillotto et al., 2022). Predators also show adaptations to reduce detection by prey e.g., in their color, markings, and/ or behavior (Pembury Smith and Ruxton, 2020; Théry and Casas, 2002; San-Jose et al., 2019). However, in general, predator camouflage is far less understood due to the challenges of simulating predation in controlled settings (Nebel et al., 2019) and observing predation attempts in the wild (Morisaka and Connor, 2007). This has hindered our understanding of the evolutionary forces driving predator camouflage and explains why predator cues have yet to be linked to prey capture success.
+Predation typically requires movements of a predator towards its prey, either during a pursuit or an ambush, which usually exposes chasing predators to detection (Pembury Smith and Ruxton, 2020; Anderson and McOwan, 2003). Indeed, motion makes individuals more conspicuous (Hall et al., 2013; Stevens et al., 2011; Rushton et al., 2007; Regan and Beverley, 1984). But motion also produces sound through the generation of vibrations and turbulence (Larsson, 2012; Clark, 2016), which can be detected by prey with acute hearing. Many predators alter their movements accordingly, for instance, by moving slowly during the pursuit, which may provide both acoustic and visual camouflage (Ruxton, 2009), particularly when combined with a background colour matching (Pembury Smith and Ruxton, 2020; Anderson and McOwan, 2003; Zylinski et al., 2009). While the direct link to hunting success remains unclear (Pembury Smith and Ruxton, 2020; Mizutani et al., 2003), selection should favour camouflage strategies that reduce sound emission in quiet environments. The resulting arms race may explain why many nocturnal species have acute senses of hearing, which they rely on to detect danger or prey (Ruxton, 2009; Gerkema et al., 2013; Popper and Fay, 1997).
+The silent flight of owls is one of the most iconic examples of noise camouflage. Quiet flight is achieved through comb-like serrations on the leading edge of owls’ wing feathers that break up the turbulent air and minimize associated sound production (Ruxton, 2009; Clark et al., 2020). This should provide advantages when hunting on the wing. However, most owls also launch attacks from perches, which involves moving from one perch to the next as they approach their prey (Payne, 1971; Roulin, 2019; Taylor, 2004). Landing also produces vibrations, and hence sound, with the intensity being proportional to the landing force (Wernli et al., 2016). In this dynamic sit-and-wait strategy, landing likely becomes a key element of the prey approach. We use high-frequency GPS and accelerometer data to investigate the landing dynamics of this sit-and-wait strategy in wild barn owls (Tyto alba). Specifically, we quantify whether the landing force varies with (i) the time until the hunting strike (i.e. hunting motivation), (ii) perch type (i.e. environmental context), and (iii) body mass, which varies between males and females (Roulin et al., 2001). Finally, we test the extent to which the magnitude of the landing force affects hunting success.
+Results
+We used GPS loggers and accelerometers to record high-resolution movement data during two consecutive breeding seasons (May to August in 2019 and 2020) from 163 wild barn owls (79 males and 84 females) breeding in nest boxes across a 1000 km² intensive agricultural landscape in the western Swiss plateau. Of these individuals, 142 belonged to pairs for which data were recovered from both partners (71 pairs in total, 40 in 2019, 31 in 2020). The remaining 21 individuals belonged to pairs with data from one partner (11 females and 1 male in 2019; four females and five males in 2020).
+Measurement of landing force
+We used the acceleration data to identify 84,855 landings. These were further categorized into perching events (n=56,874) and hunting strikes (n=27,981), depending on whether barn owls were landing on a perch or attempting to strike prey on the ground (Figure 1A and B, see methods for specific details on behavioural classification). We extracted the peak vectorial sum of the raw acceleration during each landing and converted this to ground reaction force (hereafter ‘landing force’ in Newtons) using measurements of individual body mass (see methods for detailed description).
+Figure 1.
+Sequence of perching and hunting strike events throughout a barn owl foraging trip.
+(A) GPS tracks (black line) during one complete foraging trip (duration = 73 min) performed by a female barn owl, with perching events (squares), unsuccessful (circles), and successful (triangles) hunting strikes. Black arrows indicate the flight direction. Successful hunting strikes were identified by the presence of self-feeding events (identified from the acceleration data), or by the direct return to the nest box (identified from the acceleration data and validated with the nest box camera footage). Inset panels show an example of the tri-axial acceleration signals corresponding to both nest-box return and self-feeding behaviours (see Appendix 1—figure 3 for detailed representations). (B) The heave acceleration and the associated force during a perching event (highlighted in orange) and a hunting strike (highlighted in dark purple). (C) Variation in peak landing force for perching events (orange dots, n=56,874) and hunting strikes (dark dots, n=27,981). White dots show the estimated mean, and data distribution is represented by both violin and box plots. The owl picture at the top left of panel A is courtesy of J. Bierer, and owl drawings are courtesy of L. Willenegger, all used with permission.
+Hunting strikes had landing forces over four times higher than perching events (Figure 1C, Appendix 1—table 2, Appendix 1—table 3; ratio: 4.5, z-ratio: 486.3, p<0.001). When converted to multiples of body weight, hunting strikes had peak forces that were equivalent to approximately 13 times body weight, whereas perching events involved forces roughly three times body weight.
+Determinants of landing force
+We conducted two sets of analyses to investigate factors that influence the variation in landing force in different landing contexts: perching events and hunting strikes.
+Barn owls employing a sit-and-wait strategy land on multiple perches before initiating an attack, with successive landings reducing the distance to the target prey (Figure 2C). We analysed the landing forces involved in sequences of perching events in relation to perch type (poles, buildings, and trees: identified using GPS data) and the time before an attack (i.e. pre-hunt time: an indication of hunting motivation). The most important predictor of landing force in perching events was perch type. Perching events on buildings were associated with the highest forces (8.96 N, CI: 8.90–9.01 N; Appendix 1—table 4, Appendix 1—table 5), closely followed by landing on trees (8.86 N, CI: 8.81–8.90 N; Appendix 1—table 4, Appendix 1—table 5). Poles were associated with the lowest landing force (8.33 N, CI: 8.28–8.38 N; Appendix 1—table 4, Appendix 1—table 5).
+Figure 2.
+Sequential changes in perch type and landing force prior to hunting strikes during a sit-and-wait hunt.
+(A) Landing force during perching events (n=40,305) in relation to the time until the next hunting event and perch type. Each line represents the predicted mean for each perch type (here shown for males), with the 95% confidence intervals. (B) The selection of perch type in relation to time until the next hunting strike, highlighting the change in perch type that occurs ~10 min prior to a strike. (C) A sequence of perching events (orange circles) prior to a successful strike (purple circle) for a typical sit-and-wait hunt, showing the variation in peak landing force through time. White arrows indicate flight direction and numbers under each perching events indicate the time until the next hunting attempt (i.e pre-hunt time).
+Importantly, within perch types, there was a reduction in landing force with time until the next hunting attempt, with the pattern differing with perch type (EDFpoles = 4.22, p<0.001; EDFbuildings = 1.00, p<0.001; EDFtrees = 1.50, p=0.005; Figure 2A, Appendix 1—table 4, Appendix 1—table 5; ntot = 40,306 perching events; see Appendix 1—figure 4 for the full representation and derivative plot). When barn owls perched on poles, the landing force showed a marked decrease in the last 30 min before the hunting strike, whereas landing force only showed a marginal linear reduction with time before the strike for landings on buildings (Figure 2A, Appendix 1—figure 4). Landing force did not show any significant reduction with time for perching events on trees (Figure 2A, Appendix 1—figure 4, Appendix 1—table 4, Appendix 1—table 5). Our analysis also revealed a clear temporal pattern in the birds' use of perch types: owls launched more attacks from poles than from trees, with the fewest attacks launched from buildings (Figure 2B). The pattern of variation in landing force according to perch type and hunting motivation, and the pattern of perch use, were consistent for both males and females, despite females consistently exhibiting greater landing forces than males (Appendix 1—table 4, Appendix 1—table 5).
+Additionally, our analysis of hunting strike force showed that both hunting strategy and success were related to strike force (Appendix 1—table 6, Appendix 1—table 7). When hunting on the wing, successful strikes involved greater forces than unsuccessful strikes (ntot = 24,464; successful strikes: nsucc = 5830, 40.3 N, CI: 39.5–41.2 N; unsuccessful strikes: nunsucc = 18,634, 38.4 N, CI: 37.7–39.2 N). This was not the case when barn owls hunted from a perch (ntot = 3517; successful strikes: nsucc = 1042, 38.8 N, CI: 37.7–40.0 N; unsuccessful strikes: nunsucc = 2475, 38.5 N, CI: 37.6–39.5 N).
+Sexual dimorphism and foraging behavior
+Sexual dimorphism in body mass was marked among our sampled individuals. Males were lighter than females (84 females, average body mass: 322±22.6 g; 79 males, average body mass 281±16.5 g, Appendix 1—figure 6) and provided almost three times more prey per night than females (males: 8±5 prey per night; females: 3±3 prey per night; Appendix 1—figure 7). Males also displayed higher nightly hunting effort than females (Males: 46±16 hunting attempts per night, n=79; Females: 25±11 hunting attempts per night, n=84; Figure 3A, Appendix 1—figure 8). However, females were more likely to use a sit-and-wait strategy than males (females: 24%±15%, males: 13%±10%, Appendix 1—figure 9). As a result, the number of perching events per night was similar between males and females (Females: 76±23 perching events per night; Males: 69±20 perching events per night; Appendix 1—figure 8).
+Figure 3.
+Sexual differences in foraging behaviour, landing force, and hunting success.
+(A) GPS tracks showing the foraging activities of a barn owl breeding pair during one complete night. Movement patterns of both male (yellow lines) and female (blue lines) are shown, with colour scale changing from the first trip of the night (foraging trip 1) to the last one (Male: nmax = 11; Female: nmax = 4). Perching events (squares), unsuccessful (circle) and successful (triangle) hunting attempts are shown for each foraging trip. (B) Variation in foraging flight speed for female (blues dots, n=9,223) and male (orange dots, n=18,019) barn owls (females: n=84; males: n=78). (C) Variation in peak landing force during perching events (perching force) for female (blue dots, n=30,378) and male (yellow dots, n=26,496) barn owls. (D) Variation in hunting success when barn owls hunted on the wing or used the sit-and-wait strategy for female (blue dots, non-the-wing=8,136,, nsit-and-wait=1981) and male (yellow dots, non-the-wing=16,328,, nsit-and-wait=1532) barn owls. For visualisation purposes, each dot shows the average hunting success of each individual for both hunting strategies. White dots and bars show the mean and the 95% CI around the mean, respectively, and data distribution is represented by both violin and boxplots. Owl drawings are courtesy of L. Willenegger, all used with permission.
+We conducted two different analyses to assess whether hunting strategies differed in success and efficiency (i.e. foraging trip duration). To assess the influence of strategy on foraging trip duration, we extracted the number of sit-and-wait hunting attempts and divided this by the total number of hunting attempts, and analysed this in relation to the trip duration (min) and sex. Our analysis showed that trip duration increased with the use of the sit-and-wait strategy (Appendix 1—figure 11, Appendix 1—table 13): barn owls that only used the sit-and-wait strategy (sit-and-wait frequency = 1) took an average of 15 min longer to provide prey to the nest than those that only hunted on the wing (sit-and-wait frequency = 0). Nonetheless, barn owls were more successful when using a sit-and-wait strategy, with success also varying with sex. Males were more successful than females, both for the sit-and-wait strategy (males: 34.5%, CI: 31.6–37.5%; females: 26.8%, CI: 24.4–29.2%, Figure 3D, Appendix 1—table 8, Appendix 1—table 9) and hunting on the wing (males: 26.1%, CI: 24.7–27.6%; females: 19.1%, CI: 17.7–20.5%, Figure 3D, Appendix 1—table 8, Appendix 1—table 9).
+Landing force also varied with sex, with females generating landing forces that were 26% higher than males on average during perching events (Figure 3C, Appendix 1—table 2, Appendix 1—table 3) (females: 9.94 N, CI: 9.63 N–10.27 N; males: 7.91 N, CI: 7.65 N–8.18 N; ratio F/M: 1.26, 95% CI: 1.2–1.31). Males and females had similar landing forces during hunting strikes, with females generating forces that were only 6% higher than males on average (females: 40.8 N, CI: 39.49 N–42.18 N; males: 38.41 N, CI: 37.14 N–39.71 N; ratio F/M: 1.06, 95% CI: 1.01–1.11; Appendix 1—figure 10). However, when considered per unit of body mass (see methods), males exhibited lower forces than females when perching (males: 28.2 N/Kg, CI: 27.4 N/Kg–29.0 N/Kg; females: 30.9 N/Kg, CI: 30.1 N/Kg–31.8 N/Kg; Appendix 1—figure 10), but higher forces than females in hunting strikes (males: 136.2 N/kg, CI: 132.3 N/Kg–140.2 N/Kg; females: 126.4 N/kg, CI: 122.8 N/Kg–130.1 N/Kg, Appendix 1—figure 10).
+Additionally. we performed two additional analyses to investigate potential variations in landing force and flight speed between sexes. We extracted the median ground speed (in m s–1) of each flight prior to each hunting attempt and analysed this in relation to the sex of the individual. This showed that males flew slightly more slowly than females when searching for prey on the wing. Males flew slower than females by 0.23 ms-1 (Average flight speed males: 5.24 ms–1, CI: 5.15 ms–1–5.33 ms–1; average flight speed females: 5.47 ms–1, CI: 5.38 ms–1–5.56 ms–1, Figure 3B, Appendix 1—table 12).
+Pre-hunt landing force predicts hunting success for sit-and-wait strategy
+Finally, we analysed whether the landing force in the last perching event before each hunting attempt (i.e. pre-hunt perching force) predicted variation in hunting success. Our results showed that hunting strategy was the strongest predictor of success (Figure 4, Appendix 1—table 10, Appendix 1—table 11, n=3040 hunting strikes from 151 individuals, see methods for details on data filtering). When hunting from the wing, the force applied during pre-hunt perching events had no effect on hunting success (Figure 4, Appendix 1—table 10, Appendix 1—table 11, odds ratio: 1.07, CI: 0.97–1.17, p=0.19). However, during sit-and-wait hunts, where the distance between the last perch and the prey is rather short (median distance 6.5 m, Appendix 1—figure 5), pre-hunt perching force predicted hunting success (Figure 4, Appendix 1—table 10 , Appendix 1—table 11). When barn owls hunted directly from a perch, the chance of success decreased by 15% for every 1 N increase in pre-hunt perching force (odds ratio: 0.85, CI: 0.79–0.99, p=0.04). Perch type and wind speed were dropped from the final model after model selection (Appendix 1—table 10, Appendix 1—table 11).
+Figure 4.
+Pre-hunt perching force affects hunting success during sit-and-wait hunting.
+Variation in hunting success according to the pre-hunt perching force (N), depending on whether owls hunted on the wing (yellow) or using the sit-and-wait strategy (blue). Solid lines show the estimated means (averaged over both sexes), and the shaded area corresponds to the 95% confidence intervals around each mean. Blue and yellow circles show the force, recorded during the last perching event before hunting (pre-hunt perching, n=3040), pooled to the nearest integer N value for representation purposes, when hunting on the wing or using the sit-and-wait strategy, respectively. Circle size is related to the amount of data with the same value. The owl illustrations at the top right are courtesy of L. Willenegger, used with permission.
+Discussion
+Silent flight is considered crucial for owls hunting on the wing (Clark et al., 2020). But these predators also use a sit-and-wait strategy, with owls in this study achieving greater hunting success when launching attacks from a perch. Here, owls typically approach prey by moving between multiple perches. They must, therefore, avoid detection both in flight and as they land, as the benefits of silent flight may be negated if owls are detected during touchdown. We found that barn owls hunting from pasture poles reduced their landing force as they got closer to their prey. This suggests that soft landings are a novel form of acoustic camouflage, with predators reducing their motion-induced sound production in response to information on prey presence, which they gather as they move between perches in the final phase of the hunt. The landing force also affected the success of the subsequent strike, demonstrating the link between the predator camouflage and hunting success. However, the relatively low R-squared value (Appendix 1—table 10) suggests that hunting success is affected by additional factors such as prey behaviour, substrate type, and grass length (Low-Décarie et al., 2014).
+Owls appeared to vary their perch use in relation to their motivation to hunt. For instance, barn owls that landed on a perch 30–90 min before a strike may have done so without the immediate intention of hunting. This phase was associated with greater use of buildings and trees, which are much higher structures than poles. Owls may, therefore, preferentially use these perches to rest or gather information over a wider area. The shift in predominant perch type to pasture poles 5–10 min before hunting strikes appears to represent a shift to periods of active prey searching. In some systems, the choice to hunt from pasture poles may be driven by prey availability, as pasture poles may be embedded in hedgerows or areas with longer grass where prey density might be higher. However, this is unlikely to be the case in our system as pasture poles generally occur in the middle of short-cropped grass (Appendix 1—figure 2). Instead, poles may offer advantages in being close to the ground, enhancing opportunities for owls to refine their estimates of prey location, prey type, or size. Indeed, the opportunity to gather information from perches could help explain the greater overall hunting success in attacks launched from a perch, compared to hunting on the wing.
+In birds, landings are primarily governed by the need to maintain flight control and minimize the risk of injury (KleinHeerenbrink et al., 2022; Lee et al., 1993; Paskins et al., 2007),. For instance, Harris’ hawks (Parabuteo unicinctus) landing in controlled conditions postponed the stall until they were as close to the landing perch as possible (KleinHeerenbrink et al., 2022). Such a strategy could serve two functions in barn owls using sit-and-wait hunting; minimizing both the energy dissipated on impact and the associated sound production (Wernli et al., 2016). This raises the question of why owls would ever land with anything above the minimal force. To date, almost all studies have examined landings in controlled conditions (KleinHeerenbrink et al., 2022; Roderick et al., 2017), yet in the wild, birds are faced with a range of perch types and landing conditions. Perch characteristics are likely to play a pivotal role, as forces tend to be absorbed to a greater degree by compliant substrates (Demes et al., 1995). In support of this, landings on buildings were associated with the highest mean forces, and higher forces than tree branches (Appendix 1—table 4), which would be more compliant, with the extent varying with branch type and diameter (Paskins et al., 2007). It was, therefore, notable that forces were lowest for landings on poles, which, like buildings, are rigid. However, poles occur in open habitats (Appendix 1—figure 2), providing a predictable landing surface that can be approached from all directions, facilitating control through optimal use of the wind vector. Landing force may, therefore, be influenced by the access options as well as the substrate type. There may also be greater incentive to reduce landing force on poles, since they are close to the ground and sound attenuates with distance (Clark et al., 2020; Wahlberg and Larsen, 2017; Larsen et al., 2017).
+The biggest difference in landing force was observed between perching events and hunting strikes. Strike forces in our study are the highest recorded in any bird, relative to body mass, with maximal force reaching more than 34 times the body weight (100 N). This exceeds estimates previously reported for captive barn owls (Usherwood et al., 2014), and the kicking strike of the secretary bird (Sagittarius serpentarius) that reached an average of 5.1 times body weight (Portugal et al., 2016). Unlike secretary birds, whose kicking strength depends solely on the muscular power of their lower limbs, owls use the dynamics of their entire body in flight. While this likely minimizes the chances of prey escape, it is also associated with a potential risk of injury (KleinHeerenbrink et al., 2022; Provini et al., 2014). Our results likely underestimate the true peak forces, as acceleration was recorded at 50 Hz (for reference, data on force development in controlled car crashes are typically recorded at >2 kHz). Nonetheless, our data can still provide new insight into the selective pressures that have influenced owl morphology. Indeed, the lower limbs of owls allow for the dual function of absorbing shock during pre-hunt perching and generating extremely powerful hunting strikes.
+We find that males and females had very similar strike forces, despite their substantial difference in body mass. This indicates that there might be a selective pressure for a minimum strike force, which males may generate by increasing or maintaining their flight speed prior to a strike to a greater extent than females. Males had a lower flight speed during prey searching, most likely due to their lower body mass (Pennycuick, 2008). While the difference in flight speed was relatively small, slower flight could still have advantages in (i) providing additional time to localize prey, and (ii) enabling birds to manoeuvre into the strike phase (Amélineau et al., 2014; Machovsky-Capuska et al., 2012). This may help explain why males have higher success when hunting on the wing. Males also showed greater hunting success than females in the sit-and-wait strategy. Here, a lower body mass could also provide advantages by facilitating lower impact, and hence quieter landings.
+Given that sit-and-wait hunting is associated with higher success, why do male barn owls not use this strategy more (it was associated with less than 10% of hunting attempts)? Male barn owls engage in intense hunting activity in the breeding season, providing over 15 prey per night in our study. Our results showed that foraging duration increases with the use of the sit-and-wait strategy. Thus, the time required to capture prey appears to be the key element influencing the choice of hunting strategy in males. Females provide fewer prey items and the additional time required for sit-and-wait hunting may, therefore, be less of a constraint. Furthermore, sit-and-wait hunting may require less flight time and hence effort, which is likely to be particularly advantageous for females due to their greater body mass (and higher flight costs per unit mass).
+In conclusion, we use high-frequency movement data to propose a novel form of acoustic camouflage and demonstrate that the magnitude of predator cues can influence hunting success (English et al., 2024). Minimizing landing force, and associated sound production is likely to be particularly pertinent for nocturnal predators, which operate in quiet environments and target prey with an acute sense of hearing (Gerkema et al., 2013; Popper and Fay, 1997; Webster and Plassmann, 1992). Importantly, the ability to minimize landing force was modulated by the perch characteristics, providing a potential link between landing impact and habitat characteristics. This suggests there could be spatial patterns in the effectiveness of acoustic camouflage and, ultimately, hunting success. The availability of different perch types could, therefore, be an additional, and previously unrecognized, aspect of habitat and territory quality, and, in this case, one that is strongly linked to land-use practices.
+Materials and methods
+Study area and tag deployment
+Data were collected from wild barn owls breeding in nest boxes across the Western Swiss plateau, an area of 1000 km2 characterized by an open and largely intensive agricultural landscape (Almasi et al., 2015). Over 380 nest boxes were checked for barn owl clutches between March and August in 2019 and 2020, following Frey and colleagues’ protocol (Frey et al., 2011). During the two breeding seasons, 163 breeding barn owls (84 females; 79 males) were equipped with data loggers (2019: 43 males and 49 females; 2020: 36 males and 35 females, Appendix 1—figure 1).
+Adult barn owls were captured at their nest sites approximatiely 25 days after the first egg hatched using automatic sliding traps that are activated when birds enter the nest box. AXY-Trek Mini loggers (Technosmart, Rome, Italy) were attached as backpacks (Figure 1A) using a Spectra ribbon harness (Bally Ribbon Mills, USA). These units include a GPS, set to record animal location at 1 Hz, 30 min before sunset until 30 min after sunrise, to get the full nightly activity period. The loggers also include a tri-axial accelerometer, which records acceleration continuously at 50 Hz (recording range ±16 g, 10-bit resolution). After 10 days (±2 days), loggers were recovered by recapturing adult barn owls at their nest sites, again using automatic sliding traps, with data recorded for 5 nights on average (±1 night). Owls were weighed at both visits and the averaged body mass from the two measurements was used for later analysis. Each device weighed on average 12.4±0.1 g, which corresponds on average to 4% of the barn owl’s total body mass (min = 3%, max = 5%, female average body mass: 322±22.6 g; males average body mass 281±16.5 g) and, therefore, never exceeded the limit of 5% of the bird’s body mass (Fair and Jones, 2010).
+In parallel to each logger deployment, motion-sensitive camera traps (Reconyx HC500 hyperfire, resolution of 3.1 megapixel) were positioned at the entrance of all nest boxes to document when animals returned to the nest with prey (Figure 1A). Camera traps were scheduled to record bursts of three pictures when motion was detected. Moreover, wind data were collected using portable weather stations (Vantage Vue, Davis Instruments Corp.) mounted 2.0 m from the ground (standard anemometer measurement height) within 100 m of each nest. Wind speed and direction were recorded every 10 min.
+Behavioural classification
+We used Boolean-based algorithms (Wilson et al., 2018) to classify flight, landing, hunting strikes, and self-feeding from the onboard acceleration and GPS data (see below). Behaviours were summarized in 1 s intervals and linked to the closest GPS location in time. Flight, hunting, and self-feeding behaviours were ground-truthed using video footage of two captive barn owls equipped with the same data loggers. Further validations were undertaken for hunting behaviour (detailed below).
+Behavioural classifications used the raw acceleration data, the vectorial dynamic body acceleration (VeDBA) (a summary metric of body motion), and body pitch angle (Appendix 1—figure 3, Appendix 1—table 1). VeDBA was derived by smoothing the raw acceleration data over 0.5 s (the period of two complete wingbeat cycles), to estimate the static/gravitational component, subtracting this from the raw acceleration in each of the three acceleration channels (Shepard et al., 2008), and calculating the vectorial sum from the resulting ‘dynamic’ components. Pitch angle was derived using the arcsine of the static acceleration in the heave axis (Wilson et al., 2008; Shepard et al., 2010) and smoothed over 1 s.
+Flights were identifiable from the acceleration data as periods of take-off, travelling, and landing (Appendix 1—figure 3A). Take-offs were characterized by a switch from a standing to a horizontal posture (∆ pitch angle >–10 °) and high-amplitude VeDBA (>1 g) (Usherwood et al., 2014). Travelling flight was associated with smoothed VeDBA values >0.1 g, and body pitch values <30 °. Finally, landings were identifiable as changes from low to high pitch angles (∆ pitch angle >10 °) and a typical final spike in all three acceleration axes (VeDBA >1 g). Periods that did not correspond to flight were categorized as stationary behaviour.
+Landings were further classified as either perching events, where owls landed on a perch prior to a hunting attempt, or hunting strikes/prey capture attempts (Figure 1). Landing types were categorized using the rate of change in pitch angle (strikes: ∆ pitch angle >6 °) and the amplitude of the peak acceleration (strikes: ∆ VeDBA >1.3 g) generated by the impact with the prey/ground, which were both much greater for hunting strikes than perching events (Appendix 1—figure 3B). Hunting strikes were classified using the Boolean-based classification algorithm (Appendix 1—table 1), whereas perching events were identified as the termination of flights that did not end with a hunting strike.
+Owls hunt to provision themselves and their offspring. Self-feeding was evident from multiple and regular acceleration peaks in the surge and heave axes (resulting in peaks in VeDBA values >0.2 g and <0.9 g, Appendix 1—figure 3D), with each peak corresponding to the movement of the head as the prey was swallowed whole. Prey provisioning events were identified from variations in the sway, corresponding to the owl walking inside the nest box (Appendix 1—figure 3C). Both start and end phases of the nest box visits were characterized by a rapid change in the pitch angle (enter: ∆ pitch angle <–1.5 °; exit:<0.5 °) along with an increase in the heave and VeDBA values (enter: ∆ VeDBA >0.5 g; exit: ∆ VeDBA <–0.9), as owls leapt in/out of the nest box. Successful provisioning hunts were further confirmed using nest box camera data when available and, in all cases, by manually checking that the GPS data matched the nest site to identify cases where the owls returned with a single prey for their offspring. Unsuccessful strikes were, therefore, inferred from identified hunting strikes that were not followed by a provisioning to the nest and/or self-feeding event (Figure 1A).
+Data processing
+Data from the onboard accelerometers can be used to estimate landing force during perching and hunting strikes (Figure 1B), as force is equal to the product of mass and acceleration. To estimate landing force, we extracted the peak vertical component of the ground reaction force in Newtons (N) for every landing event, taking the maximum value of the vectorial sum of the raw acceleration (in units of gravitational acceleration, g), multiplying this by the body mass of the bird (in kg) (Pouliot-Laforte et al., 2014; Banerjee et al., 2014).
+Hunting strikes were categorized according to whether owls hunted on the wing or from a perch to assess factors affecting the landing force of perching events involved in the sit-and-wait strategy. We, therefore, considered that owls were using the sit-and-wait strategy if they flew for a maximum of 1 s before the strike (corresponding to c.a. 6.5 m from the last perch). Hunting on the wing was defined as cases when birds flew for at least 5 s prior to the strike (c.a. 81.7 m from the last perch). Hunting strikes that did not fit into either category (8% of all hunting strikes) were excluded from the dataset. When barn owls were hunting on the wing, we also estimated foraging flight speed by extracting the median ground speed (in ms–1) over the last 20 s preceding each hunting strikes.
+Finally, perch type was estimated by extracting the median location of each perching event. The habitat within 2 m was then classified according to the main perch type available: trees, roadsides, and pasture poles (hereafter referenced as ‘poles’), and buildings, and assigned as the perch type for each perching event. Habitat categories (roads, settlements, single trees, forest) were provided by the Swiss TLM3d catalogue (Swiss Topographic Landscape Model, resolution 1–3 m depending on the habitat feature) and habitat data were provided by the ‘Direction générale de l'agriculture, de la viticulture et des affaires vétérinaires (DGAV)’ and the ‘Direction des institutions, de l’agriculture et des forêts (DIAF),’ for states of Vaud and Fribourg, respectively.
+Statistical analyses
+We first assessed how landing force varied between hunting strikes and perching events, before evaluating the factors that explained variation within each category. This excluded perching events made when owls were loaded with prey, where the landing force will likely be influenced by the extra mass carried.
+We fitted a linear mixed model (LMM) of the landing force (log-transformed) where fixed factors included the landing context (a two-level factor: hunting strike or perching event), the sex of the individual (a two-level factor: Female and Male) and their interaction. Sex was included in the model to control for sexual differences in foraging strategy as well as a sexual dimorphism in body mass (Roulin, 2019). The model included bird ID as a random intercept to account for repeated measurements of the same individual over multiple nights, and night ID (nested in bird ID) to account for repeated measurement of the same individual within the same night. The same random effect structure was applied to all the following LMs and GLMs as they were fitted to dataset of similar grouping structure. We also fitted a LMM of the landing force during hunting strikes (log-transformed). Fixed factors in the model included hunting success (a two-level factor: successful and unsuccessful), the hunting strategy (a two-level factor: perching and flying), and their interaction. Sex was also included as a fixed factor.
+We next fitted a generalized additive mixed-effects model (GAMM) to assess how the landing force (log-transformed) varied between perching events. Specifically, we examined whether this was affected by the physical environment (perch type, wind), or motivation (owls can perch for long periods between hunts, and the most pertinent currency determining landing force may, therefore, vary between periods of resting and active searching). Time until the next hunting strike was extracted for every perching event and included as a continuous fixed covariable in the model. An interaction between a smoothed function of the time until the next hunting strike and perch type was also included, using a thin plate regression spline and the ‘by’ condition, with the number of bases per smooth term (k) set at a conservative value of 9. The sex of the individual, windspeed, and perch type (a three-level factor: pole, tree, building) were included as linear predictors in the model. The model included the random intercept effect of bird ID (included with bs=‘re’ in a smooth function).
+Our GAMM of landing force showed that owls perched more softly the closer they came to the next hunting strike. To identify periods when there was a significant change in landing force, we calculated the first derivative f`(x) of the estimated smoothed relationship between the time to the next strike and the peak landing force, according to each perch type, to highlight significant periods of positive or negative relationships (Simpson, 2018; Becciu et al., 2023). Periods of significant change were identified as those time points where the simultaneous confidence interval on the first derivative does not include zero.
+Finally, we performed a set of analyses to investigate how hunting success varied with sex and hunting strategy, and most specifically whether success might be influenced by the landing force involved during perching events. To study how hunting success overall varied with sex and hunting strategy, we ran a first generalized linear mixed-effect model (GLMM) with hunting success as binary response variable (1=successful, 0=unsuccessful). In this first model, the sex of each individual, the hunting strategy, and their interaction were included as fixed effects.
+Then, we fitted a second GLMM with hunting success as a binary response variable to specifically investigate whether the landing force applied in the last perching events would influence the success of the following hunting attempts. Hypothesizing that landing force might affects barn owl detectability, we only selected hunting strikes that were immediately preceded by a perching event (hereafter pre-hunt perching). We also selected hunting strikes that occurred <90 s after the last perching event to maximize the probability of capturing a response to the pre-hunt perching force. The threshold of 90 s corresponded to the lower tercile of the distribution of time differences between perching and hunting strikes. The fixed effects included in this second model were pre-hunt perching force (i.e the force applied during perching events directly preceding each hunting attempt), hunting strategy and their interaction. The sex of the individual, windspeed, and the interaction between sex and hunting strategy were also included as fixed effects in the model.
+In birds, body mass usually influences flight speed (Pennycuick, 2008). We, therefore, hypothesized that the sexual dimorphism in body mass present in barn owls’ population might influence the speed at which males and females would fly when foraging on the wing. This could in turn impact on their ability to locate and target prey on the ground and, therefore, ultimately influence hunting success when hunting on the wing. To test this hypothesis, we fitted a second LMM with foraging flight speed as continuous response variable and the sex of each individual as fixed effect.
+Finally, we fitted a LMM to assess how preferences of a given hunting strategy might affect barn owls foraging trip duration. The model included the foraging trip duration (min) as response variable. The model also included the frequency of use of the sit-and-wait strategy (number of hunting attempts in the sit-and-wait per trip divided by the total number of hunting attempts per trip), the total number of hunting attempts per trip, and the sex as predictors.
+All statistical analyses were conducted with R 4.0.5 (R Core Team, Vienna, Austria), with RStudio (RStudio Team, 2020) as graphic user interface. LMMs and GLMMs were fitted with the functions lmer and glmer, respectively, implemented in the package ‘lme4’ (R package v1.1–27.1) (Bates et al., 2015) and we used the package ‘lmerTest’ (R package v3.1–3) (Kuznetsova et al., 2017) to estimate p-values. GAMM model was fit using the gam function from the package ‘mgvc’ (R package v1.8–34) (Wood, 2011; Wood, 2017; Wood, 2004). For all models, linear predictors were centered and scaled to mean zero and units of standard deviation (i.e. z-scores) to ensure comparability among variables. We selected the optimal structure of the fixed component of each models using a multi-model selection framework ranking the selected models according to the Akaike information criterion (Burnham and Anderson, 2002; Burnham et al., 2011), using an automated stepwise model selection procedure in which models are fitted through repeated evaluation of modified calls extracted from the model containing all the meaningful variables, corrected for small sample sizes (AICc) (Sugiura, 1978). The final models were chosen as the best models among the candidate models within ∆AICc <2, that was always relatively low (between 1 and 4) (see Appendix 1—table 3, 5, 7, 9 and 11). Additionally, we performed pairwise comparisons using the emmeans function from the package ‘emmeans’ (R package v1.6.0) (Lenth et al., 2021) to further assess differences between predictors level. Models were fitted, checked for collinearity between predictors, and assumptions were verified by visually inspecting residual diagnostic plots. Descriptive statistics are reported as Mean ± SD, unless specified otherwise.
+Funding Information
+This paper was supported by the following grant:
+http://dx.doi.org/10.13039/501100001711Swiss National Science Foundation
+31003A_173178 to Alexandre Roulin.
+Acknowledgements
+This study was supported by the Swiss National Science Foundation (grants no. 31003A_173178). We thank A P Machado; L Ançay, N Külling, A-C Heinz, M Froehly, M Calvani, N Sironi, L Legrand, D Zurkinden, R Allemand and L Hulaas for their help in collecting field data; P Potier and “les Aigles de l’Urga” for their help in behavior calibration with captive barn owls; R P Wilson and W Allen for their expertise and assistance throughout all aspects of our study and for their help in writing the manuscript; L Willenegger for providing barn owls drawings and J Bierer for barn owl picture.
+Additional information
+Competing interests
+No competing interests declared.
+Author contributions
+Conceptualization, Data curation, Software, Formal analysis, Investigation, Visualization, Methodology, Writing – original draft, Writing – review and editing.
+Formal analysis, Visualization, Writing – original draft, Writing – review and editing.
+Conceptualization, Writing – original draft.
+Investigation, Visualization.
+Resources, Funding acquisition, Writing – original draft.
+Conceptualization, Methodology, Writing – original draft.
+Supervision, Visualization, Methodology, Writing – original draft, Writing – review and editing.
+Conceptualization, Resources, Supervision, Funding acquisition, Writing – original draft, Project administration.
+Conceptualization, Software, Supervision, Validation, Investigation, Visualization, Methodology, Writing – original draft, Writing – review and editing.
+Ethics
+This study meets the legal requirements of capturing, handling, and attaching animal tracking devices to barn owls in Switzerland from the Department of the Consumer and Veterinary Affairs (legal authorizations: VD, FR and BE 3213 and 3571; capture and ringing permissions from the Federal Office for the Environment). The 5% weight limit of the GPS-ACC loggers was considered acceptable because of the short period during which the tracking devices were deployed on birds. Tagged birds survived and reproduced with similar annual fitness output than non-tagged individuals.
+Additional files
+MDAR checklist
+Data availability
+All code and datasets used to produce the results, analyses, and figures presented in this manuscript are available from a GitHub repository at https://github.com/kimschalcher/data-availability-Schalcher-et-al-eLife, copy archived at Schalcher, 2024.
+References
+AlmasiBBéziersPRoulinAJenniL2015
+Agricultural land use and human presence around breeding sites increase stress-hormone levels and decrease body mass in barn owl nestlings
+Oecologia1798910110.1007/s00442-015-3318-225903390
+AmélineauFPéronCLescroëlAAuthierMProvostPGrémilletD2014
+Windscape and tortuosity shape the flight costs of northern gannets
+The Journal of Experimental Biology21787688510.1242/jeb.09791524622894
+AncillottoLPafundiDCappaFChaverriGGambaMCervoRRussoD2022
+Bats mimic hymenopteran insect sounds to deter predators
+Current Biology32R408R40910.1016/j.cub.2022.03.05235537387
+AndersonAJMcOwanPW2003
+Model of a predatory stealth behaviour camouflaging motion
+Proceedings. Biological Sciences27048949510.1098/rspb.2002.225912641903PMC1691267
+BanerjeeDDaigleCLDongBWurtzKNewberryRCSiegfordJMBiswasS2014
+Detection of jumping and landing force in laying hens using wireless wearable sensors
+Poultry Science932724273310.3382/ps.2014-0400625172929
+BatesDMächlerMBolkerBWalkerS2015
+Fitting linear mixed-effects models using lme4
+Journal of Statistical Software67e7.i0110.18637/jss.v067.i01
+BecciuPTroupinDDinevichLLeshemYSapirN2023
+Soaring migrants flexibly respond to sea-breeze in a migratory bottleneck: using first derivatives to identify behavioural adjustments over time
+Movement Ecology114410.1186/s40462-023-00402-437501209PMC10375660
+BrookerRMWongBBM2020
+Non-visual camouflage
+Current Biology30R1290R129210.1016/j.cub.2020.08.00133142091
+BurnhamKPAndersonDR2002Model Selection and Multimodel Inference: A Practical Information-Theoretic ApproachSpringer10.1007/b97636
+BurnhamKPAndersonDRHuyvaertKP2011
+AIC model selection and multimodel inference in behavioral ecology: some background, observations, and comparisons
+Behavioral Ecology and Sociobiology65233510.1007/s00265-010-1029-6
+CaroTIzzoAReinerRCWalkerHStankowichT2014
+The function of zebra stripes
+Nature Communications5353510.1038/ncomms453524691390
+ClarkCJ2016Locomotion-Induced Sounds and Sonations: Mechanisms, Communication Function, and Relationship with BehaviorSpringer Handbook of Auditory Research
+ClarkCJLePianeKLiuL2020
+Evolution and ecology of silent flight in owls and other flying vertebrates
+Integrative Organismal Biology2baa00110.1093/iob/obaa00133791545PMC7671161
+CookLMSaccheriIJ2013
+The peppered moth and industrial melanism: evolution of a natural selection case study
+Heredity11020721210.1038/hdy.2012.9223211788PMC3668657
+CuthillIC2019
+Camouflage
+Journal of Zoology308759210.1111/jzo.12682
+DawkinsRKrebsJR1979
+Arms races between and within species
+Proceedings of the Royal Society of London. Series B, Biological Sciences20548951110.1098/rspb.1979.008142057
+DemesBJungersWLGrossTSFleagleJG1995
+Kinetics of leaping primates: influence of substrate orientation and compliance
+American Journal of Physical Anthropology9641942910.1002/ajpa.13309604077604894
+EnglishHMBörgerLKaneACiutiS2024
+Advances in biologging can identify nuanced energetic costs and gains in predators
+Movement Ecology12710.1186/s40462-024-00448-y38254232PMC10802026
+FairJMJonesJ2010Guidelines to the Use of Wild Birds in ResearchOrnithological Council
+FreyCSonnayCDreissARoulinA2011
+Habitat, breeding performance, diet and individual age in Swiss Barn Owls (Tyto alba)
+Journal of Ornithology15227929010.1007/s10336-010-0579-8
+GarrousteRHugelSJacquelinLRostanPSteyerJSDesutter-GrandcolasLNelA2016
+Insect mimicry of plants dates back to the Permian
+Nature Communications71373510.1038/ncomms1373527996977PMC5187432
+GerkemaMPDaviesWILFosterRGMenakerMHutRA2013
+The nocturnal bottleneck and the evolution of activity patterns in mammals
+Proceedings. Biological Sciences2802013050810.1098/rspb.2013.050823825205PMC3712437
+GrantBSClarkeSCA2001Industrial Melanism. e LSWiley10.1002/9780470015902.a0029393
+HallJRCuthillICBaddeleyRShohetAJScott-SamuelNE2013
+Camouflage, detection and identification of moving targets
+Proceedings. Biological Sciences2802013006410.1098/rspb.2013.006423486439PMC3619462
+KleinHeerenbrinkMFranceLABrightonCHTaylorGK2022
+Optimization of avian perching manoeuvres
+Nature607919610.1038/s41586-022-04861-435768508PMC9259480
+KuznetsovaABrockhoffPBChristensenRHB2017
+lmerTest Package: Tests in Linear Mixed Effects Models
+Journal of Statistical Software8212610.18637/jss.v082.i13
+LarsenONWahlbergMBrownCRiedeT2017Comparative bioacoustics: an overviewWahlbergMSound and Sound SourcesBentham Books362
+LarssonM2012
+Incidental sounds of locomotion in animal cognition
+Animal Cognition1511310.1007/s10071-011-0433-221748447PMC3249174
+LeeDNDaviesMNOGreenPRVan Der WeelFRR1993
+Visual control of velocity of approach by pigeons when landing
+Journal of Experimental Biology1808510410.1242/jeb.180.1.85
+LenthRSingmannHLoveJBuerknerP2021Emmeans: estimated marginal means, aka least-squares means1.10.3R Packagehttps://rvlenth.github.io/emmeans/
+Low-DécarieEChiversCGranadosM2014
+Rising complexity and falling explanatory power in ecology
+Frontiers in Ecology and the Environment1241241810.1890/130230
+Machovsky-CapuskaGEHowlandHCRaubenheimerDVaughn-HirshornRWürsigBHauberMEKatzirG2012
+Visual accommodation and active pursuit of prey underwater in a plunge-diving bird: the Australasian gannet
+Proceedings. Biological Sciences2794118412510.1098/rspb.2012.151922874749PMC3441088
+MizutaniAChahlJSSrinivasanMV2003
+Motion camouflage in dragonflies
+Nature42360410.1038/423604a12789327
+MorisakaTConnorRC2007
+Predation by killer whales (Orcinus orca) and the evolution of whistle loss and narrow-band high frequency clicks in odontocetes
+Journal of Evolutionary Biology201439145810.1111/j.1420-9101.2007.01336.x17584238
+NebelCSumasgutnerPPajotAAmarA2019
+Response time of an avian prey to a simulated hawk attack is slower in darker conditions, but is independent of hawk colour morph
+Royal Society Open Science619067710.1098/rsos.19067731598248PMC6731706
+PaskinsKEBowyerAMegillWMScheibeJS2007
+Take-off and landing forces and the evolution of controlled gliding in northern flying squirrels Glaucomys sabrinus
+The Journal of Experimental Biology2101413142310.1242/jeb.0274717401124
+PayneRS1971
+Acoustic location of prey by barn owls (Tyto alba)
+The Journal of Experimental Biology5453557310.1242/jeb.54.3.5355090092
+Pembury SmithMQRRuxtonGD2020
+Camouflage in predators
+Biological Reviews of the Cambridge Philosophical Society951325134010.1111/brv.1261232410297
+PennycuickCJ2008Modelling the Flying BirdAcademic Press
+PopperNFayR1997
+Evolution of the ear and hearing: issues and questions
+Brain, Behavior and Evolution5021322110.1159/0001133359310196
+PortugalSJMurnCPSparkesELDaleyMA2016
+The fast and forceful kicking strike of the secretary bird
+Current Biology26R58R5910.1016/j.cub.2015.12.00426811886
+Pouliot-LaforteAVeilleuxLNRauchFLemayM2014
+Validity of an accelerometer as a vertical ground reaction force measuring device in healthy children and adolescents and in children and adolescents with osteogenesis imperfecta type I
+Journal of Musculoskeletal & Neuronal Interactions1415516124879019
+ProviniPTobalskeBWCrandellKEAbourachidA2014
+Transition from wing to leg forces during landing in birds
+The Journal of Experimental Biology2172659266610.1242/jeb.10458824855670
+ReganDBeverleyKI1984
+Figure–ground segregation by motion contrast and by luminance contrast
+Journal of the Optical Society of America A143310.1364/JOSAA.1.0004336726491
+RoderickWRTCutkoskyMRLentinkD2017
+Touchdown to take-off: at the interface of flight and surface locomotion
+Interface Focus72016009410.1098/rsfs.2016.009428163884PMC5206611
+RoulinADijkstraCRiolsCDucrestAL2001
+Female- and male-specific signals of quality in the barn owl
+Journal of Evolutionary Biology1425526610.1046/j.1420-9101.2001.00274.x
+RoulinA2019Barn Owls: Evolution and EcologyCambridge University Press10.1017/9781316694114
+RushtonSKBradshawMFWarrenPA2007
+The pop out of scene-relative object movement against retinal motion due to self-movement
+Cognition10523724510.1016/j.cognition.2006.09.00417069787
+RuxtonGD2009
+Non-visual crypsis: a review of the empirical evidence for camouflage to senses other than vision
+Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences36454955710.1098/rstb.2008.022819000976PMC2674081
+RuxtonGDAllenWLSherrattTNSpeedMP2018Avoiding Attack: The Evolutionary Ecology of Crypsis, Aposematism, and MimicryOxford University Press10.1093/oso/9780199688678.001.0001
+San-JoseLMSéchaudRSchalcherKJudesCQuestiauxAOliveira-XavierAGémardCAlmasiBBéziersPKelberAAmarARoulinA2019
+Differential fitness effects of moonlight on plumage colour morphs in barn owls
+Nature Ecology & Evolution31331134010.1038/s41559-019-0967-231477846PMC6728161
+SchalcherK2024Data-availability-schalcher-et-al-elifeswh:1:rev:59dec0d852a05a11783cc45a31e110a91d45b1f2Software Heritagehttps://archive.softwareheritage.org/swh:1:dir:c446d6e0a6ae3a2f8d83fde54b00b8558fef4c6e;origin=https://github.com/kimschalcher/data-availability-Schalcher-et-al-eLife;visit=swh:1:snp:df154c1acc39a1f33df90f55021a9a1652045102;anchor=swh:1:rev:59dec0d852a05a11783cc45a31e110a91d45b1f2
+ShepardEWilsonRHalseyLQuintanaFGómez LaichAGleissALiebschNMyersANormanB2008
+Derivation of body motion via appropriate smoothing of acceleration data
+Aquatic Biology423524110.3354/ab00104
+ShepardEWilsonRQuintanaFGómez LaichALiebschNAlbaredaDHalseyLGleissAMorganDMyersANewmanCMcDonaldD2010
+Identification of animal movement patterns using tri-axial accelerometry
+Endangered Species Research10476010.3354/esr00084
+SimpsonGL2018
+Modelling palaeoecological time series using generalised additive models
+Frontiers in Ecology and Evolution6e014910.3389/fevo.2018.00149
+StevensMMerilaitaS2011Animal camouflage: mechanisms and functionNational Geographic10.1017/CBO9780511852053
+StevensMSearleWTLSeymourJEMarshallKLARuxtonGD2011
+Motion dazzle and camouflage as distinct anti-predator defenses
+BMC Biology98110.1186/1741-7007-9-8122117898PMC3257203
+Stuart-foxDWhitingMJMoussalliA2006
+Camouflage and colour change: antipredator responses to bird and snake predators across multiple populations in a dwarf chameleon
+Biological Journal of the Linnean Society8843744610.1111/j.1095-8312.2006.00631.x
+SugiuraN1978
+Further analysis of the data by Akaike’s information criterion and the finite corrections
+Communications in Statistics - Theory and Methods7132610.1080/03610927808827599
+TaylorI2004Barn Owls: Predator-Prey Relationships and ConservationCambridge University Press
+ThéryMCasasJ2002
+Predator and prey views of spider camouflage
+Nature41513310.1038/415133a11805822
+UsherwoodJRSparkesELWellerR2014
+Leap and strike kinetics of an acoustically “hunting” barn owl (Tyto alba)
+The Journal of Experimental Biology2173002300510.1242/jeb.10716924948629PMC4148188
+WahlbergMLarsenON2017
+Comparative bioacoustics: an overview
+Propagation of Sound01e010110.2174/97816810831791170101
+WebsterDBPlassmannW1992Parallel evolution of low-frequency sensitivity in old world and new world desert rodentsWebsterDBPlassmannWIn: The Evolutionary Biology of HearingSpringer63363610.1007/978-1-4612-2784-7
+WernliKNgLPhanXDaveyPGrisbrookT2016
+The relationship between landing sound, vertical ground reaction force, and kinematics of the lower limb during drop landings in healthy men
+The Journal of Orthopaedic and Sports Physical Therapy4619419910.2519/jospt.2016.604126813751
+WilsonRPShepardELCLiebschN2008
+Prying into the intimate details of animal lives: use of a daily diary on animals
+Endangered Species Research412313710.3354/esr00064
+WilsonRPHoltonMDdi VirgilioAWilliamsHShepardELCLambertucciSQuintanaFSalaJEBalajiBLeeESSrivastavaMScantleburyDMDuarteCM2018
+Give the machine a hand: a boolean time‐based decision‐tree template for rapidly finding animal behaviours in multisensor data
+Methods in Ecology and Evolution92206221510.1111/2041-210X.13069
+WoodSN2004
+Stable and efficient multiple smoothing parameter estimation for generalized additive models
+Journal of the American Statistical Association9967368610.1198/016214504000000980
+WoodSN2011
+Fast stable restricted maximum likelihood and marginal likelihood estimation of semiparametric generalized linear models
+Journal of the Royal Statistical Society Series B7333610.1111/j.1467-9868.2010.00749.x
+WoodSN2017Generalized additive modelsChapman and Hall/CRC10.1201/9781315370279
+ZylinskiSOsorioDShohetAJ2009
+Cuttlefish camouflage: context-dependent body pattern use during motion
+Proceedings. Biological Sciences2763963396910.1098/rspb.2009.108319692411PMC2825777
+Appendix 1
+Appendix 1—figure 1.
+GPS tracks (in black) of the 163 breeding barn owls used in this study were recorded in 2019 and 2020 in western Switzerland.
+Appendix 1—figure 2.
+Typical barn owl foraging ground and nest location in western Switzerland.
+(A) Example of how pasture poles are usually located within the agricultural landscape which represents the main habitat for barn owls in western Switzerland. (B) Typical barn in which nest boxes are usually installed on the Swiss plateau.
+Appendix 1—figure 3.
+Behaviour classification from accelerometer data.
+Time series data of the different behaviour classified using Boolean approach showing changes in the raw tri-axial acceleration, body pitch angle, and the vectorial sum of the dynamic body acceleration (VeDBA) corresponding to (A) flight, (B) hunting strikes, (C) nest box visit, and (D) self-feeding events. Behaviour-specific base element used in the Boolean classification are shown in grey bands. Note that hunting strikes involves greater acceleration amplitude, VeDBA and body pitch variation between landings in context of usual perching (here at the end of flight sequence).
+Appendix 1—figure 4.
+Complete variation in landing force according to pre-hunt time.
+Graphic representation of (A) the complete variation of the landing force calculated during perching and (B) the corresponding first derivative events in relation to the time (hours) until the next hunting event depending on whether owls perched on poles (in grey), trees (in green) and buildings (in yellow). Each line represents the predicted means for each perch type (averaged over male individuals), and shades show the 95% confidence intervals around each mean.
+Appendix 1—figure 5.
+Differences in distance between the last perch and strike location according to the hunting strategy.
+Box plots of the variation in distance between perching location and hunting strikes among both perching and flying hunting strategies, showing a significant difference in distance between perch and strike location according to the hunting strategy (Wilcoxon test: W=2344881, p-value <0.001). Boxes boundaries highlight the first and the third quartile of the range distribution of the data. The line within each box marks the median and whiskers above and below boxes indicate the 10th and 90th percentiles. Owl drawings are courtesy of L. Willenegger, all used with permission.
+Appendix 1—figure 6.
+Sexual dimorphism in body mass.
+Box plots of the variation in body mass between females (blue dots, n=84) and males (orange dots, n=79). White dots and bars, respectively highlight the average and the standard deviation of body mass.
+Appendix 1—figure 7.
+Sexual differences in food provisioning.
+Box plots of the variation in the number of prey items delivered to the nest each night between females (blue dots, n=1226) and males (orange dots, n=3105). White dots and bars, respectively highlight the average and the standard deviation of the number of prey items delivered to the nest each night.
+Appendix 1—figure 8.
+Sexual differences in hunting activity.
+Box plots of the variation in the number of hunting strikes and perching events performed each night by females (blue dots, nb perching events = 22,134, nb hunting strikes = 8176) and males (orange dots, nb perching events = 19,657, nb hunting strikes = 15,158). White dots and bars respectively highlight the average, and the standard deviation of the number of hunting strikes and perching events performed each night.
+Appendix 1—figure 9.
+Sexual difference in the use of hunting strategy.
+Box plots of the variation in the proportion of use of the sit-and-wait strategy for females (blue dots) and males (orange dots). White dots and bars, respectively highlight the average and the standard deviation of the proportion of use of the sit-and-wait strategy.
+Appendix 1—figure 10.
+Sexual comparison of landing force as a function of landing context.
+Variation in peak landing force, on the log scale, involved in perching events and hunting strikes between female (blue dots, nb hunting strikes = 10,117, nb perching events = 30,378) and male (orange dots, nb hunting strikes = 17,864, nb perching events = 26,496) individuals. (A) Shows landing force per unit of body mass and (B) shows variation in peak landing force. White dots show the estimated mean, and data distribution is represented by both violin and box plots.
+Appendix 1—figure 11.
+Influence of hunting strategy on barn owls foraging trip duration.
+Variation in foraging trip duration (in min) as a function of the frequency of use of the sit-and-wait strategy (relative to hunting on the wing). Solid line shows the estimated mean (averaged over both sexes) and the grey shade corresponds to the 95% confidence intervals around the mean.
+Appendix 1—table 1.
+Time series (TS) of base elements applied for the classification of flight, hunting strikes, nest return (indicating prey delivery to the nest), and self-feeding behaviours.
+Each base element (BE) has a defined temporal flexibility that includes a number of events over which the conditions of the element are met (Present), as well as a range to the next element (Range), a window of flexibility (Flexibility) and a period over which the element is extended (ETNE), where the units are in events, 50 Hz having 50 events per second. See Wilson et al., 2018 for details of use of these algorithms in the Boolean approach.
+FlightBEPresentRangeFlexibilityETNETS1Take-off252650 TS2Flying5660’00010TS3Landing90915 TS4Standing4 Hunting strikeBEPresentRangeFlexibilityETNETS1Tilt head down5204010TS2Legs swinging35110 TS3Impact11160 TS4Standing5 Nest returnBEPresentRangeFlexibilityETNETS1Nest enter134 TS2Nest in15015005TS3Nest exit1 Self feedingBEPresentRangeFlexibilityETNETS1High peak1115 TS2Low peak1115 TS3High peak1115 TS4Low peak1115 TS5Low VeDBA1010150 TS6End15
+Appendix 1—table 2.
+Model output for the linear mixed model (LMM) predicting variations in landing force (log-transformed) due to landing context (hunting strike vs perching) and sex (Males vs Females).
+The model also included a random effect of BirdID and NightID (nested in BirdID). Intercept is reported for both landing contexts (highlighted in grey) and give information about the averaged landing force considering female individuals. Estimates for interactions give the % of change between females and males for each landing contexts. Variance (σ2), intra-class correlation coefficient (ICC), and number of observations are provided for random effects.
+Impact force (N)
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Landing context [strike]40.8139.49–42.18<0.001Landing context [perching]9.949.63–10.27<0.001Landing context [strike] * sex[M]0.940.90–0.990.011Landing context [perching] * sex[M]0.800.76–0.83<0.001Observations84855Marginal R2 /Conditional R20.736/0.772
+Random Effects: o2=0.15 | ICC = 0.14 | NBirdlD = 163 | NNightID = 7.
+Appendix 1—table 3.
+Model selection results using Akaike Information Criteria corrected for small sample sizes (AICc) for all possible models evaluating the effect of landing context and sex on barn owl landing force.
+A ‘*’ in the variable columns indicates that the variable was included in that model. K is the number of variables included in each model. All linear mixed model (LMM) included a random effect of BirdID and NightID (nested in BirdID). Table includes all possible models, ranked by AICc. Models with Delta AICc <2 are highlighted in grey and the final model is shown in bold.
+#SexLanding contextSex: Landing contextKAIC∆AICModel weight
+1
+*
+*
+*
+3
+82517
+0
+1
+2** 283252.5735.5103* 183297.9780.8404 * 1198495.8115978.8105 0198498.4115981.360
+Appendix 1—table 4.
+Model output of the generalized additive mixed-effects model (GAMM) predicting variations in pre-hunt perching force in N (log-transformed) due to perch type (buildings, tree branches, and road/pasture poles), wind speed, and sex as linear predictor (lme) and time to the next strike as an additive term (gam).
+The model also included a random effect of BirdID. Effective degrees of freedom (EDF) are shown for additive terms, providing the degree of non-linearity between pre-hunt perching force and time to hunt for each perch type.
+LMEImpact force (N)
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Intercept8.998.74–9.24<0.001Perch type [tree]1.071.07–1.08<0.001Perch type [buildings]1.091.08–1.09<0.001Wind speed1.000.99–1.000.04Sex [Male]0.850.81–0.88<0.001
+GAM
+Predictors
+EDF
+F
+p-value
+Time to hunt: perch type [road/pasture]4.2222.43<0.001Time to hunt: perch type [tree]1.505.120.005Time to hunt: perch type [buildings]1.0012.86<0.001Observations27981R20.235
+Appendix 1—table 5.
+Model selection results using Akaike Information Criteria corrected for small sample sizes (AICc) for all possible models evaluating the effect of time to hunt and perch type on landing force during perching events.
+A ‘*’ in the variable columns indicates that the variable was included in that model. K is the number of variables included in each model. All linear mixed model (LMM) included a random effect of BirdID and NightID (nested in BirdID). Table includes the top five models, ranked by AICc. Models with Delta AICc <2 are highlighted in grey and the final model is shown in bold.
+#Perch typeWind speedSexs (time to hunt: perch type)KAICc∆AICcModel weight
+1
+*
+*
+*
+*
+4
+203.1
+0
+0.48
+2***3204.51.420.243***3205.01.920.184**2206.43.260.095***3324.2121.130
+Appendix 1—table 6.
+Model output for the linear mixed model (LMM) predicting variations in hunting strike force (log-transformed) due to hunting success (0 vs 1), hunting strategy (perching vs flying), and sex.
+The model also included a random effect of BirdID and NightID (nested in BirdID). Intercept provides the averaged strike force (N) considering female individuals hunting on the wing. Variance (σ2), intra-class correlation coefficient (ICC), and number of observations are provided for random effects.
+Impact force (N)
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Intercept41.5140.31–42.75<0.001Hunting success [0]0.950.94–0.96<0.001Sex [M]0.940.91–0.980.005Hunting strategy [sit-and-wait]0.960.94–0.990.002Hunting success [0] * hunting strategy [sit-and-wait]1.041.01–1.070.004Observations27981Marginal R2 /Conditional R20.007/0.115
+Random Effects: o2=0.13 | ICC = 0.11 | NBirdlD = 163 | NNightID = 7.
+Appendix 1—table 7.
+Model selection results using Akaike Information Criteria corrected for small sample sizes (AICc) for all possible models evaluating the effect of hunting success and hunting strategy on landing force during hunting strike.
+A ‘*’ in the variable columns indicates that the variable was included in that model. K is the number of variables included in each model. All linear mixed model (LMM) included a random effect of BirdID and NightID (nested in BirdID). Table includes the top five models, ranked by AICc. Models with Delta AICc <2 are highlighted in grey and the final model is shown in bold.
+#SexHunting successHunting strategyHunting strategy: Hunting successKAIC∆AICModel weight
+1
+*
+*
+*
+*
+4
+23996.3
+0
+0.87
+2**224002.15.820.053***324002.15.820.054***324002.76.360.045*124007.711.410.003
+Appendix 1—table 8.
+Model output for the generalized linear mixed-effect model (GLMM) predicting variations in hunting success (binary response 0,1) due to sex and hunting strategy (on the wing vs sit-and-wait).
+The model also included a random effect of BirdID and NightID (nested in BirdID). Intercept is reported for both sexes and give information about the averaged hunting success considering individuals hunting on the wing. Standardized estimates are provided for any additional terms in the model, representing % of change (odds ratio) of hunting success. The influence of landing force on hunting success is provided considering both hunting strategies. Variance (σ2), intra-class correlation coefficient (ICC), and number of observations of each group are provided for random effects.
+Hunting success
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Sex [Female]0.240.22–0.26<0.001Sex [Male]0.350.33–0.38<0.001Hunting strategy [sit-and-wait]: Females1.551.38–1.75<0.001Hunting strategy [sit-and-wait]: Males1.491.32–1.68<0.001Observations27981Marginal R2 /Conditional R20.014/0.051
+Random Effects: o2=3.29 | ICC = 0.04 | NBirdlD = 163 | NNightID = 7.
+Appendix 1—table 9.
+Model selection results using Akaike Information Criteria corrected for small sample sizes (AICc) for all possible models evaluating the effect of sex, hunting strategy, and their interaction on hunting success.
+A ‘*’ in the variable columns indicates that the variable was included in that model. K is the number of variables included in each model. All linear mixed model (LMM) included a random effect of BirdID and NightID (nested in BirdID). Table includes the top five models, ranked by AICc. Models with Delta AICc <2 are highlighted in grey and the final model is shown in bold.
+#SexHunting strategySex:Hunting strategyKAIC∆AICModel weight1**230726.800.71
+2
+*
+*
+*
+3
+30728.6
+1.79
+0.29
+3*130768.041.2204*130816.289.3805030848.5121.680
+Appendix 1—table 10.
+Modelling the effect of landing force during pre-hunt perching on hunting success.
+Model output for the generalized linear mixed-effect model (GLMM) predicting variations in hunting success (binary response 0,1) due to pre-hunt perching force, sex, hunting strategy (on the wing vs sit-and-wait), and wind speed. The model also included a random effect of BirdID and NightID (nested in BirdID). Intercept is reported for both sexes (highlighted in grey) and give information about the average hunting success considering individuals hunting on the wing. Standardized estimates are provided for any additional terms in the model, representing % of change (odds ratio) of hunting success. The influence of landing force on hunting success is provided considering both hunting strategies. Variance (σ2), intra-class correlation coefficient (ICC), and number of observations of each group are provided for random effects.
+Hunting success
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Females0.220.18–0.26<0.001Males0.320.28–0.37<0.001Hunting strategy [sit-and-wait]1.511.26–1.81<0.001Hunting strategy [on the wing]:Pre-hunt perching force1.080.97–1.200.178Hunting strategy [sit-and-wait]:Pre-hunt perching force0.850.73–0.990.037Observations3040Marginal R2 /Conditional R20.023/0.043
+Random Effects: o2=3.29 | ICC = 0.02 | NBirdlD = 151 | NNightID = 7.
+Appendix 1—table 11.
+Model selection results using Akaike Information Criteria corrected for small sample sizes (AICc) for all possible models evaluating the effect of landing force during pre-hunt perching on hunting success.
+A ‘*’ in the variable columns indicates that the variable was included in that model. K is the number of variables included in each model. All linear mixed model (LMM) included a random effect of BirdID and NightID (nested in BirdID). Table includes the top five models, ranked by AICc. Models with Delta AICc <2 are highlighted in grey and the final model is shown in bold.
+#SexWind speedPerch typeHunting strategyPre-hunt perching forceHunting strategy: Pre-hunt perching forceKAIC∆AICModel weight1
+*
+*
+*
+*
+4
+3326.5
+0
+0.24
+2*****53327.10.540.193*****53327.40.820.164******63328.11.550.115**23329.12.560.07
+Appendix 1—table 12.
+Model output of the linear mixed model (LMM) predicting variation of barn owls foraging flights speed (in ms–1) as a function of the sex.
+Intercept provides the averaged foraging flight speed (in ms–1) considering female individuals. The model also included a random effect of BirdID and NightID (nested in BirdID). Variance (σ2), intra-class correlation coefficient (ICC), and number of observations of each group are provided for random effects.
+Foraging flight speed (ms–1)
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Intercept5.475.38–5.56<0.001Sex [Male]–0.23–0.36 to –0.10<0.001Observations27242Marginal R2 /Conditional R20.006/0.141
+Random Effects: o2=1.60 | ICC = 0.14 | NBirdlD = 163 | NNightID = 7.
+Appendix 1—table 13.
+Model output of the linear mixed model (LMM) predicting variation of barn owls foraging trip duration (in min) as a function of the total number of hunting attempts per trip, the frequency of use of the sit-and-wait strategy (relative to hunting on the wing), and sex.
+The model also included a random effect of BirdID and NightID (nested in BirdID). Variance (σ2), intra-class correlation coefficient (ICC), and number of observations of each group are provided for random effects.
+Foraging trip duration (min)
+Predictors
+Estimate
+Conf. Int
+.
+p-value
+Intercept9.498.43–10.67<0.001Nb of hunting attempts1.161.16–1.17<0.001Freq sit-and-wait2.261.97–2.59<0.001Sex [Male]0.790.69–0.900.001Observations27242Marginal R2 /Conditional R20.006/0.141
+Random Effects: o2=1 | ICC = 0.15 | NBirdlD = 150 | NNightID = 7.
+10.7554/eLife.87775.3.sa0
+eLife assessment
+WatanabeYuuki YReviewing Editor
+Graduate University for Advanced Studies, SOKENDAI
+Japan
+CompellingFundamental
+This fundamental work substantially advances our understanding of animals' foraging behaviour by monitoring the movement and body posture of barn owls in high resolution and assessing their foraging success. With a large dataset, the evidence supporting the main conclusions is compelling. This work provides new corroboration for motion-induced sound camouflage and has broad implications for understanding predator-prey interactions.
+10.7554/eLife.87775.3.sa1
+Reviewer #1 (Public Review):
+Reviewer
+In this paper, Schalcher et al. examined how barn owls' landing force affects their hunting success during two hunting strategies: strike hunting and sit-and-wait hunting. They tracked tens of barn owls that raised their nestlings in nest boxes and utilized high-resolution GPS and acceleration loggers to monitor their movement. In addition, camcorders were placed near their nest boxes and used to record the prey they brought to the nest, thus measuring their foraging success.
+This study generated a unique dataset and provided new insights into the foraging behavior of barn owls. The researchers discovered that the landing force during hunting strikes was significantly higher compared to the sit-and-wait strategy. Additionally, they found a positive relationship between landing force and foraging success during hunting strikes, whereas, during the sit-and-wait strategy, there was a negative relationship between the two. This suggests that barn owls avoid detection by generating a lower landing force and producing less noise. Furthermore, the researchers observed that environmental characteristics affect barn owls' landing force during sit-and-wait hunting. They found a greater landing force when landing on buildings, a lower landing force when landing on trees, and the lowest landing force when landing on poles. The landing force also decreased as the time to the next hunting attempt decreased. These findings collectively suggest that barn owls reduce their landing force as an acoustic camouflage to avoid detection by their prey.
+The main strength of this work is the researchers' comprehensive approach, examining different aspects of foraging behavior, including high-resolution movement, foraging success, and the influence of the environment on this behavior, supported by impressive data collection.
+The results presented support the authors' conclusion that lower landing force during sit-and-wait hunting increases hunting success, likely due to a decreased probability of detection by their prey, resulting in acoustic camouflage. The authors also hypothesized that hunting success is crucial for survival, and thus, acoustic camouflage has a direct link to fitness. This paper provides an unprecedented dataset and the first measurement of landing force during hunting in the wild. It is likely to inspire many other researchers currently studying animal foraging behavior to explore how animals' movement affects foraging success.
+10.7554/eLife.87775.3.sa2
+Author response
+SchalcherKimAuthor
+University of Lausanne
+Lausanne
+Switzerland
+MillietEstelleAuthor
+University of Lausanne
+Lausanne
+Switzerland
+SéchaudRobinAuthor
+University of Lausanne
+Lausanne
+Switzerland
+BühlerRomanAuthor
+Swiss Ornithological Institute
+Sempach
+Switzerland
+AlmasiBettinaAuthor
+Swiss Ornithological Institute
+Sempach
+Switzerland
+PotierSimonAuthor
+Simon Potier Expert Scientifique
+Lund
+Sweden
+BecciuPaoloAuthor
+University of Lausanne
+Lausanne
+Switzerland
+RoulinAlexandreAuthor
+University of Lausanne
+Lausanne
+Switzerland
+ShepardEmilyAuthor
+Swansea University
+Swansea
+United Kingdom
+We would like to thank you and the reviewers for your thoughtful comments that assisted us to improve the manuscript. We carefully followed the reviewers’ recommendations and provide a detailed point-by-point account of our responses to the comments.
+Please find below the important changes in the updated manuscript.
+(1) We changed the title according to the comments provided by reviewer #1.
+(2) We edited the introduction, results, and discussion to improve the link between the objectives of the study, the findings, and their discussion, as reviewer #2 recommended.
+(3) We clarified the link between camouflage and fitness, which is now presented as a hypothesis, as reviewer #1 suggested.
+(4) We added new analyses and figures in the main text and in the supplementary materials to better emphasize sex differences in landing force, foraging strategies and hunting success, following reviewer #1 suggestion.
+(5) According to reviewer #2 comments, we edited the results adding key information about methods to help the reader understand the findings without reading the Methods section.
+(6) We added important details about the model selection approach along with a discussion of the low R-square values reported in our analyses on hunting success, as reviewer #2 suggested.
+eLife assessment
+This fundamental work substantially advances our understanding of animals' foraging behaviour, by monitoring the movement and body posture of barn owls in high resolution, in addition to assessing their foraging success. With a large dataset, the evidence supporting the main conclusions is convincing. This work provides new evidence for motion-induced sound camouflage and has broad implications for understanding predator-prey interactions.
+Public Reviews:
+Reviewer #1 (Public Review):
+In this paper, Schalcher et al. examined how barn owls' landing force affects their hunting success during two hunting strategies: strike hunting and sit-and-wait hunting. They tracked tens of barn owls that raised their nestlings in nest boxes and utilized high-resolution GPS and acceleration loggers to monitor their movements. In addition, camcorders were placed near their nest boxes and used to record the prey they brought to the nest, thus measuring their foraging success.
+This study generated a unique dataset and provided new insights into the foraging behavior of barn owls. The researchers discovered that the landing force during hunting strikes was significantly higher compared to the sit-and-wait strategy. Additionally, they found a positive relationship between landing force and foraging success during hunting strikes, whereas, during the sit-and-wait strategy, there was a negative relationship between the two. This suggests that barn owls avoid detection by generating a lower landing force and producing less noise. Furthermore, the researchers observed that environmental characteristics affect barn owls' landing force during sit-and-wait hunting. They found a greater landing force when landing on buildings, a lower landing force when landing on trees, and the lowest landing force when landing on poles. The landing force also decreased as the time to the next hunting attempt decreased. These findings collectively suggest that barn owls reduce their landing force as an acoustic camouflage to avoid detection by their prey.
+The main strength of this work is the researchers' comprehensive approach, examining different aspects of foraging behavior, including high-resolution movement, foraging success, and the influence of the environment on this behavior, supported by impressive data collection. The weakness of this study is that the results only present a partial biological story contained within the data. The focus is on acoustic camouflage without addressing other aspects of barn owls' foraging strategy, leaving the reader with many unanswered questions. These include individual differences, direct measurements of owls' fitness, a detailed analysis of the foraging strategy of males and females, and the collective effort per nest box. However, it is possible that these data will be published in a separate paper.
+We greatly appreciate your recognition of the comprehensive approach and extensive data collection. Our primary objective was to study the role of acoustic camouflage. Nonetheless, the manuscript now includes a detailed analysis of the foraging strategy and hunting success of males and females (lines 164-225).
+The results presented support the authors' conclusion that lower landing force during sit-andwait hunting increases hunting success, likely due to a decreased probability of detection by their prey, resulting in acoustic camouflage. The authors also argue that hunting success is crucial for survival, and thus, acoustic camouflage has a direct link to fitness. While this statement is reasonable, it should be presented as a hypothesis, as no direct evidence has been provided here.
+Thank you for the comment. We agree and thus have edited the language accordingly.
+However, since information about nestling survival is typically monitored when studying behavior during the breeding period, the authors' knowledge of the effect of acoustic camouflage on owls' fitness can probably be provided. Furthermore, it will be interesting to further examine the foraging strategies used by different individuals during foraging, the joint foraging success of both males and females within each nest box, and the link between landing force and foraging success if the data are available.
+We are currently writing a manuscript on these topics. We are aware that several scientific questions regarding the foraging ecology of the barn owl still need our attention. Regarding the link between landing force and foraging success, we believe that our revised manuscript addresses this specific topic, please see specific responses below.
+However, even without this additional analysis on survival, this paper provides an unprecedented dataset and the first measurement of landing force during hunting in the wild. It is likely to inspire many other researchers currently studying animal foraging behavior to explore how animals' movements affect foraging success.
+Reviewer #2 (Public Review):
+Summary:
+The authors provide new evidence for motion-induced sound camouflage and can link the hunting approach to hunting success (detailing the adaptation and inferring a fitness consequence).
+Strengths:
+Strong evidence by combining high-resolution accelerometer data with a ground-truthed data set on prey provisioning at nest boxes. A good set of co-variates to control for some of the noise in the data provides some additional insights into owl hunting attempts.
+Weaknesses:
+There is a disconnect between the hypotheses tested and the results presented, and insufficient detail is provided on the statistical approach. R2 values of the presented models are very small compared to the significance of the effect presented. Without more detail, it is impossible to assess the strength of the evidence.
+In the revised manuscript, we changed the way results are presented and we improved the link between the hypotheses and the results. The R2 values are indeed small. It is however important to keep in mind that we are assessing the outcome of one specific behavior (i.e. landing force during sit-and-wait hunts) on hunting success in a wild environment, where many complex ecological interactions likely influence hunting success. Nonetheless, the coefficients (as reported in the results) show that for every 1 N increase in landing force, there is a 15% reduction in hunting success, which is substantial. In the discussion we also note that 50 Hz is a relatively low sampling frequency for estimating the peak ground reaction force. We have gone back over the presentation of our results and made our discussion more nuanced to acknowledge this aspect.
+We have also added a detailed description about our model selection process in the methods section and provide a model selection table for each analysis in the supplementary materials.
+The authors seem to overcome persisting challenges associated with the validation and calibration of accelerometer data by ground-truthing on-board measures with direct observations in captivity, but here the methods are not described any further and sample sizes (2 owls - how many different loggers were deployed?) might be too small to achieve robust behavioural classifications.
+Thank you for the comment. Details of our methods of behavioural identification are provided in lines 385 – 429. There are two reasons why our results should not be limited by the sample size. First, we used the temporal sequence of changes in acceleration, and rates of change in acceleration data, which make the methods robust to individual differences in acceleration values. Furthermore, our methods for behavioural identification were not based on machine learning. Instead, we use a Boolean based approach (as described in Wilson et al. 2018. MEE), which is more robust to small differences in absolute values that might occur e.g. in relation to slight changes in device position.
+Recommendation for the authors:
+Reviewer #1 (Recommendations For The Authors):
+Comment 1. This study provides new insights into animals' foraging behavior and will probably inspire other researchers to examine foraging behavior in such high resolution.
+We hope so, thank you.
+Comment 2. However, it is necessary to describe better the measured landing force and the hunting strike and perching behavior so the readers can understand these methods when reading the results (and without reading the Methods).
+We have now changed the text in the “Results” to help the reader understand the key methods while reading the results.
+Comment 3. In addition, make sure you use the same terminology for hunting strategies during the entire paper and especially in all figures and corresponding result descriptions.
+We now use consistent terminology throughout the text and figures. We hope that this is now clear in the revised manuscript.
+Comment 4. In addition, although I find your statement about the link between acoustic camouflage and fitness reasonable, it should be described as a hypothesis or examined if you want to keep the direct link statement. I believe showing a direct link can add an additional outstanding aspect to this paper, but I also understand that it can be addressed in a separate paper.
+We agree that the relationship between hunting success and barn owl fitness is an important topic, but it necessitates a consideration of both hunting strategies, including hunting on the wing, which extends beyond the limits of our current study. Indeed, our primary objective was to conduct a detailed examination of the interplay between acoustic camouflage and the success of the sit-and-wait technique.
+However, we have edited the manuscript to explicitly describe the link between acoustic camouflage and fitness as a hypothesis. We believe this adjustment provides a more accurate representation of our approach. We hope this clarifies the specific emphasis of our work and its contribution to the understanding of barn owl hunting behavior.
+Here are my detailed comments about the paper:
+Comment 5. Title: Consider changing the title to "Acoustic camouflage predicts hunting success in a wild predator."
+We would like to thank you for your nice proposition. However, we opted for a different title, which is now “Landing force reveals new form of motion-induced sound camouflage in a wild predator”.
+Comment 6. Line 91-93: Please provide additional information about the collected dataset, including:
+Description of the total period of observations, an average and standard deviation of perching and hunting attempt events per individual per night, number of foraging trips per individual per night, details about the geographic location and characteristics of the habitat, season, and reproductive state.
+The revised manuscript now includes detailed information about the collected dataset (i.e. study area, reproductive state, etc…). “We used GPS loggers and accelerometers to record high resolution movement data during two consecutive breeding seasons (May to August in 2019 and 2020) from 163 wild barn owls (79 males and 84 females) breeding in nest boxes across a 1,000 km² intensive agricultural landscape in the western Swiss plateau.” Results section, lines 79 – 82
+Details about the number of foraging trips per individuals and per night are now presented in the results: “Sexual dimorphism in body mass was marked among our sampled individuals. Males were lighter than females (84 females, average body mass: 322 ± 22.6 g; 79 males, average body mass 281 ± 16.5 g, Fig S6) and provided almost three times more prey per night than females (males: 8 ± 5 prey per night; females: 3 ± 3 prey per night; Fig.S7). Males also displayed higher nightly hunting effort than females (Males: 46 ± 16 hunting attempts per night, n = 79; Females: 25 ± 11 hunting attempts per nights, n=84; Fig. 3A, Fig S8). However, females were more likely to use a sit and wait strategy than males (females: 24% ± 15%, males: 13% ± 10%, Fig.S9). As a result, the number of perching events per night was similar between males and females (Females: 76 ± 23 perching events per nights; Males: 69 ± 20 perching events per night; Fig S8).” (lines 165 – 174)
+Comment 7. In addition, state if the information describes breeding pairs of males and females and provides statistics on the number of tracked pairs and the number of nest boxes.
+The revised manuscript now includes a description of the number of tracked breeding pairs and the number of nest boxes. “Of these individuals, 142 belonged to pairs for which data were recovered from both partners (71 pairs in total, 40 in 2019, 31 in 2020). The remaining 21 individuals belonged to pairs with data from one partner (11 females and 1 male in 2019; 4 females and 5 males in 2020).” (lines 82 – 85.)
+Comment 8. Line 93: Briefly define the term "landing force" and explain how it was measured (and let the reader know that there is a detailed description in the Methods).
+We now include a brief definition of the “landing force” along with a brief explanation of how it was measured in the results section. “We extracted the peak vectoral sum of the raw acceleration during each landing and converted this to ground reaction force (hereafter “landing force”, in Newtons) using measurements of individual body mass (see methods for detailed description).” (lines 92 – 95).
+Comment 9. Line 94: All definitions, including "pre-hunting force," need to be better described in the Results section.
+Thank you for this suggestion. We now provided a better description of those key definitions directly in the results section:
+Measurement of landing force: “Barn owls employing a sit-and-wait strategy land on multiple perches before initiating an attack, with successive landings reducing the distance to the target prey (Fig. 2C).
+We used the acceleration data to identify 84,855 landings. These were further categorized into perching events (n = 56,874) and hunting strikes (n = 27,981), depending whether barn owls were landing on a perch or attempting to strike prey on the ground (Fig. 1A and B, see methods for specific details on behavioral classification).” (lines 88 – 95)
+Pre-hunt perching force predicts hunting success: “Finally, we analyzed whether the landing force in the last perching event before each hunting attempt (i.e. pre-hunt perching force) predicted variation in hunting success” (lines 229 – 230)
+Comment 10. Line 102: Remove "Our analysis of 27,981 hunting strikes showed that" and add "n = 27,981" after the statistics. You have already stated your sample size earlier. There is no need to emphasize it again, although your sample size is impressive.
+We modified the text in the results section as suggested.
+Comment 11. Line 104: The results so far suggest that the difference in landing force between males and females is an outcome of their different body masses. However, it is not clear what is the reason for the difference in the number of hunting strike attempts between males and females (Lines 104-106). Can you compare the difference in landing force between males and females with similar body mass (females from the lower part of the distribution and males from the upper part)? Is there still a difference?
+Thank you, following your comment we made some new analyses that clarified the situation around landing force involved in perching and hunting strike events between sexes. But firstly, we wanted to clarify why there is a difference in number of hunting attempts between males and females. During the breeding season, females typically perform most of the incubation, brooding, and feeding of nestlings in the nest, while the male primarily hunts food for the female and chicks. The female supports the male providing food in a very irregular way, and this changes from pair to pair (paper in prep.). The differences in number of hunting attempts between males and females reflects this asymmetry in food provisioning between sexes during this specific period. We specified this in the revised version of the manuscript (lines 164 – 174).
+We also provide a new analysis to investigate sex differences in mass-specific landing force (force/body mass). We found that males and females produce similar force per unit of body mass during perching events. This demonstrates that the overall higher perching force in females (see Fig. 4C in the manuscript) is therefore driven by their higher body mass. (lines 194 – 199)
+Comment 12. Line 154: I believe Boonman et al. (2018) is relevant to this part of the discussion. Boonman, Arjan, et al. found that barn owl noise during landing and taking off is worth considering. "The sounds of silence: barn owl noise in landing and taking off."
+Behavioral Processes 157 (2018): 484-488.
+We now cited this paper in the discussion.
+Comment 13. Line 164: Your results do not directly demonstrate a link to fitness, although they potentially serve as a proxy for fitness (add a reference). However, you might have information regarding nestlings' survival - that will provide a direct link for fitness. Change your statement or add the relevant data.
+We appreciated your feedback, and we adjusted the language accordingly.
+Comment 14. Line 213: If the poles are closer to the ground - is it possible that the higher trees and buildings serve for resting and gathering environmental information over greater distances? For example, identifying prey at farther distances or navigating to the next pole?
+Yes, this is indeed the most likely explanation for the fact that owls land more on buildings and trees than on poles until the last period (about 6 minutes) before hunting. In these last minutes, barn owls preferentially use poles, as we showed in figure 2B. The revised manuscript now includes this explanation in the discussion (lines 269 – 284).
+Comment 15. Line 250: The product "AXY-Trek loggers" does not appear on the Technosmart website (there are similar names, but not an exact match). Are you sure this is the correct name of the tracking device you used?
+Thank you for pointing out this detail that we missed. The device we used is now called "AXY-Trek Mini" (https://www.technosmart.eu/axy-trek-mini/). We have corrected this error directly in the revised manuscript.
+Comment 16. Line 256: Please explain how the devices were recovered. Did you recapture the animals? If so, how? Additionally, replace "after approximately 15 days" with the exact average and standard deviation. Furthermore, since you have these data, please state the difference in body mass between the two measurements before and after tagging.
+The birds were recaptured to recover the devices. Adults barn owls were recaptured at their nest sites, again using automatic sliding traps that are activated when birds enter the nest box. The statement "after approximately 15 days" was replaced by the exact mean and standard deviation, which were 10.47 ± 2.27 days. Those numbers exclude five individuals from the total of 163 individuals included in this study. They could not be recaptured in the appropriate time window but were re-encountered when they initiated a second clutch later in the season (4 individuals) or a new clutch the year after (1 individual).
+We integrated this previously missing information in the revised manuscript (lines 370 – 372).
+Comment 17. Line 259: What was the resolution of the camera? What were the recording methods and schedule? How did you analyze these data?
+The resolution was set to 3.1 megapixel. Motion sensitive camera traps were installed at the entrance to each nest box throughout the period when the barn owls were wearing data loggers, and each movement detected triggered the capture of three photos in bursts. The photos recorded were not analyzed as such for this study, but were used to confirm each supply of prey, which had previously been detected from the accelerometer data. We added these details in the revised manuscript (lines 377 – 380)
+Comment 18_1. Figure 1:
+Panel (A) Include the sex of the described individual.
+The sex of the described individual is now included in the figure caption.
+Comment 18_2. It would be interesting to show these data for both males and females from the same nest box (choose another example if you don't have the data for this specific nest box).
+Although we agree that showing tracks of males and females from the same nest is very interesting, the purpose of this figure was to illustrate our data annotation process and we believe that adding too many details on this figure will make it appear messy. However, the revised manuscript now includes a new figure (Fig. 3A) which shows simultaneous GPS tracks of a male and a female during a complete night, with detailed information about perching and hunting behaviors.
+Comment 18_3. Add the symbol of the nest box to the legend.
+Done
+Comment 18_4. Provide information about the total time of the foraging trip in the text below.
+The duration of the illustrated foraging trip has been included in the figure caption.
+Comment 18_5. To enhance the figure’s information on foraging behavior, consider color coding the trajectory based on time and adding a background representing the landscape. Since this paper may be of interest to researchers unfamiliar with barn owl foraging behavior, it could answer some common questions.
+For similar reasons explained in our answer above (Comment 18_2), we would rather keep this figure as clean as possible. However, we followed your recommendations and included these details in the new Figure 3 described above. In this new figure, GPS tracks are color coded according to the foraging trip number and includes a background representing the landscape. To provide even more detail about the landscape, we added another figure in the supplementary materials (Fig. S2) which provides illustration of barn owls foraging ground and nest site that we think might be of interest for people unfamiliar with barn owls.
+Comment 18_6. Inset panels provide a detailed description of the acceleration insert panels.
+Done
+Comment 18_7. Color code the acceleration data with different colors for each axis, add x and y axes with labels, and ensure the time frame on the x-axis is clear. How was the self-feeding behavior verified (should be described in the methods section)?
+We kept both inset panels as simple as possible since they serve here as examples, but a complete representation of these behaviors (with time frame, different colors and labels) is provided in the supplementary materials (figure S3). We included this statement in the figure caption and added a reference to the full representations from the supplementary materials:
+In the Figure caption: “Inset panels show an example of the pattern of the tri-axial acceleration corresponding to both nest-box return and self-feeding behaviors (but see Fig S3for a detailed representation of the acceleration pattern corresponding to each behavior).”
+In the Method section: “Self-feeding was evident from multiple and regular acceleration peaks in the surge and heave axes (resulting in peaks in VeDBA values > 0.2 g and < 0.9 g, Fig.S3D), with each peak corresponding to the movement of the head as the prey was swallowed whole.”.
+Comment 18_8. Panel B Note in the caption that you refer to the acceleration z-axis.
+We believe that keeping the statement “the heave acceleration…” in the figure caption is more informative than referring to the “z-axis” as it describes the real dimension to which we are referring. The use of the x, y and z axes can be misleading as they can be interchanged depending on the type and setting of recorders used.
+Comment 18_9. Present the same time scale for both hunting strategies to facilitate comparison. You can achieve this by showing only part of the flight phase before perching.
+Done
+Comment 18_10. Panel C Presenting the data for both hunting strategy and sex would provide more comprehensive information about the results and would be relatively easy to implement.
+We agree with your comment. We present the differences in landing force for both landing contexts and sexes in the new Figure 3 as well as in the supplementary materials (Figure S10) of this revised manuscript.
+Comment 19. Figure 2: Please provide an explanation of the meaning of the circles in the figure caption.
+Done
+Comment 20. Figure 3:
+Panel A It is unclear how the owl illustration is relevant to this specific figure, unlike the previous figures where it is clear. Also, suggest removing the upper black line from the edge of the figure or add a line on the right side.
+Done (now in Figure 2).
+Panel (B) "Density" should be capitalized.
+Done
+Panel (C) Add a scale in meters, and it would be helpful to include an indication of time before hunting for each data point.
+Done
+Comment 21. Figure S1: Mark the locations of the nest boxes and ensure that trajectories of different individuals and sexes can be identified.
+The purpose of this figure was to show the spatial distribution of the data. We think that adding nest locations and coloring the paths according to individuals and/or sex will make the figure less clear. However, the new Figure 3 highlights those details.
+Comment 22. Figure S2: Show the pitch angle similarly to how you showed the acceleration axes, and explain what "VeDBA" stands for. Provide a description of the perching behavior, clearly indicating it on the figure. Add axes (x, y, z) to the illustration of the acceleration explanation.
+We edited this figure (now figure S3) to show the pitch angle and provide an explanation of what “VeDBA” stands for in the figure caption. The figure caption now also provides a better description of the perching behavior. For the axes (i.e. X, Y, Z), we prefer to refer to the heave, surge, and sway as this is more informative and refers to what is usually reported in studies working with tri-axial accelerometers.
+Comment 23. Table S1: Improve the explanation in the caption and titles of the table.
+Done
+Reviewer #2 (Recommendations For The Authors):
+Comment 1. From the public review and my assessment there, the authors can be assured that I thoroughly enjoyed the read and am looking forward to seeing a revised and improved version of this paper.
+We thank the reviewer for this comment. We revised the manuscript according to their comments.
+Comment 2. In addition to my major points stated above, I would like to add the following recommendations:
+The manuscript is overall well written, but it uses a very pictorial language (a little as if we were in a David Attenborough documentary) that I find inappropriate for a research paper especially in the abstract and introduction, "remarkable" (2x), "sophisticated" (are there any unsophisticated adaptations? We are referring to something under selection after all) etc.
+We appreciated that you found the paper overall well written, and we understand the comment about pictorial language. We therefore slightly changed the text to make sure that the adjective used to describe adaptive strategies are not over-emphasized.
+Comment 3. Abstract
+"While the theoretical benefits of predator camouflage are well established, no study has yet been able to quantify its consequences for hunting success." - This claim is actually not fully true:
+Nebel Carina, Sumasgutner Petra, Pajot Adrien and Amar Arjun 2019: Response time of an avian prey to a simulated hawk attack is slower in darker conditions, but is independent of hawk colour morph. Soc. open sci.6:190677
+We edited our claim to specify that the consequences of predator camouflage on hunting success has never been quantified in natural conditions and cited the reference in the introduction.
+Comment 4. Line 23. Rephrase to: "We used high-resolution movement data to quantify how barn owls (Tyto alba) conceal their approach when using a sit-and-wait strategy, as well as the power exerted during strikes."
+We edited this sentence in the abstract, as suggested.
+Comment 5. Results
+There is a disconnect between the objectives outlined at the end of the introduction and the following results that should be improved.
+The authors state: "Using high-frequency GPS and accelerometer data from wild barn owls (Tyto alba), we quantify the landing dynamics of this sit-and-wait strategy to (i) examine how birds adjust their landing force with the behavioral and environmental context and (ii) test the extent to which the magnitude of the predator cue affects hunting success." But one of the first results presented are sex differences.
+This is a fair point. We have now changed our statement in the end of the introduction as well as the order of the results to improve the link between the objectives outlined in the introduction and the way result are presented.
+Comment 6. At this stage, the reader does not even know yet that we are presented with a size-dimorphic species that also has very different parental roles during the breeding season. This should be better streamlined, with an extra paragraph in the introduction. And these sex differences are then not even discussed, so why bring them up in the first place (and not just state "sex has been fitted as additional co-variate to account for the size-dimorphism in the species" without further details).
+We edited the way the objectives are outlined in the introduction to cover the size dimorphism (lines 70 – 76). We also completely changed the way the sex differences are presented in the results, including a new analysis that we believe provides a better comprehensive understanding of barn owl foraging behavior (lines 164 – 206). Finally, we added a new paragraph in the discussion to consider those results (lines 319 – 339).
+Comment 7. It is not clear to me where and how high-resolution GPS data were used? The results seem to concentrate on ACC – why GPS was used and how it features should be foreshadowed in a few lines in the introduction. I definitively prefer having the methods at the end of a manuscript, but with this structure, it is crucial to give the reader some help to understand the storyline.
+GPS data were used to validate some behavioral classifications (prey provisioning for example), but most importantly they were used to link each landing event with perch types. We edited the text in the result section to clarify where GPS and/or ACC data were used.
+Comment 8. Discussion
+Move the orca example further down, where more detail can be provided to understand the evidence.
+After our extensive edits in the discussion, we felt this example was interrupting the flow. We now cite this study in the introduction.
+Comment 9. Size dimorphism and evident sex differences are not discussed.
+The revised manuscript now includes a new paragraph in the discussion in which sex differences are discussed (lines 319 – 339).
+Comment 10. Be more precise in the terminology used (for example, land use seems to be interchangeable with habitat characteristics?).
+We modified “land use” with “habitat data” in the revised manuscript.
+Comment 11. Methods
+Please provide a justification for the very high weight limit (5%; line 256). This limit is outdated and does not fulfill the international standard of 3% body weight. I assume the ethics clearance went through because of the short nature of the study (i.e., the birds were not burdened for life with the excess weight? But a line is needed here or under the ethics considerations to clarify this).
+The 5% weight limit was considered acceptable due to the short deployment period, and we now edited the ethics statement to emphasize this point. However, it is important to note that there is no real international standard, with both 3% and 5% weight limits being commonly used. Both limits are arbitrary and the impact of a fixed mass on a bird varies with species and flight style. All owls survived and bred similarly to the non-tagged individuals in the population (lines 373 – 376 & lines 558 – 561)
+EDITORIAL COMMENT: We strongly encourage you to provide further context and clarification on this issue, as suggested by the Reviewer. On a related point, the ethics statement refers to GPS loggers, rather than GPS and ACC devices; we encourage you to clarify wording here.
+Thank you for highlighting this point that indeed needed some clarifications.
+Although we have used the terminology "GPS recorders", the authorization granted by the Swiss authorities for this study effectively covers the entire tracking system, which combines both GPS and ACC recorders in the same device. We have therefore changed the wording used in the ethics statement to avoid any misunderstanding (lines 373 – 376 & lines 558 – 561)
+Comment 12. Please provide more information on the model selection approach, what does "Non-significant terms were dropped via model simplification by comparing model AIC with and without terms." mean? Did the authors use a stepwise backward elimination procedure (drop1 function)? Or did they apply a complete comparison of several candidate models? I think a model comparison approach rather than stepwise selection would be more informative, as several rather than only one model could be equally probable. This might also improve model weights or might require a model averaging procedure - current reported R2values are very small and do not seem to support the results well.
+We apologize for the lack of details about this important aspect of the statistical analysis. We applied an automated stepwise selection using the dredge function from the R package “MuMin”, therefore applying a complete comparison of several candidate models. The final models were chosen as the best models since the number of candidate models within ∆AIC<2 was relatively low in each analysis and thus a model averaging was not appropriate here. We edited the methods section to ensure clarity, and added model selection tables for each analysis, ranked according to AICc scores, in the supplementary materials (lines 532 – 552)
+In addition, we agree that the reported R-squared values in our analyses are quite low, specifically regarding the influence of pre-hunt perching force on hunting success (cond R2 = 0.04). Nonetheless, landing impact still has a notable effect size (an increase of 1N reduces hunting success by 15%). The reported values are indicative of the inherent complexity in studying hunting behavior in a wild setting where numerous variables come into play. We specifically investigated the hypothesis that the force involved during pre-hunt landings, and consequently the emitted noise, influences the success of the next hunting attempt in wild barn owls. Factors such as prey behavior and micro-habitat characteristics surrounding prey (such as substrate type and vegetation height) are most likely to be influential but hard, or nearly impossible, to model. We now cover this in a more nuanced way in the discussion (lines 266 – 268)
+Comment 13. Please explain why BirdID was nested in NightID - this is not clear to me.
+Probably here there is a misunderstanding because we wrote that we nested NightID in BirdID (and not BirdID in NightID).
+Comment 14. I hope the final graphs and legends will be larger, they are almost impossible to read.
+We enlarged the graphs and legends as much as possible to improve readability. However, looking at the graphs in the published version they seem clear and readable.
+Comment 15. Figure S1: Does "representation" mean the tracks don't show all of the 163 owls? If so, be precise and tell us how many are illustrated in the figure.
+Figure S1 represent the tracks for each of the 163 barn owls used in the study. We changed the terminology used in the figure caption to avoid any misunderstanding.
+Comment 16. Figure S4: Please adjust the y-axis to a readable format.
+Done
