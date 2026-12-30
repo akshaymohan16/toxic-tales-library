@@ -1,7 +1,7 @@
 {
   "batch_id": "2027-01-04",
   "created_on": "2026-12-28",
-  "updated_at": "2026-12-30T17:10:37Z",
+  "updated_at": "2026-12-30T20:14:20Z",
   "timezone": "Europe/Vienna",
   "status": "in_production",
   "required_success": 4,
@@ -32,8 +32,8 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-30T17:10:37Z",
-    "calendar_checked_at": "2026-12-30T17:10:37Z",
+    "checked_at": "2026-12-30T20:14:20Z",
+    "calendar_checked_at": "2026-12-30T20:14:20Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -55,7 +55,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: historical DOI screen advanced across 17 named prior research records, zero exact matches. Finish eligible contest and rights; genuinely independent scientist and cold viewer unavailable in this execution. TT-023: complete separate eligible contest, supplements and reviews. No render or scheduling before gates.",
+    "next_action": "TT-022: complete independent scientific and cold-viewer reviews and final eligibility/rights before signing. TT-023: exclude current adaptive flea-fitness pitch; complete separate eligible contest. No render, scheduling or new submission without gates.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -282,7 +282,8 @@
       "job_id": 162671654814,
       "status": "build_in_progress",
       "observed_at": "2026-12-29T17:20:45Z"
-    }
+    },
+    "matched_by_uuid_and_status": 36
   },
   "pending_paper_retrieval": {
     "request_id": "tt022-contest-20261228",
@@ -806,11 +807,11 @@
     "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
     "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json"
   },
-  "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
+  "next_action": "TT-022: complete independent scientific and cold-viewer reviews and final eligibility/rights before signing. TT-023: exclude current adaptive flea-fitness pitch; complete separate eligible contest. No render, scheduling or new submission without gates.",
   "owner_action_blocker": null,
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-30T15:18:25Z",
-    "calendar_checked_at": "2026-12-30T15:18:25Z",
+    "checked_at": "2026-12-30T20:14:20Z",
+    "calendar_checked_at": "2026-12-30T20:14:20Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -832,7 +833,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
+    "next_action": "TT-022: complete independent scientific and cold-viewer reviews and final eligibility/rights before signing. TT-023: exclude current adaptive flea-fitness pitch; complete separate eligible contest. No render, scheduling or new submission without gates.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -915,11 +916,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "All 36 live provider UUIDs, numeric IDs, platform and statuses matched the ledger. TT-008 both PUBLISHED; TT-015 original repaired UUID PUBLISHED; TT-009 historical thumbnail ERROR with public URL preserved. TT-020 both published, TT-021 both pending; four 5/8 January destinations still missing. No provider writes or new live-publication claims.",
+    "note": "36 live UUIDs, numeric IDs, platform and statuses matched; December 18 published, January 2 pending. TT-008 both PUBLISHED; TT-015 original repaired UUID PUBLISHED; TT-009 historical thumbnail ERROR/public URL preserved; no change to reservations. Prior verified exact media preserved; no new byte verification claimed.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-30T15:18:25Z",
+      "checked_at": "2026-12-30T17:10:37Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -930,8 +931,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52748932497,
-      "job_id": 163260678087,
+      "run_id": 52791816070,
+      "job_id": 163406737439,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -939,35 +940,32 @@
       "tests_skipped": 4,
       "policy_enforcement": "passed",
       "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-30T15:18:25Z",
-      "basis": "Actual completed audit job log inspected"
+      "observed_at": "2026-12-30T17:10:37Z",
+      "basis": "Actual audit job and log inspected."
     },
     "latest_archive_attempt": {
-      "run_id": 52748932642,
-      "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
+      "run_id": 52779866713,
+      "source_commit": "6219b4519a1fa66aedf64c50d1ecdf5ae0401099",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 163260677594,
+          "job_id": 163365722325,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 163261337587,
+          "job_id": 163366760367,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 163261688497,
+          "job_id": 163367090192,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-30T15:18:25Z",
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T12:24:23.644951Z"
+      "observed_at": "2026-12-30T17:10:37Z"
     },
     "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -1026,7 +1024,7 @@
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-30T09:15:03Z",
+      "checked_at": "2026-12-30T17:10:37Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -1062,7 +1060,8 @@
       "job_id": 162671654814,
       "status": "build_in_progress",
       "observed_at": "2026-12-29T17:20:45Z"
-    }
+    },
+    "matched_by_uuid_and_status": 36
   },
   "discovery_recovery": {
     "checked_at": "2026-12-29T12:12:26Z",
@@ -1274,8 +1273,8 @@
     }
   },
   "latest_post_reconciliation_verification": {
-    "run_id": 52748932497,
-    "job_id": 163260678087,
+    "run_id": 52825464566,
+    "job_id": 163521595376,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 142,
@@ -1284,8 +1283,8 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-30T15:18:25Z",
-    "basis": "Actual completed audit job log inspected"
+    "observed_at": "2026-12-30T20:14:20Z",
+    "basis": "Actual completed audit job logs inspected."
   },
   "tt023_pending_paper_retrieval": {
     "request_id": "tt023-reserve-20261229",
@@ -1539,5 +1538,14 @@
       "cold_viewer": "not independently performed",
       "exact_export": "not produced"
     }
+  },
+  "research_review_20261230_2014": {
+    "checked_at": "2026-12-30T20:14:20Z",
+    "doi": "10.1038/s41467-025-59601-9",
+    "pmcid": "PMC12064801",
+    "source": "https://www.nature.com/articles/s41467-025-59601-9",
+    "status": "provisional_reject_current_fitness_pitch",
+    "evidence": "Publisher change history reports affiliation-only correction 28 May 2025. Cache Results and Methods: non-capture is a proxy for enclosure escape, with higher non-capture in flea-infested hamsters; paper nevertheless concludes reduced departure. Models predict restricted range; flea survival comparison is between two flea species on mice, not experimentally altered dispersal within species. Cannot claim demonstrated adaptive manipulation or flea survival benefit from reduced host movement. Essential supplementary evidence not reviewed.",
+    "independent_reviews": "not available; no review fabricated"
   }
 }
