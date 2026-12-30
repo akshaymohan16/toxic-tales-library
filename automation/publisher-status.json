@@ -358,19 +358,10 @@
       "resolved_verified_at": "2026-12-04T20:19:46.000Z"
     },
     "pending_archive_verification": {
-      "run_id": 49733566558,
-      "source_commit": "1f18a2e370246e15cba83ca499114f0ff8378f12",
-      "status": "in_progress",
-      "actual_jobs": [
-        {
-          "job_id": 153205162603,
-          "name": "build",
-          "status": "in_progress",
-          "conclusion": null
-        }
-      ],
-      "observed_at": "2026-12-16T06:17:43Z",
-      "next_action": "Inspect actual build, deploy and public verification jobs; do not restart completed work."
+      "run_id": 52719765956,
+      "job_id": 163162311162,
+      "status": "queued",
+      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465"
     },
     "tt012_public_youtube_verification_run": 47304572923,
     "tt012_public_youtube_verification_job": 144944207074,
@@ -411,8 +402,10 @@
       "observed_at": "2026-12-27T15:13:37+00:00"
     },
     "pending_post_update_watchdog": {
-      "status": "pending_new_commit_workflow",
-      "next_action": "Inspect actual watchdog for this commit."
+      "run_id": 52719766038,
+      "job_id": 163162311040,
+      "status": "queued",
+      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465"
     },
     "latest_build_status": "completed",
     "latest_archive_verification_job": 161831939453,
@@ -6418,7 +6411,7 @@
   "tt023_additional_retrieval": {
     "request_id": "tt023-reserve-20261230",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "request_committed_pending_run",
+    "status": "queued",
     "papers": [
       {
         "pmcid": "PMC12100763",
@@ -6436,6 +6429,16 @@
     "requested_at": "2026-12-30T09:15:03Z",
     "prior_request_id": "tt023-reserve-20261229",
     "prior_report_request_sha256": "c41dfe72bd4fa6f8359b4298dff7d609f63e5521158a1d3ed6803fc40cb8827e",
-    "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates."
+    "next_action": "Inspect actual retrieval jobs and report request SHA-256; do not restart completed retrieval.",
+    "request_commit": "d3990d3f55457626b97e94b3987156d2915d0465",
+    "run_id": 52719765878,
+    "actual_jobs": [
+      {
+        "job_id": 163162310395,
+        "name": "tests",
+        "status": "queued",
+        "conclusion": null
+      }
+    ]
   }
 }
