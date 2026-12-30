@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-30",
-  "updated_at": "2026-12-30T12:18:18Z",
+  "updated_at": "2026-12-30T15:18:25Z",
   "target": "toxic_tales_eco",
   "brand_confirmed": true,
   "timezone_confirmed": true,
@@ -12,8 +12,8 @@
     "observed_used": 18,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
-    "observed_at": "2026-12-30T12:18:18Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
+    "observed_at": "2026-12-30T15:18:25Z",
     "published_destination_keys": [
       "instagram:-1192184345366019955",
       "instagram:-1315898713251099208",
@@ -101,8 +101,8 @@
     "published_destination_receipts": 2,
     "remaining_missing_destinations": 0,
     "complete": true,
-    "checked_at": "2026-12-30T09:15:03Z",
-    "calendar_checked_at": "2026-12-30T09:15:03Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "status": "tuesday_published_friday_scheduled_verified",
     "earliest_missing_slot": null,
     "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates.",
@@ -224,7 +224,7 @@
     "485433044",
     "485433089"
   ],
-  "last_successful_deployment_run": 52719765956,
+  "last_successful_deployment_run": 52748932642,
   "validation": {
     "script_tests": 165,
     "automation_tests": 125,
@@ -722,8 +722,8 @@
     "verified_destination_receipts": 2
   },
   "latest_live_provider_audit": {
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -828,11 +828,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "All 36 UUIDs, numeric IDs and provider statuses match ledger; November 13 PUBLISHED, 1 thumbnail ERROR, 2 historical PENDING; December 18 PUBLISHED; January 2 pending. TT-015 original repaired UUID still PUBLISHED, no retry. No provider writes. No new public verification asserted beyond existing records.",
+    "note": "Live calendar: 16 November, 18 December and 2 January entries. TT-008 both PUBLISHED, TT-015 original repaired UUID PUBLISHED, TT-009 historical thumbnail ERROR unchanged. 4 current-week receipts; 4 next-week destinations missing. No provider writes. Ledger statuses and UUIDs checked; no new publication claimed.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -843,8 +843,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52719842304,
-      "job_id": 163162577298,
+      "run_id": 52748932497,
+      "job_id": 163260678087,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -853,34 +853,32 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T12:18:18Z",
-      "basis": "Actual completed job log inspected"
+      "observed_at": "2026-12-30T15:18:25Z",
+      "basis": "Actual completed audit job log inspected"
     },
     "latest_archive_attempt": {
-      "run_id": 52719765956,
-      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465",
+      "run_id": 52748932642,
+      "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 163162311162,
+          "job_id": 163260677594,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 163163068101,
+          "job_id": 163261337587,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 163163450215,
+          "job_id": 163261688497,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T09:21:18.593255+00:00",
-      "observed_at": "2026-12-30T12:18:18Z"
+      "observed_at": "2026-12-30T15:18:25Z"
     },
     "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -996,8 +994,8 @@
     "published_destination_receipts": 0,
     "remaining_missing_destinations": 4,
     "complete": false,
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "status": "in_production",
     "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
     "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
@@ -1383,8 +1381,8 @@
     "published_destination_receipts": 0,
     "remaining_missing_destinations": 4,
     "complete": false,
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "status": "in_production",
     "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
     "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
@@ -1769,8 +1767,8 @@
     "published_destination_receipts": 0,
     "remaining_missing_destinations": 4,
     "complete": false,
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "status": "in_production",
     "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
     "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
@@ -2158,8 +2156,8 @@
     "handoff_at": "2026-11-24T08:53:36.972Z",
     "release_reason": "Both unapproved; no submission intent; allow independent reviewer to acquire after fresh live reconciliation."
   },
-  "last_run_at": "2026-12-30T12:18:18Z",
-  "last_checked_at": "2026-12-30T12:18:18Z",
+  "last_run_at": "2026-12-30T15:18:25Z",
+  "last_checked_at": "2026-12-30T15:18:25Z",
   "pending_release_deployment": {
     "episode_id": "TT-019",
     "status": "completed_success",
@@ -2339,8 +2337,8 @@
     "observed_at": "2026-12-23T17:15:07Z"
   },
   "ledger_reconciliation": {
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -2445,11 +2443,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "All 36 UUIDs, numeric IDs and provider statuses match ledger; November 13 PUBLISHED, 1 thumbnail ERROR, 2 historical PENDING; December 18 PUBLISHED; January 2 pending. TT-015 original repaired UUID still PUBLISHED, no retry. No provider writes. No new public verification asserted beyond existing records.",
+    "note": "Live calendar: 16 November, 18 December and 2 January entries. TT-008 both PUBLISHED, TT-015 original repaired UUID PUBLISHED, TT-009 historical thumbnail ERROR unchanged. 4 current-week receipts; 4 next-week destinations missing. No provider writes. Ledger statuses and UUIDs checked; no new publication claimed.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -2460,8 +2458,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52719842304,
-      "job_id": 163162577298,
+      "run_id": 52748932497,
+      "job_id": 163260678087,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -2470,34 +2468,32 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T12:18:18Z",
-      "basis": "Actual completed job log inspected"
+      "observed_at": "2026-12-30T15:18:25Z",
+      "basis": "Actual completed audit job log inspected"
     },
     "latest_archive_attempt": {
-      "run_id": 52719765956,
-      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465",
+      "run_id": 52748932642,
+      "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 163162311162,
+          "job_id": 163260677594,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 163163068101,
+          "job_id": 163261337587,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 163163450215,
+          "job_id": 163261688497,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T09:21:18.593255+00:00",
-      "observed_at": "2026-12-30T12:18:18Z"
+      "observed_at": "2026-12-30T15:18:25Z"
     },
     "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -2998,8 +2994,8 @@
     "published_destination_receipts": 0,
     "remaining_missing_destinations": 4,
     "complete": false,
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "status": "in_production",
     "earliest_missing_slot": "2027-01-05T10:00:00+01:00",
     "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
@@ -3799,30 +3795,28 @@
     }
   },
   "latest_archive_workflow": {
-    "run_id": 52693129195,
-    "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
+    "run_id": 52748932642,
+    "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
     "status": "completed_success",
     "conclusion": "success",
     "actual_jobs": [
       {
-        "job_id": 163074420244,
+        "job_id": 163260677594,
         "name": "build",
         "conclusion": "success"
       },
       {
-        "job_id": 163091528515,
+        "job_id": 163261337587,
         "name": "deploy",
         "conclusion": "success"
       },
       {
-        "job_id": 163091784125,
+        "job_id": 163261688497,
         "name": "verify-public-media",
         "conclusion": "success"
       }
     ],
-    "public_files_verified": 99,
-    "verified_at": "2026-12-30T06:54:55.247388Z",
-    "observed_at": "2026-12-30T09:15:03Z"
+    "observed_at": "2026-12-30T15:18:25Z"
   },
   "pending_build": {
     "episode_id": "TT-019",
@@ -4165,7 +4159,7 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "last_provider_reconciled_at": "2026-12-30T12:18:18Z",
+  "last_provider_reconciled_at": "2026-12-30T15:18:25Z",
   "tt017_failed_build": {
     "episode_id": "TT-017",
     "status": "completed_failure",
@@ -4672,7 +4666,7 @@
       "state": "reconnected",
       "incident_key": "instagram:reconnect:2026-12-15T09:03:46Z",
       "detected_at": "2026-12-15T09:03:46Z",
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "evidence": "Owner confirmed renewal. Successful publication with the original Instagram UUID verified.",
       "affected_post_id": "TT-015-REEL",
       "at_risk_post_ids": [],
@@ -4682,7 +4676,7 @@
       "verified_by_publication_at": "2026-12-16T07:47:02.492Z",
       "verified_post_url": "https://www.instagram.com/reel/DhAGXWLhrud/",
       "latest_alert_check": {
-        "checked_at": "2026-12-30T12:18:18Z",
+        "checked_at": "2026-12-30T15:18:25Z",
         "matching_messages": 0,
         "newer_revocation_found": false
       },
@@ -4697,10 +4691,10 @@
     },
     "youtube": {
       "state": "connected",
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "evidence": "TT-020 original PUBLISHED receipt and earlier independent title/channel verification 52489397928.",
       "latest_alert_check": {
-        "checked_at": "2026-12-30T12:18:18Z",
+        "checked_at": "2026-12-30T15:18:25Z",
         "matching_messages": 0,
         "newer_revocation_found": false
       }
@@ -4738,8 +4732,8 @@
     "next_action": "Completed; 91 public files exact-byte verified."
   },
   "latest_watchdog": {
-    "run_id": 52719842304,
-    "job_id": 163162577298,
+    "run_id": 52748932497,
+    "job_id": 163260678087,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 142,
@@ -4748,8 +4742,8 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-30T12:18:18Z",
-    "basis": "Actual completed job log inspected"
+    "observed_at": "2026-12-30T15:18:25Z",
+    "basis": "Actual completed audit job log inspected"
   },
   "tt019_prior_export_review": {
     "episode_id": "TT-019",
@@ -5278,8 +5272,8 @@
     "checked_at": "2026-12-22T12:16:34.984Z"
   },
   "latest_watchdog_after_reconciliation": {
-    "run_id": 52719842304,
-    "job_id": 163162577298,
+    "run_id": 52748932497,
+    "job_id": 163260678087,
     "status": "completed",
     "conclusion": "success",
     "tests_run": 142,
@@ -5288,8 +5282,8 @@
     "policy_enforcement": "passed",
     "readiness": "passed",
     "readiness_errors": 0,
-    "observed_at": "2026-12-30T12:18:18Z",
-    "basis": "Actual completed job log inspected"
+    "observed_at": "2026-12-30T15:18:25Z",
+    "basis": "Actual completed audit job log inspected"
   },
   "tt021_pending_reference_pin": {
     "episode_id": "TT-021",
@@ -5443,8 +5437,8 @@
   "january_quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
-    "observed_at": "2026-12-30T12:18:18Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
+    "observed_at": "2026-12-30T15:18:25Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -5605,8 +5599,8 @@
     "observed_at": "2026-12-30T12:18:18Z"
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -5711,11 +5705,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "All 36 UUIDs, numeric IDs and provider statuses match ledger; November 13 PUBLISHED, 1 thumbnail ERROR, 2 historical PENDING; December 18 PUBLISHED; January 2 pending. TT-015 original repaired UUID still PUBLISHED, no retry. No provider writes. No new public verification asserted beyond existing records.",
+    "note": "Live calendar: 16 November, 18 December and 2 January entries. TT-008 both PUBLISHED, TT-015 original repaired UUID PUBLISHED, TT-009 historical thumbnail ERROR unchanged. 4 current-week receipts; 4 next-week destinations missing. No provider writes. Ledger statuses and UUIDs checked; no new publication claimed.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -5726,8 +5720,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52719842304,
-      "job_id": 163162577298,
+      "run_id": 52748932497,
+      "job_id": 163260678087,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -5736,34 +5730,32 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T12:18:18Z",
-      "basis": "Actual completed job log inspected"
+      "observed_at": "2026-12-30T15:18:25Z",
+      "basis": "Actual completed audit job log inspected"
     },
     "latest_archive_attempt": {
-      "run_id": 52719765956,
-      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465",
+      "run_id": 52748932642,
+      "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 163162311162,
+          "job_id": 163260677594,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 163163068101,
+          "job_id": 163261337587,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 163163450215,
+          "job_id": 163261688497,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T09:21:18.593255+00:00",
-      "observed_at": "2026-12-30T12:18:18Z"
+      "observed_at": "2026-12-30T15:18:25Z"
     },
     "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -6497,5 +6489,21 @@
       "cold_viewer": "not independently performed",
       "exact_export": "not produced"
     }
+  },
+  "research_review_20261230_1518": {
+    "status": "provisional",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "coho": {
+      "doi": "10.1111/1365-2664.12534",
+      "supplement_assessment": "Cached supporting information lists S1-S5 chemistry tables and S1-S3 videos. Restrict proposed story to survival at study-specific endpoints and treatment design from main text; avoid chemical mechanism and reuse of video. Supplement chemistry and media files not actually reviewed; no final clearance."
+    },
+    "owl": {
+      "doi": "10.7554/eLife.87775",
+      "note": "Publisher appendix and peer-review material retrieved; landing force estimated from peak acceleration and body mass, hunting success inferred from feeding or return to nest, not direct audio measurement. Permission-only owl illustration excluded. No independent review claimed."
+    },
+    "historical_search": "Scoped GitHub exact DOI query returned no matches even for known cache; not usable as exhaustive duplicate screen.",
+    "independent_reviews": "not completed",
+    "render": "not started",
+    "next_action": "Complete contest eligibility, claim ownership, independent narration and source clearance before rendering; no new reservations."
   }
 }
