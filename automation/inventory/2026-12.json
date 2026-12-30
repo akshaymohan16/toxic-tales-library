@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-30T12:18:18Z",
+  "observed_at": "2026-12-30T15:18:25Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -37,8 +37,8 @@
     "observed_used": 18,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "full_month_calendar_verified": true,
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
-    "observed_at": "2026-12-30T12:18:18Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
+    "observed_at": "2026-12-30T15:18:25Z",
     "published_destination_keys": [
       "instagram:-1192184345366019955",
       "instagram:-1315898713251099208",
@@ -74,8 +74,8 @@
     "scheduled_destination_keys": []
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -180,11 +180,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "All 36 UUIDs, numeric IDs and provider statuses match ledger; November 13 PUBLISHED, 1 thumbnail ERROR, 2 historical PENDING; December 18 PUBLISHED; January 2 pending. TT-015 original repaired UUID still PUBLISHED, no retry. No provider writes. No new public verification asserted beyond existing records.",
+    "note": "All 36 live provider UUIDs, numeric IDs, platform and statuses matched the ledger. TT-008 both PUBLISHED; TT-015 original repaired UUID PUBLISHED; TT-009 historical thumbnail ERROR with public URL preserved. TT-020 both published, TT-021 both pending; four 5/8 January destinations still missing. No provider writes or new live-publication claims.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -195,8 +195,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52719842304,
-      "job_id": 163162577298,
+      "run_id": 52748932497,
+      "job_id": 163260678087,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -205,34 +205,34 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T12:18:18Z",
-      "basis": "Actual completed job log inspected"
+      "observed_at": "2026-12-30T15:18:25Z",
+      "basis": "Actual completed audit job log inspected"
     },
     "latest_archive_attempt": {
-      "run_id": 52719765956,
-      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465",
+      "run_id": 52748932642,
+      "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 163162311162,
+          "job_id": 163260677594,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 163163068101,
+          "job_id": 163261337587,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 163163450215,
+          "job_id": 163261688497,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
+      "observed_at": "2026-12-30T15:18:25Z",
       "public_files_verified": 99,
-      "verified_at": "2026-12-30T09:21:18.593255+00:00",
-      "observed_at": "2026-12-30T12:18:18Z"
+      "verified_at": "2026-12-30T12:24:23.644951Z"
     },
     "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -670,8 +670,8 @@
     "review_limit": "No perceptual listening or uninterrupted playback claimed; exact MP4 full decode, encoded-frame samples, manifest ASR and independent encoded loudness.",
     "release_record": "quality/releases.json"
   },
-  "updated_at": "2026-12-30T12:18:18Z",
-  "last_provider_reconciled_at": "2026-12-30T09:15:03Z",
+  "updated_at": "2026-12-30T15:18:25Z",
+  "last_provider_reconciled_at": "2026-12-30T15:18:25Z",
   "next_action": "TT-022: complete final eligible six-study contest, historical exclusions and independent narration reviews for coho. TT-023: two additional cached candidates reviewed provisionally; hold flatworm (nonrandom infection, no direct ingestion, Fisher discrepancy); barn owl landing-force association promising but appendix, rights, eligibility and independent reviews outstanding. PNAS cache skipped; no render or provider write before gates.",
   "tt010_release_review": {
     "decision": "pass",
@@ -1268,46 +1268,18 @@
     "TT-018-YOUTUBE-SHORT"
   ],
   "latest_post_reconciliation_verification": {
-    "watchdog": {
-      "run_id": 52693129065,
-      "job_id": 163074419649,
-      "status": "completed",
-      "conclusion": "success",
-      "tests_run": 142,
-      "tests_passed": 138,
-      "tests_skipped": 4,
-      "policy_enforcement": "passed",
-      "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2026-12-30T09:15:03Z",
-      "basis": "Actual completed audit job and log inspected."
-    },
-    "archive": {
-      "run_id": 52693129195,
-      "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
-      "status": "completed_success",
-      "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 163074420244,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163091528515,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163091784125,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T06:54:55.247388Z",
-      "observed_at": "2026-12-30T09:15:03Z"
-    }
+    "run_id": 52748932497,
+    "job_id": 163260678087,
+    "status": "completed",
+    "conclusion": "success",
+    "tests_run": 142,
+    "tests_passed": 138,
+    "tests_skipped": 4,
+    "policy_enforcement": "passed",
+    "readiness": "passed",
+    "readiness_errors": 0,
+    "observed_at": "2026-12-30T15:18:25Z",
+    "basis": "Actual completed audit job log inspected"
   },
   "tt015_prior_motion_export_review": {
     "episode_id": "TT-015",
@@ -2748,8 +2720,8 @@
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-30T12:18:18Z",
-    "calendar_checked_at": "2026-12-30T12:18:18Z",
+    "checked_at": "2026-12-30T15:18:25Z",
+    "calendar_checked_at": "2026-12-30T15:18:25Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -2854,11 +2826,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "All 36 UUIDs, numeric IDs and provider statuses match ledger; November 13 PUBLISHED, 1 thumbnail ERROR, 2 historical PENDING; December 18 PUBLISHED; January 2 pending. TT-015 original repaired UUID still PUBLISHED, no retry. No provider writes. No new public verification asserted beyond existing records.",
+    "note": "All 36 live provider UUIDs, numeric IDs, platform and statuses matched the ledger. TT-008 both PUBLISHED; TT-015 original repaired UUID PUBLISHED; TT-009 historical thumbnail ERROR with public URL preserved. TT-020 both published, TT-021 both pending; four 5/8 January destinations still missing. No provider writes or new live-publication claims.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-30T12:18:18Z",
+      "checked_at": "2026-12-30T15:18:25Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -2869,8 +2841,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52719842304,
-      "job_id": 163162577298,
+      "run_id": 52748932497,
+      "job_id": 163260678087,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -2879,34 +2851,34 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T12:18:18Z",
-      "basis": "Actual completed job log inspected"
+      "observed_at": "2026-12-30T15:18:25Z",
+      "basis": "Actual completed audit job log inspected"
     },
     "latest_archive_attempt": {
-      "run_id": 52719765956,
-      "source_commit": "d3990d3f55457626b97e94b3987156d2915d0465",
+      "run_id": 52748932642,
+      "source_commit": "a11af7ff021c77fde8e68ff18a1b0764f9149e24",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 163162311162,
+          "job_id": 163260677594,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 163163068101,
+          "job_id": 163261337587,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 163163450215,
+          "job_id": 163261688497,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
+      "observed_at": "2026-12-30T15:18:25Z",
       "public_files_verified": 99,
-      "verified_at": "2026-12-30T09:21:18.593255+00:00",
-      "observed_at": "2026-12-30T12:18:18Z"
+      "verified_at": "2026-12-30T12:24:23.644951Z"
     },
     "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
