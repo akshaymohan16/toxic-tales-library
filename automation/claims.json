@@ -3316,14 +3316,14 @@
       }
     },
     "production:2027-01-08": {
-      "owner_run_id": "publisher:2026-12-29T20:16:47Z",
-      "status": "released",
-      "phase": "research_recovery",
-      "claimed_at": "2026-12-29T20:16:47Z",
-      "expires_at": "2026-12-29T20:16:47Z",
+      "owner_run_id": "publisher:2026-12-30T09:15:03Z",
+      "status": "active",
+      "phase": "paper_retrieval_recovery",
+      "claimed_at": "2026-12-30T09:15:03Z",
+      "expires_at": "2026-12-30T12:15:03Z",
       "episode_id": "TT-023",
       "reconciliation": {
-        "checked_at": "2026-12-29T20:16:47Z",
+        "checked_at": "2026-12-30T09:15:03Z",
         "calendar_entries": 36,
         "jan5_reservations": 0,
         "jan8_reservations": 0,
@@ -3443,5 +3443,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-29T17:15:36Z"
+  "updated_at": "2026-12-30T09:15:03Z"
 }
