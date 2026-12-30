@@ -1,7 +1,7 @@
 {
   "batch_id": "2027-01-04",
   "created_on": "2026-12-28",
-  "updated_at": "2026-12-30T06:10:37Z",
+  "updated_at": "2026-12-30T09:15:03Z",
   "timezone": "Europe/Vienna",
   "status": "in_production",
   "required_success": 4,
@@ -32,8 +32,8 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-30T06:10:37Z",
-    "calendar_checked_at": "2026-12-30T06:10:37Z",
+    "checked_at": "2026-12-30T09:15:03Z",
+    "calendar_checked_at": "2026-12-30T09:15:03Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -55,7 +55,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete six eligible studies, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: supplement tables S8/S17-S19 for venom study remain essential; flea survival benefit is modeled, not direct fitness measurement, and publisher records an affiliation correction. Continue eligible comparison, no render or submission before all gates.",
+    "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -142,7 +142,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-29T17:15:36Z",
+      "checked_at": "2026-12-30T09:15:03Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -153,8 +153,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52605873970,
-      "job_id": 162783323870,
+      "run_id": 52693129065,
+      "job_id": 163074419649,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -163,7 +163,7 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T06:10:37Z",
+      "observed_at": "2026-12-30T09:15:03Z",
       "basis": "Actual completed audit job and log inspected."
     },
     "latest_archive_attempt": {
@@ -190,61 +190,64 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "public_lookup_limit": "Direct public browser lookup failed for TT-020 Instagram and archive; prior independent confirmations retained. Latest actual archive deploy/verify jobs succeeded.",
+    "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52550568067,
+      "run_id": 52693129195,
+      "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 162591490096,
+          "job_id": 163074420244,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 162592524911,
+          "job_id": 163091528515,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 162592954432,
+          "job_id": 163091784125,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-29T17:15:36Z"
+      "public_files_verified": 99,
+      "verified_at": "2026-12-30T06:54:55.247388Z",
+      "observed_at": "2026-12-30T09:15:03Z"
     },
     "latest_archive_workflow": {
-      "run_id": 52605874090,
+      "run_id": 52693129195,
+      "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 162783324809,
+          "job_id": 163074420244,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 162784274445,
+          "job_id": 163091528515,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 162784674253,
+          "job_id": 163091784125,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-30T06:10:37Z"
+      "public_files_verified": 99,
+      "verified_at": "2026-12-30T06:54:55.247388Z",
+      "observed_at": "2026-12-30T09:15:03Z"
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-30T06:10:37Z",
+      "checked_at": "2026-12-30T09:15:03Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -804,11 +807,11 @@
     "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
     "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json"
   },
-  "next_action": "TT-022: complete six eligible studies, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: supplement tables S8/S17-S19 for venom study remain essential; flea survival benefit is modeled, not direct fitness measurement, and publisher records an affiliation correction. Continue eligible comparison, no render or submission before all gates.",
+  "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates.",
   "owner_action_blocker": null,
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-30T06:10:37Z",
-    "calendar_checked_at": "2026-12-30T06:10:37Z",
+    "checked_at": "2026-12-30T09:15:03Z",
+    "calendar_checked_at": "2026-12-30T09:15:03Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -830,7 +833,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete six eligible studies, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: supplement tables S8/S17-S19 for venom study remain essential; flea survival benefit is modeled, not direct fitness measurement, and publisher records an affiliation correction. Continue eligible comparison, no render or submission before all gates.",
+    "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -917,7 +920,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-29T17:15:36Z",
+      "checked_at": "2026-12-30T09:15:03Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -928,8 +931,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52605873970,
-      "job_id": 162783323870,
+      "run_id": 52693129065,
+      "job_id": 163074419649,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -938,7 +941,7 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-30T06:10:37Z",
+      "observed_at": "2026-12-30T09:15:03Z",
       "basis": "Actual completed audit job and log inspected."
     },
     "latest_archive_attempt": {
@@ -965,61 +968,64 @@
       ],
       "observed_at": "2026-12-29T15:13:24Z"
     },
-    "public_lookup_limit": "Direct public browser lookup failed for TT-020 Instagram and archive; prior independent confirmations retained. Latest actual archive deploy/verify jobs succeeded.",
+    "public_lookup_limit": "Anonymous Instagram and archive web probe unavailable; prior positive account analytics preserved. Actual public archive verification succeeded on latest build.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52550568067,
+      "run_id": 52693129195,
+      "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 162591490096,
+          "job_id": 163074420244,
           "name": "build",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 162592524911,
+          "job_id": 163091528515,
           "name": "deploy",
-          "status": "completed",
           "conclusion": "success"
         },
         {
-          "job_id": 162592954432,
+          "job_id": 163091784125,
           "name": "verify-public-media",
-          "status": "completed",
           "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-29T17:15:36Z"
+      "public_files_verified": 99,
+      "verified_at": "2026-12-30T06:54:55.247388Z",
+      "observed_at": "2026-12-30T09:15:03Z"
     },
     "latest_archive_workflow": {
-      "run_id": 52605874090,
+      "run_id": 52693129195,
+      "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
       "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 162783324809,
+          "job_id": 163074420244,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 162784274445,
+          "job_id": 163091528515,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 162784674253,
+          "job_id": 163091784125,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "observed_at": "2026-12-30T06:10:37Z"
+      "public_files_verified": 99,
+      "verified_at": "2026-12-30T06:54:55.247388Z",
+      "observed_at": "2026-12-30T09:15:03Z"
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-30T06:10:37Z",
+      "checked_at": "2026-12-30T09:15:03Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -1267,18 +1273,46 @@
     }
   },
   "latest_post_reconciliation_verification": {
-    "run_id": 52605873970,
-    "job_id": 162783323870,
-    "status": "completed",
-    "conclusion": "success",
-    "tests_run": 142,
-    "tests_passed": 138,
-    "tests_skipped": 4,
-    "policy_enforcement": "passed",
-    "readiness": "passed",
-    "readiness_errors": 0,
-    "observed_at": "2026-12-30T06:10:37Z",
-    "basis": "Actual completed audit job and log inspected."
+    "watchdog": {
+      "run_id": 52693129065,
+      "job_id": 163074419649,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_run": 142,
+      "tests_passed": 138,
+      "tests_skipped": 4,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2026-12-30T09:15:03Z",
+      "basis": "Actual completed audit job and log inspected."
+    },
+    "archive": {
+      "run_id": 52693129195,
+      "source_commit": "a3b666be4152be4273536653c3c45cfdd0bc505d",
+      "status": "completed_success",
+      "conclusion": "success",
+      "actual_jobs": [
+        {
+          "job_id": 163074420244,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 163091528515,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 163091784125,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "public_files_verified": 99,
+      "verified_at": "2026-12-30T06:54:55.247388Z",
+      "observed_at": "2026-12-30T09:15:03Z"
+    }
   },
   "tt023_pending_paper_retrieval": {
     "request_id": "tt023-reserve-20261229",
@@ -1406,5 +1440,61 @@
     },
     "public_checks": "Instagram public page and archive unavailable in browser probe; existing independently verified receipts preserved. Actual prior archive workflow succeeded. TT-008 original UUIDs both PUBLISHED; TT-015 original repaired UUID PUBLISHED; TT-009 YouTube thumbnail ERROR remains with original public URL. 36 calendar entries: 16 November, 18 December, 2 January. No provider writes. Restricted alert search returned no matches.",
     "readiness_issue": "Open historical W51 issue returned by search; no new provider failure; no issue closure performed."
+  },
+  "additional_research_20261230": {
+    "checked_at": "2026-12-30T09:15:03Z",
+    "status": "provisional_research_only",
+    "owl": {
+      "doi": "10.1111/1365-2656.70062",
+      "pmcid": "PMC12214444",
+      "evidence": "Read cached methods, results and discussion through the main limitations. 38 captive subadult owls, repeated four conditions, 1213 usable cue observations, none left the perch. Estimated acoustic interaction +0.319 probability points (95% CI 0.170–0.467), relative to additive prediction, not 32% higher capture success. Dark/silent always first and light/noise always last; habituation demonstrable, trial order confounded. Cannot establish improved hunting, survival or fitness; supplementary models not reviewed. Hold under stakes rule.",
+      "eligible": false
+    },
+    "fresh_leads": [
+      {
+        "pmcid": "PMC12100763",
+        "expected_doi": "10.1002/ece3.71277",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40416756/",
+        "evidence": "Flatworms enter Daphnia brood chamber; 1/8 exposed versus 6/8 control survived nine days; mean offspring 2.25 versus 14.75. Small sample and published Fisher p requires checking; no field population inference."
+      },
+      {
+        "pmcid": "PMC11268889",
+        "expected_doi": "10.7554/eLife.87775",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39046781/",
+        "evidence": "Wild barn owl perching force predicts following sit-and-wait hunting success (odds ratio 0.85 per newton increase); observational, no causal sound or noise manipulation."
+      },
+      {
+        "pmcid": "PMC12501158",
+        "expected_doi": "10.1073/pnas.2518989122",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40991432/",
+        "evidence": "Amoeba predation selects bacterial filament/aggregate forms with growth cost; assess direct quantitative survival comparison and supplements."
+      }
+    ],
+    "duplicate_search": "Scoped GitHub search for all three exact DOIs returned no hits; not exhaustive historical contest audit.",
+    "request_id": "tt023-reserve-20261230",
+    "independent_reviews": "not performed; no signing or render"
+  },
+  "tt023_additional_retrieval": {
+    "request_id": "tt023-reserve-20261230",
+    "request_path": "automation/paper-retrieval-request.json",
+    "status": "request_committed_pending_run",
+    "papers": [
+      {
+        "pmcid": "PMC12100763",
+        "expected_doi": "10.1002/ece3.71277"
+      },
+      {
+        "pmcid": "PMC11268889",
+        "expected_doi": "10.7554/eLife.87775"
+      },
+      {
+        "pmcid": "PMC12501158",
+        "expected_doi": "10.1073/pnas.2518989122"
+      }
+    ],
+    "requested_at": "2026-12-30T09:15:03Z",
+    "prior_request_id": "tt023-reserve-20261229",
+    "prior_report_request_sha256": "c41dfe72bd4fa6f8359b4298dff7d609f63e5521158a1d3ed6803fc40cb8827e",
+    "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates."
   }
 }

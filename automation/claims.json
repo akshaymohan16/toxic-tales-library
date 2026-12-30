@@ -3317,10 +3317,10 @@
     },
     "production:2027-01-08": {
       "owner_run_id": "publisher:2026-12-30T09:15:03Z",
-      "status": "active",
-      "phase": "paper_retrieval_recovery",
+      "status": "released",
+      "phase": "paper_retrieval_requested",
       "claimed_at": "2026-12-30T09:15:03Z",
-      "expires_at": "2026-12-30T12:15:03Z",
+      "expires_at": "2026-12-30T09:15:03Z",
       "episode_id": "TT-023",
       "reconciliation": {
         "checked_at": "2026-12-30T09:15:03Z",
@@ -3329,8 +3329,8 @@
         "jan8_reservations": 0,
         "prior_claim_released": true
       },
-      "next_action": "TT-022: complete final eligible six-study contest and exact scientist/cold-viewer reviews; coho remains provisional. TT-023: official retrieval finished, 3/7 cached and four ineligible, including snow fly; complete venom study methods/supplements and select additional eligible fresh papers. No render or provider submission until all gates pass.",
-      "released_at": "2026-12-29T20:16:47Z",
+      "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates.",
+      "released_at": "2026-12-30T09:15:03Z",
       "tt023_pending_paper_retrieval": {
         "request_id": "tt023-reserve-20261229",
         "papers": [
@@ -3439,7 +3439,30 @@
         ],
         "scientific_review_complete": false
       },
-      "provider_write_occurred": false
+      "provider_write_occurred": false,
+      "pending_additional_retrieval": {
+        "request_id": "tt023-reserve-20261230",
+        "request_path": "automation/paper-retrieval-request.json",
+        "status": "request_committed_pending_run",
+        "papers": [
+          {
+            "pmcid": "PMC12100763",
+            "expected_doi": "10.1002/ece3.71277"
+          },
+          {
+            "pmcid": "PMC11268889",
+            "expected_doi": "10.7554/eLife.87775"
+          },
+          {
+            "pmcid": "PMC12501158",
+            "expected_doi": "10.1073/pnas.2518989122"
+          }
+        ],
+        "requested_at": "2026-12-30T09:15:03Z",
+        "prior_request_id": "tt023-reserve-20261229",
+        "prior_report_request_sha256": "c41dfe72bd4fa6f8359b4298dff7d609f63e5521158a1d3ed6803fc40cb8827e",
+        "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
