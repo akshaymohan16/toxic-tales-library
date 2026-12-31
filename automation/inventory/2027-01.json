@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-31T09:17:22Z",
-  "updated_at": "2026-12-31T09:17:22Z",
+  "observed_at": "2026-12-31T12:15:15Z",
+  "updated_at": "2026-12-31T12:15:15Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -20,8 +20,8 @@
   "quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-31T09:17:22Z",
-    "observed_at": "2026-12-31T09:17:22Z",
+    "calendar_checked_at": "2026-12-31T12:15:15Z",
+    "observed_at": "2026-12-31T12:15:15Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -42,8 +42,8 @@
     "observation_detail": "0 published destinations, 2 scheduled and 16 further regular destinations. Original UUIDs retained."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-31T09:17:22Z",
-    "calendar_checked_at": "2026-12-31T09:17:22Z",
+    "checked_at": "2026-12-31T12:15:15Z",
+    "calendar_checked_at": "2026-12-31T12:15:15Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -65,7 +65,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass.",
+    "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -433,8 +433,8 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass.",
-  "last_provider_reconciled_at": "2026-12-31T09:17:22Z",
+  "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
+  "last_provider_reconciled_at": "2026-12-31T12:15:15Z",
   "latest_post_reconciliation_verification": {
     "run_id": 52914368217,
     "job_id": 163819180668,
@@ -450,8 +450,8 @@
     "basis": "Actual completed audit job/log inspected; TT-009 public metadata verification passed; provider ERROR retained."
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-31T09:17:22Z",
-    "calendar_checked_at": "2026-12-31T09:17:22Z",
+    "checked_at": "2026-12-31T12:15:15Z",
+    "calendar_checked_at": "2026-12-31T12:15:15Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -473,7 +473,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass.",
+    "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -1398,7 +1398,7 @@
   "tt023_fresh_retrieval_20261231": {
     "request_id": "tt023-reserve-20261231",
     "request_path": "automation/paper-retrieval-request.json",
-    "status": "request_committed_pending_run",
+    "status": "completed_success",
     "requested_at": "2026-12-31T09:17:22Z",
     "slot": "2027-01-08T10:00:00+01:00",
     "episode_id": "TT-023",
@@ -1416,6 +1416,69 @@
         "expected_doi": "10.1093/beheco/arag047"
       }
     ],
-    "next_action": "Find push-triggered official retrieval workflow for this request, match request hash, read actual jobs and complete cached papers plus essential supplements; check all prior contests and rights before eligibility."
+    "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
+    "source_commit": "d78ceaf9e83daefa7dd288e58f91feb87fb0511f",
+    "run_id": 52939048832,
+    "actual_jobs": [
+      {
+        "job_id": 163900348614,
+        "name": "tests",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 163900448804,
+        "name": "retrieve",
+        "conclusion": "success"
+      }
+    ],
+    "observed_at": "2026-12-31T12:15:15Z",
+    "cache_commit": "94b55390483d23beafc0aee8ee941db95c4e20ba",
+    "report_request_sha256": "4534964d011dc278df1faf47b1997d9b3691915df702b52614753094f1e8f79a",
+    "scientific_review_complete": false
+  },
+  "research_review_20261231_1215": {
+    "checked_at": "2026-12-31T12:15:15Z",
+    "status": "provisional_research_only",
+    "eligible": false,
+    "request_id": "tt023-reserve-20261231",
+    "run_id": 52939048832,
+    "actual_jobs": [
+      {
+        "job_id": 163900348614,
+        "name": "tests",
+        "conclusion": "success"
+      },
+      {
+        "job_id": 163900448804,
+        "name": "retrieve",
+        "conclusion": "success"
+      }
+    ],
+    "cache_commit": "94b55390483d23beafc0aee8ee941db95c4e20ba",
+    "report_request_sha256": "4534964d011dc278df1faf47b1997d9b3691915df702b52614753094f1e8f79a",
+    "request_id_and_three_papers_matched": true,
+    "request_sha256_independently_recomputed": false,
+    "cache_result": "All three cached with CC BY article-level licence; no supplementary assets cached.",
+    "katydid": {
+      "doi": "10.1371/journal.pbio.3003468",
+      "pmcid": "PMC12582443",
+      "finding": "1296 paper targets with thawed mealworm bait, 16 blocks of 81, nine treatment combinations, three UK woodland sites. 513 classified avian attacks; 51.9% nonavian signs censored, 1.9% lost, 6.3% survived final check. Mixed Cox model site/block random effects; colour by shape interaction p=.043, colour main p=.342 and shape main p=.053. Green oval reference best, but pairwise Table A not yet inspected. Direct bird cognition and live katydid survival not measured. No universal claim that either trait never helps.",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003468",
+      "provisional_score": {
+        "surprise": 2,
+        "stakes": 2,
+        "evidence": 2,
+        "clarity": 2,
+        "retell": 2,
+        "story": 10,
+        "science": 8
+      },
+      "rights": "Paper CC BY, separately credited third-party images not cleared; original labelled paper-target reconstruction possible.",
+      "limits": "Main results and field protocol examined from cached text, full comparative methods and S1 actual tables outstanding. No final eligibility."
+    },
+    "other_candidates": "Beetle and robotic moth caches present; metadata checked, complete main texts and supplements not yet read in this run. No selection.",
+    "notices": "Fresh DOI searches for coho, katydid, beetle and moth found matching publisher/PubMed records; no correction/retraction notice surfaced in these results; not exhaustive.",
+    "independent_reviews": "Unavailable in this run; no self-review substituted.",
+    "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval."
   }
 }
