@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
   "timezone": "Europe/Vienna",
-  "observed_at": "2026-12-31T12:15:15Z",
-  "updated_at": "2026-12-31T12:15:15Z",
+  "observed_at": "2026-12-31T15:14:15Z",
+  "updated_at": "2026-12-31T15:14:15Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -20,8 +20,8 @@
   "quota": {
     "month": "2027-01",
     "observed_used": 0,
-    "calendar_checked_at": "2026-12-31T12:15:15Z",
-    "observed_at": "2026-12-31T12:15:15Z",
+    "calendar_checked_at": "2026-12-31T15:14:15Z",
+    "observed_at": "2026-12-31T15:14:15Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -42,8 +42,8 @@
     "observation_detail": "0 published destinations, 2 scheduled and 16 further regular destinations. Original UUIDs retained."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2026-12-31T12:15:15Z",
-    "calendar_checked_at": "2026-12-31T12:15:15Z",
+    "checked_at": "2026-12-31T15:14:15Z",
+    "calendar_checked_at": "2026-12-31T15:14:15Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -148,11 +148,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "36 November–January live records matched ledger UUID, numeric ID, network where present, and status. TT-008 original pair and TT-015 original repaired Reel preserved; TT-009 original thumbnail warning retained. No new public playback verification, no provider mutation.",
+    "note": "36 live records matched exact UUID, numeric ID and status. Original TT-008 pair, TT-015 repair, TT-020 and TT-021 retained. No provider writes. No new public playback asserted.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-31T06:12:28Z",
+      "checked_at": "2026-12-31T15:14:15Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -163,8 +163,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 52914368217,
-      "job_id": 163819180668,
+      "run_id": 52963337971,
+      "job_id": 163981310680,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -173,8 +173,7 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-31T09:17:22Z",
-      "basis": "Actual completed audit job/log inspected; TT-009 public metadata verification passed; provider ERROR retained."
+      "observed_at": "2026-12-31T15:14:15Z"
     },
     "latest_archive_attempt": {
       "run_id": 52831859398,
@@ -206,30 +205,12 @@
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 52831859398,
-      "source_commit": "3672775a8abfca40d2c32faf1378ea4ff1cf8981",
+      "run_id": 52963337969,
+      "source_commit": "72f79f322eccdbe509605e555ffa7e5b98eacbd6",
       "status": "completed_success",
       "conclusion": "success",
-      "actual_jobs": [
-        {
-          "job_id": 163543325118,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163544480466,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163544846038,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
       "public_files_verified": 99,
-      "verified_at": "2026-12-30T20:20:26.572509Z",
-      "observed_at": "2026-12-31T06:12:28Z"
+      "observed_at": "2026-12-31T15:14:15Z"
     },
     "latest_archive_workflow": {
       "run_id": 52914349639,
@@ -260,7 +241,7 @@
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-31T09:17:22Z",
+      "checked_at": "2026-12-31T15:14:15Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -434,7 +415,7 @@
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
   "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
-  "last_provider_reconciled_at": "2026-12-31T12:15:15Z",
+  "last_provider_reconciled_at": "2026-12-31T15:14:15Z",
   "latest_post_reconciliation_verification": {
     "run_id": 52914368217,
     "job_id": 163819180668,
@@ -1480,5 +1461,21 @@
     "notices": "Fresh DOI searches for coho, katydid, beetle and moth found matching publisher/PubMed records; no correction/retraction notice surfaced in these results; not exhaustive.",
     "independent_reviews": "Unavailable in this run; no self-review substituted.",
     "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval."
+  },
+  "research_review_20261231_1514": {
+    "checked_at": "2026-12-31T15:14:15Z",
+    "status": "provisional_research_only",
+    "eligible": false,
+    "beetle": {
+      "doi": "10.1093/beheco/araf064",
+      "pmcid": "PMC12302502",
+      "finding": "Cached Methods, Results, Tables 1–3 and Discussion inspected. 110 beetles from eight species, four ant colonies, randomized repeated background treatments. Table 1 estimated detection 34% fully cloaked vs 57% uncloaked, conditional aggression 15% vs 21%; partially cloaked conditional aggression 8%. Cloaking contrast is between species after failed experimental removal. Do not infer causal cloak effect, chemical mechanism or survival. Supplements and asset rights not cleared.",
+      "decision": "reserve only"
+    },
+    "katydid": {
+      "doi": "10.1371/journal.pbio.3003468",
+      "finding": "Publisher main text confirms colour effect only for oval target class (p=.028), colour-by-shape interaction p=.043, but S1 Table A pairwise contrasts remain inaccessible via DOI lookup. Hold eligibility."
+    },
+    "independent_reviews": "No independent reviewers available in this execution; no signing or rendering."
   }
 }
