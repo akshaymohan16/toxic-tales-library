@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-31T09:17:22Z",
+  "status": "provisional_research_only",
+  "eligible": false,
+  "prior_request_id": "tt023-reserve-20261230",
+  "prior_request_report_read": true,
+  "prior_request_archive": "automation/history/paper-retrieval-report-tt023-20261230.json",
+  "fresh_paper_request": {
+    "request_id": "tt023-reserve-20261231",
+    "request_path": "automation/paper-retrieval-request.json",
+    "status": "request_committed_pending_run",
+    "requested_at": "2026-12-31T09:17:22Z",
+    "slot": "2027-01-08T10:00:00+01:00",
+    "episode_id": "TT-023",
+    "papers": [
+      {
+        "pmcid": "PMC12302502",
+        "expected_doi": "10.1093/beheco/araf064"
+      },
+      {
+        "pmcid": "PMC12582443",
+        "expected_doi": "10.1371/journal.pbio.3003468"
+      },
+      {
+        "pmcid": "PMC13190295",
+        "expected_doi": "10.1093/beheco/arag047"
+      }
+    ],
+    "next_action": "Find push-triggered official retrieval workflow for this request, match request hash, read actual jobs and complete cached papers plus essential supplements; check all prior contests and rights before eligibility."
+  },
+  "findings": [
+    {
+      "doi": "10.1093/beheco/araf064",
+      "pmcid": "PMC12302502",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12302502/",
+      "finding": "Naturally soil-cloaked beetles were estimated to be detected less often than uncloaked beetles (34% versus 57%); conditional aggression estimates 15% versus 21%. Distinct species comparison, not experimentally stripped; no demonstrated survival effect.",
+      "gate": "full cached methods/results, comparison confounds, rights and historical contest eligibility outstanding"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3003468",
+      "pmcid": "PMC12582443",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003468",
+      "finding": "Among 1296 artificial mealworm-baited targets across 16 blocks at three woodland sites, colour and shape interacted; green oval targets persisted best despite brown surroundings. No live katydid survival or evolution claim.",
+      "gate": "essential supplement and complete cache needed; check pairwise contrast, censored attacks and rights"
+    },
+    {
+      "doi": "10.1093/beheco/arag047",
+      "pmcid": "PMC13190295",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13190295/",
+      "finding": "Robotic moth motion may interrupt an approaching predator; no significant treatment latency difference; potential fixed-order confounding. No fitness result established.",
+      "gate": "complete cached paper and supplement review required; reject unless measured biological stakes support narration"
+    }
+  ],
+  "freshness": "Three DOIs absent from current story_leads.json; all historical contests and released/abandoned topic exclusions still require checking.",
+  "creative_test": "Earlier visible stakes and measured result. Recent Instagram organic watch and share signals checked separately; no comparable-age snapshots or reported retention percentages. YouTube query returned no video rows; unavailable, not zero. No raw private metrics stored. Public wildlife sound and encounter examples support testing a visible clue, but public play counts do not measure retention, and same-page lower-performing controls were unavailable.",
+  "independent_reviews": "No genuinely independent scientist or cold-viewer exact narration review obtained. Do not sign or render.",
+  "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass."
+}

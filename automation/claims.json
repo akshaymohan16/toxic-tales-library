@@ -2938,10 +2938,10 @@
       "episode_id": "TT-022",
       "owner_run_id": "publisher:2026-12-31T09:17:22Z",
       "claimed_at": "2026-12-31T09:17:22Z",
-      "expires_at": "2026-12-31T09:47:22Z",
+      "expires_at": "2026-12-31T09:17:22Z",
       "phase": "research_recovery",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "guard": "Live calendar reconciled, no 5 Jan reservations, previous claim released, no external writes. Reacquire only via expected-head CAS.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3194,7 +3194,7 @@
           }
         }
       },
-      "next_action": "TT-022: complete final eligible six-study contest and exact scientist/cold-viewer reviews; coho remains provisional. TT-023: official retrieval finished, 3/7 cached and four ineligible, including snow fly; complete venom study methods/supplements and select additional eligible fresh papers. No render or provider submission until all gates pass.",
+      "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass.",
       "reconciliation": {
         "checked_at": "2026-12-31T09:17:22Z",
         "calendar_entries": 36,
@@ -3203,7 +3203,7 @@
         "prior_claim_released": true
       },
       "previous_owner": "publisher:2026-12-29T20:16:47Z",
-      "released_at": "2026-12-29T20:16:47Z",
+      "released_at": "2026-12-31T09:17:22Z",
       "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
       "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json",
       "tt023_pending_paper_retrieval": {
@@ -3317,10 +3317,10 @@
     },
     "production:2027-01-08": {
       "owner_run_id": "publisher:2026-12-31T09:17:22Z",
-      "status": "active",
-      "phase": "research_recovery",
+      "status": "released",
+      "phase": "paper_retrieval_requested",
       "claimed_at": "2026-12-31T09:17:22Z",
-      "expires_at": "2026-12-31T09:47:22Z",
+      "expires_at": "2026-12-31T09:17:22Z",
       "episode_id": "TT-023",
       "reconciliation": {
         "checked_at": "2026-12-31T09:17:22Z",
@@ -3329,8 +3329,8 @@
         "jan8_reservations": 0,
         "prior_claim_released": true
       },
-      "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates.",
-      "released_at": "2026-12-30T09:15:03Z",
+      "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass.",
+      "released_at": "2026-12-31T09:17:22Z",
       "tt023_pending_paper_retrieval": {
         "request_id": "tt023-reserve-20261229",
         "papers": [
@@ -3463,7 +3463,30 @@
         "prior_report_request_sha256": "c41dfe72bd4fa6f8359b4298dff7d609f63e5521158a1d3ed6803fc40cb8827e",
         "next_action": "TT-022: finish coho eligibility, historical contest exclusion and independent scientist/cold-viewer exact narration reviews. TT-023: inspect actual tt023-reserve-20261230 retrieval jobs and matching request hash; review the three additional candidates, then select only if eligible. Owl cue response does not establish hunting success. No render or scheduling before gates."
       },
-      "previous_owner": "publisher:2026-12-30T09:15:03Z"
+      "previous_owner": "publisher:2026-12-30T09:15:03Z",
+      "tt023_fresh_retrieval_20261231": {
+        "request_id": "tt023-reserve-20261231",
+        "request_path": "automation/paper-retrieval-request.json",
+        "status": "request_committed_pending_run",
+        "requested_at": "2026-12-31T09:17:22Z",
+        "slot": "2027-01-08T10:00:00+01:00",
+        "episode_id": "TT-023",
+        "papers": [
+          {
+            "pmcid": "PMC12302502",
+            "expected_doi": "10.1093/beheco/araf064"
+          },
+          {
+            "pmcid": "PMC12582443",
+            "expected_doi": "10.1371/journal.pbio.3003468"
+          },
+          {
+            "pmcid": "PMC13190295",
+            "expected_doi": "10.1093/beheco/arag047"
+          }
+        ],
+        "next_action": "Find push-triggered official retrieval workflow for this request, match request hash, read actual jobs and complete cached papers plus essential supplements; check all prior contests and rights before eligibility."
+      }
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
