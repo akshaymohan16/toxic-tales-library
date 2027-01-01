@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
   "timezone": "Europe/Vienna",
-  "observed_at": "2027-01-01T15:16:23Z",
-  "updated_at": "2027-01-01T15:16:23Z",
+  "observed_at": "2027-01-01T17:19:35Z",
+  "updated_at": "2027-01-01T17:19:35Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -20,8 +20,8 @@
   "quota": {
     "month": "2027-01",
     "observed_used": 2,
-    "calendar_checked_at": "2027-01-01T15:16:23Z",
-    "observed_at": "2027-01-01T15:16:23Z",
+    "calendar_checked_at": "2027-01-01T17:19:35Z",
+    "observed_at": "2027-01-01T17:19:35Z",
     "full_month_calendar_verified": true,
     "observation_basis": "Metricool calendar reconciled to persisted usage baseline",
     "usage_baseline": {
@@ -42,7 +42,7 @@
     "observation_detail": "Two January provider PUBLISHED identities count toward quota regardless of outstanding independent live verification; 16 future regular destinations. Projected 18/20. No uncertain writes."
   },
   "latest_live_reconciliation": {
-    "checked_at": "2027-01-01T15:16:23Z",
+    "checked_at": "2027-01-01T17:19:35Z",
     "calendar_checked_at": "2027-01-01T15:16:23Z",
     "brand_id": 7937614,
     "accounts": {
@@ -327,6 +327,44 @@
       "run_id": 53118315153,
       "job_id": 164487570448,
       "artifact_id": 18392727803
+    },
+    "latest_observation": {
+      "checked_at": "2027-01-01T17:19:35Z",
+      "calendar_entries": 36,
+      "matched_uuid_id_network_status": 36,
+      "january_entries": 2,
+      "january_published": 2,
+      "january_reserved": 0,
+      "january_projected": 18,
+      "missing_next_week_destinations": 4,
+      "provider_writes": 0,
+      "alerts_matching": 0,
+      "instagram_analytics_rows": 0,
+      "public_instagram_lookup": "inaccessible",
+      "tt021_instagram_uuid": "3686828789759626488",
+      "tt021_instagram_status": "PUBLISHED",
+      "tt021_independent_confirmation": "pending",
+      "tt008_original_receipts_preserved": true,
+      "tt015_original_uuid_published": true,
+      "tt009_warning_retained": true,
+      "latest_watchdog": {
+        "run_id": 53157767104,
+        "job_id": 164611170457,
+        "conclusion": "failure",
+        "tests": "passed, four skipped",
+        "policy_enforcement": "passed",
+        "readiness_errors": [
+          "TT-021-YOUTUBE-SHORT: one approved source Instagram Reel is required",
+          "TT-021-REEL pending_confirmation; preserve original UUID"
+        ]
+      },
+      "latest_archive": {
+        "run_id": 53157767069,
+        "conclusion": "success",
+        "public_files_verified": 99,
+        "verified_at": "2027-01-01T15:22:06.013707+00:00"
+      },
+      "note": "Full Jan calendar: both TT-021 UUIDs PUBLISHED, no future reservations. All 36 historical/current provider records manually compared by UUID, numeric ID, network and status against ledger; TT-008 one-off, TT-015 repaired original, TT-009 warning preserved. Gmail restricted query returned no alerts. Independent Jan 1 Reel analytics returned zero rows; direct permalink inaccessible; preserve TT-021 Instagram pending confirmation, no retry. No independent reviewer available; no eligible final contest or new release."
     }
   },
   "tt021_pending_provider_byte_verification": {
@@ -444,7 +482,7 @@
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
   "next_action": "Recheck TT-021 independent Reel analytics and permalink; preserve original UUID. TT-022 January 5 and TT-023 January 8 have no reservations. Resume completed official retrieval results, exclude inaccessible essential supplements (katydid held outside eligible contest), finish evidence and rights checks and obtain independent scientist and cold-viewer exact narration passes before signing or rendering. No separate reviewers available in this run.",
-  "last_provider_reconciled_at": "2027-01-01T15:16:23Z",
+  "last_provider_reconciled_at": "2027-01-01T17:19:35Z",
   "latest_post_reconciliation_verification": {
     "watchdog": {
       "run_id": 53118474146,
@@ -488,292 +526,42 @@
     }
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2027-01-01T15:16:23Z",
-    "calendar_checked_at": "2027-01-01T15:16:23Z",
-    "brand_id": 7937614,
-    "accounts": {
-      "instagram": "toxic_tales_eco",
-      "youtube": "UCDvftxMMdtGSntm-ezcPfCg"
-    },
-    "timezone": "Europe/Vienna",
-    "december_entries": 18,
-    "december_published": 18,
-    "december_reserved": 0,
-    "december_projected": 18,
-    "december_unresolved": 0,
+    "checked_at": "2027-01-01T17:19:35Z",
+    "calendar_entries": 36,
+    "matched_uuid_id_network_status": 36,
     "january_entries": 2,
     "january_published": 2,
     "january_reserved": 0,
     "january_projected": 18,
-    "calendar_entries": 36,
-    "cap": 20,
     "missing_next_week_destinations": 4,
     "provider_writes": 0,
-    "created_destinations": 0,
-    "owner_action_blockers": [],
-    "next_action": "Recheck TT-021 independent Reel analytics and permalink; preserve original UUID. TT-022 January 5 and TT-023 January 8 have no reservations. Resume completed official retrieval results, exclude inaccessible essential supplements (katydid held outside eligible contest), finish evidence and rights checks and obtain independent scientist and cold-viewer exact narration passes before signing or rendering. No separate reviewers available in this run.",
-    "provider_receipts": [
-      {
-        "episode_id": "TT-020",
-        "platform": "instagram",
-        "metricool_id": "485432714",
-        "metricool_uuid": "-6461459604921564508",
-        "provider_status": "PUBLISHED",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-14568053788353713819.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
-        "public_url": "https://www.instagram.com/reel/DhhuFnIN8um/",
-        "live_verification": {
-          "decision": "pass",
-          "url": "https://www.instagram.com/reel/DhhuFnIN8um/",
-          "checked_at": "2026-12-29T09:49:39.352Z",
-          "verification_basis": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
-          "instagram_handle": "toxic_tales_eco",
-          "instagram_media_id": "18137499244745411",
-          "analytics_timestamp": "20261229091005"
-        }
-      },
-      {
-        "episode_id": "TT-020",
-        "platform": "youtube",
-        "metricool_id": "485432834",
-        "metricool_uuid": "8515818468290150853",
-        "provider_status": "PUBLISHED",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4027010049538704230.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777473962,
-        "release_fingerprint": "dbd0d4c88b867c8c3a822f2cb10b3b83c4707bac58e5a7af28eb3cc02f78378f",
-        "reported_public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
-        "public_url": "https://www.youtube.com/shorts/ptCszuX0xgk",
-        "live_verification": {
-          "decision": "pass",
-          "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
-          "checked_at": "2026-12-29T09:17:06.513030+00:00",
-          "video_id": "ptCszuX0xgk",
-          "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
-          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
-          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
-          "run_id": 52489397928,
-          "job_id": 162383438353,
-          "artifact_id": 18130787529
-        }
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "instagram",
-        "metricool_id": "485433044",
-        "metricool_uuid": "3686828789759626488",
-        "provider_status": "PUBLISHED",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
-        "reported_public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
-        "live_verification": {
-          "decision": "pending",
-          "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
-          "checked_at": "2027-01-01T15:16:23Z",
-          "verification_basis": "Original UUID is PUBLISHED in full January planner with matching permalink; January 1 independent account Reel analytics returned zero rows and exact public permalink/search did not yield accessible verification. Do not retry."
-        }
-      },
-      {
-        "episode_id": "TT-021",
-        "platform": "youtube",
-        "metricool_id": "485433089",
-        "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PUBLISHED",
-        "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
-        "verified_readback": true,
-        "provider_bytes_verified": true,
-        "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
-        "reported_public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
-        "live_verification": {
-          "decision": "pass",
-          "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
-          "checked_at": "2027-01-01T09:18:45.720857+00:00",
-          "video_id": "4DDdUx9WxZk",
-          "title": "Can a Toad Change How Many Seeds Ants Remove? | Toxic Tales",
-          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
-          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 53118315153. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
-          "run_id": 53118315153,
-          "job_id": 164487570448,
-          "artifact_id": 18392727803
-        },
-        "public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk"
-      }
-    ],
-    "verified_release_run": 51776796934,
-    "verification_by_episode": {
-      "TT-020": 51777473962,
-      "TT-021": 51777522631
-    },
-    "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
-    "status": "reconciled",
-    "note": "36 live November, December and January provider entries matched all 36 ledger records by network, UUID, numeric ID and status. TT-008 one-off original receipts and TT-015 repaired original receipt preserved. TT-009 warning unchanged. No new or altered provider items.",
-    "november_entries": 16,
-    "matched_provider_entries": 36,
-    "access_alert_check": {
-      "checked_at": "2027-01-01T15:16:23Z",
-      "matching_messages": 0,
-      "newer_revocation_found": false
-    },
-    "tt008_exact_records": true,
-    "tt008_authorization_timestamp_discrepancy_preserved": true,
-    "tt009_warning_retained": true,
+    "alerts_matching": 0,
+    "instagram_analytics_rows": 0,
+    "public_instagram_lookup": "inaccessible",
+    "tt021_instagram_uuid": "3686828789759626488",
+    "tt021_instagram_status": "PUBLISHED",
+    "tt021_independent_confirmation": "pending",
+    "tt008_original_receipts_preserved": true,
     "tt015_original_uuid_published": true,
-    "tt019_both_verified": true,
-    "metadata_variance": [],
+    "tt009_warning_retained": true,
     "latest_watchdog": {
-      "run_id": 53137311820,
-      "job_id": 164546987013,
-      "status": "completed",
+      "run_id": 53157767104,
+      "job_id": 164611170457,
       "conclusion": "failure",
       "tests": "passed, four skipped",
       "policy_enforcement": "passed",
       "readiness_errors": [
         "TT-021-YOUTUBE-SHORT: one approved source Instagram Reel is required",
-        "TT-021-REEL pending independent confirmation; preserve original UUID"
+        "TT-021-REEL pending_confirmation; preserve original UUID"
       ]
     },
-    "latest_archive_attempt": {
-      "run_id": 53118474172,
-      "source_commit": "d027ec42f072c9b06f6bfb55d4ce5ae4ba51736f",
-      "status": "completed_success",
-      "conclusion": "success",
-      "public_files_verified": 99,
-      "actual_jobs": [
-        {
-          "job_id": 164488651152,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164489171039,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164489356138,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "verified_at": "2027-01-01T09:24:02.893351+00:00",
-      "observed_at": "2027-01-01T12:14:16Z"
-    },
-    "public_lookup_limit": "Original UUID is PUBLISHED in full January planner with matching permalink; January 1 independent account Reel analytics returned zero rows and exact public permalink/search did not yield accessible verification. Do not retry.",
-    "readiness_issue": "TT-021 Instagram independent confirmation outstanding",
-    "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 53137311742,
+      "run_id": 53157767069,
       "conclusion": "success",
       "public_files_verified": 99,
-      "verified_at": "2027-01-01T12:20:37.982049Z"
+      "verified_at": "2027-01-01T15:22:06.013707+00:00"
     },
-    "latest_archive_workflow": {
-      "run_id": 53118474172,
-      "source_commit": "d027ec42f072c9b06f6bfb55d4ce5ae4ba51736f",
-      "status": "completed_success",
-      "conclusion": "success",
-      "public_files_verified": 99,
-      "actual_jobs": [
-        {
-          "job_id": 164488651152,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164489171039,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164489356138,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "verified_at": "2027-01-01T09:24:02.893351+00:00",
-      "observed_at": "2027-01-01T12:14:16Z"
-    },
-    "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
-    "gmail_alert_check": {
-      "checked_at": "2027-01-01T15:16:23Z",
-      "matching_messages": 0,
-      "newer_revocation_found": false
-    },
-    "tt020_youtube_public_verification": {
-      "decision": "pass",
-      "url": "https://www.youtube.com/shorts/ptCszuX0xgk",
-      "checked_at": "2026-12-29T09:17:06.513030+00:00",
-      "video_id": "ptCszuX0xgk",
-      "title": "How Does a Guppy Launch Itself Out of Water? | Toxic Tales",
-      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
-      "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 52489397928. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
-      "run_id": 52489397928,
-      "job_id": 162383438353,
-      "artifact_id": 18130787529
-    },
-    "tt020_instagram_independent_verification": "Instagram Reel analytics for this account returned the exact caption, DOI, Reel ID and permalink matching the original published reservation. Anonymous playback was not checked.",
-    "post_update_watchdog": {
-      "run_id": 53118474146,
-      "job_id": 164488084460,
-      "status": "completed",
-      "conclusion": "failure",
-      "tests_run": 142,
-      "tests_passed": 138,
-      "tests_skipped": 4,
-      "policy_enforcement": "passed",
-      "readiness": "failed",
-      "readiness_errors": 1,
-      "observed_at": "2027-01-01T12:14:16Z",
-      "basis": "Actual audit log: TT-021-REEL remains pending_confirmation despite Metricool PUBLISHED; preserve the existing UUID. TT-009 thumbnail-only ERROR warning remains preserved."
-    },
-    "post_update_archive_run": {
-      "run_id": 53118474172,
-      "source_commit": "d027ec42f072c9b06f6bfb55d4ce5ae4ba51736f",
-      "status": "completed_success",
-      "conclusion": "success",
-      "public_files_verified": 99,
-      "actual_jobs": [
-        {
-          "job_id": 164488651152,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164489171039,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164489356138,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "verified_at": "2027-01-01T09:24:02.893351+00:00",
-      "observed_at": "2027-01-01T12:14:16Z"
-    },
-    "matched_by_uuid_and_status": 36,
-    "tt021_youtube_public_verification": {
-      "decision": "pass",
-      "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
-      "checked_at": "2027-01-01T09:18:45.720857+00:00",
-      "video_id": "4DDdUx9WxZk",
-      "title": "Can a Toad Change How Many Seeds Ants Remove? | Toxic Tales",
-      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
-      "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 53118315153. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
-      "run_id": 53118315153,
-      "job_id": 164487570448,
-      "artifact_id": 18392727803
-    }
+    "note": "Full Jan calendar: both TT-021 UUIDs PUBLISHED, no future reservations. All 36 historical/current provider records manually compared by UUID, numeric ID, network and status against ledger; TT-008 one-off, TT-015 repaired original, TT-009 warning preserved. Gmail restricted query returned no alerts. Independent Jan 1 Reel analytics returned zero rows; direct permalink inaccessible; preserve TT-021 Instagram pending confirmation, no retry. No independent reviewer available; no eligible final contest or new release."
   },
   "living_proof_replacements": {
     "checked_at": "2026-12-25T11:25:44Z",
@@ -887,7 +675,7 @@
     "workflow_prompts_verified": true,
     "alerts": "Creation records for the two replacements only. No publication notification."
   },
-  "last_calendar_readback": "2026-12-29T17:15:36Z",
+  "last_calendar_readback": "2027-01-01T17:19:35Z",
   "pending_paper_retrieval": {
     "request_id": "tt022-contest-20261228",
     "request_path": "automation/paper-retrieval-request.json",
