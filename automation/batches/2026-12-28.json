@@ -1,9 +1,9 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2026-12-31T20:18:22Z",
+  "updated_at": "2027-01-01T09:15:10Z",
   "timezone": "Europe/Vienna",
-  "status": "tuesday_published_friday_scheduled_verified",
+  "status": "provider_published_friday_independent_confirmation_pending",
   "required_success": 4,
   "slots": [
     {
@@ -60,33 +60,47 @@
     {
       "date": "2027-01-01T10:00:00+01:00",
       "platform": "instagram",
-      "status": "scheduled_verified",
+      "status": "pending_confirmation",
       "episode_id": "TT-021",
       "format": "REEL",
       "metricool_id": "485433044",
       "metricool_uuid": "3686828789759626488",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-30T20:14:20Z",
-      "provider_status": "PENDING"
+      "provider_readback_checked_at": "2027-01-01T09:15:10Z",
+      "provider_status": "PUBLISHED",
+      "reported_public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+      "live_verification": {
+        "decision": "pending",
+        "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+        "checked_at": "2027-01-01T09:15:10Z",
+        "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
+      }
     },
     {
       "date": "2027-01-01T10:00:00+01:00",
       "platform": "youtube",
-      "status": "scheduled_verified",
+      "status": "pending_confirmation",
       "episode_id": "TT-021",
       "format": "SHORT",
       "metricool_id": "485433089",
       "metricool_uuid": "-4718834084926962199",
       "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
       "provider_byte_verification_run": 51777522631,
-      "provider_readback_checked_at": "2026-12-30T20:14:20Z",
-      "provider_status": "PENDING"
+      "provider_readback_checked_at": "2027-01-01T09:15:10Z",
+      "provider_status": "PUBLISHED",
+      "reported_public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+      "live_verification": {
+        "decision": "pending",
+        "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+        "checked_at": "2027-01-01T09:15:10Z",
+        "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
+      }
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2026-12-31T20:18:22Z",
-    "calendar_checked_at": "2026-12-31T20:18:22Z",
+    "checked_at": "2027-01-01T09:15:10Z",
+    "calendar_checked_at": "2027-01-01T09:15:10Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -99,8 +113,8 @@
     "december_projected": 18,
     "december_unresolved": 0,
     "january_entries": 2,
-    "january_published": 0,
-    "january_reserved": 2,
+    "january_published": 2,
+    "january_reserved": 0,
     "january_projected": 18,
     "calendar_entries": 36,
     "cap": 20,
@@ -108,7 +122,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete eligible scored contest and independent scientist/cold-viewer exact narration reviews. TT-023: beetle study is comparative by species because cloak removal failed; hold causal pitch. Katydid essential pairwise supplement and eligibility outstanding. No production signing, render or provider writes. Resume research under ownership checks.",
+    "next_action": "TT-021: both original UUIDs provider PUBLISHED, independent Instagram analytics and public web unavailable; initiate exact YouTube public title/channel probe and recheck Instagram analytics. No resubmission. TT-022/023: independent scientific and cold-viewer reviews and eligibility still required before signing; no render or provider writes.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -164,24 +178,38 @@
         "platform": "instagram",
         "metricool_id": "485433044",
         "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
         "verified_readback": true,
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
+        "reported_public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+        "live_verification": {
+          "decision": "pending",
+          "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+          "checked_at": "2027-01-01T09:15:10Z",
+          "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
+        }
       },
       {
         "episode_id": "TT-021",
         "platform": "youtube",
         "metricool_id": "485433089",
         "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
         "verified_readback": true,
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
+        "reported_public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+        "live_verification": {
+          "decision": "pending",
+          "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+          "checked_at": "2027-01-01T09:15:10Z",
+          "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
+        }
       }
     ],
     "verified_release_run": 51776796934,
@@ -191,11 +219,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "36 live records match ledger by network, UUID, numeric ID and status. TT-009 thumbnail warning and two legacy PENDING items retained; no provider writes. TT-015 original repaired UUID PUBLISHED. TT-021 both PENDING before due time. No fresh playback claimed.",
+    "note": "36 live records match UUID and numeric ID; two TT-021 status transitions PENDING to PUBLISHED recorded, independent live checks pending. Prior historical status unchanged.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-31T20:18:22Z",
+      "checked_at": "2027-01-01T09:15:10Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -206,8 +234,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 53006595318,
-      "job_id": 164125786788,
+      "run_id": 53099186341,
+      "job_id": 164428065654,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -216,8 +244,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-31T20:18:22Z",
-      "basis": "Actual audit job and log inspected."
+      "observed_at": "2027-01-01T09:15:10Z",
+      "basis": "Actual audit job and log inspected, before TT-021 provider transition."
     },
     "latest_archive_attempt": {
       "run_id": 52831859398,
@@ -249,30 +277,29 @@
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 53006595362,
-      "source_commit": "fa93b1fe462500f174a28d16c931c1d41cebe51d",
+      "run_id": 53099186356,
+      "source_commit": "1c216c3900013d07ab7c74f1b5d5d6ec1965c37b",
       "status": "completed_success",
       "conclusion": "success",
+      "public_files_verified": 99,
       "actual_jobs": [
         {
-          "job_id": 164125721707,
+          "job_id": 164428065418,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164126517441,
+          "job_id": 164428493350,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164126790212,
+          "job_id": 164428667601,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-31T17:17:57.805728Z",
-      "observed_at": "2026-12-31T20:18:22Z"
+      "observed_at": "2027-01-01T09:15:10Z"
     },
     "latest_archive_workflow": {
       "run_id": 53006595362,
@@ -302,7 +329,7 @@
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-31T20:18:22Z",
+      "checked_at": "2027-01-01T09:15:10Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -476,7 +503,7 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "TT-022: complete eligible scored contest and independent scientist/cold-viewer exact narration reviews. TT-023: beetle study is comparative by species because cloak removal failed; hold causal pitch. Katydid essential pairwise supplement and eligibility outstanding. No production signing, render or provider writes. Resume research under ownership checks.",
+  "next_action": "TT-021: both original UUIDs provider PUBLISHED, independent Instagram analytics and public web unavailable; initiate exact YouTube public title/channel probe and recheck Instagram analytics. No resubmission. TT-022/023: independent scientific and cold-viewer reviews and eligibility still required before signing; no render or provider writes.",
   "latest_post_reconciliation_verification": {
     "run_id": 53006595318,
     "job_id": 164125786788,
@@ -492,8 +519,8 @@
     "basis": "Actual audit job and log inspected."
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2026-12-31T20:18:22Z",
-    "calendar_checked_at": "2026-12-31T20:18:22Z",
+    "checked_at": "2027-01-01T09:15:10Z",
+    "calendar_checked_at": "2027-01-01T09:15:10Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -506,8 +533,8 @@
     "december_projected": 18,
     "december_unresolved": 0,
     "january_entries": 2,
-    "january_published": 0,
-    "january_reserved": 2,
+    "january_published": 2,
+    "january_reserved": 0,
     "january_projected": 18,
     "calendar_entries": 36,
     "cap": 20,
@@ -515,7 +542,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-022: complete eligible scored contest and independent scientist/cold-viewer exact narration reviews. TT-023: beetle study is comparative by species because cloak removal failed; hold causal pitch. Katydid essential pairwise supplement and eligibility outstanding. No production signing, render or provider writes. Resume research under ownership checks.",
+    "next_action": "TT-021: both original UUIDs provider PUBLISHED, independent Instagram analytics and public web unavailable; initiate exact YouTube public title/channel probe and recheck Instagram analytics. No resubmission. TT-022/023: independent scientific and cold-viewer reviews and eligibility still required before signing; no render or provider writes.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -571,24 +598,38 @@
         "platform": "instagram",
         "metricool_id": "485433044",
         "metricool_uuid": "3686828789759626488",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-5242357929213942262.mp4",
         "verified_readback": true,
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
+        "reported_public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+        "live_verification": {
+          "decision": "pending",
+          "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+          "checked_at": "2027-01-01T09:15:10Z",
+          "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
+        }
       },
       {
         "episode_id": "TT-021",
         "platform": "youtube",
         "metricool_id": "485433089",
         "metricool_uuid": "-4718834084926962199",
-        "provider_status": "PENDING",
+        "provider_status": "PUBLISHED",
         "provider_media_url": "https://static.metricool.com/planner/202612/7937614-file-4932850169251028548.mp4",
         "verified_readback": true,
         "provider_bytes_verified": true,
         "provider_byte_verification_run": 51777522631,
-        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994"
+        "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
+        "reported_public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+        "live_verification": {
+          "decision": "pending",
+          "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+          "checked_at": "2027-01-01T09:15:10Z",
+          "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
+        }
       }
     ],
     "verified_release_run": 51776796934,
@@ -598,11 +639,11 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "36 live records match ledger by network, UUID, numeric ID and status. TT-009 thumbnail warning and two legacy PENDING items retained; no provider writes. TT-015 original repaired UUID PUBLISHED. TT-021 both PENDING before due time. No fresh playback claimed.",
+    "note": "36 live records match UUID and numeric ID; two TT-021 status transitions PENDING to PUBLISHED recorded, independent live checks pending. Prior historical status unchanged.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2026-12-31T20:18:22Z",
+      "checked_at": "2027-01-01T09:15:10Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -613,8 +654,8 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 53006595318,
-      "job_id": 164125786788,
+      "run_id": 53099186341,
+      "job_id": 164428065654,
       "status": "completed",
       "conclusion": "success",
       "tests_run": 142,
@@ -623,8 +664,8 @@
       "policy_enforcement": "passed",
       "readiness": "passed",
       "readiness_errors": 0,
-      "observed_at": "2026-12-31T20:18:22Z",
-      "basis": "Actual audit job and log inspected."
+      "observed_at": "2027-01-01T09:15:10Z",
+      "basis": "Actual audit job and log inspected, before TT-021 provider transition."
     },
     "latest_archive_attempt": {
       "run_id": 52831859398,
@@ -656,30 +697,29 @@
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 53006595362,
-      "source_commit": "fa93b1fe462500f174a28d16c931c1d41cebe51d",
+      "run_id": 53099186356,
+      "source_commit": "1c216c3900013d07ab7c74f1b5d5d6ec1965c37b",
       "status": "completed_success",
       "conclusion": "success",
+      "public_files_verified": 99,
       "actual_jobs": [
         {
-          "job_id": 164125721707,
+          "job_id": 164428065418,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164126517441,
+          "job_id": 164428493350,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164126790212,
+          "job_id": 164428667601,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-31T17:17:57.805728Z",
-      "observed_at": "2026-12-31T20:18:22Z"
+      "observed_at": "2027-01-01T09:15:10Z"
     },
     "latest_archive_workflow": {
       "run_id": 53006595362,
@@ -709,7 +749,7 @@
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2026-12-31T20:18:22Z",
+      "checked_at": "2027-01-01T09:15:10Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
