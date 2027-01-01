@@ -2,7 +2,7 @@
   "month": "2027-01",
   "timezone": "Europe/Vienna",
   "observed_at": "2027-01-01T09:15:10Z",
-  "updated_at": "2027-01-01T09:15:10Z",
+  "updated_at": "2027-01-01T09:18:48Z",
   "connected_networks": [
     "instagram",
     "youtube"
@@ -65,7 +65,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-021: both original UUIDs provider PUBLISHED, independent Instagram analytics and public web unavailable; initiate exact YouTube public title/channel probe and recheck Instagram analytics. No resubmission. TT-022/023: independent scientific and cold-viewer reviews and eligibility still required before signing; no render or provider writes.",
+    "next_action": "TT-021 YouTube independently verified and published on original UUID. Instagram original UUID reports PUBLISHED and matching permalink but no independent analytics row or public lookup; preserve and recheck, never resubmit. TT-022/023 eligibility and independent scientist/cold-viewer exact narration reviews still outstanding; no source signing, render or provider writes without gates.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -148,11 +148,18 @@
         "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
         "reported_public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
         "live_verification": {
-          "decision": "pending",
+          "decision": "pass",
           "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
-          "checked_at": "2027-01-01T09:15:10Z",
-          "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
-        }
+          "checked_at": "2027-01-01T09:18:45.720857+00:00",
+          "video_id": "4DDdUx9WxZk",
+          "title": "Can a Toad Change How Many Seeds Ants Remove? | Toxic Tales",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 53118315153. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+          "run_id": 53118315153,
+          "job_id": 164487570448,
+          "artifact_id": 18392727803
+        },
+        "public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk"
       }
     ],
     "verified_release_run": 51776796934,
@@ -162,7 +169,7 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "36 live records match UUID and numeric ID; two TT-021 status transitions PENDING to PUBLISHED recorded, independent live checks pending. Prior historical status unchanged.",
+    "note": "36 live records match UUID and numeric ID; TT-021 both provider PUBLISHED, YouTube independent public title/channel probe passed, Instagram confirmation pending. No provider writes.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -177,44 +184,32 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 53099186341,
-      "job_id": 164428065654,
+      "run_id": 53118315124,
+      "job_id": 164487570472,
       "status": "completed",
-      "conclusion": "success",
+      "conclusion": "failure",
       "tests_run": 142,
       "tests_passed": 138,
       "tests_skipped": 4,
       "policy_enforcement": "passed",
-      "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2027-01-01T09:15:10Z",
-      "basis": "Actual audit job and log inspected, before TT-021 provider transition."
+      "readiness": "failed",
+      "readiness_errors": 2,
+      "observed_at": "2027-01-01T09:18:48Z",
+      "basis": "Actual readiness log failed closed for two TT-021 PUBLISHED provider receipts pending independent live verification; YouTube evidence obtained subsequently."
     },
     "latest_archive_attempt": {
-      "run_id": 52831859398,
-      "source_commit": "3672775a8abfca40d2c32faf1378ea4ff1cf8981",
-      "status": "completed_success",
-      "conclusion": "success",
+      "run_id": 53118315154,
+      "source_commit": "02317edf2573d0cc8bc963c84ccb56cce798075e",
+      "status": "in_progress",
       "actual_jobs": [
         {
-          "job_id": 163543325118,
+          "job_id": 164487572508,
           "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163544480466,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163544846038,
-          "name": "verify-public-media",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T20:20:26.572509Z",
-      "observed_at": "2026-12-31T06:12:28Z"
+      "observed_at": "2027-01-01T09:18:48Z"
     },
     "public_lookup_limit": "Public link-in-bio found; no new public playback asserted. Latest actual archive verifier confirmed 99 files. Previously independently verified publications unchanged.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -329,7 +324,19 @@
       "verified_at": "2026-12-30T20:20:26.572509Z",
       "observed_at": "2026-12-31T06:12:28Z"
     },
-    "matched_by_uuid_and_status": 36
+    "matched_by_uuid_and_status": 36,
+    "tt021_youtube_public_verification": {
+      "decision": "pass",
+      "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+      "checked_at": "2027-01-01T09:18:45.720857+00:00",
+      "video_id": "4DDdUx9WxZk",
+      "title": "Can a Toad Change How Many Seeds Ants Remove? | Toxic Tales",
+      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+      "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 53118315153. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+      "run_id": 53118315153,
+      "job_id": 164487570448,
+      "artifact_id": 18392727803
+    }
   },
   "tt021_pending_provider_byte_verification": {
     "episode_id": "TT-021",
@@ -445,7 +452,7 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "TT-021: both original UUIDs provider PUBLISHED, independent Instagram analytics and public web unavailable; initiate exact YouTube public title/channel probe and recheck Instagram analytics. No resubmission. TT-022/023: independent scientific and cold-viewer reviews and eligibility still required before signing; no render or provider writes.",
+  "next_action": "TT-021 YouTube independently verified and published on original UUID. Instagram original UUID reports PUBLISHED and matching permalink but no independent analytics row or public lookup; preserve and recheck, never resubmit. TT-022/023 eligibility and independent scientist/cold-viewer exact narration reviews still outstanding; no source signing, render or provider writes without gates.",
   "last_provider_reconciled_at": "2027-01-01T09:15:10Z",
   "latest_post_reconciliation_verification": {
     "run_id": 53006595318,
@@ -485,7 +492,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "TT-021: both original UUIDs provider PUBLISHED, independent Instagram analytics and public web unavailable; initiate exact YouTube public title/channel probe and recheck Instagram analytics. No resubmission. TT-022/023: independent scientific and cold-viewer reviews and eligibility still required before signing; no render or provider writes.",
+    "next_action": "TT-021 YouTube independently verified and published on original UUID. Instagram original UUID reports PUBLISHED and matching permalink but no independent analytics row or public lookup; preserve and recheck, never resubmit. TT-022/023 eligibility and independent scientist/cold-viewer exact narration reviews still outstanding; no source signing, render or provider writes without gates.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -568,11 +575,18 @@
         "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
         "reported_public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
         "live_verification": {
-          "decision": "pending",
+          "decision": "pass",
           "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
-          "checked_at": "2027-01-01T09:15:10Z",
-          "verification_basis": "Public web lookup inaccessible; same-account analytics has no TT-021 row yet. Independent verification outstanding."
-        }
+          "checked_at": "2027-01-01T09:18:45.720857+00:00",
+          "video_id": "4DDdUx9WxZk",
+          "title": "Can a Toad Change How Many Seeds Ants Remove? | Toxic Tales",
+          "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+          "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 53118315153. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+          "run_id": 53118315153,
+          "job_id": 164487570448,
+          "artifact_id": 18392727803
+        },
+        "public_url": "https://www.youtube.com/shorts/4DDdUx9WxZk"
       }
     ],
     "verified_release_run": 51776796934,
@@ -582,7 +596,7 @@
     },
     "source_deployment": "63889cb9b6dad785392eb3d32971dc6503e36a19",
     "status": "reconciled",
-    "note": "36 live records match UUID and numeric ID; two TT-021 status transitions PENDING to PUBLISHED recorded, independent live checks pending. Prior historical status unchanged.",
+    "note": "36 live records match UUID and numeric ID; TT-021 both provider PUBLISHED, YouTube independent public title/channel probe passed, Instagram confirmation pending. No provider writes.",
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
@@ -597,44 +611,32 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 53099186341,
-      "job_id": 164428065654,
+      "run_id": 53118315124,
+      "job_id": 164487570472,
       "status": "completed",
-      "conclusion": "success",
+      "conclusion": "failure",
       "tests_run": 142,
       "tests_passed": 138,
       "tests_skipped": 4,
       "policy_enforcement": "passed",
-      "readiness": "passed",
-      "readiness_errors": 0,
-      "observed_at": "2027-01-01T09:15:10Z",
-      "basis": "Actual audit job and log inspected, before TT-021 provider transition."
+      "readiness": "failed",
+      "readiness_errors": 2,
+      "observed_at": "2027-01-01T09:18:48Z",
+      "basis": "Actual readiness log failed closed for two TT-021 PUBLISHED provider receipts pending independent live verification; YouTube evidence obtained subsequently."
     },
     "latest_archive_attempt": {
-      "run_id": 52831859398,
-      "source_commit": "3672775a8abfca40d2c32faf1378ea4ff1cf8981",
-      "status": "completed_success",
-      "conclusion": "success",
+      "run_id": 53118315154,
+      "source_commit": "02317edf2573d0cc8bc963c84ccb56cce798075e",
+      "status": "in_progress",
       "actual_jobs": [
         {
-          "job_id": 163543325118,
+          "job_id": 164487572508,
           "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163544480466,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 163544846038,
-          "name": "verify-public-media",
-          "conclusion": "success"
+          "status": "in_progress",
+          "conclusion": null
         }
       ],
-      "public_files_verified": 99,
-      "verified_at": "2026-12-30T20:20:26.572509Z",
-      "observed_at": "2026-12-31T06:12:28Z"
+      "observed_at": "2027-01-01T09:18:48Z"
     },
     "public_lookup_limit": "Public link-in-bio found; no new public playback asserted. Latest actual archive verifier confirmed 99 files. Previously independently verified publications unchanged.",
     "readiness_issue": "Historical W51 issue remains open; current readiness passed.",
@@ -749,7 +751,19 @@
       "verified_at": "2026-12-30T20:20:26.572509Z",
       "observed_at": "2026-12-31T06:12:28Z"
     },
-    "matched_by_uuid_and_status": 36
+    "matched_by_uuid_and_status": 36,
+    "tt021_youtube_public_verification": {
+      "decision": "pass",
+      "url": "https://www.youtube.com/shorts/4DDdUx9WxZk",
+      "checked_at": "2027-01-01T09:18:45.720857+00:00",
+      "video_id": "4DDdUx9WxZk",
+      "title": "Can a Toad Change How Many Seeds Ants Remove? | Toxic Tales",
+      "channel_id": "UCDvftxMMdtGSntm-ezcPfCg",
+      "verification_basis": "Public YouTube oEmbed title matched and expected channel ID independently confirmed on public channel page in successful workflow 53118315153. yt-dlp anonymous request encountered a bot challenge; no video playback claimed.",
+      "run_id": 53118315153,
+      "job_id": 164487570448,
+      "artifact_id": 18392727803
+    }
   },
   "living_proof_replacements": {
     "checked_at": "2026-12-25T11:25:44Z",
