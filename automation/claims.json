@@ -2936,13 +2936,13 @@
     },
     "production:2027-01-05": {
       "episode_id": "TT-022",
-      "owner_run_id": "publisher:2026-12-31T12:15:15Z",
-      "claimed_at": "2026-12-31T12:15:15Z",
-      "expires_at": "2026-12-31T12:15:15Z",
-      "phase": "research_recovery",
+      "owner_run_id": "toxic-tales-repair:2027-01-01T20:05:51.712Z",
+      "claimed_at": "2027-01-01T20:05:51.712Z",
+      "expires_at": "2027-01-01T20:35:51.712Z",
+      "phase": "narration_review_recovery",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "released",
-      "guard": "Live calendar reconciled, no 5 Jan reservations, previous claim released, no external writes. Reacquire only via expected-head CAS.",
+      "status": "active",
+      "guard": "Review and revise only the provisional TT-022 script. No release, reservation or provider change.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
         "request_id": "tt022-contest-20261228",
@@ -3196,14 +3196,14 @@
       },
       "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
       "reconciliation": {
-        "checked_at": "2026-12-31T12:15:15Z",
+        "checked_at": "2027-01-01T20:03:52.327Z",
         "calendar_entries": 36,
         "jan5_reservations": 0,
         "jan8_reservations": 0,
-        "prior_claim_released": true
+        "prior_claim_released": true,
+        "unresolved_submissions": 0
       },
-      "previous_owner": "publisher:2026-12-31T09:17:22Z",
-      "released_at": "2026-12-31T12:15:15Z",
+      "previous_owner": "publisher:2026-12-31T12:15:15Z",
       "provisional_discovery_path": "automation/qa/tt022-discovery-2026-12-29.json",
       "latest_evidence_review_path": "automation/qa/tt022-discovery-2026-12-29.json",
       "tt023_pending_paper_retrieval": {
@@ -3508,5 +3508,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2026-12-31T09:17:22Z"
+  "updated_at": "2027-01-01T20:05:51.712Z"
 }
