@@ -854,6 +854,77 @@ class OwnerOneOffReadinessTests(unittest.TestCase):
         self.assertFalse(self.check()["ok"])
 
 
+class AuthenticatedReelTests(unittest.TestCase):
+    """Two reads are provider evidence only. They never substitute for a missing receipt."""
+
+    def setUp(self):
+        from automation.verify_readiness import reel_observation, confirmed_reel_receipt
+        self.check = confirmed_reel_receipt
+        self.now = datetime.fromisoformat("2027-01-01T21:00:00+01:00")
+        self.url = "https://www.instagram.com/reel/RealLink123/"
+        due = "2027-01-01T10:00:00+01:00"
+        handle = "toxic_tales_eco"
+        item = dict(id=45, uuid="321", media=["video.mp4"], videoThumbnailUrl="cover.jpg",
+                    publicationDate=dict(dateTime=due[:19], timezone="Europe/Vienna"),
+                    autoPublish=True, draft=False, text="Trial 10.1/test", instagramData=dict(type="REEL"),
+                    providers=[dict(network="instagram", status="PUBLISHED", publicUrl=self.url)])
+        self.item = item
+        self.live = dict(url=self.url, instagram_handle=handle, checked_at="2027-01-01T12:00:00Z",
+                         calendar_readbacks=[reel_observation(item, 7937614, handle, stamp) for stamp in
+                                             ("2027-01-01T10:00:00Z", "2027-01-01T12:00:00Z")])
+        ids = dict(episode_id="TT-999", release_fingerprint="fp")
+        report = dict(**ids, brand_id=7937614, passed=True, files={
+            name: dict(role=role, decision="pass", sha256=value, expected_sha256=value)
+            for name, role, value in (("video.mp4", "provider_video", "v"), ("cover.jpg", "provider_cover", "c"))})
+        ids.update(metricool_id="45", metricool_uuid="321")
+        self.intent = dict(**ids, brand_id=7937614, scheduled_for=due, reviewed_caption=item["text"],
+                           source_video_sha256="v", source_cover_sha256="c", provider_media_url="video.mp4",
+                           provider_cover_url="cover.jpg", provider_byte_verification=dict(report=report))
+        self.post = dict(**ids, platform="instagram", format="REEL", status="published",
+                         publication_date=due, provider_readback=item, provider_status="PUBLISHED",
+                         public_url=self.url, reported_public_url=self.url, doi="10.1/test",
+                         live_verification=self.live, schedule_readback_verified=True,
+                         metricool_hosted_bytes_verified=True, metricool_media_urls=["video.mp4"],
+                         metricool_cover_url="cover.jpg", metricool_cover_sha256="c",
+                         metricool_media_sha256={"video.mp4": "v"},
+                         source_files_sha256={"source.mp4": "v", "source.jpg": "c"})
+
+    def test_matched_reel_without_analytics(self):
+        self.assertTrue(self.check(self.post, self.intent, self.now))
+
+    def test_simultaneous_or_early_observations_do_not_confirm(self):
+        for stamp in ("2027-01-01T08:59:59Z", self.live["checked_at"]):
+            self.live["calendar_readbacks"][0]["checked_at"] = stamp
+            self.assertFalse(self.check(self.post, self.intent, self.now))
+
+    def test_wrong_account_changed_or_missing_readback_fails(self):
+        for key, value in (("instagram_handle", "wrong"), ("calendar_readbacks", [])):
+            post = copy.deepcopy(self.post)
+            post["live_verification"][key] = value
+            self.assertFalse(self.check(post, self.intent, self.now))
+        self.live["calendar_readbacks"][0]["receipt_sha256"] = "different"
+        self.assertFalse(self.check(self.post, self.intent, self.now))
+
+    def test_no_inference_from_url_or_status_alone(self):
+        for key, value in (("public_url", "https://www.instagram.com/reel/Other/"),
+                           ("provider_status", "ERROR"), ("status", "pending_confirmation"),
+                           ("metricool_uuid", "322"), ("metricool_hosted_bytes_verified", False)):
+            self.assertFalse(self.check(dict(self.post, **{key: value}), self.intent, self.now))
+        for key, value in (("reviewed_caption", "wrong"), ("source_video_sha256", "x"),
+                           ("source_cover_sha256", "x"), ("brand_id", 0), ("provider_byte_verification", {})):
+            self.assertFalse(self.check(self.post, dict(self.intent, **{key: value}), self.now))
+
+    def test_even_two_identical_invalid_items_fail(self):
+        from automation.verify_readiness import reel_observation
+        for changes in (dict(draft=True), dict(autoPublish=False), dict(text="different"),
+                        dict(providers=[dict(network="instagram", status="PENDING", publicUrl=self.url)]),
+                        dict(media=["other.mp4"]), dict(instagramData=dict(type="POST"))):
+            item = dict(self.item, **changes)
+            self.live["calendar_readbacks"] = [
+                reel_observation(item, 7937614, "toxic_tales_eco", obs["checked_at"])
+                for obs in self.live["calendar_readbacks"]]
+            self.assertFalse(self.check(dict(self.post, provider_readback=item), self.intent, self.now))
+
+
 if __name__ == "__main__":
     unittest.main()
-

@@ -2938,10 +2938,10 @@
       "episode_id": "TT-022",
       "owner_run_id": "toxic-tales-repair:2027-01-01T20:05:51.712Z",
       "claimed_at": "2027-01-01T20:05:51.712Z",
-      "expires_at": "2027-01-01T20:35:51.712Z",
+      "expires_at": "2027-01-01T20:08:52Z",
       "phase": "narration_review_recovery",
       "publication_date": "2027-01-05T10:00:00+01:00",
-      "status": "active",
+      "status": "released",
       "guard": "Review and revise only the provisional TT-022 script. No release, reservation or provider change.",
       "provider_write_occurred": false,
       "pending_paper_retrieval": {
@@ -3194,7 +3194,7 @@
           }
         }
       },
-      "next_action": "TT-022: complete eligible evidence-only contest and independent scientist/cold-viewer exact narration reviews. TT-023: retrieval completed; examine essential katydid S1 Table A pairwise contrasts and remaining cached texts, historical uniqueness and rights; do not sign/render/submit without both reviews. No restart of completed retrieval.",
+      "next_action": "Recheck TT-021 Instagram account analytics independently. Preserve both publications. Resume the January 5 and 8 contests with the revised TT-022 narration review in automation/qa/tt022-discovery-2026-12-29.json. Neither candidate has a release or reservation. Finish evidence, freshness, selection, rights and independent export checks before scheduling.",
       "reconciliation": {
         "checked_at": "2027-01-01T20:03:52.327Z",
         "calendar_entries": 36,
@@ -3313,7 +3313,9 @@
           }
         ],
         "scientific_review_complete": false
-      }
+      },
+      "released_at": "2027-01-01T20:08:52Z",
+      "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e"
     },
     "production:2027-01-08": {
       "owner_run_id": "publisher:2026-12-31T12:15:15Z",
@@ -3508,5 +3510,5 @@
     }
   },
   "purpose": "Per-slot cross-run ownership; acquisition requires expected-head GitHub compare-and-swap. See HANDS_OFF_RUNBOOK.md. An expired claim never authorizes an unreconciled retry.",
-  "updated_at": "2027-01-01T20:05:51.712Z"
+  "updated_at": "2027-01-01T20:08:52Z"
 }

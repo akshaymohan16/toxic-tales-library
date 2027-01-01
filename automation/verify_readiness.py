@@ -357,6 +357,72 @@ def probe_public_thumbnail_warnings(root):
     return evidence
 
 
+def reel_observation(item, brand_id, handle, checked_at):
+    """Fingerprint one authenticated calendar read without retaining account data."""
+    data = {k: item[k] for k in ("id", "uuid", "publicationDate", "text", "media",
+                                "videoThumbnailUrl", "autoPublish", "draft", "instagramData")}
+    provider, = item["providers"]
+    data["provider"] = {k: provider[k] for k in ("network", "status", "publicUrl")}
+    data.update(brand=str(brand_id), instagram=handle)
+    encoded = json.dumps(data, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return {"checked_at": checked_at, "receipt_sha256": hashlib.sha256(encoded.encode()).hexdigest()}
+
+
+def confirmed_reel_receipt(post, intent, now):
+    """Require two matching post-due reads for provider-only evidence, never playback."""
+    try:
+        live = post["live_verification"]
+        first, second = live["calendar_readbacks"]
+        item = post["provider_readback"]
+        provider, = item["providers"]
+        url = provider["publicUrl"]
+        due = local_date(post["publication_date"])
+        video, = item["media"]
+        cover = item["videoThumbnailUrl"]
+        stamp = item["publicationDate"]
+        report = intent["provider_byte_verification"]["report"]
+        if not (post["platform"] == "instagram" and post["format"] == "REEL"
+                and post["status"] == "published" and post["provider_status"] == "PUBLISHED"
+                and provider["network"] == "instagram" and provider["status"] == "PUBLISHED"
+                and re.fullmatch(r"https://(?:www\.)?instagram\.com/reel/[A-Za-z0-9_-]+/?", url)
+                and url == live["url"] == post["public_url"] == post["reported_public_url"]
+                and live["instagram_handle"] == "toxic_tales_eco"
+                and str(intent["brand_id"]) == str(report["brand_id"]) == "7937614"
+                and str(item["id"]) == str(post["metricool_id"]) == str(intent["metricool_id"])
+                and str(item["uuid"]) == str(post["metricool_uuid"]) == str(intent["metricool_uuid"])
+                and item["autoPublish"] is True and item["draft"] is False
+                and item["instagramData"]["type"] == "REEL"
+                and item["text"] == intent["reviewed_caption"] and post["doi"] in item["text"]
+                and stamp["timezone"] == "Europe/Vienna"
+                and datetime.fromisoformat(stamp["dateTime"]) == due.replace(tzinfo=None)
+                and local_date(intent["scheduled_for"]) == due
+                and due <= local_date(first["checked_at"]) < local_date(second["checked_at"])
+                <= now + timedelta(minutes=15)
+                and live["checked_at"] == second["checked_at"]
+                and post["schedule_readback_verified"] is True
+                and post["metricool_hosted_bytes_verified"] is True and report["passed"] is True
+                and post["episode_id"] == intent["episode_id"] == report["episode_id"]
+                and post["release_fingerprint"] == intent["release_fingerprint"] == report["release_fingerprint"]
+                and [video] == post["metricool_media_urls"] and video == intent["provider_media_url"]
+                and cover == post["metricool_cover_url"] == intent["provider_cover_url"]
+                and post["metricool_media_sha256"][video] == intent["source_video_sha256"]
+                and post["metricool_cover_sha256"] == intent["source_cover_sha256"]):
+            return False
+        for obs in (first, second):
+            if obs != reel_observation(item, intent["brand_id"], live["instagram_handle"], obs["checked_at"]):
+                return False
+        for role, media in (("video", video), ("cover", cover)):
+            check = report["files"][media]
+            digest = intent["source_" + role + "_sha256"]
+            if not (check["role"] == "provider_" + role and check["decision"] == "pass"
+                    and check["sha256"] == check["expected_sha256"] == digest
+                    and digest in post["source_files_sha256"].values()):
+                return False
+        return True
+    except (AttributeError, KeyError, TypeError, ValueError):
+        return False
+
+
 def publication_check(post, due, now, errors):
     pid = post.get("post_id", "unknown")
     network = platform(post)
@@ -679,6 +745,19 @@ def audit(root, now, verified_public_checks=None):
                 if not youtube_enabled:
                     errors.append(str(pid) + ": YouTube receipt exists while destination disabled")
                 youtube_check(root, p, posts, releases, now, errors, exception_config)
+            elif (status == "published" and network == "instagram"
+                  and p.get("live_verification", {}).get("decision") == "provider_public_permalink_confirmed"
+                  and str(p.get("publication_date", ""))[:10] >= "2027-01-01"):
+                # Older confirmed receipts predate the two-read evidence format.
+                episode = p.get("episode_id", "")
+                intent = (read(root, "automation/instagram/" + episode + "-intent.json", {})
+                          if re.fullmatch(r"TT-[0-9]+", episode) else {})
+                if not confirmed_reel_receipt(p, intent, now):
+                    errors.append(str(pid) + ": inconsistent authenticated Instagram publication evidence")
+                else:
+                    warnings.append(str(pid) + ": Instagram published by provider receipt. "
+                                    "Independent analytics pending. Preserve UUID and recheck without posting.")
+                release_check(root, p, releases, errors)
             elif status == "scheduled":
                 # A missed previous-week post remains overdue after rollover.
                 try:

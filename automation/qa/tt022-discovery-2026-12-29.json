@@ -137,26 +137,42 @@
   "provisional_lead": "10.1111/1365-2664.12534",
   "final_winner": null,
   "script_draft": [
-    "In laboratory tests, rainwater draining off a Seattle highway made adult coho salmon dangerously sick. Could soil change their fate?",
-    "Researchers compared untreated runoff with the same runoff after it passed through experimental soil columns.",
-    "At the trial endpoints, all twenty untreated fish were sick or dead. All twenty filtered fish were alive and symptom-free.",
-    "Four fish per group were observed for four hours, and sixteen for twenty-four hours.",
-    "The columns contained bark mulch, sand and compost over gravel.",
-    "The researchers pooled the outflow from four columns into one treatment.",
-    "The water came from one roadway. This study did not identify the chemical responsible for the deaths.",
-    "It did not test whether the surviving fish later spawned.",
-    "Protecting a stream can start before polluted rainwater ever reaches it."
+    "In five tank tests, all twenty adult coho salmon exposed to untreated highway runoff got sick or died.",
+    "What happened when the same runoff passed through soil first?",
+    "All twenty salmon in the filtered water survived. None showed the swimming problems the researchers looked for.",
+    "The filter was bark mulch over a mix of sand and compost, with gravel underneath.",
+    "The water came from one Seattle highway. One test lasted four hours. The other four lasted a day.",
+    "That tells us about short-term survival. Whether those salmon could spawn is another question.",
+    "But it shows how protecting salmon can start right beside the road."
   ],
   "visual_plan": "New native 3D highway runoff branching into untreated exposure and soil-column treatment; show symptoms as illustrative reconstruction, not death footage. Display matched group counts and unequal endpoints before halfway. Label all reconstruction. No external media cleared.",
   "reviews": {
-    "scientist": "not performed independently",
-    "cold_viewer": "not performed independently",
-    "exact_export": "not produced"
+    "doi": "10.1111/1365-2664.12534",
+    "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e",
+    "reviewed_at": "2027-01-01T20:08:52Z",
+    "scientist": {
+      "reviewer": "Independent science review January 1 revision two",
+      "decision": "pass",
+      "independent_from_script_author": true,
+      "objection": "A roadside application could imply demonstrated protection in the field. The closing line is conditional and follows explicit tank-test limits.",
+      "support": "Table 3 reports five paired trials. Four of four in untreated runoff were symptomatic or dead on each day and zero of four in filtered runoff were. Adult Coho Responses Across Treatments confirms 20 survivors without behavioural symptoms after filtration.",
+      "boundary": "Only short-term survival under the test conditions is supported. No demonstrated spawning, complete chemical removal, immediate death of every fish or protection of wild populations.",
+      "essential_supplements": "None for these spoken claims. Full text PMC5019255, Methods, Results and Table 3."
+    },
+    "viewer": {
+      "reviewer": "Independent cold viewer January 1 revision two",
+      "decision": "pass",
+      "independent_from_script_author": true,
+      "takeaway": "All 20 salmon survived when researchers ran highway runoff through a simple soil filter first.",
+      "why_share": "The 20-for-20 contrast caught me, and I was surprised the filter used ordinary landscaping materials.",
+      "stakes_quote": "all twenty adult coho salmon exposed to untreated highway runoff got sick or died.",
+      "result_quote": "All twenty salmon in the filtered water survived."
+    }
   },
   "remaining": [
     "Finish full text, corrections, supplements and novelty eligibility for all required candidates; confirm two fresh papers beyond all historic contests.",
     "Complete separate asset rights review.",
-    "Obtain two genuinely independent exact-narration reviews before signing, run policy enforcer before rendering.",
+    "If selected, verify the exact narration hash and both independent reviews again before signing. Require the policy enforcer and a separate encoded export review.",
     "No submission until exact export, archive and publishing gates pass."
   ],
   "latest_evidence_review": {
@@ -362,5 +378,34 @@
     "scientist_review": "not performed independently",
     "cold_viewer_review": "not performed independently",
     "next_action": "TT-022: complete eligible six-study contest and obtain genuinely independent scientist and cold-viewer reviews of exact narration; keep five-day paired coho finding and shared-tank limit. TT-023: resume fresh official retrieval by request ID, read complete caches/supplements, exclude prior contestants and ineligible evidence. No signing, render or submission until gates pass."
-  }
+  },
+  "prior_narration_review": {
+    "script": [
+      "In laboratory tests, rainwater draining off a Seattle highway made adult coho salmon dangerously sick. Could soil change their fate?",
+      "Researchers compared untreated runoff with the same runoff after it passed through experimental soil columns.",
+      "At the trial endpoints, all twenty untreated fish were sick or dead. All twenty filtered fish were alive and symptom-free.",
+      "Four fish per group were observed for four hours, and sixteen for twenty-four hours.",
+      "The columns contained bark mulch, sand and compost over gravel.",
+      "The researchers pooled the outflow from four columns into one treatment.",
+      "The water came from one roadway. This study did not identify the chemical responsible for the deaths.",
+      "It did not test whether the surviving fish later spawned.",
+      "Protecting a stream can start before polluted rainwater ever reaches it."
+    ],
+    "narration_sha256": "53dc2b76ddcfe4a324e49cc5e874956553c6802872d310e4700e2ba311b9faa9",
+    "reviewed_on": "2027-01-01",
+    "scientist": {
+      "decision": "veto",
+      "objection": "The wording confused water treatments with fish treatments. Behaviour was checked intermittently. One causal chemical was not established.",
+      "support": "Table 3 pools five trial endpoints from the same road.",
+      "boundary": "Name the water treatments and limit survival to the test duration."
+    },
+    "viewer": {
+      "decision": "veto",
+      "takeaway": "All 20 salmon exposed to soil-filtered runoff stayed healthy during observation. All 20 exposed to untreated runoff sickened or died.",
+      "why_share": "The stark difference makes an ordinary mix of sand, mulch and compost memorable.",
+      "objection": "Filtered fish sounded as though fish went through the filter. Technical details buried the payoff."
+    }
+  },
+  "script_author": "Toxic Tales narration revision editor January 1",
+  "review_scope": "Provisional narration only. Two reviewers independent of this revision's author. No final ranking, source approval, export or release. Changing any spoken line invalidates the reviews."
 }
