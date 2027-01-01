@@ -4431,7 +4431,7 @@
     "TT-021-YOUTUBE-SHORT",
     "TT-021-REEL"
   ],
-  "last_provider_reconciled_at": "2027-01-01T20:03:52.327Z",
+  "last_provider_reconciled_at": "2027-01-01T20:16:37.953Z",
   "last_provider_reconciliation": {
     "checked_at": "2027-01-01T20:03:52.327Z",
     "calendar_checked_at": "2027-01-01T20:01:14.489Z",
@@ -5167,7 +5167,9 @@
     }
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2027-01-01T20:03:52.327Z",
+    "checked_at": "2027-01-01T20:16:37.953Z",
+    "calendar_checked_at": "2027-01-01T20:16:36.054Z",
+    "brand_id": 7937614,
     "calendar_entries": 36,
     "matched_uuid_id_network_status": 36,
     "january_entries": 2,
@@ -5177,56 +5179,47 @@
     "missing_next_week_destinations": 4,
     "provider_writes": 0,
     "alerts_matching": 0,
-    "instagram_analytics_rows": 0,
-    "public_instagram_lookup": "signed-out age restriction",
+    "instagram_analytics_rows": 1,
+    "tt021_analytics_matching_rows": 0,
     "tt021_instagram_uuid": "3686828789759626488",
     "tt021_instagram_status": "PUBLISHED",
     "tt021_independent_confirmation": "analytics_pending",
+    "tt021_calendar_readbacks": [
+      {
+        "checked_at": "2027-01-01T20:16:36.054Z",
+        "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
+      },
+      {
+        "checked_at": "2027-01-01T20:16:37.953Z",
+        "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
+      }
+    ],
+    "confirmed_reel_receipt_validated": true,
+    "validation_method": "Executed the current receipt functions locally on sanitized actual readbacks; both authenticated reads exactly matched the stored item, reviewed caption, and original byte-verification report.",
+    "public_lookup_limit": "Current web opens of Instagram, YouTube and archive unavailable; retain prior verified metadata and receipt; no playback claimed.",
     "tt008_original_receipts_preserved": true,
     "tt015_original_uuid_published": true,
     "tt009_warning_retained": true,
     "latest_watchdog": {
-      "run_id": 53191366339,
-      "job_id": 164717286758,
+      "run_id": 53193350008,
+      "job_id": 164723576669,
       "status": "completed",
-      "conclusion": "failure",
-      "tests_run": 142,
-      "tests_passed": 138,
-      "tests_skipped": 4,
-      "policy_enforcement": "passed",
-      "readiness": "failed",
-      "readiness_errors": 2,
-      "observed_at": "2027-01-01T20:08:52Z",
-      "basis": "Before repair, TT-021-REEL was pending confirmation. This also invalidated the source reference on TT-021-YOUTUBE-SHORT. Original provider items preserved."
-    },
-    "latest_archive": {
-      "run_id": 53172634769,
-      "source_commit": "47cb2c2e960b11ebea54302bedb800703698f6e6",
-      "status": "completed_success",
       "conclusion": "success",
-      "public_files_verified": 99,
-      "actual_jobs": [
-        {
-          "job_id": 164658038137,
-          "name": "build",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164658862294,
-          "name": "deploy",
-          "conclusion": "success"
-        },
-        {
-          "job_id": 164659092045,
-          "name": "verify-public-media",
-          "conclusion": "success"
-        }
-      ],
-      "verified_at": "2027-01-01T17:26:25.674032+00:00",
-      "observed_at": "2027-01-01T20:08:52Z"
+      "tests_run": 147,
+      "tests_passed": 143,
+      "tests_skipped": 4,
+      "readiness_errors": 0,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "observed_at": "2027-01-01T20:18:10.793Z"
     },
-    "note": "Two authenticated Metricool calendar reads for @toxic_tales_eco matched the original UUID, PUBLISHED status, Reel permalink, reviewed caption, DOI and previously verified video and cover. Instagram showed a signed-out age restriction. Independent Reel analytics and playback remain unverified.",
-    "tt021_provider_permalink_confirmed": true
+    "tt022_provisional_narration_hash_check": {
+      "checked_at": "2027-01-01T20:18:10.793Z",
+      "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e",
+      "method": "SHA-256 of exact seven spoken lines joined by LF; matches both recorded provisional reviews. No new reviewer claimed.",
+      "final_selection": false,
+      "rendered": false
+    }
   },
   "tt019_live_confirmation": {
     "confirmed_at": "2026-12-25T10:29:59Z",
@@ -5236,5 +5229,5 @@
     ],
     "basis": "TT-019 both verified on the original platform IDs. Direct links shared in chat. No provider writes. Living Proof now active for new episodes."
   },
-  "updated_at": "2027-01-01T20:08:52Z"
+  "updated_at": "2027-01-01T20:18:10.793Z"
 }
