@@ -1,7 +1,7 @@
 {
   "batch_id": "2027-01-04",
   "created_on": "2026-12-28",
-  "updated_at": "2027-01-02T09:20:34.055Z",
+  "updated_at": "2027-01-02T12:18:33.737Z",
   "timezone": "Europe/Vienna",
   "status": "in_production",
   "required_success": 4,
@@ -119,24 +119,15 @@
         "release_fingerprint": "1c85d31f9ab9118f90397f4d9cd7ce6f1d08279e7395e5cff1b44e889c02e994",
         "reported_public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
         "live_verification": {
-          "decision": "provider_public_permalink_confirmed",
+          "decision": "pass",
           "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
-          "checked_at": "2027-01-01T20:03:52.327Z",
+          "checked_at": "2027-01-02T12:18:33.737Z",
+          "verification_basis": "Fresh authenticated account Reel analytics returned the exact reviewed caption, DOI, Reel ID and permalink matching the original PUBLISHED reservation, video and cover. Anonymous playback not checked.",
           "instagram_handle": "toxic_tales_eco",
-          "verification_basis": "Two authenticated Metricool calendar reads for @toxic_tales_eco matched the original UUID, PUBLISHED status, Reel permalink, reviewed caption, DOI and previously verified video and cover. Instagram showed a signed-out age restriction. Independent Reel analytics and playback remain unverified.",
-          "calendar_readbacks": [
-            {
-              "checked_at": "2027-01-01T20:01:14.489Z",
-              "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
-            },
-            {
-              "checked_at": "2027-01-01T20:03:52.327Z",
-              "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
-            }
-          ],
-          "independent_account_analytics_verified": false,
-          "anonymous_playback_verified": false,
-          "independent_check": "No matching Reel in the January 1 query or December 27 to January 2 query. Check again at the existing checkpoints without resubmitting."
+          "instagram_media_id": "17878766031602304",
+          "analytics_timestamp": "20270101090728",
+          "independent_account_analytics_verified": true,
+          "anonymous_playback_verified": false
         },
         "public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/"
       },
@@ -433,9 +424,7 @@
       "tt021_source_page": "https://akshaymohan16.github.io/toxic-tales-library/sources/tt-021.html",
       "tt021_published_links_checked": true
     },
-    "independent_analytics_pending": [
-      "TT-021-REEL"
-    ]
+    "independent_analytics_pending": []
   },
   "pending_paper_retrieval": {
     "request_id": "tt022-contest-20261228",
@@ -1070,11 +1059,11 @@
     "released_at": "2027-01-01T20:08:52Z",
     "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e"
   },
-  "next_action": "Preserve confirmed TT-021 provider receipts and continue independent analytics rechecks. TT-022 provisional narration hash matches, but final eligible six-study contest, novelty, rights and separate exact export review remain incomplete; fresh independent reviewers are unavailable in this run. TT-023 essential katydid supplement still inaccessible; choose eligible alternatives. No signing, render or provider submission until checks pass.",
+  "next_action": "TT-021 independent Reel analytics now match; no repost or repeat notification. TT-022 and TT-023 remain in production recovery: eligible contests, rights and separate fresh reviews still required before signing or rendering.",
   "owner_action_blocker": null,
   "latest_reconciliation_attempt": {
-    "checked_at": "2027-01-02T09:20:34.055Z",
-    "calendar_checked_at": "2027-01-02T09:20:34.055Z",
+    "checked_at": "2027-01-02T12:18:33.737Z",
+    "calendar_checked_at": "2027-01-02T12:18:32.483Z",
     "brand_id": 7937614,
     "calendar_entries": 36,
     "matched_uuid_id_network_status": 36,
@@ -1086,10 +1075,10 @@
     "provider_writes": 0,
     "alerts_matching": 0,
     "instagram_analytics_rows": 1,
-    "tt021_analytics_matching_rows": 0,
+    "tt021_analytics_matching_rows": 1,
     "tt021_instagram_uuid": "3686828789759626488",
     "tt021_instagram_status": "PUBLISHED",
-    "tt021_independent_confirmation": "analytics_pending",
+    "tt021_independent_confirmation": "analytics_matched",
     "tt021_calendar_readbacks": [
       {
         "checked_at": "2027-01-02T09:16:13.587Z",
@@ -1107,18 +1096,10 @@
     "tt015_original_uuid_published": true,
     "tt009_warning_retained": true,
     "latest_watchdog": {
-      "run_id": 53259850747,
-      "job_id": 164936137188,
-      "source_commit": "4d2fb368e4d9e14ef72efd0e1eef6e820568873c",
-      "status": "completed",
+      "run_id": 53277673682,
+      "job_id": 164992874681,
       "conclusion": "success",
-      "tests_run": 147,
-      "tests_passed": 143,
-      "tests_skipped": 4,
-      "readiness_errors": 0,
-      "policy_enforcement": "passed",
-      "readiness": "passed",
-      "observed_at": "2027-01-02T09:20:34.055Z"
+      "readiness_errors": 0
     },
     "tt022_provisional_narration_hash_check": {
       "checked_at": "2027-01-02T09:20:34.055Z",
@@ -1130,33 +1111,39 @@
     "raw_calendar_rows": 36,
     "duplicate_rows_deduplicated": 0,
     "latest_archive": {
-      "run_id": 53259850699,
-      "source_commit": "4d2fb368e4d9e14ef72efd0e1eef6e820568873c",
-      "status": "completed_success",
+      "run_id": 53277673638,
       "conclusion": "success",
-      "public_files_verified": 99,
       "actual_jobs": [
         {
-          "job_id": 164936137071,
+          "job_id": 164992874244,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164936635644,
+          "job_id": 164993475395,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164936790310,
+          "job_id": 164993711527,
           "name": "verify-public-media",
           "conclusion": "success"
         }
-      ],
-      "verified_at": "2027-01-02T06:27:25.379978Z",
-      "observed_at": "2027-01-02T09:20:34.055Z"
+      ]
     },
-    "next_action": "Preserve confirmed TT-021 provider receipts and continue independent analytics rechecks. TT-022 provisional narration hash matches, but final eligible six-study contest, novelty, rights and separate exact export review remain incomplete; fresh independent reviewers are unavailable in this run. TT-023 essential katydid supplement still inaccessible; choose eligible alternatives. No signing, render or provider submission until checks pass.",
-    "owner_action_blockers": []
+    "next_action": "TT-021 independent Reel analytics now match; no repost or repeat notification. TT-022 and TT-023 remain in production recovery: eligible contests, rights and separate fresh reviews still required before signing or rendering.",
+    "owner_action_blockers": [],
+    "tt021_analytics_evidence": {
+      "decision": "pass",
+      "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+      "checked_at": "2027-01-02T12:18:33.737Z",
+      "verification_basis": "Fresh authenticated account Reel analytics returned the exact reviewed caption, DOI, Reel ID and permalink matching the original PUBLISHED reservation, video and cover. Anonymous playback not checked.",
+      "instagram_handle": "toxic_tales_eco",
+      "instagram_media_id": "17878766031602304",
+      "analytics_timestamp": "20270101090728",
+      "independent_account_analytics_verified": true,
+      "anonymous_playback_verified": false
+    }
   },
   "discovery_recovery": {
     "checked_at": "2026-12-29T12:12:26Z",
@@ -1370,45 +1357,33 @@
   },
   "latest_post_reconciliation_verification": {
     "watchdog": {
-      "run_id": 53259850747,
-      "job_id": 164936137188,
-      "source_commit": "4d2fb368e4d9e14ef72efd0e1eef6e820568873c",
-      "status": "completed",
+      "run_id": 53277673682,
+      "job_id": 164992874681,
       "conclusion": "success",
-      "tests_run": 147,
-      "tests_passed": 143,
-      "tests_skipped": 4,
-      "readiness_errors": 0,
-      "policy_enforcement": "passed",
-      "readiness": "passed",
-      "observed_at": "2027-01-02T09:20:34.055Z"
+      "readiness_errors": 0
     },
     "archive": {
-      "run_id": 53259850699,
-      "source_commit": "4d2fb368e4d9e14ef72efd0e1eef6e820568873c",
-      "status": "completed_success",
+      "run_id": 53277673638,
       "conclusion": "success",
-      "public_files_verified": 99,
       "actual_jobs": [
         {
-          "job_id": 164936137071,
+          "job_id": 164992874244,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164936635644,
+          "job_id": 164993475395,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164936790310,
+          "job_id": 164993711527,
           "name": "verify-public-media",
           "conclusion": "success"
         }
-      ],
-      "verified_at": "2027-01-02T06:27:25.379978Z",
-      "observed_at": "2027-01-02T09:20:34.055Z"
-    }
+      ]
+    },
+    "checked_at": "2027-01-02T12:18:33.737Z"
   },
   "tt023_pending_paper_retrieval": {
     "request_id": "tt023-reserve-20261229",
