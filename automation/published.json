@@ -4247,7 +4247,23 @@
         "independent_check": "No matching Reel in the January 1 query or December 27 to January 2 query. Check again at the existing checkpoints without resubmitting."
       },
       "public_url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
-      "published_confirmed_at": "2027-01-01T20:03:52.327Z"
+      "published_confirmed_at": "2027-01-01T20:03:52.327Z",
+      "latest_provider_confirmation_recheck": {
+        "checked_at": "2027-01-02T06:24:34.223Z",
+        "calendar_readbacks": [
+          {
+            "checked_at": "2027-01-02T06:22:03.884Z",
+            "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
+          },
+          {
+            "checked_at": "2027-01-02T06:22:04.957Z",
+            "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
+          }
+        ],
+        "confirmed_reel_receipt_validated": true,
+        "independent_account_analytics_verified": false,
+        "anonymous_playback_verified": false
+      }
     },
     {
       "post_id": "TT-021-YOUTUBE-SHORT",
@@ -4431,10 +4447,10 @@
     "TT-021-YOUTUBE-SHORT",
     "TT-021-REEL"
   ],
-  "last_provider_reconciled_at": "2027-01-01T20:16:37.953Z",
+  "last_provider_reconciled_at": "2027-01-02T06:24:34.223Z",
   "last_provider_reconciliation": {
-    "checked_at": "2027-01-01T20:03:52.327Z",
-    "calendar_checked_at": "2027-01-01T20:01:14.489Z",
+    "checked_at": "2027-01-02T06:24:34.223Z",
+    "calendar_checked_at": "2027-01-02T06:24:34.222Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -4800,8 +4816,8 @@
     }
   },
   "last_live_reconciliation": {
-    "checked_at": "2027-01-01T20:03:52.327Z",
-    "calendar_checked_at": "2027-01-01T20:01:14.489Z",
+    "checked_at": "2027-01-02T06:24:34.223Z",
+    "calendar_checked_at": "2027-01-02T06:24:34.222Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -5167,8 +5183,8 @@
     }
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2027-01-01T20:16:37.953Z",
-    "calendar_checked_at": "2027-01-01T20:16:36.054Z",
+    "checked_at": "2027-01-02T06:24:34.223Z",
+    "calendar_checked_at": "2027-01-02T06:24:34.222Z",
     "brand_id": 7937614,
     "calendar_entries": 36,
     "matched_uuid_id_network_status": 36,
@@ -5186,23 +5202,24 @@
     "tt021_independent_confirmation": "analytics_pending",
     "tt021_calendar_readbacks": [
       {
-        "checked_at": "2027-01-01T20:16:36.054Z",
+        "checked_at": "2027-01-02T06:22:03.884Z",
         "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
       },
       {
-        "checked_at": "2027-01-01T20:16:37.953Z",
+        "checked_at": "2027-01-02T06:22:04.957Z",
         "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
       }
     ],
     "confirmed_reel_receipt_validated": true,
-    "validation_method": "Executed the current receipt functions locally on sanitized actual readbacks; both authenticated reads exactly matched the stored item, reviewed caption, and original byte-verification report.",
-    "public_lookup_limit": "Current web opens of Instagram, YouTube and archive unavailable; retain prior verified metadata and receipt; no playback claimed.",
+    "validation_method": "Executed the current reel_observation and confirmed_reel_receipt function bodies locally using sanitized data from two distinct actual Jan 2 calendar calls; independently compared fresh caption and media to stored intent. Both digests match prior verified observation. Retain original confirmation.",
+    "public_lookup_limit": "Fresh direct public web opens of archive, Instagram and YouTube unavailable; authenticated calendar and latest actual successful public media verification remain valid. No independent Instagram playback or analytics claim.",
     "tt008_original_receipts_preserved": true,
     "tt015_original_uuid_published": true,
     "tt009_warning_retained": true,
     "latest_watchdog": {
-      "run_id": 53193350008,
-      "job_id": 164723576669,
+      "run_id": 53193929827,
+      "job_id": 164725424321,
+      "source_commit": "2f9acccd0447def412fdeeeab5cb597ffd86124a",
       "status": "completed",
       "conclusion": "success",
       "tests_run": 147,
@@ -5211,15 +5228,44 @@
       "readiness_errors": 0,
       "policy_enforcement": "passed",
       "readiness": "passed",
-      "observed_at": "2027-01-01T20:18:10.793Z"
+      "observed_at": "2027-01-02T06:24:34.223Z"
     },
     "tt022_provisional_narration_hash_check": {
-      "checked_at": "2027-01-01T20:18:10.793Z",
+      "checked_at": "2027-01-02T06:24:34.223Z",
       "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e",
-      "method": "SHA-256 of exact seven spoken lines joined by LF; matches both recorded provisional reviews. No new reviewer claimed.",
+      "method": "SHA-256 computed locally from exact seven spoken lines joined by LF; matches recorded provisional science and cold-viewer reviews. No fresh reviewer or final selection claimed.",
       "final_selection": false,
       "rendered": false
-    }
+    },
+    "raw_calendar_rows": 36,
+    "duplicate_rows_deduplicated": 0,
+    "latest_archive": {
+      "run_id": 53193929729,
+      "source_commit": "2f9acccd0447def412fdeeeab5cb597ffd86124a",
+      "status": "completed_success",
+      "conclusion": "success",
+      "public_files_verified": 99,
+      "actual_jobs": [
+        {
+          "job_id": 164725423781,
+          "name": "build",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 164726047925,
+          "name": "deploy",
+          "conclusion": "success"
+        },
+        {
+          "job_id": 164726255418,
+          "name": "verify-public-media",
+          "conclusion": "success"
+        }
+      ],
+      "verified_at": "2027-01-01T20:20:59.997512+00:00",
+      "observed_at": "2027-01-02T06:24:34.223Z"
+    },
+    "next_action": "Preserve confirmed TT-021 provider receipts; independent Reel analytics still omit TT-021. Earliest vacancy Jan 5 (TT-022) remains provisional; complete eligible comparison, correction and rights checks, then separate exact-export review. Jan 8 TT-023 separate contest incomplete. Do not restart completed retrieval, sign, render or book an unqualified candidate."
   },
   "tt019_live_confirmation": {
     "confirmed_at": "2026-12-25T10:29:59Z",
@@ -5229,5 +5275,5 @@
     ],
     "basis": "TT-019 both verified on the original platform IDs. Direct links shared in chat. No provider writes. Living Proof now active for new episodes."
   },
-  "updated_at": "2027-01-01T20:18:10.793Z"
+  "updated_at": "2027-01-02T06:24:34.223Z"
 }
