@@ -1,7 +1,7 @@
 {
   "batch_id": "2026-12-28",
   "created_on": "2026-12-22",
-  "updated_at": "2027-01-02T12:18:33.737Z",
+  "updated_at": "2027-01-02T15:14:14Z",
   "timezone": "Europe/Vienna",
   "status": "published",
   "required_success": 4,
@@ -112,8 +112,8 @@
     }
   ],
   "provider_reconciliation": {
-    "checked_at": "2027-01-02T09:20:34.055Z",
-    "calendar_checked_at": "2027-01-02T09:20:34.055Z",
+    "checked_at": "2027-01-02T15:14:14Z",
+    "calendar_checked_at": "2027-01-02T15:14:14Z",
     "brand_id": 7937614,
     "accounts": {
       "instagram": "toxic_tales_eco",
@@ -135,7 +135,7 @@
     "provider_writes": 0,
     "created_destinations": 0,
     "owner_action_blockers": [],
-    "next_action": "Preserve confirmed TT-021 provider receipts and continue independent analytics rechecks. TT-022 provisional narration hash matches, but final eligible six-study contest, novelty, rights and separate exact export review remain incomplete; fresh independent reviewers are unavailable in this run. TT-023 essential katydid supplement still inaccessible; choose eligible alternatives. No signing, render or provider submission until checks pass.",
+    "next_action": "TT-022 and TT-023: complete evidence-only eligible contests, rights and separate fresh independent reviews; no reviewer execution capability in this run, no final selection, sign-off or rendering. Use completed retrieval dependencies; exclude katydid if essential supplement remains unavailable. Preserve existing receipts; no provider writes.",
     "provider_receipts": [
       {
         "episode_id": "TT-020",
@@ -249,7 +249,7 @@
     "november_entries": 16,
     "matched_provider_entries": 36,
     "access_alert_check": {
-      "checked_at": "2027-01-01T20:08:26.689Z",
+      "checked_at": "2027-01-02T15:14:14Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -260,18 +260,18 @@
     "tt019_both_verified": true,
     "metadata_variance": [],
     "latest_watchdog": {
-      "run_id": 53191366339,
-      "job_id": 164717286758,
+      "run_id": 53296340213,
+      "job_id": 165051927617,
+      "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
       "status": "completed",
-      "conclusion": "failure",
-      "tests_run": 142,
-      "tests_passed": 138,
+      "conclusion": "success",
+      "tests_run": 147,
+      "tests_passed": 143,
       "tests_skipped": 4,
       "policy_enforcement": "passed",
-      "readiness": "failed",
-      "readiness_errors": 2,
-      "observed_at": "2027-01-01T20:08:52Z",
-      "basis": "Before repair, TT-021-REEL was pending confirmation. This also invalidated the source reference on TT-021-YOUTUBE-SHORT. Original provider items preserved."
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2027-01-02T15:14:14Z"
     },
     "latest_archive_attempt": {
       "run_id": 53172634769,
@@ -303,60 +303,56 @@
     "readiness_issue": "TT-021 audited successfully. Historical issue #2 on TT-009 retains its original warning.",
     "metadata_discrepancies": [],
     "latest_archive": {
-      "run_id": 53172634769,
-      "source_commit": "47cb2c2e960b11ebea54302bedb800703698f6e6",
+      "run_id": 53296340270,
+      "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
       "status": "completed_success",
       "conclusion": "success",
-      "public_files_verified": 99,
       "actual_jobs": [
         {
-          "job_id": 164658038137,
+          "job_id": 165051928099,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164658862294,
+          "job_id": 165052535818,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164659092045,
+          "job_id": 165052786154,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "verified_at": "2027-01-01T17:26:25.674032+00:00",
-      "observed_at": "2027-01-01T20:08:52Z"
+      "observed_at": "2027-01-02T15:14:14Z"
     },
     "latest_archive_workflow": {
-      "run_id": 53172634769,
-      "source_commit": "47cb2c2e960b11ebea54302bedb800703698f6e6",
+      "run_id": 53296340270,
+      "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
       "status": "completed_success",
       "conclusion": "success",
-      "public_files_verified": 99,
       "actual_jobs": [
         {
-          "job_id": 164658038137,
+          "job_id": 165051928099,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164658862294,
+          "job_id": 165052535818,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164659092045,
+          "job_id": 165052786154,
           "name": "verify-public-media",
           "conclusion": "success"
         }
       ],
-      "verified_at": "2027-01-01T17:26:25.674032+00:00",
-      "observed_at": "2027-01-01T20:08:52Z"
+      "observed_at": "2027-01-02T15:14:14Z"
     },
     "legacy_platform_match": "Eight platform-less historical ledger entries matched individually to exact Instagram UUID, numeric ID and status in full November provider calendar. No historical content modified.",
     "gmail_alert_check": {
-      "checked_at": "2027-01-01T20:08:26.689Z",
+      "checked_at": "2027-01-02T15:14:14Z",
       "matching_messages": 0,
       "newer_revocation_found": false
     },
@@ -387,8 +383,8 @@
       "artifact_id": 18392727803
     },
     "latest_observation": {
-      "checked_at": "2027-01-01T20:16:37.953Z",
-      "calendar_checked_at": "2027-01-01T20:16:36.054Z",
+      "checked_at": "2027-01-02T15:14:14Z",
+      "calendar_checked_at": "2027-01-02T15:14:14Z",
       "brand_id": 7937614,
       "calendar_entries": 36,
       "matched_uuid_id_network_status": 36,
@@ -400,45 +396,65 @@
       "provider_writes": 0,
       "alerts_matching": 0,
       "instagram_analytics_rows": 1,
-      "tt021_analytics_matching_rows": 0,
+      "tt021_analytics_matching_rows": 1,
       "tt021_instagram_uuid": "3686828789759626488",
       "tt021_instagram_status": "PUBLISHED",
-      "tt021_independent_confirmation": "analytics_pending",
-      "tt021_calendar_readbacks": [
-        {
-          "checked_at": "2027-01-01T20:16:36.054Z",
-          "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
-        },
-        {
-          "checked_at": "2027-01-01T20:16:37.953Z",
-          "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
-        }
-      ],
-      "confirmed_reel_receipt_validated": true,
-      "validation_method": "Executed the current receipt functions locally on sanitized actual readbacks; both authenticated reads exactly matched the stored item, reviewed caption, and original byte-verification report.",
-      "public_lookup_limit": "Current web opens of Instagram, YouTube and archive unavailable; retain prior verified metadata and receipt; no playback claimed.",
+      "tt021_independent_confirmation": "analytics_matched",
+      "validation_method": "Fresh January calendar and exact account analytics match caption, DOI, media ID and permalink; prior exact byte verification retained. Analytics no longer lag; fallback receipt not newly invoked.",
+      "public_lookup_limit": "Direct public archive and YouTube opens unavailable this run; actual GitHub deployment and audit jobs passed. No playback claimed.",
       "tt008_original_receipts_preserved": true,
       "tt015_original_uuid_published": true,
       "tt009_warning_retained": true,
       "latest_watchdog": {
-        "run_id": 53193350008,
-        "job_id": 164723576669,
+        "run_id": 53296340213,
+        "job_id": 165051927617,
+        "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
         "status": "completed",
         "conclusion": "success",
         "tests_run": 147,
         "tests_passed": 143,
         "tests_skipped": 4,
-        "readiness_errors": 0,
         "policy_enforcement": "passed",
         "readiness": "passed",
-        "observed_at": "2027-01-01T20:18:10.793Z"
+        "readiness_errors": 0,
+        "observed_at": "2027-01-02T15:14:14Z"
       },
-      "tt022_provisional_narration_hash_check": {
-        "checked_at": "2027-01-01T20:18:10.793Z",
-        "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e",
-        "method": "SHA-256 of exact seven spoken lines joined by LF; matches both recorded provisional reviews. No new reviewer claimed.",
-        "final_selection": false,
-        "rendered": false
+      "latest_archive": {
+        "run_id": 53296340270,
+        "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
+        "status": "completed_success",
+        "conclusion": "success",
+        "actual_jobs": [
+          {
+            "job_id": 165051928099,
+            "name": "build",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 165052535818,
+            "name": "deploy",
+            "conclusion": "success"
+          },
+          {
+            "job_id": 165052786154,
+            "name": "verify-public-media",
+            "conclusion": "success"
+          }
+        ],
+        "observed_at": "2027-01-02T15:14:14Z"
+      },
+      "next_action": "TT-022 and TT-023: complete evidence-only eligible contests, rights and separate fresh independent reviews; no reviewer execution capability in this run, no final selection, sign-off or rendering. Use completed retrieval dependencies; exclude katydid if essential supplement remains unavailable. Preserve existing receipts; no provider writes.",
+      "owner_action_blockers": [],
+      "tt021_analytics_evidence": {
+        "decision": "pass",
+        "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
+        "checked_at": "2027-01-02T15:14:14Z",
+        "verification_basis": "Fresh authenticated account Reel analytics returned the exact reviewed caption, DOI, Reel ID and permalink matching the original PUBLISHED reservation, video and cover. Anonymous playback not checked.",
+        "instagram_handle": "toxic_tales_eco",
+        "instagram_media_id": "17878766031602304",
+        "analytics_timestamp": "20270101090728",
+        "independent_account_analytics_verified": true,
+        "anonymous_playback_verified": false
       }
     },
     "tt021_instagram_provider_confirmation": {
@@ -621,7 +637,7 @@
     },
     "next_action": "Retain the two reservations and confirm actual publication after the due time."
   },
-  "next_action": "TT-021 independent Reel analytics now match; no repost or repeat notification. TT-022 and TT-023 remain in production recovery: eligible contests, rights and separate fresh reviews still required before signing or rendering.",
+  "next_action": "TT-022 and TT-023: complete evidence-only eligible contests, rights and separate fresh independent reviews; no reviewer execution capability in this run, no final selection, sign-off or rendering. Use completed retrieval dependencies; exclude katydid if essential supplement remains unavailable. Preserve existing receipts; no provider writes.",
   "latest_post_reconciliation_verification": {
     "watchdog": {
       "run_id": 53277673682,
@@ -653,8 +669,8 @@
     "checked_at": "2027-01-02T12:18:33.737Z"
   },
   "latest_reconciliation_attempt": {
-    "checked_at": "2027-01-02T12:18:33.737Z",
-    "calendar_checked_at": "2027-01-02T12:18:32.483Z",
+    "checked_at": "2027-01-02T15:14:14Z",
+    "calendar_checked_at": "2027-01-02T15:14:14Z",
     "brand_id": 7937614,
     "calendar_entries": 36,
     "matched_uuid_id_network_status": 36,
@@ -670,64 +686,55 @@
     "tt021_instagram_uuid": "3686828789759626488",
     "tt021_instagram_status": "PUBLISHED",
     "tt021_independent_confirmation": "analytics_matched",
-    "tt021_calendar_readbacks": [
-      {
-        "checked_at": "2027-01-02T09:16:13.587Z",
-        "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
-      },
-      {
-        "checked_at": "2027-01-02T09:16:15.231Z",
-        "receipt_sha256": "6a8b7fa14f8f30c2a15aea5afe974a3d6e2f650579b194124704d056da2b26d1"
-      }
-    ],
-    "confirmed_reel_receipt_validated": true,
-    "validation_method": "Executed retrieved reel_observation and confirmed_reel_receipt function bodies in Python using two distinct actual Jan 2 calendar readbacks and the stored intent/report; both digests matched prior receipt. No new public playback claim.",
-    "public_lookup_limit": "Fresh direct public web opens of archive, Instagram and YouTube unavailable. Latest actual GitHub public-media verification passed; existing confirmed receipt preserved. Independent Reel analytics queries (Jan 1–2 and Dec 27–Jan 2) contain no TT-021 row.",
+    "validation_method": "Fresh January calendar and exact account analytics match caption, DOI, media ID and permalink; prior exact byte verification retained. Analytics no longer lag; fallback receipt not newly invoked.",
+    "public_lookup_limit": "Direct public archive and YouTube opens unavailable this run; actual GitHub deployment and audit jobs passed. No playback claimed.",
     "tt008_original_receipts_preserved": true,
     "tt015_original_uuid_published": true,
     "tt009_warning_retained": true,
     "latest_watchdog": {
-      "run_id": 53277673682,
-      "job_id": 164992874681,
+      "run_id": 53296340213,
+      "job_id": 165051927617,
+      "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
+      "status": "completed",
       "conclusion": "success",
-      "readiness_errors": 0
+      "tests_run": 147,
+      "tests_passed": 143,
+      "tests_skipped": 4,
+      "policy_enforcement": "passed",
+      "readiness": "passed",
+      "readiness_errors": 0,
+      "observed_at": "2027-01-02T15:14:14Z"
     },
-    "tt022_provisional_narration_hash_check": {
-      "checked_at": "2027-01-02T09:20:34.055Z",
-      "narration_sha256": "65fa8c7bee3587452c9666092d6ea6d3936e31c5816c2244c56cc16dc410258e",
-      "method": "SHA-256 computed in Python from the exact seven spoken lines joined by LF; matches recorded provisional science and cold-viewer reviews. No fresh reviewer or final selection claimed.",
-      "final_selection": false,
-      "rendered": false
-    },
-    "raw_calendar_rows": 36,
-    "duplicate_rows_deduplicated": 0,
     "latest_archive": {
-      "run_id": 53277673638,
+      "run_id": 53296340270,
+      "source_commit": "713fb8d8546d2f227849cbcca6478a3beabe1758",
+      "status": "completed_success",
       "conclusion": "success",
       "actual_jobs": [
         {
-          "job_id": 164992874244,
+          "job_id": 165051928099,
           "name": "build",
           "conclusion": "success"
         },
         {
-          "job_id": 164993475395,
+          "job_id": 165052535818,
           "name": "deploy",
           "conclusion": "success"
         },
         {
-          "job_id": 164993711527,
+          "job_id": 165052786154,
           "name": "verify-public-media",
           "conclusion": "success"
         }
-      ]
+      ],
+      "observed_at": "2027-01-02T15:14:14Z"
     },
-    "next_action": "TT-021 independent Reel analytics now match; no repost or repeat notification. TT-022 and TT-023 remain in production recovery: eligible contests, rights and separate fresh reviews still required before signing or rendering.",
+    "next_action": "TT-022 and TT-023: complete evidence-only eligible contests, rights and separate fresh independent reviews; no reviewer execution capability in this run, no final selection, sign-off or rendering. Use completed retrieval dependencies; exclude katydid if essential supplement remains unavailable. Preserve existing receipts; no provider writes.",
     "owner_action_blockers": [],
     "tt021_analytics_evidence": {
       "decision": "pass",
       "url": "https://www.instagram.com/reel/DhpcIW4htMQ/",
-      "checked_at": "2027-01-02T12:18:33.737Z",
+      "checked_at": "2027-01-02T15:14:14Z",
       "verification_basis": "Fresh authenticated account Reel analytics returned the exact reviewed caption, DOI, Reel ID and permalink matching the original PUBLISHED reservation, video and cover. Anonymous playback not checked.",
       "instagram_handle": "toxic_tales_eco",
       "instagram_media_id": "17878766031602304",
